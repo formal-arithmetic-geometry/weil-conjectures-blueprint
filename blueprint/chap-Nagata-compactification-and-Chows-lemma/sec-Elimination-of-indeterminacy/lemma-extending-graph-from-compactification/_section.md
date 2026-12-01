@@ -3,6 +3,7 @@ id = "lemma-extending-graph-from-compactification"
 kind = "lemma"
 title = "Extending a graph from a compactification"
 order = 1449
+lean = ["AlgebraicGeometry.Compactification.ProperExtension", "AlgebraicGeometry.Compactification.nonempty_properExtension"]
 uses = ["definition-compactification-refinement"]
 +++
 Let $S$ be qcqs, let $M\to S$ be separated of finite type, and let
