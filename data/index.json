@@ -565,4 +565,9 @@
     "byStatus": {"stated": 7, "proved": 1304, "absent": 439}},
    "sha": "da52130661a1cb84c47b8873ae54690af2c5cb4f",
    "file": "data/da52130661a1cb84c47b8873ae54690af2c5cb4f.json",
-   "date": "2026-11-24"}]}
+   "date": "2026-11-24"},
+  {"summary":
+   {"total": 1750, "proved": 1336, "byStatus": {"proved": 1336, "absent": 414}},
+   "sha": "75d15896ba1be5ead8125d8aab7d339a6eec7f13",
+   "file": "data/75d15896ba1be5ead8125d8aab7d339a6eec7f13.json",
+   "date": "2026-12-05"}]}
