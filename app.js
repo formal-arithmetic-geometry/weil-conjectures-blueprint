@@ -5,9 +5,10 @@
 // to import each other.
 
 import * as model from './model.js';
-import { setupPreviews, closePreviews } from './preview.js';
+import { setupPreviews, closePreviews, showStacksCard, stacksStatement } from './preview.js';
 import { setupExport, closeExport } from './pdf.js';
 import { sha256 } from './export/sha256.js';
+import { tokens as codeTokens, languageOfClass } from './highlight.js';
 import { setupPrefetch, pausePrefetch, resumePrefetch, prefetchModule } from './prefetch.js';
 import { introOf, wantsIntro, showIntro, replayIntro, earlyIntro, introDecided, proseReady,
   resolveUrl, snapshotBase } from './intro.js';
@@ -177,12 +178,20 @@ const SLUG_TEST = new RegExp(LINK_PATTERN);
  *   2. KaTeX auto-render (so maths is out of the way)
  *   3. `[slug]` -> a cross reference ("Definition 1.2.1") linking to the
  *      object page
- *   4. `[text](@slug)` -> a quiet link, the text set as the prose around it
- *      (see `quietLinks`)
+ *   4. `[text](@slug)`, and `\href{@slug}{…}` in a formula -> a quiet link,
+ *      set as the prose or the formula around it (see `quietLinks`)
+ *   5. `[text](stacks:00DV)`, and `\href{stacks:00DV}{…}` in a formula -> a
+ *      Stacks link, a quiet link whose Ctrl+click shows the statement of that
+ *      Stacks project tag (see `stacksLinks`)
+ *   6. fenced code in a language `highlight.js` knows (```` ```lean ````) is
+ *      highlighted (see `highlightCode`)
  * `known` is a Set of existing ids; unknown slugs get a `broken` class.
  * `refs` says how a reference reads and where it leads (see `linkifySlugs`);
  * left out, it is `pageReferences`, the numbering of the active collapse
  * order with links to object pages.
+ * `untrusted`: a comment's prose (true), or prose edit mode's log put in place
+ * ('edited', `app.untrustedOf`), goes through `setSanitizedHtml`; an edited
+ * one keeps its quiet links and folds its proofs as the snapshot's own do.
  */
 export function renderBody(target, text, known, refs, { untrusted = false } = {}) {
   clear(target);
@@ -198,7 +207,7 @@ export function renderBody(target, text, known, refs, { untrusted = false } = {}
       // maths or emphasis ("[del74, Thm. $x$]") is still one citation.
       const cited = untrusted ? text : markCitations(text, refs === undefined ? pageReferences : refs);
       const html = restore(window.marked.parse(cited, { gfm: true, breaks: false }));
-      if (untrusted) setSanitizedHtml(target, html);
+      if (untrusted) setSanitizedHtml(target, html, { quiet: untrusted === 'edited' });
       else target.innerHTML = html;
     } catch (e) {
       target.innerHTML = '<pre>' + escapeHtml(src) + '</pre>';
@@ -206,11 +215,58 @@ export function renderBody(target, text, known, refs, { untrusted = false } = {}
   } else {
     target.innerHTML = '<pre>' + escapeHtml(src) + '</pre>';
   }
-  renderMath(target);
+  highlightCode(target);
+  renderMath(target, { prose: !untrusted || untrusted === 'edited' });
   linkifySlugs(target, known, refs === undefined ? pageReferences : refs);
   quietLinks(target, known, refs === undefined ? pageReferences : refs);
-  if (!untrusted) foldProofs(target);
+  stacksLinks(target);
+  if (!untrusted || untrusted === 'edited') foldProofs(target);
   return target;
+}
+
+/**
+ * Render one line of Markdown into `target` inline, without the paragraph
+ * around it, as `renderBody` renders a body: maths, citations, `[slug]`
+ * references and quiet links.  Without marked the line is its text, whose
+ * references and citations are linked all the same.  `untrusted` as for
+ * `renderBody`.
+ */
+export function renderInline(target, text, known, refs, { untrusted = false } = {}) {
+  clear(target);
+  const src = typeof text === 'string' ? text.replace(/\s+/g, ' ').trim() : '';
+  const r = refs === undefined ? pageReferences : refs;
+  if (window.marked && typeof window.marked.parseInline === 'function') {
+    try {
+      const { text, restore } = shieldMath(src);
+      if (untrusted) setSanitizedHtml(target, restore(window.marked.parseInline(text, { gfm: true })), { quiet: untrusted === 'edited' });
+      else target.innerHTML = restore(window.marked.parseInline(markCitations(text, r), { gfm: true }));
+    } catch (e) {
+      target.textContent = src;
+    }
+  } else {
+    target.textContent = src;
+  }
+  renderMath(target, { prose: !untrusted || untrusted === 'edited' });
+  linkifySlugs(target, known, r);
+  quietLinks(target, known, r);
+  stacksLinks(target);
+  return target;
+}
+
+/**
+ * A statement's attribution to the literature (`model.sourceOf`) for its
+ * heading, in parentheses after the title as a paper sets a theorem's
+ * optional argument: "Kato's Euler system (Kato [Kat04, Thm. 12.5])", the
+ * citations read and linked as in a body, the parentheses plain text.  An
+ * object with no title of its own has the parenthesis alone in its place.
+ * null when it has none.
+ */
+export function headingSource(o, known, refs) {
+  const src = model.sourceOf(o);
+  if (!src) return null;
+  const titled = model.ownTitle(o) !== null;
+  return el('span.heading-source', titled ? ' (' : '(',
+    renderInline(el('span.heading-source-text'), src, known, refs, { untrusted: app.untrustedOf(o) }), ')');
 }
 
 // ---------------------------------------------------------------------------
@@ -218,18 +274,30 @@ export function renderBody(target, text, known, refs, { untrusted = false } = {}
 // ---------------------------------------------------------------------------
 
 // What a comment may contain once marked has turned it into HTML: the tags
-// markdown itself produces, and of the attributes only a link's address.
+// markdown itself produces, and of the attributes only a link's address and a
+// code block's language.
 // Everything else (scripts, styles, event handlers, images, iframes) goes.
 const SAFE_TAGS = new Set(['P', 'BR', 'HR', 'EM', 'STRONG', 'DEL', 'CODE', 'PRE', 'BLOCKQUOTE',
   'UL', 'OL', 'LI', 'A', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6',
   'TABLE', 'THEAD', 'TBODY', 'TR', 'TH', 'TD', 'SPAN']);
 
+// The address marked gives a quiet link, `[text](@slug)`.
+const QUIET_HREF = /^@[A-Za-z0-9][A-Za-z0-9._~\/-]*$/;
+// The class marked gives the code of a fenced block with an info string.
+const CODE_CLASS = /^language-[A-Za-z0-9_+#.-]+$/;
+// The address of a Stacks link, `[text](stacks:00DV)`: a Stacks project tag,
+// four digits and letters.
+const STACKS_HREF = /^stacks:[0-9A-Za-z]{4}$/;
+
 /**
  * Put `html` into `target` keeping only `SAFE_TAGS`.  The HTML is parsed in an
  * inert document, where nothing loads and no handler runs, and only what
  * survives is moved over.  Without a DOMParser the source is shown as text.
+ * `quiet`: a link may keep an `@slug` address, for `quietLinks` to make a quiet
+ * link of, or a `stacks:00DV` one, for `stacksLinks` (an edited object's
+ * prose; never a comment's).
  */
-function setSanitizedHtml(target, html) {
+function setSanitizedHtml(target, html, { quiet = false } = {}) {
   if (typeof DOMParser !== 'function') {
     target.textContent = html.replace(/<[^>]*>/g, '');
     return;
@@ -248,7 +316,11 @@ function setSanitizedHtml(target, html) {
         continue;
       }
       for (const a of [...c.attributes]) {
-        const keep = c.tagName === 'A' && a.name === 'href' && /^(https?:|#|\/|\.)/i.test(a.value.trim());
+        const keep = c.tagName === 'A' && a.name === 'href'
+          && (/^(https?:|#|\/|\.)/i.test(a.value.trim())
+            || (quiet && (QUIET_HREF.test(a.value.trim()) || STACKS_HREF.test(a.value.trim()))))
+          // a code block's language, for `highlightCode`
+          || (c.tagName === 'CODE' && a.name === 'class' && CODE_CLASS.test(a.value));
         if (!keep) c.removeAttribute(a.name);
       }
       if (c.tagName === 'A') c.setAttribute('rel', 'nofollow noopener');
@@ -491,10 +563,44 @@ export function katexOptions() {
   };
 }
 
-export function renderMath(root) {
+/**
+ * Highlight the fenced code under `root`: every `<pre><code
+ * class="language-…">` marked has written for a language `highlight.js`
+ * knows has its text cut into `span.hl-<type>` runs, which `style.css`
+ * colours.  The text itself is not changed, and code in any other language
+ * is left plain.  Maths and `[slug]` links are never looked for in code.
+ */
+export function highlightCode(root) {
+  for (const code of root.querySelectorAll('pre code')) {
+    const runs = codeTokens(code.textContent, languageOfClass(code.className));
+    if (!runs) continue;
+    clear(code);
+    for (const r of runs) {
+      code.appendChild(r.type === 'text' ? document.createTextNode(r.text) : el('span.hl-' + r.type, r.text));
+    }
+  }
+  return root;
+}
+
+// A quiet link inside a formula, `\href{@slug}{…}`: the one `\href` KaTeX is
+// trusted with, its address one `QUIET_HREF` takes, as marked's for
+// `[text](@slug)`.  KaTeX sets the part of the formula it links in an
+// `<a href="@slug">`, which `quietLinks` then takes as it takes the other.
+// A Stacks link, `\href{stacks:00DV}{…}`, likewise, for `stacksLinks`.
+function trustQuietHref(context) {
+  return context.command === '\\href' && (QUIET_HREF.test(context.url) || STACKS_HREF.test(context.url));
+}
+
+/**
+ * KaTeX over every formula in `root`.  In `prose`, a body `renderBody` renders
+ * or a line `renderInline` does, the snapshot's or prose edit mode's, a formula
+ * may hold quiet links (`trustQuietHref`); in a title, which is often a link of
+ * its own, or a comment, `\href` stays unsupported.
+ */
+export function renderMath(root, { prose = false } = {}) {
   if (typeof window.renderMathInElement !== 'function') return;
   try {
-    window.renderMathInElement(root, katexOptions());
+    window.renderMathInElement(root, prose ? { ...katexOptions(), trust: trustQuietHref } : katexOptions());
   } catch (e) {
     // The raw text stays on the page, but a failure here is a site bug and
     // must not be silent: it once hid every formula on every page.
@@ -665,8 +771,13 @@ const FOLLOW_KEY = typeof navigator !== 'undefined' && /Mac|iPhone|iPad|iPod/.te
  * that resolves to no object leaves its words alone, leading nowhere.  A
  * comment's links have lost an `@` address to `setSanitizedHtml` already, so
  * none is quiet.
+ *
+ * In a formula, `\href{@slug}{…}` links part of it the same way
+ * (`trustQuietHref`): KaTeX's `<a>` around that part becomes a quiet link,
+ * and the address it also gives its MathML, for screen readers, goes.
  */
 export function quietLinks(root, known, refs) {
+  for (const n of root.querySelectorAll('.katex-mathml [href^="@"]')) n.removeAttribute('href');
   for (const a of root.querySelectorAll('a[href^="@"]')) {
     const slug = a.getAttribute('href').slice(1);
     const ok = slug !== '' && (!known || known.has(slug));
@@ -682,6 +793,35 @@ export function quietLinks(root, known, refs) {
     a.setAttribute('data-href', (ref && ref.href) || objectHref(slug));
     a.setAttribute('data-quiet', slug);
     a.setAttribute('title', `${name} (${FOLLOW_KEY}+click to open)`);
+  }
+}
+
+/**
+ * A Stacks link, `[text](stacks:00DV)` in prose or `\href{stacks:00DV}{…}` in
+ * a formula: words, or part of a formula, that cite a statement of the Stacks
+ * project, set as a quiet link is (`quietLinks`), the same `quietlink` class:
+ * the prose around it, underlined only under the pointer, a press and a drag
+ * selecting it, a plain click doing nothing.  A click with Ctrl held, ⌘ on a
+ * Mac, shows the statement of the tag in a card beside it (`watchQuietLinks`,
+ * `showStacksCard`), from the snapshot's `stacks`, which `blueprint stacks`
+ * fetched.  The tag is kept in `data-stacks`, in capitals; an address that is
+ * no tag leaves its words alone, leading nowhere.
+ */
+export function stacksLinks(root) {
+  for (const n of root.querySelectorAll('.katex-mathml [href^="stacks:"]')) n.removeAttribute('href');
+  for (const a of root.querySelectorAll('a[href^="stacks:"]')) {
+    const raw = a.getAttribute('href').slice('stacks:'.length);
+    a.removeAttribute('href');
+    if (!STACKS_HREF.test('stacks:' + raw)) {
+      a.setAttribute('class', 'quietlink broken');
+      a.setAttribute('title', `${raw} is not a Stacks project tag`);
+      continue;
+    }
+    const tag = raw.toUpperCase();
+    const s = stacksStatement(app.model, tag);
+    a.setAttribute('class', 'quietlink stackslink');
+    a.setAttribute('data-stacks', tag);
+    a.setAttribute('title', `${s ? s.lead : 'Tag ' + tag}, Stacks project (${FOLLOW_KEY}+click to show)`);
   }
 }
 
@@ -711,6 +851,19 @@ export function statusBadge(status, opts = {}) {
 
 export function kindBadge(kind) {
   return el('span.badge.kind', kind);
+}
+
+/**
+ * The badge naming where `o` comes from, its provenance value's label on the
+ * value's colour (`model.provenanceOf`); null when the project declares no
+ * provenance or `o` carries no declared value.  Unlike the status it is
+ * about the mathematics, so it shows whether or not the progress does.
+ */
+export function provenanceBadge(m, o) {
+  const p = model.provenanceOf(m);
+  const v = model.provenanceValueOf(m, o);
+  if (!v) return null;
+  return el('span.badge.prov.pv', { style: model.provenanceStyle(v), title: p.attr + ': ' + v.value }, v.label);
 }
 
 /** A progress bar; none while the progress is hidden, unless `opts.always` (the Progress page). */
@@ -795,6 +948,8 @@ const app = {
   svgEl,
   clear,
   renderBody,
+  renderInline,
+  headingSource,
   renderMath,
   proofToggle,
   proofDisclosure,
@@ -804,6 +959,7 @@ const app = {
   objectHref,
   statusBadge,
   kindBadge,
+  provenanceBadge,
   progressBar,
   objectHeadBadges,
   /** How a reference to `id` reads here: {word, number, href}, or null. */
@@ -865,6 +1021,8 @@ const app = {
 
   /** Load a different snapshot file (time slider). */
   async showSnapshot(entry) {
+    // Edits are made on the current snapshot, not on a past one.
+    if (app.editor) await setEditing(false, { draw: false });
     if (!entry) {
       await loadInto(app.dataUrlOriginal, { sha: null });
     } else {
@@ -882,6 +1040,24 @@ const app = {
 
   /** Put `text` in the top bar's search box (the search page's query). */
   setQuickSearch: (text) => setQuickSearch(text),
+
+  /**
+   * Edit mode (edit.js): the editor while it is on, null in reading mode.
+   * The pages call into it only when it is set, so with it off they draw
+   * and behave exactly as they do without it.
+   */
+  editor: null,
+  /**
+   * How far to trust the prose of `o` (`renderBody`'s `untrusted`): false for
+   * the snapshot's own, always so in reading mode; 'edited' for an object
+   * edit mode's log put in place (from an edit file, the browser's store or
+   * the editor), whose prose goes through the sanitiser.
+   */
+  untrustedOf: (o) => (app.editor ? app.editor.untrusted(o) : false),
+  /** Enter or leave edit mode. */
+  setEditing: (on) => setEditing(on),
+  /** Draw the page on screen again, for the editor after a change. */
+  refresh: () => render(),
 
   /** Known object ids, for `[slug]` link resolution. */
   knownIds() {
@@ -1086,7 +1262,9 @@ export function watchAnchors(root = typeof document !== 'undefined' && document)
 /**
  * A quiet link (`quietLinks`) is followed only by a click with Ctrl held, or
  * ⌘ on a Mac, and then in this tab, as a click on a `[slug]` reference is
- * followed; any other click on it does nothing.  A page that follows one
+ * followed; any other click on it does nothing.  A Stacks link (`stacksLinks`)
+ * shows its statement instead, in a card that stays until the reader moves on
+ * (`showStacksCard`).  A page that follows one
  * itself (the document, to an entry on the page on screen) has prevented the
  * click before it gets here.  While either key is down `<html>` carries
  * `quiet-follow`, so that the pointer over a quiet link shows that it can be
@@ -1099,6 +1277,11 @@ export function watchQuietLinks(root = typeof document !== 'undefined' && docume
     if (!a || ev.defaultPrevented) return;
     ev.preventDefault();
     if (ev.button || ev.shiftKey || ev.altKey || !(ev.ctrlKey || ev.metaKey)) return;
+    const tag = a.getAttribute('data-stacks');
+    if (tag) {
+      showStacksCard(a, tag);
+      return;
+    }
     const href = a.getAttribute('data-href');
     if (href) location.hash = href;
   });
@@ -1281,6 +1464,62 @@ function takesText(node) {
   if (!node || node.nodeType !== 1) return false;
   if (node.tagName === 'INPUT') return !NON_TEXT_INPUTS.has(String(node.type || 'text').toLowerCase());
   return node.tagName === 'TEXTAREA' || node.tagName === 'SELECT' || !!node.isContentEditable;
+}
+
+// ---------------------------------------------------------------------------
+// edit mode
+// ---------------------------------------------------------------------------
+
+// Edit mode (edit.js, docs/graph-edit.md) is opt-in: its module, its sheet
+// and its log are loaded only when the reader asks for it — *Edit graph*
+// behind the graph's Filters, or `?edit=1` in the page's URL; no bare key
+// does it — and while it is off nothing on the page differs from a site
+// without it.  Within a tab it stays on across reloads
+// (`sessionStorage`) until the reader leaves it.
+const EDIT_SESSION_KEY = 'blueprint.editing';
+let editModule = null;
+
+async function setEditing(on, { draw = true } = {}) {
+  on = !!on;
+  if (on === !!app.editor) return;
+  if (on) {
+    if (!app.model) return;
+    if (app.viewingSha) { refuseEditing(); return; } // only the current snapshot is edited
+    if (!editModule) editModule = import('./edit.js');
+    let mod;
+    try {
+      mod = await editModule;
+    } catch (e) {
+      editModule = null;
+      console.error(e);
+      return;
+    }
+    if (app.editor) return;
+    app.editor = mod.enter(app);
+  } else {
+    app.editor.exit();
+    app.editor = null;
+  }
+  try {
+    if (on) sessionStorage.setItem(EDIT_SESSION_KEY, 'on');
+    else sessionStorage.removeItem(EDIT_SESSION_KEY);
+  } catch (e) { /* storage refused: it lasts as long as the page */ }
+  if (draw) render();
+}
+
+function wantsEditing() {
+  if (new URLSearchParams(location.search).get('edit') === '1') return true;
+  try { return sessionStorage.getItem(EDIT_SESSION_KEY) === 'on'; } catch (e) { return false; }
+}
+
+/** Say, in the past snapshot's banner, why edit mode did not open. */
+function refuseEditing() {
+  const banner = document.getElementById('banner');
+  if (!banner) return;
+  const old = banner.querySelector('.edit-refused');
+  if (old) old.remove();
+  banner.appendChild(el('span.small.edit-refused',
+    'Edit mode works on the current blueprint only: go back to current to edit.'));
 }
 
 /**
@@ -1489,6 +1728,7 @@ async function boot() {
     render();
   });
   render();
+  if (wantsEditing()) setEditing(true);
 }
 
 /**

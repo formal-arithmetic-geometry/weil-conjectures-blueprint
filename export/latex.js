@@ -30,7 +30,7 @@
 // reading of the snapshot.
 
 import * as M from '../model.js';
-import { markdownToLatex, titleToLatex, titleToPlain, escapeText, escapeCode } from './markdown-tex.js';
+import { markdownToLatex, inlineMarkdownToLatex, titleToLatex, titleToPlain, escapeText, escapeCode } from './markdown-tex.js';
 import { unicodeDeclarations, isTextLetter } from './unicode.js';
 
 /** Changes whenever the TeX written for the same request could change. */
@@ -435,6 +435,15 @@ const PREAMBLE = String.raw`\usepackage[T1]{fontenc}
 \usepackage[a4paper,margin=2.5cm,headheight=14pt]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{amscd}  % KaTeX's CD diagrams; part of amsmath, so always there
+% Ш and ш in maths (Tate–Shafarevich groups), from the AMS Cyrillic font that
+% amsfonts ships with amssymb, declared here so that no .fd file is needed.
+\DeclareFontEncoding{OT2}{}{}
+\DeclareFontSubstitution{OT2}{wncyr}{m}{n}
+\DeclareFontFamily{OT2}{wncyr}{}
+\DeclareFontShape{OT2}{wncyr}{m}{n}{<->wncyr10}{}
+\DeclareSymbolFont{bpcyrletters}{OT2}{wncyr}{m}{n}
+\DeclareMathSymbol{\bpSha}{\mathalpha}{bpcyrletters}{"58}
+\DeclareMathSymbol{\bpsha}{\mathalpha}{bpcyrletters}{"78}
 \usepackage{mathtools}
 \usepackage{bm}
 \usepackage{graphicx}
@@ -634,10 +643,10 @@ export function exportLatex(model, request, options = {}) {
     return `${title} (\\bpout{${tag}})`;
   };
 
-  const math = (span) => {
+  const math = (span, opts) => {
     if (unsafeMath(span.body)) warn('unsafe-maths', `a formula uses a TeX command no formula on the website can (${UNSAFE_TEX.exec(span.body)[0]}); it is set as its source`);
     else if (unbalancedMath(span.body)) warn('broken-maths', `a formula's braces do not pair up (${span.source.replace(/\s+/g, ' ').slice(0, 60)}); it is set as its source, as the website shows it`);
-    return mathToLatex(span);
+    return mathToLatex(span, opts);
   };
   const image = (src, alt, { block }) => {
     let res = null;
@@ -665,6 +674,9 @@ export function exportLatex(model, request, options = {}) {
   const titleCtx = { ...ctx, math: (span) => mathToLatex(span, { title: true }) };
   const titleTex = (t) => titleToLatex(t, titleCtx);
   const plainTitle = (t) => titleToPlain(t).replace(/[\\{}]/g, '');
+  // A statement's source is Markdown in a heading: its maths `$…$`, with the
+  // diagnostics a body's maths gets.
+  const sourceCtx = { ...ctx, math: (span) => math(span, { title: true }) };
 
   const out = [];
   const comment = (s) => out.push('% ' + String(s).replace(/[\r\n]+/g, ' '));
@@ -677,8 +689,16 @@ export function exportLatex(model, request, options = {}) {
     out.push(`\\addcontentsline{toc}{${HEADINGS[Math.min(level, 2)]}}{\\texorpdfstring{${number ? number + '\\quad ' : ''}${tex}}{${escapePdf(numPrefix(raw) + plain)}}}`);
   };
 
+  // "Theorem~4.2 (Title; Kato [Kat04, Thm. 12.5])": the title and the
+  // statement's source (`M.sourceOf`) share the parenthesis, as a paper sets
+  // a theorem's optional argument; the source's citations count as cited.
   const statementHead = (o, word, number) => {
-    const t = o.attrs && typeof o.attrs.title === 'string' && o.attrs.title ? ` (${titleTex(o.attrs.title)})` : '';
+    current = o.id;
+    const parts = [];
+    if (M.ownTitle(o)) parts.push(titleTex(M.ownTitle(o)));
+    const source = M.sourceOf(o);
+    if (source) parts.push(inlineMarkdownToLatex(source, sourceCtx));
+    const t = parts.length ? ` (${parts.join('; ')})` : '';
     return { lead: number == null ? escapeText(word) : `${escapeText(word)}~${escapeText(number)}`, rest: t };
   };
 
@@ -1046,7 +1066,11 @@ export function mathToLatex(span, { title = false } = {}) {
     // A blank line ends a paragraph in TeX, and with it the formula.
     .replace(/\n[ \t]*(?:\n[ \t]*)+/g, '\n')
     // KaTeX ignores labels; LaTeX would complain about every duplicate.
-    .replace(/\\label\s*\{[^{}]*\}/g, '');
+    .replace(/\\label\s*\{[^{}]*\}/g, '')
+    // A quiet link, `\href{@slug}{…}`, is the part it links, a group as KaTeX
+    // sets it: the website follows it, a PDF has nowhere to.  A Stacks link,
+    // `\href{stacks:00DV}{…}`, likewise: the website shows its statement.
+    .replace(/\\href\s*\{(?:@|stacks:)[^{}]*\}/g, '');
   // A letter LaTeX knows only in text: `\mathrm{ét}`.
   let fixed = '';
   for (const ch of body) fixed += isTextLetter(ch.codePointAt(0)) ? `\\text{${ch}}` : ch;

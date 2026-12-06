@@ -224,13 +224,13 @@ export function render(root, app) {
         const item = el('section', { class: 'doc-entry is-text is-reference kind-' + o.kind, id: 'doc-' + cssId(o.id) });
         item.appendChild(el('span.bib-label', '[' + (entry.label || o.id) + ']'));
         const prose = item.appendChild(el('div.prose.body-prose.bib-text'));
-        defer(prose, () => app.renderBody(prose, M.referenceMarkdown(o), known, refs));
+        defer(prose, () => app.renderBody(prose, M.referenceMarkdown(o), known, refs, { untrusted: app.untrustedOf(o) }));
         flow.appendChild(item);
         return;
       }
       const text = el('section', { class: 'doc-entry is-text kind-' + o.kind, id: 'doc-' + cssId(o.id) });
       const prose = text.appendChild(el('div.prose.body-prose'));
-      defer(prose, () => app.renderBody(prose, o.body, known, refs));
+      defer(prose, () => app.renderBody(prose, o.body, known, refs, { untrusted: app.untrustedOf(o) }));
       for (const step of outline.steps.get(o.id) || []) text.appendChild(stepBlock(app, step, outline, known, refs));
       flow.appendChild(text);
       return;
@@ -266,11 +266,18 @@ export function render(root, app) {
     // is; the page's own heading too.  "Show details 1.2 →" beside it
     // leads on.
     const isSection = M.isSectionKind(o.kind);
+    // A statement's attribution to the literature follows its title, outside
+    // the heading's link, so that its citations are links of their own:
+    // "Theorem 4.2. Kato's Euler system (Kato [Kat04, Thm. 12.5])", the
+    // parentheses plain text.  Without a title the parenthesis stands in its
+    // place, rather than the id: "Theorem 4.2. (Kato [Kat04, Thm. 12.5])".
+    const source = isSection ? null : app.headingSource(o, known, refs);
+    const untitled = source && M.ownTitle(o) === null;
     const head = el('div.head',
       el('h' + hLevel, el('a.doc-title', { href: href(pageId, o.id), 'data-here': o.id },
         isSection ? null : [el('span.kindword', M.kindWord(o.kind)), ' '],
         numbered(el, num, o.kind),
-        el('span.doc-title-text', M.titleOf(o)))),
+        untitled ? null : el('span.doc-title-text', M.titleOf(o)))),
       // An entry whose children are on a page of their own leads on there,
       // beside its title.
       leadsOn ? el('a.doc-open', { href: href(o.id) }, 'Show details ', num == null ? M.titleOf(o) : num, ' →') : null,
@@ -283,10 +290,14 @@ export function render(root, app) {
         'data-lean': M.leanNamesOf(o).length ? o.id : null,
       }, 'object'),
       isSection ? null : app.kindBadge(o.kind),
+      // where it comes from, when the project says (`[site.provenance]`)
+      app.provenanceBadge(m, o),
       status === null ? null : app.statusBadge(status),
       entry.duplicate ? el('span.chip', 'repeated') : null);
     // Titles carry maths too ("the $2$-colimit"); render it like the bodies.
+    // The source has rendered its own.
     app.renderMath(head);
+    if (source) head.firstChild.appendChild(source);
     const section = el('section', {
       class: 'doc-entry ' + (isHead ? 'page-head' : 'depth-' + Math.min(rel, 3)) +
         (entry.duplicate ? ' dup' : '') + (isSection ? ' is-section' : ' is-statement') +
@@ -320,7 +331,7 @@ export function render(root, app) {
       if (o.body && o.body.trim()) {
         const prose = el('div.prose.body-prose');
         section.appendChild(prose);
-        defer(prose, () => app.renderBody(prose, o.body, known, refs));
+        defer(prose, () => app.renderBody(prose, o.body, known, refs, { untrusted: app.untrustedOf(o) }));
       }
       for (const proof of outline.proofs.get(o.id) || []) {
         section.appendChild(proofBlock(app, proof, outline, known, refs));
@@ -537,7 +548,7 @@ function stepBlock(app, o, outline, known, refs, seen = new Set()) {
   if (o.body && o.body.trim()) {
     const prose = el('div.body-prose.step-prose');
     block.appendChild(prose);
-    defer(prose, () => app.renderBody(prose, o.body, known, refs));
+    defer(prose, () => app.renderBody(prose, o.body, known, refs, { untrusted: app.untrustedOf(o) }));
   }
   seen.add(o.id);
   for (const step of outline.steps.get(o.id) || []) {
@@ -559,7 +570,7 @@ function proofBlock(app, o, outline, known, refs, rest = M.proofLeadRest(o)) {
   if (o.body && o.body.trim()) {
     const prose = el('div.body-prose.proof-prose');
     body.appendChild(prose);
-    defer(prose, () => app.renderBody(prose, o.body, known, refs));
+    defer(prose, () => app.renderBody(prose, o.body, known, refs, { untrusted: app.untrustedOf(o) }));
   }
   for (const step of outline.steps.get(o.id) || []) {
     body.appendChild(stepBlock(app, step, outline, known, refs));

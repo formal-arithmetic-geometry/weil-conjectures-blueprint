@@ -41,6 +41,15 @@
      lighter on a dark background), at the same width. */
   --graph-edge-strong: color-mix(in srgb, var(--graph-edge) 40%, var(--fg));
 
+  /* Fenced code (`highlight.js`): one colour per kind of run. */
+  --hl-keyword: #8a2b8f;
+  --hl-comment: #6b7480;
+  --hl-string: #1f7a3d;
+  --hl-number: #a35200;
+  --hl-sorry: #c62828;
+  --hl-attribute: #8a6a00;
+  --hl-symbol: #2f5fb0;
+
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
           "Liberation Mono", monospace;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
@@ -84,6 +93,14 @@
     --graph-edge: #8c959e;
     --graph-junction: #aab3bb;
     --graph-hl: #f0a202;
+
+    --hl-keyword: #d49be0;
+    --hl-comment: #8a939c;
+    --hl-string: #8fd19e;
+    --hl-number: #e8a866;
+    --hl-sorry: #ff7b72;
+    --hl-attribute: #e0c264;
+    --hl-symbol: #8cb4f0;
   }
 }
 
@@ -120,6 +137,16 @@ code:not(pre code) {
   border-radius: 4px;
   padding: .08em .35em;
 }
+
+/* Fenced code in a language `highlight.js` knows: `app.highlightCode` cuts it
+   into `span.hl-<type>` runs.  Any other language is plain monospace. */
+pre code .hl-keyword { color: var(--hl-keyword); font-weight: 600; }
+pre code .hl-comment { color: var(--hl-comment); font-style: italic; }
+pre code .hl-string { color: var(--hl-string); }
+pre code .hl-number { color: var(--hl-number); }
+pre code .hl-sorry { color: var(--hl-sorry); font-weight: 700; }
+pre code .hl-attribute { color: var(--hl-attribute); }
+pre code .hl-symbol { color: var(--hl-symbol); }
 
 h1, h2, h3, h4 { line-height: 1.25; margin: 1.4em 0 .5em; font-weight: 620; }
 h1 { font-size: 1.6rem; margin-top: 0; }
@@ -951,6 +978,16 @@ a.objlink.broken { color: var(--lv-missing, var(--st-missing)); text-decoration:
 a.quietlink, a.quietlink:hover { color: inherit; text-decoration: none; cursor: text; }
 a.quietlink[data-href]:hover { text-decoration: underline; }
 html.quiet-follow a.quietlink[data-href]:hover { cursor: pointer; }
+/* In a formula, `\href{@slug}{…}`, an underline would reach only the glyphs
+   on the baseline, in pieces: there the part linked is one box, and its foot,
+   below its sub- and superscripts and limits, is the underline. */
+.katex a.quietlink { display: inline-block; }
+.katex a.quietlink[data-href]:hover { text-decoration: none; box-shadow: inset 0 -1px 0 currentColor; }
+/* A Stacks link, `[text](stacks:00DV)` (app.js `stacksLinks`), is a quiet link
+   whose Ctrl+click shows a card instead of leading anywhere: set as one. */
+a.stackslink[data-stacks]:hover { text-decoration: underline; }
+html.quiet-follow a.stackslink[data-stacks]:hover { cursor: pointer; }
+.katex a.stackslink[data-stacks]:hover { text-decoration: none; box-shadow: inset 0 -1px 0 currentColor; }
 
 /* The card a link to an object shows while the pointer rests on it
    (preview.js): its head, the prose, scrolling when it is long, and a foot.
@@ -1026,6 +1063,18 @@ ul.lean-names li {
 ul.lean-names li:last-child { border-bottom: 0; }
 ul.lean-names code { font-family: var(--mono); font-size: .85rem; overflow-wrap: anywhere; }
 ul.lean-names .lean-docs { margin-left: auto; font-size: .78rem; white-space: nowrap; }
+
+/* The card of a Stacks project statement that a Stacks link shows on a click
+   with Ctrl held (preview.js `stacksCard`): its lists and displayed formulas
+   as the Stacks project sets them. */
+.stacks-card .preview-head .stacks-chip { margin-left: auto; align-self: center; }
+.stacks-body p { margin: 0 0 .5em; }
+.stacks-body ol, .stacks-body ul { margin: 0 0 .5em; padding-left: 1.6em; }
+.stacks-body li > p { margin: 0 0 .25em; }
+.stacks-body .stacks-equation { margin: .4em 0; overflow-x: auto; overflow-y: hidden; }
+.stacks-body .stacks-diagram { font-size: .86rem; font-style: italic; }
+/* The item a link to an item's tag names, in the whole statement. */
+.stacks-body li.stacks-item { background: var(--accent-soft); box-shadow: 0 0 0 .25em var(--accent-soft); border-radius: 3px; }
 
 /* Each declaration of the object page's Lean panel: its number, then what it
    says in words (its docstring), set left as prose is, with the Lean name,
@@ -1584,6 +1633,27 @@ ul.objlist .role {
 .gnode.status-proved  .shape { fill: color-mix(in srgb, var(--st-proved) 18%, var(--graph-node)); stroke: var(--st-proved); }
 .gnode.status-proved_with_axioms .shape { fill: color-mix(in srgb, var(--st-proved_with_axioms) 18%, var(--graph-node)); stroke: var(--st-proved_with_axioms); }
 
+/* Provenance, when the project declares one (`[site.provenance]`, graph.js
+   `provenanceFill`): the fill says where an object comes from, in its value's
+   light colour (`--pv`, or `--pv-dark` under the dark scheme, set inline on
+   the element), and the status keeps its outline, a little heavier, and its
+   dashes; the status tints give way, so that a colour means one thing.  A
+   collapsed section is filled with a band per value inside it, as wide as
+   its share; an expanded one keeps its plain box. */
+.pv { --pv-c: var(--pv); }
+@media (prefers-color-scheme: dark) { .pv { --pv-c: var(--pv-dark); } }
+.graph-stage.provenance .gnode:not(.compound):not(.junction) > .shape { fill: var(--graph-node); }
+.graph-stage.provenance .gnode.prov:not(.compound) > .shape { fill: var(--pv-c); }
+.graph-stage.provenance .gnode.prov-mix:not(.compound) > .shape { fill: transparent; }
+/* below hovering's and selection's widths, which stay as they are */
+:where(.graph-stage.provenance) .gnode > .shape { stroke-width: 1.9; }
+.gnode .pv-band { fill: var(--graph-node); stroke: none; }
+.gnode .pv-band.pv { fill: var(--pv-c); }
+.legend.prov-outline .row .sw { background: var(--graph-node); }
+.toolbar label.chk.pv-chip { background: var(--pv-c); border-color: color-mix(in srgb, var(--pv-c) 70%, var(--fg)); color: var(--fg); }
+.toolbar label.chk.pv-chip.off { background: var(--panel); border-style: dashed; color: var(--muted); }
+.badge.prov { background: var(--pv-c); color: var(--fg); border-color: color-mix(in srgb, var(--pv-c) 70%, var(--fg)); }
+
 .gnode.compound > .shape {
   fill: var(--graph-compound);
   stroke: var(--border-strong);
@@ -2102,6 +2172,10 @@ button, select, input[type="text"], input[type="search"] { border-radius: 0; }
 .doc-entry .head .num { font-family: var(--serif); color: var(--fg); font-weight: 700; }
 .doc-entry .head :is(h1, h2, h3, h4, h5) .num { font-size: 1em; }
 .doc-entry .head a:not(.num):not(.doc-open):not(.doc-object) { color: var(--fg); }
+/* A statement's source after its title, "(Kato [Kat04, Thm. 12.5])": upright
+   text, its citations and references links as in the prose. */
+.heading-source { font-weight: 400; }
+.doc-entry .head .heading-source a.objlink:not(.broken) { color: var(--accent); }
 .doc-entry.is-section > .head, .doc-entry.page-head > .head {
   border-bottom: 2px solid var(--ptx-rule);
   padding-bottom: .25rem;

@@ -28,14 +28,19 @@ export function render(root, app) {
   // one titled "of the detailed form", "Proof of the detailed form: <statement>".
   const of = o.kind === 'proof' ? M.attachedTo(o) : null;
   const ofTitle = of ? M.titleOf(m.byId.get(of)) : null;
-  const own = o.attrs && o.attrs.title;
-  const heading = !of ? M.titleOf(o)
+  const own = M.ownTitle(o);
+  // A statement's attribution to the literature follows its title, as in the
+  // document, "Kato's Euler system (Kato [Kat04, Thm. 12.5])", and stands in
+  // its place when it has none.
+  const source = of ? null : app.headingSource(o, app.knownIds());
+  const heading = !of ? (source && !own ? null : M.titleOf(o))
     : !own ? 'Proof of ' + ofTitle
     : /^of\s/.test(own) ? 'Proof ' + own + ': ' + ofTitle
     : 'Proof (' + own + ') of ' + ofTitle;
   page.appendChild(el('div.obj-head',
-    el('h1', heading),
-    el('div.row', app.kindBadge(o.kind), status === null ? null : app.statusBadge(status))));
+    el('h1', heading, source),
+    el('div.row', app.kindBadge(o.kind), app.provenanceBadge(m, o),
+      status === null ? null : app.statusBadge(status))));
   page.appendChild(el('div.obj-id', o.id));
 
   // The toggle where there is a proof to fold: one of its own, or a section
@@ -55,7 +60,7 @@ export function render(root, app) {
   // ---------------------------------------------------------------- prose
   const prose = el('div.body-prose');
   page.appendChild(el('div.panel', prose));
-  app.renderBody(prose, M.displayBody(o), app.knownIds());
+  app.renderBody(prose, M.displayBody(o), app.knownIds(), undefined, { untrusted: app.untrustedOf(o) });
 
   // ---------------------------------------------------- its proofs, if any
   // A statement's proofs follow it, as in the document; a click on "Proof"
@@ -68,7 +73,7 @@ export function render(root, app) {
     page.appendChild(el('div.panel', app.proofDisclosure(
       el('span.proof-word', 'Proof' + M.proofLeadRest(p)),
       el('div.proof-body', prose))));
-    app.renderBody(prose, p.body, app.knownIds());
+    app.renderBody(prose, p.body, app.knownIds(), undefined, { untrusted: app.untrustedOf(p) });
   }
 
   // ------------------------------------------------------------ attributes
@@ -128,6 +133,8 @@ export function render(root, app) {
 
   // -------------------------------------------------------------- comments
   page.appendChild(commentsPanel(app, o.id));
+  // Edit mode (edit.js) puts its commands above the heading; null in reading mode.
+  if (app.editor) app.editor.objectPage(page, o);
 }
 
 // ---------------------------------------------------------------------------
