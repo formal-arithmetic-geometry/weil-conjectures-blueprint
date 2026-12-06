@@ -5,6 +5,10 @@ name: Follow the project
 # formalisation without anyone editing lake-manifest.json by hand. A push
 # made with the workflow token does not trigger other workflows, so the site
 # build is dispatched explicitly.
+#
+# On GitHub's hosted runners, like site.yml: the job only moves pins and
+# compiles nothing. Until 2026-12-06 it ran on a self-hosted runner VM on fuxi,
+# which went down with a full disk on 2026-11-17 and took the bump with it.
 
 on:
   schedule:
@@ -17,13 +21,15 @@ permissions:
 
 jobs:
   bump:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      # Before the checkout, because the runner's global git config persists
-      # between jobs and carries the rewrite below that sends the project's URL
-      # over ssh. `insteadOf` matches by prefix and this repository's URL starts
-      # with the project's; git takes the longest match, so mapping this URL to
-      # itself keeps the checkout on https whatever else is configured.
+      # The rewrite below sends the project's https URL over ssh with the
+      # project's deploy key. `insteadOf` matches by prefix and this
+      # repository's URL starts with the project's, so without this the push
+      # at the end would go to this repository over ssh, with a key that cannot
+      # write here. git takes the longest match: mapping this URL to itself
+      # keeps every fetch and push of this repository on https.
       - name: Keep this repository's checkout on https
         run: |
           git config --global \
@@ -36,8 +42,9 @@ jobs:
         with:
           ssh-private-key: ${{ secrets.WEIL_CONJECTURES_DEPLOY_KEY }}
 
-      # A self-hosted runner has no known_hosts. GitHub's ed25519 host key,
-      # as published at docs.github.com/en/authentication/keychecking.
+      # Pin GitHub's ed25519 host key, as published at
+      # docs.github.com/en/authentication/keychecking, so that the first ssh
+      # clone is verified rather than trusted on first use.
       - name: Trust GitHub's host key
         run: |
           mkdir -p ~/.ssh
@@ -55,8 +62,8 @@ jobs:
           build: false
           test: false
           lint: false
+          # Nothing is built here: the site build fetches what it needs.
           use-mathlib-cache: false
-          # The workspace persists on this runner; see site.yml.
           use-github-cache: false
 
       # `lake update` raises lean-toolchain to the newest toolchain among the
@@ -85,12 +92,4 @@ jobs:
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
               commit -q -m "bump: follow weil-conjectures and blueprint" -- lake-manifest.json lean-toolchain
           git push origin HEAD:main
-          # The runner's guest has no `gh`, so the dispatch is the REST call
-          # `gh workflow run site.yml --ref main` would make.
-          curl -fsS -X POST \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -H "Content-Type: application/json" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/site.yml/dispatches" \
-            -d '{"ref":"main"}'
+          gh workflow run site.yml --ref main --repo "${{ github.repository }}"
