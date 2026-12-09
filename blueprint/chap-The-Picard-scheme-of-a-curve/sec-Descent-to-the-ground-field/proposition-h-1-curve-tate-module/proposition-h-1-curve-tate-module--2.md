@@ -5,6 +5,7 @@ title = "$H^1$ of a curve and the Tate module of its Jacobian (2)"
 name_showing = false
 order = 1568003
 aliases = ["bp-r489-2"]
+lean = ["AlgebraicGeometry.JacobianTorsionDatum.kummerTateEquiv", "AlgebraicGeometry.JacobianTorsionDatum.kummerTateEquiv_restrictMuH"]
 +++
 Consequently
 
