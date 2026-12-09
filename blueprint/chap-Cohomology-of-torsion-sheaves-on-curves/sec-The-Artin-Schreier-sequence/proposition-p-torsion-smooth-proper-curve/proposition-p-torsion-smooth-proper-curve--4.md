@@ -5,6 +5,7 @@ title = "$p$-torsion on a smooth proper curve in characteristic $p$ (4)"
 name_showing = false
 order = 1589007
 aliases = ["bp-r494-4"]
+lean = ["AlgebraicGeometry.IsCurve.sheafH_one_constantZMod_of_charP"]
 +++
 The group $H^1(C,\mathbf F_p)$
 is finite, of $\mathbf F_p$-dimension at most $g$, and its pullback map

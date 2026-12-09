@@ -5,6 +5,7 @@ title = "Global Verdier duality (2)"
 name_showing = false
 order = 852003
 aliases = ["bp-r255-2"]
+lean = ["AlgebraicGeometry.Etale.nonempty_iso_compactlySupportedGlobalSections_verdierDual"]
 +++
 $$
 \begin{aligned}

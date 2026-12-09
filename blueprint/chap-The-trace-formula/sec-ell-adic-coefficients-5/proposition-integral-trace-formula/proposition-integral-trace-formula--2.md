@@ -5,6 +5,7 @@ title = "Integral trace formula (2)"
 name_showing = false
 order = 1011003
 aliases = ["bp-r308-2"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.trace_reduction"]
 +++
 Their reductions modulo $\pi_E^n$ are the
 corresponding traces of Theorem [theorem-trace-formula-frobenius-correspondence]

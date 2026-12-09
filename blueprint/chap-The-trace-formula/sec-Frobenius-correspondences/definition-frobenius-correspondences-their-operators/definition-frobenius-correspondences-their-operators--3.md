@@ -5,6 +5,7 @@ title = "Frobenius correspondences and their operators (3)"
 name_showing = false
 order = 952004
 aliases = ["bp-r289-3"]
+lean = ["AlgebraicGeometry.Etale.FrobeniusCorrespondence"]
 +++
 A *Frobenius
 correspondence* on $K$ is a morphism, not necessarily

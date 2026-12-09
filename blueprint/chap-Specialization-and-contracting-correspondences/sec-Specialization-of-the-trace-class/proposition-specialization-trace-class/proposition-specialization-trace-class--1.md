@@ -5,6 +5,7 @@ title = "Specialization of the trace class (1)"
 name_showing = false
 order = 1689001
 aliases = ["bp-r523-1"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.TraceSpecialization.specializedCoeff"]
 +++
 Let $c=(c_1,c_2):C\to X\times_SX$ be a correspondence of separated
 schemes of finite type over the trait $S$, and let $F=\Fix(c)$ be its
