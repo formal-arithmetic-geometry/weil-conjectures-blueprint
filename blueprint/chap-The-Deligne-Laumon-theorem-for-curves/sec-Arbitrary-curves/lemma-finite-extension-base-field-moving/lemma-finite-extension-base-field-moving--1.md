@@ -5,6 +5,7 @@ title = "Moving a lisse point to infinity (1)"
 name_showing = false
 order = 1309001
 aliases = ["bp-r404-1"]
+lean = ["AlgebraicGeometry.exists_surjective_compactlySupportedCohomology_one_of_projectiveLine"]
 +++
 Let $W_0$ be a dense open of $\mathbf P^1_{k_0}$, and let $F$ be a
 lisse Weil sheaf on $W_0$, pure of weight $w$. There are a finite

@@ -5,6 +5,7 @@ title = "Geometric coverings of a normal scheme (1)"
 name_showing = false
 order = 1077001
 aliases = ["bp-r330-1"]
+lean = ["AlgebraicGeometry.exists_connectedComponent_isFinite_etale_surjective"]
 +++
 Let $X$ be a nonempty connected normal scheme of finite type over a
 field. Let $p:Y\to X$ be separated and étale. Suppose that for every

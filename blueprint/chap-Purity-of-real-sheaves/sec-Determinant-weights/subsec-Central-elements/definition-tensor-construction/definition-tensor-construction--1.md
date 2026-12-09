@@ -5,6 +5,7 @@ title = "Tensor construction (1)"
 name_showing = false
 order = 1139001
 aliases = ["bp-r349-1"]
+lean = ["Representation.IsTensorConstruction"]
 +++
 A *tensor construction* on a Weil representation $V$ is a
 representation obtained from $V$ and $V^\vee$ by finitely many tensor
