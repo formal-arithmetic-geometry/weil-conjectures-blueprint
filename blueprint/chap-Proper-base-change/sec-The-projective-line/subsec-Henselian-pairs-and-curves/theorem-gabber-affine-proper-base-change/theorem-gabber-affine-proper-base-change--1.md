@@ -4,6 +4,7 @@ kind = "theorem"
 title = "Henselian-pair cohomology"
 order = 355001
 aliases = ["bp-r108-1"]
+lean = ["AlgebraicGeometry.Etale.bijective_cohomologyMap_of_henselianRing"]
 +++
 *Gabber's affine analogue of proper base change.*
 If $(B,J)$ is a henselian pair and $G$ is a torsion abelian sheaf on

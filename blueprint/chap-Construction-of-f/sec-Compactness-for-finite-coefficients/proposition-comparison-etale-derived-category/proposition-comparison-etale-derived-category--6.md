@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Comparison of extension by zero"
 order = 474012
 aliases = ["bp-r144-6"]
+lean = ["AlgebraicGeometry.ProEtale.fixSiteEtaleComparison"]
 +++
 For any commutative ring $A$ and any open immersion $j:U\hookrightarrow X$,
 there is a natural isomorphism

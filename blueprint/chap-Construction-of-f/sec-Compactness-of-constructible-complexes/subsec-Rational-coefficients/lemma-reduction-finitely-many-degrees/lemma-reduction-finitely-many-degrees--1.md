@@ -5,6 +5,7 @@ title = "Reduction to finitely many degrees (1)"
 name_showing = false
 order = 463001
 aliases = ["bp-r141-1"]
+lean = ["AlgebraicGeometry.ProEtale.bijective_comp_truncLEι_shift_and_truncGEπ_shift"]
 +++
 Let $C\in\Cons(X,\Lambda)$, with $d_C$ as in
 Lemma [lemma-uniform-ext-bound], and let $K\in\Dic(X,\Lambda)$

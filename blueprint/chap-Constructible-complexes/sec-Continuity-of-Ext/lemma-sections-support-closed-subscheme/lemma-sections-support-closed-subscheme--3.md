@@ -5,6 +5,7 @@ title = "Sections with closed support (3)"
 name_showing = false
 order = 277006
 aliases = ["bp-r083-3"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.formalClosedSupport_globalDerivedHom_lowerShriek"]
 +++
 Let $a=i\circ u:S\hookrightarrow X$ with $u:S\hookrightarrow Z$ an
 open immersion, and let $L$ be a finite locally projective

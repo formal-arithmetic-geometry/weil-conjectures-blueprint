@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Inverse image: coefficient comparison"
 order = 646004
 aliases = ["bp-r197-2"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.derivedUpperStarExtendScalarsIso"]
 +++
 Let $a:\Lambda\to\Lambda'$ be any morphism of commutative condensed rings and $f:X\to Y$ any morphism of schemes. For every $K\in D(Y_{\mathrm{pro}\acute{e}t},\Lambda)$ there is a natural isomorphism
 
