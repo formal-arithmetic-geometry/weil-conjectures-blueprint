@@ -372,7 +372,7 @@
   "sources":
   {".lake/packages/weil-conjectures/":
    {"url": "https://github.com/formal-arithmetic-geometry/weil-conjectures",
-    "rev": "e45be8c1e456d7af264bd8093eaeb2b1f3ddf5fa"},
+    "rev": "de78d3eb6b6fd0ea2ad7d59900916d252efa10fc"},
    ".lake/packages/proofwidgets/":
    {"url": "https://github.com/leanprover-community/ProofWidgets4",
     "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"},
@@ -782975,10 +782975,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.localTerm_traceClass_eq_integral_supportedRestriction.{u}\n  {ℓ : ℕ} [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom]\n  {K :\n    AlgebraicGeometry.ProEtale.BoundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X.left)}\n  (c : AlgebraicGeometry.ProEtale.CondensedRing.Correspondence ℓ K) (F : c.FixedLocus)\n  {B : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)} [AlgebraicGeometry.QuasiCompact B.hom]\n  [AlgebraicGeometry.IsProper B.hom] (j : B ⟶ F.F)\n  [AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left j)]\n  [AlgebraicGeometry.IsClosedImmersion (CategoryTheory.Over.Hom.left j)] :\n  AlgebraicGeometry.ProEtale.CondensedRing.BorelMooreSection.localTerm j (c.traceClass F) =\n    AlgebraicGeometry.ProEtale.CondensedRing.BorelMooreSection.integral\n      (CategoryTheory.CategoryStruct.comp\n        (CategoryTheory.Functor.Monoidal.εIso\n            (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n              (Profinite.padicAlgClRingObj ℓ) ℓ j)).hom\n        (CategoryTheory.CategoryStruct.comp\n          ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                (Profinite.padicAlgClRingObj ℓ) ℓ j).map\n            (CategoryTheory.CategoryStruct.comp\n              (CategoryTheory.Functor.Monoidal.εIso\n                  (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                    (Profinite.padicAlgClRingObj ℓ) ℓ F.ι)).hom\n              ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                    (Profinite.padicAlgClRingObj ℓ) ℓ F.ι).map\n                (CategoryTheory.CategoryStruct.comp c.mate c.verdierDualityIso.hom))))\n          (CategoryTheory.CategoryStruct.comp\n            ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                  (Profinite.padicAlgClRingObj ℓ) ℓ j).map\n              (F.supportedRestriction\n                (AlgebraicGeometry.ProEtale.CondensedRing.externalProduct ℓ K\n                  (AlgebraicGeometry.ProEtale.CondensedRing.verdierDual ℓ K))))\n            (CategoryTheory.CategoryStruct.comp\n              ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                    (Profinite.padicAlgClRingObj ℓ) ℓ j).map\n                F.supportedEvaluation)\n              (CategoryTheory.CategoryStruct.comp\n                ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperShriekIsoUpperStar_padicAlgCl\n                        ℓ j).inv.app\n                  (AlgebraicGeometry.ProEtale.CondensedRing.dualizingComplex' ℓ F.F))\n                (AlgebraicGeometry.ProEtale.CondensedRing.dualizingComplexComp ℓ j).hom)))))",
    "range":
-   {"startLine": 260,
+   {"startLine": 207,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/TraceFormula/SupportedRestriction.lean",
-    "endLine": 276},
+    "endLine": 223},
    "module": "WeilConjectures.TraceFormula.SupportedRestriction",
    "kind": "theorem",
    "exists": true,
@@ -783322,10 +783322,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.localTerm_point_traceClass_eq_supportedRestriction.{u}\n  {ℓ : ℕ} [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom]\n  {K :\n    AlgebraicGeometry.ProEtale.BoundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X.left)}\n  (c : AlgebraicGeometry.ProEtale.CondensedRing.Correspondence ℓ K) (F : c.FixedLocus)\n  (y : AlgebraicGeometry.ProEtale.CondensedRing.point k ⟶ F.F)\n  [AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left y)]\n  [AlgebraicGeometry.IsClosedImmersion (CategoryTheory.Over.Hom.left y)] :\n  AlgebraicGeometry.ProEtale.CondensedRing.BorelMooreSection.localTerm y (c.traceClass F) =\n    {\n      asHom :=\n        CategoryTheory.CategoryStruct.comp\n          (CategoryTheory.Functor.Monoidal.εIso\n              (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                (Profinite.padicAlgClRingObj ℓ) ℓ y)).hom\n          (CategoryTheory.CategoryStruct.comp\n            ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                  (Profinite.padicAlgClRingObj ℓ) ℓ y).map\n              (CategoryTheory.CategoryStruct.comp\n                (CategoryTheory.Functor.Monoidal.εIso\n                    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                      (Profinite.padicAlgClRingObj ℓ) ℓ F.ι)).hom\n                ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                      (Profinite.padicAlgClRingObj ℓ) ℓ F.ι).map\n                  (CategoryTheory.CategoryStruct.comp c.mate c.verdierDualityIso.hom))))\n            (CategoryTheory.CategoryStruct.comp\n              ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                    (Profinite.padicAlgClRingObj ℓ) ℓ y).map\n                (F.supportedRestriction\n                  (AlgebraicGeometry.ProEtale.CondensedRing.externalProduct ℓ K\n                    (AlgebraicGeometry.ProEtale.CondensedRing.verdierDual ℓ K))))\n              (CategoryTheory.CategoryStruct.comp\n                ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n                      (Profinite.padicAlgClRingObj ℓ) ℓ y).map\n                  F.supportedEvaluation)\n                (CategoryTheory.CategoryStruct.comp\n                  ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperShriekIsoUpperStar_padicAlgCl\n                          ℓ y).inv.app\n                    (AlgebraicGeometry.ProEtale.CondensedRing.dualizingComplex' ℓ F.F))\n                  (CategoryTheory.CategoryStruct.comp\n                    (AlgebraicGeometry.ProEtale.CondensedRing.dualizingComplexComp ℓ y).hom\n                    (AlgebraicGeometry.ProEtale.CondensedRing.dualizingComplexPointIso ℓ\n                        k).hom))))) }",
    "range":
-   {"startLine": 289,
+   {"startLine": 236,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/TraceFormula/SupportedRestriction.lean",
-    "endLine": 310},
+    "endLine": 257},
    "module": "WeilConjectures.TraceFormula.SupportedRestriction",
    "kind": "theorem",
    "exists": true,
@@ -788364,10 +788364,10 @@
    "signature":
    "def AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.FixedLocus.supportedRestriction.{u} {ℓ : ℕ}\n  [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom]\n  {K :\n    AlgebraicGeometry.ProEtale.BoundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X.left)}\n  {c : AlgebraicGeometry.ProEtale.CondensedRing.Correspondence ℓ K} (F : c.FixedLocus)\n  (P :\n    AlgebraicGeometry.ProEtale.BoundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) (X ⨯ X).left)) :\n  (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n          (Profinite.padicAlgClRingObj ℓ) ℓ F.ι).obj\n      ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperShriek ℓ c.support).obj\n        P) ⟶\n    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperShriek ℓ F.d).obj\n      ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n            (Profinite.padicAlgClRingObj ℓ) ℓ (CategoryTheory.Limits.diag X)).obj\n        P)",
    "range":
-   {"startLine": 156,
+   {"startLine": 103,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/TraceFormula/SupportedRestriction.lean",
-    "endLine": 171},
+    "endLine": 118},
    "module": "WeilConjectures.TraceFormula.SupportedRestriction",
    "kind": "definition",
    "exists": true,
@@ -796444,10 +796444,10 @@
    "signature":
    "def AlgebraicGeometry.Etale.verdierDualDoubleDual.{u} (Λ : Type (u + 1)) [CommRing Λ] [Finite Λ]\n  {X S : AlgebraicGeometry.Scheme} (a : X ⟶ S) [AlgebraicGeometry.HasCompactification a] :\n  CategoryTheory.Functor.id\n      (DerivedCategory (CategoryTheory.Sheaf X.smallEtaleTopology (ModuleCat Λ))) ⟶\n    (AlgebraicGeometry.Etale.verdierDual Λ a).rightOp.comp (AlgebraicGeometry.Etale.verdierDual Λ a)",
    "range":
-   {"startLine": 123,
+   {"startLine": 130,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/Etale/Derived/Dualizing.lean",
-    "endLine": 128},
+    "endLine": 135},
    "module": "WeilConjectures.SixFunctors.Etale.Derived.Dualizing",
    "kind": "definition",
    "exists": true,
@@ -796467,10 +796467,10 @@
    "signature":
    "def AlgebraicGeometry.Etale.verdierDual.{u} (Λ : Type (u + 1)) [CommRing Λ] [Finite Λ]\n  {X S : AlgebraicGeometry.Scheme} (a : X ⟶ S) [AlgebraicGeometry.HasCompactification a] :\n  CategoryTheory.Functor\n    (DerivedCategory (CategoryTheory.Sheaf X.smallEtaleTopology (ModuleCat Λ)))ᵒᵖ\n    (DerivedCategory (CategoryTheory.Sheaf X.smallEtaleTopology (ModuleCat Λ)))",
    "range":
-   {"startLine": 90,
+   {"startLine": 97,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/Etale/Derived/Dualizing.lean",
-    "endLine": 95},
+    "endLine": 102},
    "module": "WeilConjectures.SixFunctors.Etale.Derived.Dualizing",
    "kind": "definition",
    "exists": true,
