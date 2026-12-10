@@ -372,7 +372,7 @@
   "sources":
   {".lake/packages/weil-conjectures/":
    {"url": "https://github.com/formal-arithmetic-geometry/weil-conjectures",
-    "rev": "de78d3eb6b6fd0ea2ad7d59900916d252efa10fc"},
+    "rev": "a02f97079b6a9eb49396e5dcd646ffa4f92d5f3b"},
    ".lake/packages/proofwidgets/":
    {"url": "https://github.com/leanprover-community/ProofWidgets4",
     "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"},
@@ -713110,10 +713110,10 @@
    "signature":
    "theorem AlgebraicGeometry.Scheme.IsTorsionModuleSheaf.exists_isColimit.{u} (Λ : Type (u + 1)) [CommRing Λ]\n  {T : AlgebraicGeometry.Scheme} (F : CategoryTheory.Sheaf T.smallEtaleTopology (ModuleCat Λ))\n  [AlgebraicGeometry.Scheme.IsTorsionModuleSheaf F] :\n  ∃ J x,\n    ∃ (_ : CategoryTheory.IsFiltered J),\n      ∃ D c x_2,\n        c.pt = F ∧ ∀ (j : J), ∃ n, 0 < n ∧ n • CategoryTheory.CategoryStruct.id (D.obj j) = 0",
    "range":
-   {"startLine": 216,
+   {"startLine": 230,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/Etale/BaseChangeTheorems/TorsionSheaf.lean",
-    "endLine": 288},
+    "endLine": 302},
    "module":
    "WeilConjectures.SixFunctors.Etale.BaseChangeTheorems.TorsionSheaf",
    "kind": "theorem",
@@ -766890,10 +766890,10 @@
    "signature":
    "def AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriekToPadicAlgClIso.{u} (ℓ : ℕ)\n  [Fact (Nat.Prime ℓ)] (E : PadicAlgCl.FiniteIntermediateField ℓ) {k : Type u} [Field k]\n  [Fact (Nat.Prime (ringChar k))] [Fact (ringChar k ≠ ℓ)]\n  {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom] (f : X ⟶ Y) :\n  (AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.boundedConstructibleLowerShriek ℓ E\n          f).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleToPadicAlgCl Y.left ℓ E) ≅\n    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleToPadicAlgCl X.left ℓ E).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriek ℓ f)",
    "range":
-   {"startLine": 223,
+   {"startLine": 201,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Colimit/UpperShriekCompatibility.lean",
-    "endLine": 230},
+    "endLine": 208},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Colimit.UpperShriekCompatibility",
    "kind": "definition",
@@ -767074,10 +767074,10 @@
    "signature":
    "def AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriekOfCompactificationToPadicAlgClIso.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] (E : PadicAlgCl.FiniteIntermediateField ℓ) {k : Type u} [Field k]\n  [Fact (Nat.Prime (ringChar k))] [Fact (ringChar k ≠ ℓ)]\n  {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom] {f : X ⟶ Y}\n  (c : AlgebraicGeometry.Compactification (CategoryTheory.Over.Hom.left f)) :\n  (AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.boundedConstructibleLowerShriekOfCompactification\n          ℓ E c).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleToPadicAlgCl Y.left ℓ E) ≅\n    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleToPadicAlgCl X.left ℓ E).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriekOfCompactification ℓ\n        c)",
    "range":
-   {"startLine": 102,
+   {"startLine": 103,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Colimit/UpperShriekCompatibility.lean",
-    "endLine": 117},
+    "endLine": 118},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Colimit.UpperShriekCompatibility",
    "kind": "definition",
@@ -767165,10 +767165,10 @@
    "signature":
    "def AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriekOfCompactificationToPadicAlgClHom.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] (E : PadicAlgCl.FiniteIntermediateField ℓ) {k : Type u} [Field k]\n  [Fact (Nat.Prime (ringChar k))] [Fact (ringChar k ≠ ℓ)]\n  {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom] {f : X ⟶ Y}\n  (c : AlgebraicGeometry.Compactification (CategoryTheory.Over.Hom.left f)) :\n  (AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.boundedConstructibleLowerShriekOfCompactification\n          ℓ E c).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleToPadicAlgCl Y.left ℓ E) ⟶\n    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleToPadicAlgCl X.left ℓ E).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriekOfCompactification ℓ\n        c)",
    "range":
-   {"startLine": 84,
+   {"startLine": 85,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Colimit/UpperShriekCompatibility.lean",
-    "endLine": 100},
+    "endLine": 101},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Colimit.UpperShriekCompatibility",
    "kind": "definition",
