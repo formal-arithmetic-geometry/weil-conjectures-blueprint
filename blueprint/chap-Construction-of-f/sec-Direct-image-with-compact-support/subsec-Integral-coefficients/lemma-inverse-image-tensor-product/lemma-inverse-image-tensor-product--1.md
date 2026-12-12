@@ -4,7 +4,6 @@ kind = "lemma"
 title = "Inverse image"
 order = 494002
 aliases = ["bp-r149-1"]
-lean = ["AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructible_leftDerivedUpperStar_obj_of_scheme"]
 +++
 Let $\Lambda$ be a commutative condensed ring and $f:X\to Y$ a morphism of
 schemes. Then $\mathbf Lf^*$ sends $\Dbc(Y,\Lambda)$ into $\Dbc(X,\Lambda)$.

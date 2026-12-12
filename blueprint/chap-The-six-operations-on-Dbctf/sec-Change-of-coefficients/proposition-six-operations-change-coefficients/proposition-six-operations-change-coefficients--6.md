@@ -4,7 +4,6 @@ kind = "proposition"
 title = "Tensor product: coefficient comparison"
 order = 646012
 aliases = ["bp-r197-6"]
-lean = ["AlgebraicGeometry.ProEtale.CondensedRing.derivedExtendScalarsTensorIso"]
 +++
 Let $\Lambda\to\Lambda'$ be any morphism of commutative condensed rings and $X$ any scheme. For all $K,L\in D(X_{\mathrm{pro}\acute{e}t},\Lambda)$, the tensor comparison is a natural isomorphism
 

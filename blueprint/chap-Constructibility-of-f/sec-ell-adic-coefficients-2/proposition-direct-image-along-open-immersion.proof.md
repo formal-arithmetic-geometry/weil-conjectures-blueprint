@@ -2,7 +2,7 @@
 kind = "proof"
 of = "proposition-direct-image-along-open-immersion"
 order = 598
-uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "definition-w-local-w-strictly-local", "theorem-existence-contractible-covers", "lemma-w-contractible-affines-projective", "definition-weak-contractibility", "lemma-descent-finite-coefficient-field", "proposition-inverting-ell", "proposition-six-operations-dctf", "definition-change-of-coefficients-maps", "lemma-change-coefficients-direct-image"]
+uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "definition-w-local-w-strictly-local", "proposition-splitting-ind-etale-covers", "theorem-existence-contractible-covers", "theorem-pro-etale-refinements-weakly-etale", "lemma-w-contractible-affines-projective", "definition-weak-contractibility", "lemma-descent-finite-coefficient-field", "proposition-inverting-ell", "proposition-six-operations-dctf"]
 +++
 For $\mathcal O_E$ we use the criterion of
 Proposition [proposition-integral-constructibility-criterion], which

@@ -5,7 +5,7 @@ title = "Comparison for immersions (3)"
 name_showing = false
 order = 139005
 aliases = ["bp-r040-3"]
-lean = ["AlgebraicGeometry.ProEtale.comparisonUpperStar_openClosed_triangle", "AlgebraicGeometry.ProEtale.rightDerivedLowerStarComparisonPlusIso", "AlgebraicGeometry.ProEtale.fixedComparisonPullbackPlus"]
+lean = ["AlgebraicGeometry.ProEtale.comparisonUpperStar_openClosed_triangle", "AlgebraicGeometry.ProEtale.fixedComparisonPullbackPlus"]
 +++
 For a closed immersion $i:Z\hookrightarrow X$, the map
 (2.9) is an isomorphism
