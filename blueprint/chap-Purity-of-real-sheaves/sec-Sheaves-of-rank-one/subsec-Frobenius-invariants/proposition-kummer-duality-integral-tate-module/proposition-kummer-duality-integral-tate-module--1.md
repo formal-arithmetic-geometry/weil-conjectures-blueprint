@@ -5,7 +5,6 @@ title = "Kummer, duality and the integral Tate module (1)"
 name_showing = false
 order = 1097001
 aliases = ["bp-r335-1"]
-lean = ["AlgebraicGeometry.JacobianTorsionDatum.kummerEquiv", "AlgebraicGeometry.JacobianTorsionDatum.kummerEquiv_restrictMuH", "AlgebraicGeometry.JacobianTorsionDatum.kummerEquiv_map_rootsOfUnityPowMap"]
 +++
 Let $C_0/k_0$ be a smooth proper geometrically connected curve with
 Jacobian $J_0$, and put $A_n=\mathbf Z/\ell^n$.  There are canonical compatible Galois-equivariant

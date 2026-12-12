@@ -4,7 +4,7 @@ kind = "lemma"
 title = "Base change for compactly supported direct image"
 order = 1225003
 aliases = ["bp-r377-2"]
-lean = ["AlgebraicGeometry.ProEtale.CondensedRing.isIso_boundedConstructibleLowerShriekBaseChange", "AlgebraicGeometry.ProEtale.CondensedRing.isIso_boundedConstructibleLowerShriekBaseChange_padicAlgCl", "AlgebraicGeometry.ProEtale.CondensedRing.compactSupportKunnethBaseChangeIso"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.compactSupportKunnethBaseChangeIso"]
 +++
 Let $k$ be a field of characteristic $p>0$, let $\ell\ne p$ be a prime,
 and let $E$ be a field that is an admissible coefficient ring, for instance $\overline{\mathbf Q}_\ell$. Let $f:X\to S$ and $g:Y\to S$

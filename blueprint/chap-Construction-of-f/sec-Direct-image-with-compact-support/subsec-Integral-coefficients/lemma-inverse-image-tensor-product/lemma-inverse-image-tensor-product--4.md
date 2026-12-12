@@ -4,7 +4,6 @@ kind = "lemma"
 title = "Closed direct image"
 order = 494008
 aliases = ["bp-r149-4"]
-lean = ["AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructible_rightDerivedLowerStar_of_isClosedImmersion"]
 +++
 Let $\Lambda$ be a commutative condensed ring, let $X$ be a scheme whose
 underlying topological space is Noetherian, and let $i:Z\hookrightarrow X$
