@@ -4,6 +4,7 @@ kind = "theorem"
 title = "Trace formula: finite coefficients"
 order = 1018002
 aliases = ["bp-r311-1"]
+lean = ["AlgebraicGeometry.Etale.WeilComplex.trace_globalOperator_eq_finsum"]
 +++
 For $K\in D^b_{\mathrm{ctf}}(X_{\mathrm{pro}\acute{e}t},A)$ with the stated Weil structure and every $m\geq1$, one has in $A$:
 

@@ -5,6 +5,7 @@ title = "Integral trace formula (1)"
 name_showing = false
 order = 1011001
 aliases = ["bp-r308-1"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.trace_frobeniusCompactOperator_eq_sum"]
 +++
 Let $K\in\Dbc(X,\mathcal O_E)$ and let $\theta:\Phi_X^*K\to K$ be any
 morphism, that is, a Frobenius correspondence with integral coefficients. Define its iterates $\theta_m$, the
