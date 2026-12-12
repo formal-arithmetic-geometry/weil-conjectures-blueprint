@@ -3,6 +3,7 @@ id = "lemma-triviality-fibres"
 kind = "lemma"
 title = "Triviality on fibres"
 order = 1478
+lean = ["AlgebraicGeometry.nonempty_iso_unit_fiber_snd_iff_and_isClosed"]
 +++
 Let $P$ be a proper geometrically integral $k$-scheme, let $T$ be a
 $k$-scheme of finite type, let $f:P\times T\to T$ be the projection,

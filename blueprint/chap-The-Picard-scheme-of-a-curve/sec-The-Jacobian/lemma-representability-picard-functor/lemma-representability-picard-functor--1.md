@@ -5,6 +5,7 @@ title = "Representability of the Picard functor (1)"
 name_showing = false
 order = 1547001
 aliases = ["bp-r481-1"]
+lean = ["AlgebraicGeometry.exists_representableBy_picardFunctor_and_opens_translate", "AlgebraicGeometry.representability_picardFunctor"]
 +++
 Let $k$ be separably closed and let $C/k$ be a smooth proper connected
 curve. The fppf Picard functor $\operatorname{Pic}_{C/k}$ is represented
