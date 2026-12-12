@@ -4,6 +4,7 @@ kind = "lemma"
 title = "Exceptional inverse image: integral finite extension"
 order = 641006
 aliases = ["bp-r195-3"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.isIso_boundedConstructibleUpperShriekExtendScalarsIntegralSubfield"]
 +++
 Assume $\Lambda=\mathcal O_E$ and $\Lambda'=\mathcal O_F$ for a finite extension $F/E$. The comparison
 

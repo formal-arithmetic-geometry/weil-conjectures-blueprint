@@ -4,6 +4,7 @@ kind = "corollary"
 title = "Categorical point-counting trace"
 order = 1040002
 aliases = ["bp-r318-1"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.trace_pow_compactFrobenius_unit_eq_natCard", "AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.trace_pow_compactFrobenius_unit_eq_natCard", "AlgebraicGeometry.ProEtale.CondensedRing.trace_pow_compactFrobenius_unit_eq_natCard", "AlgebraicGeometry.Etale.trace_globalOperator_unit_eq_natCard"]
 +++
 Give $\Lambda_X$ the Weil structure of constant sheaves defined after
 Definition [definition-weil-structure]. For every coefficient

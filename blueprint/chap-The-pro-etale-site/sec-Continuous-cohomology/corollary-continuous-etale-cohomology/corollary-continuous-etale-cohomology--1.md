@@ -5,6 +5,7 @@ title = "Continuous étale cohomology (1)"
 name_showing = false
 order = 195001
 aliases = ["bp-r056-1"]
+lean = ["AlgebraicGeometry.ProEtale.nonempty_continuousEtaleCohomology_iso"]
 +++
 In Proposition [proposition-continuous-cohomology-pro-etale-cohomology], suppose that
 $F_n=\nu_X^*F_{n,\acute{e}t}$ for an inverse system $(F_{n,\acute{e}t})$ of abelian
