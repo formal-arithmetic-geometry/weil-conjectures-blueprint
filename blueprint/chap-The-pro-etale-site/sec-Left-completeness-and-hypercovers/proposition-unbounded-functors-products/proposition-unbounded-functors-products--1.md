@@ -5,7 +5,6 @@ title = "Unbounded derived functors preserve products and limits (1)"
 name_showing = false
 order = 100001
 aliases = ["bp-r027-1"]
-lean = ["AlgebraicGeometry.ProEtale.Modules.rightDerivedSections", "AlgebraicGeometry.ProEtale.Modules.rightDerivedLowerStar"]
 +++
 Let $U$ be an object of $X_{\mathrm{pro}\acute{e}t}$ and $f:X\to Y$ a morphism of
 schemes. The functor $R\Gamma(U,-)$, and the functor $Rf_*$ from

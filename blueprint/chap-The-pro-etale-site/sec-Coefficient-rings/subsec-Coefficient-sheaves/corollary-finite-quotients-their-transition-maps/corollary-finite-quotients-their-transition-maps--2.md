@@ -4,7 +4,6 @@ kind = "corollary"
 title = "Two-term resolutions of the finite quotients"
 order = 181003
 aliases = ["bp-r052-2"]
-lean = ["AlgebraicGeometry.ProEtale.Q_map_principalKoszulTransition", "WeilConjectures.PrincipalKoszulStrictReplacement.quasiIso_augmentation", "WeilConjectures.PrincipalKoszulStrictReplacement.principalKoszulTransition_comp_augmentation"]
 +++
 Put $R=\mathcal O_{E,X}$ and $B_n=(\mathcal O_E/\pi_E^n)_X$. For $n\geq1$, the
 augmentation
