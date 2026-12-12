@@ -5,6 +5,7 @@ title = "Unbounded comparison for finite coefficients (2)"
 name_showing = false
 order = 166003
 aliases = ["bp-r049-2"]
+lean = ["AlgebraicGeometry.ProEtale.isIso_unboundedDirectImageComparisonMap", "AlgebraicGeometry.ProEtale.unboundedDirectImageComparisonMap_naturality"]
 +++
 The map
 (2.9), now a natural transformation of

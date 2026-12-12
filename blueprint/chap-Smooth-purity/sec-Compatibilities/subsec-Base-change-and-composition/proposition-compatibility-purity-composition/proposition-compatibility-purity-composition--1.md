@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Finite coefficients"
 order = 801002
 aliases = ["bp-r240-1"]
+lean = ["AlgebraicGeometry.Etale.canonicalSmoothPurityMap_comp"]
 +++
 For $K\in D^b_{\mathrm{ctf}}(Z_{\mathrm{pro}\acute{e}t},A)$,
 the map $\gamma_{g\circ f}(K)$ of (9.2) is the composite

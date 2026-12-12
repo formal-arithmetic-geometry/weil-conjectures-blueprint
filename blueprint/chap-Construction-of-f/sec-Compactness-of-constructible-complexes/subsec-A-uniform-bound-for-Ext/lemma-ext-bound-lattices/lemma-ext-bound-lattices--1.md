@@ -5,6 +5,7 @@ title = "Ext bound for lattices (1)"
 name_showing = false
 order = 444001
 aliases = ["bp-r134-1"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.eq_zero_of_cohomologicalDimension_add_two_lt"]
 +++
 Let $i:Z\hookrightarrow X$ be a closed immersion with open complement
 $j:X\setminus Z\hookrightarrow X$, let $u:S\hookrightarrow Z$ be an open

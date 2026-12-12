@@ -4,6 +4,7 @@ kind = "lemma"
 title = "Tensor product"
 order = 494004
 aliases = ["bp-r149-2"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.isMonoidal_boundedConstructible"]
 +++
 Let $\ell$ be prime, let $k$ be a field with
 $\operatorname{char}(k)\ne\ell$, and let

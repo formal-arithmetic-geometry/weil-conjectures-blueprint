@@ -5,6 +5,7 @@ title = "Truncation on the pro-étale site (1)"
 name_showing = false
 order = 164001
 aliases = ["bp-r048-1"]
+lean = ["AlgebraicGeometry.ProEtale.section_tail_bound"]
 +++
 Let $A$ be a finite commutative $\ell$-primary ring, let $W$ be an object
 of $X_{\mathrm{pro}\acute{e}t}$, and let $e$ be an integer such that $H^q(W,F)=0$ for
