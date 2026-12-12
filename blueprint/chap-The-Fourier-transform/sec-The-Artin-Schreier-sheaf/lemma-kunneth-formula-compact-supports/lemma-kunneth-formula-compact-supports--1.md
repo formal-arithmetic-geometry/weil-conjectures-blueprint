@@ -5,6 +5,7 @@ title = "Künneth formula for compact supports (1)"
 name_showing = false
 order = 1225001
 aliases = ["bp-r377-1"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.compactSupportKunnethProjectionIso", "AlgebraicGeometry.ProEtale.CondensedRing.isIso_boundedConstructibleExceptionalProjectionMorphism"]
 +++
 In this situation, let $K,L$ be bounded constructible complexes with
 coefficients in a field. The map

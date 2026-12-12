@@ -5,6 +5,7 @@ title = "Bounds for squared traces (3)"
 name_showing = false
 order = 1205006
 aliases = ["bp-r371-3"]
+lean = ["AlgebraicGeometry.WeilComplex.exists_traceEnergy_le_of_finite_support"]
 +++
 If $K$ is a constructible Weil complex on $X_0$ supported at
 finitely many closed points, and every eigenvalue $\alpha$ of
