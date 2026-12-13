@@ -5,6 +5,7 @@ title = "Graded pieces of filtered operations (3)"
 name_showing = false
 order = 931005
 aliases = ["bp-r283-3"]
+lean = ["CategoryTheory.DecreasingFiltration.derivedGrTensorIso"]
 +++
 $$
 \begin{aligned}

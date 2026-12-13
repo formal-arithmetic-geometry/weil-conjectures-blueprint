@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Transport of units through a mate square"
 order = 646036
 aliases = ["bp-r197-18"]
+lean = ["CategoryTheory.NatTrans.SquareCompatible.unit", "AlgebraicGeometry.ProEtale.CondensedRing.map_derivedUpperStarLowerStarAdjunction_unit_app", "AlgebraicGeometry.ProEtale.CondensedRing.BoundedConstructibleCoefficientChange.map_unit_app", "AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleExtendScalars_map_unit_app", "AlgebraicGeometry.ProEtale.map_derivedUpperStarLowerStarAdjunction_unit_app"]
 +++
 Let $F\dashv G$ and $F'\dashv G'$ be adjunctions, and let $T_1,T_2$ be functors between their source and target categories. Suppose
 

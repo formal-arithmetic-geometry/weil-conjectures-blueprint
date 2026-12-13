@@ -4,6 +4,7 @@ kind = "theorem"
 title = "Trace formula: finite extension of $\\Ql$"
 order = 1018006
 aliases = ["bp-r311-3"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.trace_pow_compactFrobenius_eq_sum"]
 +++
 For $K\in D^b_{\mathrm{ctf}}(X_{\mathrm{pro}\acute{e}t},E)$ with the stated Weil structure and every $m\geq1$, one has in $E$:
 
