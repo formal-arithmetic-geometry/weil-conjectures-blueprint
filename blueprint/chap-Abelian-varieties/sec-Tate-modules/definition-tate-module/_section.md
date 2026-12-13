@@ -3,6 +3,7 @@ id = "definition-tate-module"
 kind = "definition"
 title = "Tate module"
 order = 1511
+lean = ["AlgebraicGeometry.IsAbelianVariety.tateModule", "AlgebraicGeometry.IsAbelianVariety.tateModuleEquivTorsionPoints", "AlgebraicGeometry.IsAbelianVariety.rationalTateModule"]
 uses = ["definition-abelian-variety", "lemma-abelian-variety-commutative", "definition-relative-picard-functor"]
 +++
 Let $A$ be an [abelian variety](@definition-abelian-variety) over $k$ and let $\ell$ be a prime

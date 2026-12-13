@@ -3,6 +3,7 @@ id = "definition-correspondence"
 kind = "definition"
 title = "Correspondences"
 order = 904
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.support", "AlgebraicGeometry.ProEtale.CondensedRing.Correspondence", "AlgebraicGeometry.Etale.CohomologicalCorrespondence", "AlgebraicGeometry.Scheme.fixedScheme", "AlgebraicGeometry.Scheme.fixedSchemeProj", "AlgebraicGeometry.Scheme.fixedSchemeι", "AlgebraicGeometry.Scheme.instIsClosedImmersionFixedSchemeιOfIsSeparated", "AlgebraicGeometry.Etale.CohomologicalCorrespondence.fixedScheme", "AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.FixedLocus", "AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.FixedLocus.isPullback"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves", "lemma-integral-models", "proposition-composition-open-restriction-compactifications-f", "theorem-f-shriek-ell-adic-coefficients", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "proposition-compactifying-union-two-opens", "lemma-affine-covers-dense-intersection"]
 +++
 Let $X$ be a separated $k$-scheme of finite type. A *correspondence*

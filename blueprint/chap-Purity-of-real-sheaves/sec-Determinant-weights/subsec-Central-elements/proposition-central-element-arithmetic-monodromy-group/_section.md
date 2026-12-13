@@ -3,6 +3,7 @@ id = "proposition-central-element-arithmetic-monodromy-group"
 kind = "proposition"
 title = "A central element of the arithmetic monodromy group"
 order = 1141
+lean = ["AlgebraicGeometry.Monodromy.RepresentedDegreeDatum.exists_isPositiveCentralPair", "AlgebraicGeometry.Monodromy.RepresentedDegreeDatum.IsPositiveCentralPair.map", "AlgebraicGeometry.Monodromy.RepresentedDegreeDatum.mulVec_mem_of_mem_zeroLocus_arithmeticMonodromy", "Subrepresentation.exists_apply_sub_smul_mem_of_isIrreducible"]
 uses = ["definition-monodromy-groups", "lemma-normality-geometric-monodromy"]
 +++
 Let $V_1,\ldots,V_n$ be semisimple [Weil representations](@definition-weil-representation) and form the

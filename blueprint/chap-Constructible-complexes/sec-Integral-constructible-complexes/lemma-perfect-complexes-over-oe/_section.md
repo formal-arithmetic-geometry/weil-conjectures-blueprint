@@ -3,6 +3,7 @@ id = "lemma-perfect-complexes-over-oe"
 kind = "lemma"
 title = "Perfect complexes over $\\mathcal O_E$"
 order = 231
+lean = ["Padic.integral_scalar_tower_lift"]
 +++
 For $n\ge1$ let $M_n\in D(\mathcal O_E/\pi_E^n)$ be perfect, with
 maps $M_{n+1}\to M_n$ inducing isomorphisms

@@ -3,6 +3,7 @@ id = "lemma-finite-direct-images"
 kind = "lemma"
 title = "Finite direct images"
 order = 1572
+lean = ["AlgebraicGeometry.Etale.lowerStarSheafFiberIsoPi", "AlgebraicGeometry.Scheme.Hom.GeometricFiber.finite", "AlgebraicGeometry.Etale.preservesFiniteColimits_lowerStar_of_isFinite", "AlgebraicGeometry.Etale.preservesFiniteLimits_lowerStar"]
 +++
 Let $u:V\to W$ be finite. For an abelian sheaf $F$ on $V_{\acute{e}t}$ and a
 geometric point $\bar w:\operatorname{Spec}(\Omega)\to W$, with $\Omega$

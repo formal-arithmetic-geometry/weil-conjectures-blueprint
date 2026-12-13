@@ -3,6 +3,7 @@ id = "theorem-hilbert-schemes-points-smooth-curve"
 kind = "theorem"
 title = "Hilbert schemes of points on a smooth curve"
 order = 1537
+lean = ["AlgebraicGeometry.IsHilbertSubscheme.isInvertible", "AlgebraicGeometry.hilbertPresheaf_curve_representable", "AlgebraicGeometry.isIso_of_representableBy_hilbertPresheaf_zero", "AlgebraicGeometry.isRelativeEffectiveCartier_universal_hilbertPresheaf"]
 uses = ["definition-relative-picard-functor"]
 +++
 The functor $\operatorname{Hilb}^{d}_{C/k}$ is represented by a smooth proper geometrically

@@ -3,6 +3,7 @@ id = "lemma-ext-bound-lattices"
 kind = "lemma"
 title = "Ext bound for lattices"
 order = 444
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.eq_zero_of_cohomologicalDimension_add_two_lt"]
 +++
 Let $i:Z\hookrightarrow X$ be a closed immersion with open complement
 $j:X\setminus Z\hookrightarrow X$, let $u:S\hookrightarrow Z$ be an open

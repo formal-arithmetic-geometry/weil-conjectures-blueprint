@@ -3,6 +3,7 @@ id = "lemma-h-1-structure-sheaf-product"
 kind = "lemma"
 title = "$H^1$ of the structure sheaf of a product"
 order = 1484
+lean = ["AlgebraicGeometry.Scheme.Modules.bijective_H_one_unit_prod"]
 +++
 Let $K$ be a field, let $P$ and $Q$ be proper $K$-schemes with
 $H^0(P,\mathcal O_P)=H^0(Q,\mathcal O_Q)=K$, and let $p_0\in P(K)$ and

@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Integral constructible complexes as towers"
 name_showing = false
 order = 774
+lean = ["AlgebraicGeometry.Etale.exists_normalizedTower_and_boundedConstructibleIntegral_iff", "AlgebraicGeometry.ProEtale.boundedConstructible_of_derivedCompleteIntegers"]
 uses = ["definition-constructible-sheaves"]
 +++
 1. For $K\in\Dbc(T,\mathcal O_E)$ there are integers $a\le b$ such that

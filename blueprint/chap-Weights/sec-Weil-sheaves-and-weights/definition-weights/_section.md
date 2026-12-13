@@ -4,6 +4,7 @@ kind = "definition"
 title = "Weights, purity and mixedness"
 name_showing = false
 order = 1058
+lean = ["AlgebraicGeometry.WeilGroup.IsOfWeight", "AlgebraicGeometry.WeilSheaf.IsPunctuallyPureOfWeight", "AlgebraicGeometry.WeilSheaf.HasWeightsAtMost", "AlgebraicGeometry.WeilSheaf.IsMixed", "AlgebraicGeometry.WeilSheaf.IsMixedOfWeightsAtMost", "AlgebraicGeometry.WeilComplex.IsMixedOfWeightsAtMost", "AlgebraicGeometry.WeilComplex.IsPunctuallyPureOfWeight"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-pro-etale-coverings", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "lemma-perfect-complexes-geometric-point"]
 +++
 Let $K$ be a [constructible](@definition-constructible-sheaves) [Weil sheaf](@definition-weil-structure) on $X$, let $x$ be a closed point of

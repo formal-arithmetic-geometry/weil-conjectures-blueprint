@@ -3,6 +3,7 @@ id = "proposition-p-torsion-smooth-proper-curve"
 kind = "proposition"
 title = "$p$-torsion on a smooth proper curve in characteristic $p$"
 order = 1589
+lean = ["AlgebraicGeometry.Scheme.nonempty_addEquiv_sheafH_zero_constantZMod", "AlgebraicGeometry.IsCurve.exists_constantZMod_one_frobenius_baseChange_model", "AlgebraicGeometry.isZero_etaleCohomology_constantZMod_of_one_lt_of_charP", "AlgebraicGeometry.IsCurve.sheafH_one_constantZMod_of_charP"]
 +++
 Let $C$ be a smooth proper connected curve of genus $g$ over an
 algebraically closed field of characteristic $p>0$, and let $\varphi$ be

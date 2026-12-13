@@ -3,6 +3,7 @@ id = "corollary-degree-jacobian"
 kind = "corollary"
 title = "Degree and the Jacobian"
 order = 1555
+lean = ["AlgebraicGeometry.Scheme.exists_jacobian_addEquiv_prod", "AlgebraicGeometry.Scheme.coe_ker_picDegreeHom", "AlgebraicGeometry.Scheme.exists_mulEquiv_prod_ker_picDegreeHom", "AlgebraicGeometry.Scheme.picDegreeHom_ofClosedPoint", "AlgebraicGeometry.Scheme.surjective_picDegreeHom"]
 uses = ["definition-abelian-variety", "definition-relative-picard-functor", "theorem-picard-scheme-jacobian-over-separably"]
 +++
 Let $C$ be a smooth proper connected curve over an algebraically closed

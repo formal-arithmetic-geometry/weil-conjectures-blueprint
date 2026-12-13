@@ -3,6 +3,7 @@ id = "lemma-truncation-pro-etale-sections"
 kind = "lemma"
 title = "Truncation on the pro-étale site"
 order = 164
+lean = ["AlgebraicGeometry.ProEtale.section_tail_bound"]
 +++
 Let $A$ be a finite commutative $\ell$-primary ring, let $W$ be an object
 of [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site), and let $e$ be an integer such that $H^q(W,F)=0$ for
