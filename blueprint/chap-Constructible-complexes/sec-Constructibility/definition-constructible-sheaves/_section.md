@@ -3,6 +3,7 @@ id = "definition-constructible-sheaves"
 kind = "definition"
 title = "Constructible sheaves"
 order = 219
+lean = ["AlgebraicGeometry.ProEtale.HasFiniteConstantLocalModel", "AlgebraicGeometry.ProEtale.HasFiniteConstantLocalModelOnCover", "AlgebraicGeometry.ProEtale.finiteConstantLocalModelOnCover_iff_scalarMatrix", "AlgebraicGeometry.ProEtale.finiteConstantLocalModel_iff_exists_cover", "AlgebraicGeometry.ProEtale.IsConstantModelConstructible", "AlgebraicGeometry.ProEtale.IsFiniteConstantStratified", "AlgebraicGeometry.ProEtale.ConstantModelConstructible", "AlgebraicGeometry.ProEtale.ConstantModelBoundedConstructible", "AlgebraicGeometry.ProEtale.constantModelBoundedConstructible", "DerivedCategory.torAmplitudeIn", "AlgebraicGeometry.ProEtale.ConstantModelConstructibleFiniteTor", "DerivedCategory.finiteTorAmplitude"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "lemma-extremally-disconnected-covers", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves"]
 +++
 Let $\Lambda$ be a commutative condensed ring.

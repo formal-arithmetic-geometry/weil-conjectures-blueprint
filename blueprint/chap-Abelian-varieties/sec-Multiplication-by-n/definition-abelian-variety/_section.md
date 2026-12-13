@@ -3,6 +3,7 @@ id = "definition-abelian-variety"
 kind = "definition"
 title = "Abelian variety"
 order = 1496
+lean = ["AlgebraicGeometry.IsAbelianVariety", "AlgebraicGeometry.isAbelianVariety_iff_geometricallyConnected", "AlgebraicGeometry.multiplicationBy", "AlgebraicGeometry.torsionSubgroupScheme", "AlgebraicGeometry.Scheme.Modules.IsSymmetric"]
 +++
 An *abelian variety* over $k$ is a smooth proper geometrically
 connected $k$-group scheme. If $A$ is an abelian variety, $[n]$

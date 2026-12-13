@@ -3,6 +3,7 @@ id = "proposition-integral-trace-formula"
 kind = "proposition"
 title = "Integral trace formula"
 order = 1011
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.trace_frobeniusCompactOperator_eq_sum", "AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.trace_reduction"]
 +++
 Let $K\in\Dbc(X,\mathcal O_E)$ and let $\theta:\Phi_X^*K\to K$ be any
 morphism, that is, a [Frobenius correspondence](@definition-frobenius-correspondences-their-operators) with integral coefficients. Define its iterates $\theta_m$, the

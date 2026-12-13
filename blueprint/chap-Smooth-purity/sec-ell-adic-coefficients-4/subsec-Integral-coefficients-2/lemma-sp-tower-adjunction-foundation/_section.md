@@ -4,6 +4,7 @@ kind = "lemma"
 title = "Reduction to towers is left adjoint to the derived limit"
 name_showing = false
 order = 777
+lean = ["WeilConjectures.coefficientDerivedSystemEvaluationCalculus", "WeilConjectures.purNormalizedReconstruction"]
 uses = ["definition-small-pro-etale-site"]
 +++
 The functor $\operatorname{red}_TM=(M/\ell^n)_n$ is left adjoint to

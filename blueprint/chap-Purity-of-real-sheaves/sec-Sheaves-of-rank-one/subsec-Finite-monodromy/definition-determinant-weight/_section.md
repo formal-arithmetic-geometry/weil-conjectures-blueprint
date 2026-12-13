@@ -3,6 +3,7 @@ id = "definition-determinant-weight"
 kind = "definition"
 title = "Determinant weight"
 order = 1113
+lean = ["AlgebraicGeometry.WeilGroup.HasDetWeight", "Representation.detWeight", "AlgebraicGeometry.WeilGroup.detWeight", "AlgebraicGeometry.WeilGroup.mem_detWeightMultiset_iff", "AlgebraicGeometry.WeilGroup.detWeightMultiset"]
 +++
 Let $\mathcal V$ be a nonzero [lisse](@definition-lisse-sheaves) [Weil sheaf](@definition-weil-structure) of rank $r$ on a smooth
 geometrically connected curve $U_0$, let $\rho$ be the corresponding

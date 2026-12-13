@@ -3,6 +3,7 @@ id = "proposition-pullback-multiplication-n"
 kind = "proposition"
 title = "Pullback of invertible sheaves by {$[n]$}"
 order = 1503
+lean = ["AlgebraicGeometry.nonempty_iso_overPullback_npow", "AlgebraicGeometry.nonempty_iso_overPullback_npow_id"]
 uses = ["definition-abelian-variety"]
 +++
 Let $A$ be an [abelian variety](@definition-abelian-variety) over $k$ and let $\mathcal L$ be an

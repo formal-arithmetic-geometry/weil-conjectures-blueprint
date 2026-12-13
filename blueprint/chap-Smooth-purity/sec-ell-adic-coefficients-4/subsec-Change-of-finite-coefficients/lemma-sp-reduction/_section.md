@@ -4,6 +4,7 @@ kind = "lemma"
 title = "Extension of scalars commutes with $Rf_!$ and $f^!$"
 name_showing = false
 order = 769
+lean = ["AlgebraicGeometry.ProEtale.rightDerivedLowerShriekExtendScalarsMap", "AlgebraicGeometry.ProEtale.isIso_rightDerivedLowerShriekExtendScalarsMap_app", "AlgebraicGeometry.ProEtale.rightDerivedUpperShriekExtendScalarsMap", "AlgebraicGeometry.ProEtale.isIso_rightDerivedUpperShriekExtendScalarsMap", "AlgebraicGeometry.ProEtale.rightDerivedLowerShriek_map_rightDerivedUpperShriekExtendScalarsMap_comp_counit", "AlgebraicGeometry.ProEtale.eq_rightDerivedUpperShriekExtendScalarsMap_iff", "AlgebraicGeometry.ProEtale.rightDerivedLowerShriekExtendScalarsMap_trans", "AlgebraicGeometry.ProEtale.rightDerivedUpperShriekExtendScalarsMap_trans"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "proposition-comparison-morphism-inverse-image", "definition-constructible-sheaves", "definition-sp-scalar-extension", "definition-compactification-refinement"]
 +++
 For $M\in D^b_{\mathrm{ctf}}(X_{\mathrm{pro}\acute{e}t},A)$ and $K\in D^b_{\mathrm{ctf}}(Y_{\mathrm{pro}\acute{e}t},A)$ there are natural isomorphisms

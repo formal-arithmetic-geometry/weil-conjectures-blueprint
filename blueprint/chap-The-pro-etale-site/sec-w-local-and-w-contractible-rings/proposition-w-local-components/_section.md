@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Connected components of w-local spaces and rings"
 name_showing = false
 order = 45
+lean = ["WLocalSpace.isHomeomorph_connectedComponents_closedPoints", "IsWLocalRing.connectedComponent_eq_range_comap_localization", "IsWStrictlyLocalRing.exists_connectedComponent_eq_range_comap_localization", "IsStrictlyHenselianLocalRing.isWContractibleRing"]
 uses = ["definition-w-local-w-strictly-local"]
 +++
 1. If $T$ is a [w-local](@definition-w-local-w-strictly-local) spectral space, the natural map

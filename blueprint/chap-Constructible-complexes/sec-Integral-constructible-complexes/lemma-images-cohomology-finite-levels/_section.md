@@ -3,6 +3,7 @@ id = "lemma-images-cohomology-finite-levels"
 kind = "lemma"
 title = "Images of cohomology at finite levels"
 order = 234
+lean = ["Padic.integral_scalar_cohomology_images"]
 +++
 Let $Q^\bullet$ be a bounded complex of finite free
 $\mathcal O_E$-modules, and let $\pi_E^e$ kill the torsion of

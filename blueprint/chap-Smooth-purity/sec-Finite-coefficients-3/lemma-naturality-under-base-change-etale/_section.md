@@ -3,6 +3,7 @@ id = "lemma-naturality-under-base-change-etale"
 kind = "lemma"
 title = "Naturality under base change and étale maps"
 order = 752
+lean = ["AlgebraicGeometry.Scheme.Hom.exists_isPullback_normalCone_baseChange", "AlgebraicGeometry.Scheme.Hom.exists_isPullback_deformationSpace_baseChange", "AlgebraicGeometry.Etale.leftDerivedUpperStar_mapIso_iso_sectionInvariant_normalCone", "AlgebraicGeometry.Scheme.Hom.isIso_normalConeMap_of_isPullback", "AlgebraicGeometry.Scheme.Hom.etale_deformationSpaceMap_of_isPullback", "AlgebraicGeometry.Etale.sectionInvariantEtaleIso", "AlgebraicGeometry.Etale.normalConeSectionInvariantEtaleIso", "AlgebraicGeometry.Etale.sectionInvariantEtaleIso_trans_sectionInvariantIso", "AlgebraicGeometry.Etale.sectionInvariantEtaleIso_id", "AlgebraicGeometry.Etale.sectionInvariantEtaleIso_comp", "AlgebraicGeometry.Etale.sectionInvariantEtaleIso_baseChange"]
 uses = ["definition-constructible-sheaves", "proposition-exceptional-inverse-image-smooth-morphism", "definition-deformation-normal-bundle", "definition-compactification-refinement"]
 +++
 Write $\alpha_{g,s}:s^*\omega_g\xrightarrow{\sim}z^*\omega_\pi$

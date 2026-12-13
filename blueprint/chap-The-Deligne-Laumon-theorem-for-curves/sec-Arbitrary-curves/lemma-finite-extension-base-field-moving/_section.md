@@ -3,6 +3,7 @@ id = "lemma-finite-extension-base-field-moving"
 kind = "lemma"
 title = "Moving a lisse point to infinity"
 order = 1309
+lean = ["AlgebraicGeometry.exists_surjective_compactlySupportedCohomology_one_of_projectiveLine"]
 +++
 Let $W_0$ be a dense open of $\mathbf P^1_{k_0}$, and let $F$ be a
 [lisse](@definition-lisse-sheaves) [Weil sheaf](@definition-weil-structure) on $W_0$, [pure](@definition-weights) of weight $w$. There are a finite
