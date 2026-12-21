@@ -372,7 +372,7 @@
   "sources":
   {".lake/packages/weil-conjectures/":
    {"url": "https://github.com/formal-arithmetic-geometry/weil-conjectures",
-    "rev": "760ebdfe834671ec0b03b838631ec959498762a6"},
+    "rev": "87d5db6fd7b4fbc3380afc6270c9ddf7aa4843c9"},
    ".lake/packages/proofwidgets/":
    {"url": "https://github.com/leanprover-community/ProofWidgets4",
     "rev": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a"},
@@ -748761,10 +748761,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.exists_family_isCanonical.{u} (l : ℕ)\n  [Fact (Nat.Prime l)] (k : Type u) [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ l)] (Y : AlgebraicGeometry.Scheme) [Y.Over (AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.LocallyOfFiniteType (Y ↘ AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.QuasiCompact (Y ↘ AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.IsSeparated (Y ↘ AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.IsNoetherian Y] :\n  ∃ family, AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.IsCanonical l Y family",
    "range":
-   {"startLine": 222,
+   {"startLine": 225,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 252},
+    "endLine": 255},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -748969,10 +748969,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.rational_traceq_eq.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y)\n  (E : PadicAlgCl.FiniteIntermediateField l) :\n  CategoryTheory.CategoryStruct.comp\n      ((AlgebraicGeometry.ProEtale.DiagonalCoefficients.derivedScalars\n            (AlgebraicGeometry.ProEtale.padicIntegersRingObjToContinuousMapRingObj l E) Y).map\n        (family.integral E).traceq)\n      ((family.toRational E).units Y).iso.hom =\n    CategoryTheory.CategoryStruct.comp\n      ((AlgebraicGeometry.ProEtale.DiagonalCoefficients.RestrictionSquare.mate\n            (AlgebraicGeometry.ProEtale.padicIntegersRingObjToContinuousMapRingObj l E)\n            (family.toRational E).q.square).app\n        ((DerivedCategory.singleFunctor\n                (AlgebraicGeometry.ProEtale.DiagonalCoefficients.Modules\n                  (Profinite.padicIntegersRingObj l ↥↑E) (AlgebraicGeometry.ProjectiveLine Y))\n                0).obj\n            (AlgebraicGeometry.ProEtale.spIntegralTwist (AlgebraicGeometry.ProjectiveLine Y) l\n              E)⟦2⟧))\n      (CategoryTheory.CategoryStruct.comp\n        ((family.rational E).Rq.R.map\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.Endpoint.shift\n            (AlgebraicGeometry.ProEtale.padicIntegersRingObjToContinuousMapRingObj l E)\n            (family.toRational E).lineP))\n        (family.rational E).traceq)",
    "range":
-   {"startLine": 318,
+   {"startLine": 321,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 327},
+    "endLine": 330},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749048,10 +749048,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.rational_integration₂.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y)\n  (E : PadicAlgCl.FiniteIntermediateField l) :\n  CategoryTheory.CategoryStruct.comp (family.rational E).support₂.hom\n      (CategoryTheory.CategoryStruct.comp ((family.rational E).R₂.R.map (family.rational E).delta)\n        (family.rational E).trace₂) =\n    CategoryTheory.CategoryStruct.id\n      ((DerivedCategory.singleFunctor\n            (CategoryTheory.Mod\n              (CategoryTheory.Sheaf\n                (AlgebraicGeometry.Scheme.ProEt.topology (AlgebraicGeometry.ProjectiveLine Y)) Ab)\n              (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E)\n                (AlgebraicGeometry.ProjectiveLine Y)))\n            0).obj\n        (CategoryTheory.Mod.regular\n          (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E)\n            (AlgebraicGeometry.ProjectiveLine Y))))",
    "range":
-   {"startLine": 336,
+   {"startLine": 339,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 341},
+    "endLine": 344},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749126,10 +749126,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.rational_integration₁.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y)\n  (E : PadicAlgCl.FiniteIntermediateField l) :\n  CategoryTheory.CategoryStruct.comp (family.rational E).support₁.hom\n      (CategoryTheory.CategoryStruct.comp ((family.rational E).R₁.R.map (family.rational E).delta)\n        (family.rational E).trace₁) =\n    CategoryTheory.CategoryStruct.id\n      ((DerivedCategory.singleFunctor\n            (CategoryTheory.Mod\n              (CategoryTheory.Sheaf\n                (AlgebraicGeometry.Scheme.ProEt.topology (AlgebraicGeometry.ProjectiveLine Y)) Ab)\n              (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E)\n                (AlgebraicGeometry.ProjectiveLine Y)))\n            0).obj\n        (CategoryTheory.Mod.regular\n          (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E)\n            (AlgebraicGeometry.ProjectiveLine Y))))",
    "range":
-   {"startLine": 329,
+   {"startLine": 332,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 334},
+    "endLine": 337},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749204,10 +749204,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.rational_delta_eq.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y)\n  (E : PadicAlgCl.FiniteIntermediateField l) :\n  CategoryTheory.CategoryStruct.comp\n      ((AlgebraicGeometry.ProEtale.DiagonalCoefficients.derivedScalars\n            (AlgebraicGeometry.ProEtale.padicIntegersRingObjToContinuousMapRingObj l E)\n            (AlgebraicGeometry.ProEtale.diagonalSurface Y)).map\n        (family.integral E).delta)\n      (AlgebraicGeometry.ProEtale.DiagonalCoefficients.Endpoint.shift\n        (AlgebraicGeometry.ProEtale.padicIntegersRingObjToContinuousMapRingObj l E)\n        (family.toRational E).lineW) =\n    CategoryTheory.CategoryStruct.comp (family.toRational E).supported.iso.hom\n      (family.rational E).delta",
    "range":
-   {"startLine": 310,
+   {"startLine": 313,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 316},
+    "endLine": 319},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749283,10 +749283,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.integral_integration₂.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y)\n  (E : PadicAlgCl.FiniteIntermediateField l) :\n  CategoryTheory.CategoryStruct.comp (family.integral E).support₂.hom\n      (CategoryTheory.CategoryStruct.comp ((family.integral E).R₂.R.map (family.integral E).delta)\n        (family.integral E).trace₂) =\n    CategoryTheory.CategoryStruct.id\n      ((DerivedCategory.singleFunctor\n            (CategoryTheory.Mod\n              (CategoryTheory.Sheaf\n                (AlgebraicGeometry.Scheme.ProEt.topology (AlgebraicGeometry.ProjectiveLine Y)) Ab)\n              (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj l ↥↑E)\n                (AlgebraicGeometry.ProjectiveLine Y)))\n            0).obj\n        (CategoryTheory.Mod.regular\n          (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj l ↥↑E)\n            (AlgebraicGeometry.ProjectiveLine Y))))",
    "range":
-   {"startLine": 300,
+   {"startLine": 303,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 306},
+    "endLine": 309},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749362,10 +749362,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.integral_integration₁.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y)\n  (E : PadicAlgCl.FiniteIntermediateField l) :\n  CategoryTheory.CategoryStruct.comp (family.integral E).support₁.hom\n      (CategoryTheory.CategoryStruct.comp ((family.integral E).R₁.R.map (family.integral E).delta)\n        (family.integral E).trace₁) =\n    CategoryTheory.CategoryStruct.id\n      ((DerivedCategory.singleFunctor\n            (CategoryTheory.Mod\n              (CategoryTheory.Sheaf\n                (AlgebraicGeometry.Scheme.ProEt.topology (AlgebraicGeometry.ProjectiveLine Y)) Ab)\n              (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj l ↥↑E)\n                (AlgebraicGeometry.ProjectiveLine Y)))\n            0).obj\n        (CategoryTheory.Mod.regular\n          (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj l ↥↑E)\n            (AlgebraicGeometry.ProjectiveLine Y))))",
    "range":
-   {"startLine": 292,
+   {"startLine": 295,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 298},
+    "endLine": 301},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749441,10 +749441,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.closure_traceq_eq.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y)\n  (E : PadicAlgCl.FiniteIntermediateField l) :\n  CategoryTheory.CategoryStruct.comp\n      ((AlgebraicGeometry.ProEtale.DiagonalCoefficients.derivedScalars\n            (Profinite.padicSubfieldRingObjToPadicAlgCl l E) Y).map\n        (family.rational E).traceq)\n      ((family.toClosure E).units Y).iso.hom =\n    CategoryTheory.CategoryStruct.comp\n      ((AlgebraicGeometry.ProEtale.DiagonalCoefficients.RestrictionSquare.mate\n            (Profinite.padicSubfieldRingObjToPadicAlgCl l E) (family.toClosure E).q.square).app\n        ((DerivedCategory.singleFunctor\n                (AlgebraicGeometry.ProEtale.DiagonalCoefficients.Modules\n                  (Profinite.continuousMapRingObj ↥↑E) (AlgebraicGeometry.ProjectiveLine Y))\n                0).obj\n            (AlgebraicGeometry.ProEtale.spRationalTwist (AlgebraicGeometry.ProjectiveLine Y) l\n              E)⟦2⟧))\n      (CategoryTheory.CategoryStruct.comp\n        (family.closure.Rq.R.map\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.Endpoint.shift\n            (Profinite.padicSubfieldRingObjToPadicAlgCl l E) (family.toClosure E).lineP))\n        family.closure.traceq)",
    "range":
-   {"startLine": 354,
+   {"startLine": 357,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 362},
+    "endLine": 365},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749520,10 +749520,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.closure_integration₂.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y) :\n  CategoryTheory.CategoryStruct.comp family.closure.support₂.hom\n      (CategoryTheory.CategoryStruct.comp (family.closure.R₂.R.map family.closure.delta)\n        family.closure.trace₂) =\n    CategoryTheory.CategoryStruct.id\n      ((DerivedCategory.singleFunctor\n            (CategoryTheory.Mod\n              (CategoryTheory.Sheaf\n                (AlgebraicGeometry.Scheme.ProEt.topology (AlgebraicGeometry.ProjectiveLine Y)) Ab)\n              (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj l)\n                (AlgebraicGeometry.ProjectiveLine Y)))\n            0).obj\n        (CategoryTheory.Mod.regular\n          (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj l)\n            (AlgebraicGeometry.ProjectiveLine Y))))",
    "range":
-   {"startLine": 370,
+   {"startLine": 373,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 374},
+    "endLine": 377},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749598,10 +749598,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.closure_integration₁.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y) :\n  CategoryTheory.CategoryStruct.comp family.closure.support₁.hom\n      (CategoryTheory.CategoryStruct.comp (family.closure.R₁.R.map family.closure.delta)\n        family.closure.trace₁) =\n    CategoryTheory.CategoryStruct.id\n      ((DerivedCategory.singleFunctor\n            (CategoryTheory.Mod\n              (CategoryTheory.Sheaf\n                (AlgebraicGeometry.Scheme.ProEt.topology (AlgebraicGeometry.ProjectiveLine Y)) Ab)\n              (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj l)\n                (AlgebraicGeometry.ProjectiveLine Y)))\n            0).obj\n        (CategoryTheory.Mod.regular\n          (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj l)\n            (AlgebraicGeometry.ProjectiveLine Y))))",
    "range":
-   {"startLine": 364,
+   {"startLine": 367,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 368},
+    "endLine": 371},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749676,10 +749676,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.closure_delta_eq.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme}\n  (family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y)\n  (E : PadicAlgCl.FiniteIntermediateField l) :\n  CategoryTheory.CategoryStruct.comp\n      ((AlgebraicGeometry.ProEtale.DiagonalCoefficients.derivedScalars\n            (Profinite.padicSubfieldRingObjToPadicAlgCl l E)\n            (AlgebraicGeometry.ProEtale.diagonalSurface Y)).map\n        (family.rational E).delta)\n      (AlgebraicGeometry.ProEtale.DiagonalCoefficients.Endpoint.shift\n        (Profinite.padicSubfieldRingObjToPadicAlgCl l E) (family.toClosure E).lineW) =\n    CategoryTheory.CategoryStruct.comp (family.toClosure E).supported.iso.hom family.closure.delta",
    "range":
-   {"startLine": 345,
+   {"startLine": 348,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 352},
+    "endLine": 355},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -749965,10 +749965,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.IsCanonical.pullbackCompatibility.{u} {l : ℕ}\n  [Fact (Nat.Prime l)] (k : Type u) [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ l)] {Y Y' : AlgebraicGeometry.Scheme} [Y.Over (AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.LocallyOfFiniteType (Y ↘ AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.QuasiCompact (Y ↘ AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.IsSeparated (Y ↘ AlgebraicGeometry.Spec ↧k)] [AlgebraicGeometry.IsNoetherian Y]\n  [Y'.Over (AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.LocallyOfFiniteType (Y' ↘ AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.QuasiCompact (Y' ↘ AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.IsSeparated (Y' ↘ AlgebraicGeometry.Spec ↧k)]\n  [AlgebraicGeometry.IsNoetherian Y'] (g : Y' ⟶ Y)\n  [AlgebraicGeometry.Scheme.Hom.IsOver g (AlgebraicGeometry.Spec ↧k)]\n  {family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y}\n  {family' : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y'}\n  (_h : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.IsCanonical l Y family)\n  (_h' : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.IsCanonical l Y' family') :\n  (∀ (E : PadicAlgCl.FiniteIntermediateField l),\n      Nonempty\n        (AlgebraicGeometry.ProEtale.DiagonalCoefficients.PullbackCompatibility\n          (Profinite.padicIntegersRingObj l ↥↑E) g\n          (fun X => AlgebraicGeometry.ProEtale.spIntegralTwist X l E) (family.integral E)\n          (family'.integral E)\n          (AlgebraicGeometry.ProEtale.spIntegralComparison\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.baseP g) l E)\n          (AlgebraicGeometry.ProEtale.spIntegralComparison\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.baseW g) l E))) ∧\n    (∀ (E : PadicAlgCl.FiniteIntermediateField l),\n        Nonempty\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.PullbackCompatibility\n            (Profinite.continuousMapRingObj ↥↑E) g\n            (fun X => AlgebraicGeometry.ProEtale.spRationalTwist X l E) (family.rational E)\n            (family'.rational E)\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.rationalTwistComparison l k\n              (AlgebraicGeometry.ProEtale.DiagonalCoefficients.projectiveLineToSpec k Y')\n              (AlgebraicGeometry.ProEtale.DiagonalCoefficients.projectiveLineToSpec k Y)\n              (AlgebraicGeometry.ProEtale.DiagonalCoefficients.baseP g) E)\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.rationalTwistComparison l k\n              (AlgebraicGeometry.ProEtale.DiagonalCoefficients.diagonalSurfaceToSpec k Y')\n              (AlgebraicGeometry.ProEtale.DiagonalCoefficients.diagonalSurfaceToSpec k Y)\n              (AlgebraicGeometry.ProEtale.DiagonalCoefficients.baseW g) E))) ∧\n      Nonempty\n        (AlgebraicGeometry.ProEtale.DiagonalCoefficients.PullbackCompatibility\n          (Profinite.padicAlgClRingObj l) g (fun X => AlgebraicGeometry.ProEtale.spQbarTwist X l)\n          family.closure family'.closure\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.closureTwistComparison l k\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.projectiveLineToSpec k Y')\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.projectiveLineToSpec k Y)\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.baseP g))\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.closureTwistComparison l k\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.diagonalSurfaceToSpec k Y')\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.diagonalSurfaceToSpec k Y)\n            (AlgebraicGeometry.ProEtale.DiagonalCoefficients.baseW g)))",
    "range":
-   {"startLine": 435,
+   {"startLine": 438,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 481},
+    "endLine": 484},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -750323,10 +750323,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.IsCanonical.integral_traceq_reduction.{u}\n  {l : ℕ} [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme} [AlgebraicGeometry.IsNoetherian Y]\n  {family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y}\n  (h : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.IsCanonical l Y family)\n  (E : PadicAlgCl.FiniteIntermediateField l) (π : ↥(PadicAlgCl.integers l ↥↑E))\n  (hπ : Ideal.span {π} = IsLocalRing.maximalIdeal ↥(PadicAlgCl.integers l ↥↑E)) (n : ℕ) :\n  ∃ d,\n    Nonempty\n        (AlgebraicGeometry.ProEtale.DiagonalCoefficients.ScalarCompatibility\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.quotientMap l E π n) Y\n          (fun X => AlgebraicGeometry.ProEtale.spIntegralTwist X l E)\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.quotientLine l E π n)\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.quotientLineMap l E π n)\n          (family.integral E) d) ∧\n      AlgebraicGeometry.ProEtale.DiagonalCoefficients.QuotientTraceCompatibility l Y E π n d",
    "range":
-   {"startLine": 275,
+   {"startLine": 278,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 290},
+    "endLine": 293},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -750618,10 +750618,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.IsCanonical.integral_delta_reduction.{u}\n  {l : ℕ} [Fact (Nat.Prime l)] {Y : AlgebraicGeometry.Scheme} [AlgebraicGeometry.IsNoetherian Y]\n  {family : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family l Y}\n  (h : AlgebraicGeometry.ProEtale.DiagonalCoefficients.Family.IsCanonical l Y family)\n  (E : PadicAlgCl.FiniteIntermediateField l) (π : ↥(PadicAlgCl.integers l ↥↑E))\n  (hπ : Ideal.span {π} = IsLocalRing.maximalIdeal ↥(PadicAlgCl.integers l ↥↑E)) (n : ℕ) :\n  ∃ d,\n    Nonempty\n        (AlgebraicGeometry.ProEtale.DiagonalCoefficients.ScalarCompatibility\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.quotientMap l E π n) Y\n          (fun X => AlgebraicGeometry.ProEtale.spIntegralTwist X l E)\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.quotientLine l E π n)\n          (AlgebraicGeometry.ProEtale.DiagonalCoefficients.quotientLineMap l E π n)\n          (family.integral E) d) ∧\n      AlgebraicGeometry.ProEtale.DiagonalCoefficients.QuotientClassCompatibility l Y E π n d",
    "range":
-   {"startLine": 258,
+   {"startLine": 261,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/DiagonalCoefficients/EllAdicCycleClassDiagonal.lean",
-    "endLine": 273},
+    "endLine": 276},
    "module":
    "WeilConjectures.AlgebraicGeometry.DiagonalCoefficients.EllAdicCycleClassDiagonal",
    "kind": "theorem",
@@ -801276,10 +801276,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.localTerm_traceClass_frobeniusGraph_eq_zero_of_smooth.{u}\n  {ℓ : ℕ} [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom]\n  {K :\n    AlgebraicGeometry.ProEtale.BoundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X.left)}\n  {k₀ : Type u} [Field k₀] [Finite k₀] [Algebra k₀ k] {X₀ : AlgebraicGeometry.Scheme}\n  {f₀ : X₀ ⟶ AlgebraicGeometry.Spec ↧k₀} {p : X.left ⟶ X₀} {Φ : X ⟶ X} [IsAlgClosed k]\n  [AlgebraicGeometry.SmoothOfRelativeDimension 1 X.hom] [AlgebraicGeometry.LocallyOfFiniteType f₀]\n  (hΦ : AlgebraicGeometry.ProEtale.CondensedRing.IsModelFrobenius Φ f₀ p) {m : ℕ} (hm : 1 ≤ m)\n  (v :\n    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n            (Profinite.padicAlgClRingObj ℓ) ℓ\n            (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m)).obj\n        K ⟶\n      K)\n  (F :\n    (AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.ofGraph K\n        (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m) v).FixedLocus)\n  (x : AlgebraicGeometry.ProEtale.CondensedRing.RationalPoint X)\n  (hx :\n    CategoryTheory.CategoryStruct.comp x\n        (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m) =\n      x)\n  {B : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)} [AlgebraicGeometry.QuasiCompact B.hom]\n  [AlgebraicGeometry.IsProper B.hom] (j : B ⟶ F.F)\n  [AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left j)]\n  [AlgebraicGeometry.IsClosedImmersion (CategoryTheory.Over.Hom.left j)]\n  (hB :\n    Set.range ⇑(CategoryTheory.Over.Hom.left j) =\n      {(CategoryTheory.Over.Hom.left (F.liftPoint x ⋯)) Inhabited.default})\n  (hK :\n    CategoryTheory.Limits.IsZero\n      ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n            (Profinite.padicAlgClRingObj ℓ) ℓ x).obj\n        K)) :\n  AlgebraicGeometry.ProEtale.CondensedRing.BorelMooreSection.localTerm j\n      ((AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.ofGraph K\n            (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m) v).traceClass\n        F) =\n    0",
    "range":
-   {"startLine": 157,
+   {"startLine": 164,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/TraceFormula/FrobeniusCurveLocalTerm.lean",
-    "endLine": 178},
+    "endLine": 185},
    "module": "WeilConjectures.TraceFormula.FrobeniusCurveLocalTerm",
    "kind": "theorem",
    "exists": true,
@@ -801445,10 +801445,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.localTerm_traceClass_frobeniusGraph_eq_trace_of_smooth.{u}\n  {ℓ : ℕ} [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom]\n  {K :\n    AlgebraicGeometry.ProEtale.BoundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X.left)}\n  {k₀ : Type u} [Field k₀] [Finite k₀] [Algebra k₀ k] {X₀ : AlgebraicGeometry.Scheme}\n  {f₀ : X₀ ⟶ AlgebraicGeometry.Spec ↧k₀} {p : X.left ⟶ X₀} {Φ : X ⟶ X} [IsAlgClosed k]\n  [AlgebraicGeometry.SmoothOfRelativeDimension 1 X.hom] [AlgebraicGeometry.LocallyOfFiniteType f₀]\n  (hΦ : AlgebraicGeometry.ProEtale.CondensedRing.IsModelFrobenius Φ f₀ p) {m : ℕ} (hm : 1 ≤ m)\n  (v :\n    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n            (Profinite.padicAlgClRingObj ℓ) ℓ\n            (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m)).obj\n        K ⟶\n      K)\n  (F :\n    (AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.ofGraph K\n        (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m) v).FixedLocus)\n  (x : AlgebraicGeometry.ProEtale.CondensedRing.RationalPoint X)\n  (hx :\n    CategoryTheory.CategoryStruct.comp x\n        (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m) =\n      x)\n  {B : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)} [AlgebraicGeometry.QuasiCompact B.hom]\n  [AlgebraicGeometry.IsProper B.hom] (j : B ⟶ F.F)\n  [AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left j)]\n  [AlgebraicGeometry.IsClosedImmersion (CategoryTheory.Over.Hom.left j)]\n  (hB :\n    Set.range ⇑(CategoryTheory.Over.Hom.left j) =\n      {(CategoryTheory.Over.Hom.left (F.liftPoint x ⋯)) Inhabited.default})\n  [CategoryTheory.HasRightDual\n      ((AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n            (Profinite.padicAlgClRingObj ℓ) ℓ x).obj\n        K)] :\n  AlgebraicGeometry.ProEtale.CondensedRing.BorelMooreSection.localTerm j\n      ((AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.ofGraph K\n            (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m) v).traceClass\n        F) =\n    {\n      asHom :=\n        CategoryTheory.MonoidalCategory.trace\n          (AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.graphStalkMap K\n            (AlgebraicGeometry.ProEtale.CondensedRing.frobeniusIterate Φ m) v x hx) }",
    "range":
-   {"startLine": 180,
+   {"startLine": 187,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/TraceFormula/FrobeniusCurveLocalTerm.lean",
-    "endLine": 203},
+    "endLine": 210},
    "module": "WeilConjectures.TraceFormula.FrobeniusCurveLocalTerm",
    "kind": "theorem",
    "exists": true,
