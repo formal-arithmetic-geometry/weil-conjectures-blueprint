@@ -4,6 +4,7 @@ kind = "theorem"
 title = "Proper base change"
 order = 537002
 aliases = ["bp-r162-1"]
+lean = ["AlgebraicGeometry.ProEtale.isIso_derivedBaseChangeMap_app_of_isProper_of_isClassicalComplexFor'"]
 +++
 *Proper base change*: let $p:X\to S$ be proper, let $g:S'\to S$ be
 a morphism, and let $p':X'\to S'$, $g':X'\to X$ be the projections of
