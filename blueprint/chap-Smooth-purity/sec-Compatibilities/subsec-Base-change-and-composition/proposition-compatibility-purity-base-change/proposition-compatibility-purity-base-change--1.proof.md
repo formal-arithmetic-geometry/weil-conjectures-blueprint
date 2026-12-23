@@ -19,8 +19,8 @@ $\mathcal O_E$ we compare the maps on towers $\gamma_{f,\bullet}$ of
 (9.19) and apply $R\varprojlim$. The cases $E$ and
 $\overline{\mathbf Q}_\ell$ follow, since
 $\gamma_{f,E}$ and $\gamma_{f,\overline{\mathbf Q}_\ell}$ are obtained from
-$\gamma_{f,\mathcal O_E}$ by inverting $\ell$ and by extension of scalars from
-a finite extension of $\mathbf Q_\ell$.
+$\gamma_{f,\mathcal O_E}$ by inverting $\ell$ and, at the unit, by extension of scalars along
+$\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$, followed by the tensor map $\mu_{f,K}$.
 We write out the calculation for towers; dropping the index $\bullet$
 gives the calculation at finite level. The map $\gamma_{f,\bullet}$ is the composite of
 the orientation

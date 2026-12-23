@@ -31,9 +31,16 @@ with the following properties.
    by $(h\circ f)^*\simeq f^*h^*$ and the targets by the composition
    isomorphism $f^!h^!\simeq(h\circ f)^!$ of
    Proposition [proposition-composition-open-restriction-compactifications-f](1).
-4. For a coefficient map $\Lambda\to\Lambda'$ of
-   Proposition [proposition-six-operations-change-coefficients], the
+4. For each of the coefficient maps $\Lambda\to\Lambda'$ given by a map $A\to B$ of
+   finite rings, $\mathcal O_E\to\mathcal O_E/\ell^n$, $\mathcal O_E\to E$ and
+   $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$, the
    change-of-coefficients isomorphism $(f^!K)_{\Lambda'}\to f^!(K_{\Lambda'})$
-   of that proposition carries $(\gamma_{f,\Lambda}(K))_{\Lambda'}$ to
+   of Proposition [proposition-six-operations-change-coefficients] carries $(\gamma_{f,\Lambda}(K))_{\Lambda'}$ to
    $\gamma_{f,\Lambda'}(K_{\Lambda'})$, the sources being identified by the
    [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.
+
+*Implementation note.* In the formalisation the orientation is built
+from Lean's Kummer boundaries $\partial\kappa$, whose images after forgetting supports are $-c_1$, so
+Lean's Kummer-oriented isomorphism $\gamma^{\mathrm{Lean}}_f$ is $(-1)^d$ times the $\gamma_f$ of
+this theorem. For finite, $\mathcal O_E$ and $E$ coefficients the $\gamma_f$ here is Lean's `standardSmoothPurityIso`:
+$\gamma_f=\gamma^{\mathrm{std}}_f=(-1)^d\gamma^{\mathrm{Lean}}_f$. Over $\overline{\mathbf Q}_\ell$ Lean only has the Kummer-oriented orientation (`smoothOrientation`, `IsCanonicalSmoothOrientation`), which is $(-1)^d\gamma_{f,\overline{\mathbf Q}_\ell}(\overline{\mathbf Q}_{\ell,Y})$.

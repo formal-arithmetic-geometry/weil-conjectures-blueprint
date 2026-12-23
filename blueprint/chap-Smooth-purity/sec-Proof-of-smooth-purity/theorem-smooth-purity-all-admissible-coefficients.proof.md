@@ -12,10 +12,13 @@ and cite (2)–(4).
 Proposition [proposition-smooth-purity-finite-coefficients]. For $\mathcal O_E$
 (and $\mathbf Z_\ell$) it is $R\varprojlim$ of the map on towers
 (9.19), which is an isomorphism with target [$f^!$](@theorem-existence-exceptional-inverse-image) by
-Proposition [proposition-sp-integral-adjunction]. For $E$ (and $\mathbf Q_\ell$) and for
-$\overline{\mathbf Q}_\ell$ it is the inverse of the counit-preserving isomorphism of
-Proposition [proposition-sp-unique-adjoint] between [$f^!$](@theorem-existence-exceptional-inverse-image) and the right adjoints
-of Proposition [proposition-sp-rational] and Theorem [theorem-sp-qbar]. In
+Proposition [proposition-sp-integral-adjunction]. For $E$ (and $\mathbf Q_\ell$) it is the
+inverse of the counit-preserving isomorphism of
+Proposition [proposition-sp-unique-adjoint] between [$f^!$](@theorem-existence-exceptional-inverse-image) and the right adjoint
+of Proposition [proposition-sp-rational]. For $\overline{\mathbf Q}_\ell$ it is the
+extension of scalars along $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ of the canonical integral
+orientation $\gamma_{f,\mathbf Z_\ell}(\mathbf Z_{\ell,Y})$, followed by the tensor map
+$\mu_K$ (Subsection [subsec-Field-coefficients]). In
 every case, therefore, $\gamma_f$ is natural in $K$.
 
 *Property (1), finite coefficients.* Here (1) holds because the
@@ -55,7 +58,7 @@ $\mathcal O_E/\ell^n$, which by the finite case equals the trace map with
 these coefficients. This is also the reduction of [$\operatorname{Tr}_p$](@definition-trace-map-affine-line),
 and that reduction is an isomorphism. Hence $u\equiv1$ modulo $\ell^n$.
 For $E$ and $\overline{\mathbf Q}_\ell$ both sides are obtained from the integral ones by inverting
-$\ell$ and extending scalars.
+$\ell$, respectively by extending scalars along $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$.
 
 *Properties (2)–(4).* These are
 Propositions [proposition-compatibility-purity-base-change],

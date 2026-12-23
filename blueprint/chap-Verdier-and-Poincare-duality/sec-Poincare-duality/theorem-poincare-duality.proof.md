@@ -31,6 +31,8 @@ $\beta_K$ is an isomorphism, $\beta_K$ is [perfect](@definition-perfect-pairing)
 For proper $X$ we have $Ra_{X!}=Ra_{X*}$, which gives the
 assertion on proper $X$. The last statement holds because the pairing is built from tensor
 products, the two direct images, evaluation, the isomorphism [$\gamma_{a_X}$](@theorem-smooth-purity-all-admissible-coefficients) and
-the [trace map](@definition-trace-map), all of which Proposition [proposition-six-operations-change-coefficients] and
-Theorem [theorem-smooth-purity-all-admissible-coefficients] show to be
-compatible with every coefficient map.
+the [trace map](@definition-trace-map). With finite coefficients all of these are
+compatible with change of coefficients by
+Proposition [proposition-six-operations-change-coefficients] and
+Proposition [proposition-compatibility-purity-change-coefficients], and the
+$\ell$-adic cases follow by scalar extension of the integral duality isomorphism.
