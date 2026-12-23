@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Finite extension of $\\Ql$"
 order = 801006
 aliases = ["bp-r240-3"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.smoothPurityIso_hom_app_comp"]
 +++
 For $K\in D^b_{\mathrm{ctf}}(Z_{\mathrm{pro}\acute{e}t},E)$,
 the map $\gamma_{g\circ f}(K)$ of (9.2) is the composite
