@@ -21,16 +21,14 @@ orientation $\gamma_{f,\mathbf Z_\ell}(\mathbf Z_{\ell,Y})$, followed by the ten
 $\mu_K$ (Subsection [subsec-Field-coefficients]). In
 every case, therefore, $\gamma_f$ is natural in $K$.
 
-*Property (1), finite coefficients.* The orientation obtained from the
-diagonal is built from the Kummer classes. On the chart $\mathbf A^1_Y$ it
-agrees, up to the sign $-1$, with the one given by the adjunction in
-coordinates, whose counit at the constant sheaf is [$\operatorname{Tr}_p$](@definition-trace-map-affine-line) (the
-comparison following Proposition [proposition-relative-dualizing-complex]).
-So $\varepsilon_p\circ Rp_!(\gamma_p)=-\operatorname{Tr}_p$, and
-$\gamma^{\mathrm{std}}_p=-\gamma_p$ is normalized by $\operatorname{Tr}_p$.
+*Property (1), finite coefficients.* Here (1) holds because the
+orientation obtained from the diagonal agrees on the chart $\mathbf A^1_Y$
+with the one given by the adjunction in coordinates, whose counit at the
+constant sheaf is [$\operatorname{Tr}_p$](@definition-trace-map-affine-line) (the comparison following
+Proposition [proposition-relative-dualizing-complex]).
 
 *Property (1), integral and rational coefficients.* For
-$\Lambda=\mathcal O_E$ we write $\phi=\varepsilon_p\circ Rp_!(\gamma^{\mathrm{std}}_p)$ as
+$\Lambda=\mathcal O_E$ we write the left side $\phi$ of (1) as
 $u\circ\operatorname{Tr}_p$ and show that $u=1$ by reducing modulo $\ell^n$.
 
 First, the trace map [$\operatorname{Tr}_p$](@definition-trace-map-affine-line) of
@@ -55,7 +53,7 @@ Next, we show that $u\equiv1$ modulo $\ell^n$ for every $n$, so that $u=1$.
 The trace part of
 Proposition [proposition-compatibility-purity-change-coefficients] for
 $\mathcal O_E\to\mathcal O_E/\ell^n$ shows that the reduction of $\phi$
-modulo $\ell^n$ is the corresponding map with coefficients
+modulo $\ell^n$ is the left side of (1) with coefficients
 $\mathcal O_E/\ell^n$, which by the finite case equals the trace map with
 these coefficients. This is also the reduction of [$\operatorname{Tr}_p$](@definition-trace-map-affine-line),
 and that reduction is an isomorphism. Hence $u\equiv1$ modulo $\ell^n$.

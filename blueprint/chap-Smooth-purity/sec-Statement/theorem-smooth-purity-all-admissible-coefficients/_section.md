@@ -15,14 +15,11 @@ f^{*}K(d)[2d]\xrightarrow{\sim}f^{!}K,
 \tag{9.2}
 $$
 
-oriented by the Kummer classes, with the following properties.
+with the following properties.
 
 1. If $f$ is the projection $p:\mathbf A^1_Y\to Y$, then
-   $\varepsilon_p(\Lambda_Y)\circ Rp_!\bigl(\gamma_p(\Lambda_Y)\bigr)$ is
-   $-\operatorname{Tr}_p$, the negative of the
-   [trace map](@definition-trace-map-affine-line) (9.1). Equivalently, the
-   isomorphism $\gamma^{\mathrm{std}}_f=(-1)^d\gamma_f$ is normalized by the trace map:
-   $\varepsilon_p(\Lambda_Y)\circ Rp_!\bigl(\gamma^{\mathrm{std}}_p(\Lambda_Y)\bigr)=\operatorname{Tr}_p$.
+   $\varepsilon_p(\Lambda_Y)\circ Rp_!\bigl(\gamma_p(\Lambda_Y)\bigr)$ is the
+   [trace map](@definition-trace-map-affine-line) (9.1).
 2. For $g:Y'\to Y$ as in
    Definition [definition-exceptional-base-change-map], with exceptional
    base change map $\beta:g'^*f^!K\to f'^!g^*K$, we have
@@ -41,3 +38,9 @@ oriented by the Kummer classes, with the following properties.
    of Proposition [proposition-six-operations-change-coefficients] carries $(\gamma_{f,\Lambda}(K))_{\Lambda'}$ to
    $\gamma_{f,\Lambda'}(K_{\Lambda'})$, the sources being identified by the
    [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.
+
+*Implementation note.* In the formalisation the orientation is built
+from Kummer classes, whose images after forgetting supports are $-c_1$, so
+Lean's Kummer-oriented isomorphism $\gamma^{\mathrm{Lean}}_f$ is $(-1)^d$ times the $\gamma_f$ of
+this theorem. The $\gamma_f$ here is Lean's `standardSmoothPurityIso`:
+$\gamma_f=\gamma^{\mathrm{std}}_f=(-1)^d\gamma^{\mathrm{Lean}}_f$.
