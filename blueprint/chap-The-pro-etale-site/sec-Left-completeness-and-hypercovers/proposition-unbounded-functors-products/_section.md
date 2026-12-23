@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Unbounded derived functors preserve products and limits"
 name_showing = false
 order = 100
+lean = ["AlgebraicGeometry.ProEtale.RingSheaf.rightDerivedSections_rightDerivedLowerStarMod_preserve_products_and_derivedLimits"]
 uses = ["definition-small-pro-etale-site", "proposition-topos-functoriality"]
 +++
 Let $U$ be an object of [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site) and $f:X\to Y$ a morphism of

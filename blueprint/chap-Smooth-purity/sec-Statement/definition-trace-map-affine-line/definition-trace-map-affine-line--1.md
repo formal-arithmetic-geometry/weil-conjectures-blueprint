@@ -5,6 +5,7 @@ title = "Trace map of the affine line (1)"
 name_showing = false
 order = 729001
 aliases = ["bp-r219-1"]
+lean = ["AlgebraicGeometry.Etale.affineLineTrace", "AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.affineLineTrace", "AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.affineLineTrace", "AlgebraicGeometry.ProEtale.CondensedRing.affineLineTrace"]
 +++
 The *trace map of the affine line* is the composite
 

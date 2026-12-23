@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Finite extension of $\\Ql$"
 order = 798006
 aliases = ["bp-r239-3"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.smoothPurityIso_baseChange"]
 +++
 Let
 $K\in D^b_{\mathrm{ctf}}(Y_{\mathrm{pro}\acute{e}t},E)$. Identify the sources by

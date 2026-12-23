@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Integral coefficients"
 order = 801004
 aliases = ["bp-r240-2"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.smoothPurityIso_hom_app_comp", "AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.smoothOrientation_comp"]
 +++
 For $K\in D^b_{\mathrm{ctf}}(Z_{\mathrm{pro}\acute{e}t},\mathcal O_E)$,
 the map $\gamma_{g\circ f}(K)$ of (9.2) is the composite

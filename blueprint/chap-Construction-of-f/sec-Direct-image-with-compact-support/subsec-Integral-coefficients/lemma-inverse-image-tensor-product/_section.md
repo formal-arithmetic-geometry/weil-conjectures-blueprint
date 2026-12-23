@@ -3,6 +3,7 @@ id = "lemma-inverse-image-tensor-product"
 kind = "lemma"
 title = "Inverse image and tensor product"
 order = 494
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.boundedConstructible_stable"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves"]
 +++
 Inverse image, $\otimes^{\mathbf L}_{\mathcal O_{E,X}}$ without completion,

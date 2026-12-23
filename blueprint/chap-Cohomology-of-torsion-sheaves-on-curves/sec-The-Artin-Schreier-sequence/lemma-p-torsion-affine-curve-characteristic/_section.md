@@ -3,6 +3,7 @@ id = "lemma-p-torsion-affine-curve-characteristic"
 kind = "lemma"
 title = "$p$-torsion on an affine curve in characteristic $p$"
 order = 1592
+lean = ["AlgebraicGeometry.Scheme.sheafH_constantZMod_of_isAffine_of_charP"]
 uses = ["definition-relative-picard-functor"]
 +++
 If $U$ is affine over an algebraically closed field $k$ of
