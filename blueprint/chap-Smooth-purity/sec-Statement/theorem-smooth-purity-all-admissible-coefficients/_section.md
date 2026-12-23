@@ -15,11 +15,14 @@ f^{*}K(d)[2d]\xrightarrow{\sim}f^{!}K,
 \tag{9.2}
 $$
 
-with the following properties.
+oriented by the Kummer classes, with the following properties.
 
 1. If $f$ is the projection $p:\mathbf A^1_Y\to Y$, then
-   $\varepsilon_p(\Lambda_Y)\circ Rp_!\bigl(\gamma_p(\Lambda_Y)\bigr)$ is the
-   [trace map](@definition-trace-map-affine-line) (9.1).
+   $\varepsilon_p(\Lambda_Y)\circ Rp_!\bigl(\gamma_p(\Lambda_Y)\bigr)$ is
+   $-\operatorname{Tr}_p$, the negative of the
+   [trace map](@definition-trace-map-affine-line) (9.1). Equivalently, the
+   isomorphism $\gamma^{\mathrm{std}}_f=(-1)^d\gamma_f$ is normalized by the trace map:
+   $\varepsilon_p(\Lambda_Y)\circ Rp_!\bigl(\gamma^{\mathrm{std}}_p(\Lambda_Y)\bigr)=\operatorname{Tr}_p$.
 2. For $g:Y'\to Y$ as in
    Definition [definition-exceptional-base-change-map], with exceptional
    base change map $\beta:g'^*f^!K\to f'^!g^*K$, we have
@@ -31,9 +34,10 @@ with the following properties.
    by $(h\circ f)^*\simeq f^*h^*$ and the targets by the composition
    isomorphism $f^!h^!\simeq(h\circ f)^!$ of
    Proposition [proposition-composition-open-restriction-compactifications-f](1).
-4. For a coefficient map $\Lambda\to\Lambda'$ of
-   Proposition [proposition-six-operations-change-coefficients], the
+4. For each of the coefficient maps $\Lambda\to\Lambda'$ given by a map $A\to B$ of
+   finite rings, $\mathcal O_E\to\mathcal O_E/\ell^n$, $\mathcal O_E\to E$ and
+   $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$, the
    change-of-coefficients isomorphism $(f^!K)_{\Lambda'}\to f^!(K_{\Lambda'})$
-   of that proposition carries $(\gamma_{f,\Lambda}(K))_{\Lambda'}$ to
+   of Proposition [proposition-six-operations-change-coefficients] carries $(\gamma_{f,\Lambda}(K))_{\Lambda'}$ to
    $\gamma_{f,\Lambda'}(K_{\Lambda'})$, the sources being identified by the
    [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.

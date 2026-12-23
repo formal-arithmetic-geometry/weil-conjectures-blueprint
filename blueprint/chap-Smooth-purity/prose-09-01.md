@@ -59,7 +59,7 @@ $$
 $$
 
 natural in $K\in D^b_{\mathrm{ctf}}(Y,\Lambda)$ for every admissible $\Lambda$. It is
-compatible with base change, composition and change of coefficients, and it
-is normalized by the trace map of the affine line. This
+compatible with base change, composition and change of coefficients, and
+$(-1)^d\gamma_f$ is normalized by the trace map of the affine line. This
 statement is Deligne's [sga4, XVIII], where it is called Poincaré
 duality.

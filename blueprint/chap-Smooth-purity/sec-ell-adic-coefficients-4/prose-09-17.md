@@ -18,7 +18,8 @@ right adjoint ourselves. The key input is that the finite isomorphisms
 [$\gamma_{f,A}$](@proposition-smooth-purity-finite-coefficients) commute with change of finite coefficients (9.17),
 which lets us construct an explicit right adjoint of [$Rf_{!,\mathcal O_E}$](@proposition-construction-independence-rf-shriek) from towers
 (Proposition [proposition-sp-integral-adjunction]). Inverting $\ell$
-then gives the cases $E$ and $\overline{\mathbf Q}_\ell$
-(Proposition [proposition-sp-rational] and Theorem [theorem-sp-qbar]).
+then gives the case $E$ (Proposition [proposition-sp-rational]), and extending the
+canonical integral orientation along $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ gives the case
+$\overline{\mathbf Q}_\ell$ (Theorem [theorem-sp-qbar]).
 Each right adjoint we build is identified with [$f^!$](@theorem-existence-exceptional-inverse-image) by the [uniqueness of
 adjoints](@proposition-sp-unique-adjoint), normalized by the counits.

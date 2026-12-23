@@ -3,8 +3,10 @@ kind = "proof"
 of = "theorem-smooth-purity-all-admissible-coefficients--6"
 order = 731013
 +++
-*Property (1), integral and rational coefficients.* For
-$\Lambda=\mathcal O_E$ we write the left side $\phi$ of (1) as
+*Property (1), integral coefficients.* For
+$\Lambda=\mathcal O_E$ we write the left side $\phi$ of the normalization of
+$\gamma^{\mathrm{std}}_p=-\gamma_p$, that is
+$\phi=\varepsilon_p\circ Rp_!(\gamma^{\mathrm{std}}_p)$, as
 $u\circ\operatorname{Tr}_p$ and show that $u=1$ by reducing modulo $\ell^n$.
 
 First, the trace map $\operatorname{Tr}_p$ of
@@ -29,11 +31,12 @@ Next, we show that $u\equiv1$ modulo $\ell^n$ for every $n$, so that $u=1$.
 The trace part of
 Proposition [proposition-compatibility-purity-change-coefficients] for
 $\mathcal O_E\to\mathcal O_E/\ell^n$ shows that the reduction of $\phi$
-modulo $\ell^n$ is the left side of (1) with coefficients
-$\mathcal O_E/\ell^n$. By the finite case it equals the trace map with
+modulo $\ell^n$ is the corresponding map with
+$\mathcal O_E/\ell^n$-coefficients. By the finite case
+(clause [theorem-smooth-purity-all-admissible-coefficients--5]) it equals the trace map with
 these coefficients. This is also the reduction of $\operatorname{Tr}_p$,
 and that reduction is an isomorphism. Hence $u\equiv1$ modulo $\ell^n$.
-For $E$ and $\overline{\mathbf Q}_\ell$ both sides are obtained from the integral ones by inverting
-$\ell$ and extending scalars.
+So $\varepsilon_p\circ Rp_!(\gamma^{\mathrm{std}}_p)=\operatorname{Tr}_p$, that is,
+$\varepsilon_p\circ Rp_!(\gamma_p)=-\operatorname{Tr}_p$.
 
 *Source:* the proof of Proposition [proposition-compatibility-purity-change-coefficients].

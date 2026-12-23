@@ -8,12 +8,13 @@ With coefficients in $E$ there is no tower to pass to the limit over, but none i
 needed. Indeed, an object of [$\Dbc(T,E)$](@definition-constructible-sheaves) comes from an integral complex by inverting $\ell$, and its Hom
 groups are the integral Hom groups tensored with $E$ (9.21). Since an
 adjunction over $\mathcal O_E$ is a natural bijection of Hom groups, tensoring it
-with $E$ gives an adjunction over $E$ (Proposition [proposition-sp-rational]). For $\overline{\mathbf Q}_\ell$
-the Hom groups are colimits over finite extensions of $\mathbf Q_\ell$, and the adjunctions over
-these fields pass to the colimit (Theorem [theorem-sp-qbar]). For each coefficient
-ring we thus construct an explicit right adjoint of [$Rf_!$](@proposition-construction-independence-rf-shriek), and we identify it with [$f^!$](@theorem-existence-exceptional-inverse-image)
+with $E$ gives an adjunction over $E$ (Proposition [proposition-sp-rational]). This gives an explicit right adjoint of [$Rf_{!,E}$](@proposition-construction-independence-rf-shriek), which we identify with [$f^!_E$](@theorem-existence-exceptional-inverse-image)
 by the uniqueness of adjoints
-(Proposition [proposition-sp-unique-adjoint]).
+(Proposition [proposition-sp-unique-adjoint]). For $\overline{\mathbf Q}_\ell$
+we do not pass to a colimit over finite extensions of $\mathbf Q_\ell$: we extend
+scalars along $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ from the canonical integral orientation,
+which gives the isomorphism with [$f^!$](@theorem-existence-exceptional-inverse-image) directly
+(Theorem [theorem-sp-qbar]).
 
 Every object of [$\Dbc(T,E)$](@definition-constructible-sheaves) is $K_0[1/\ell]$ for some $K_0\in\Dbc(T,\mathcal O_E)$, called an
 integral model, and for integral models

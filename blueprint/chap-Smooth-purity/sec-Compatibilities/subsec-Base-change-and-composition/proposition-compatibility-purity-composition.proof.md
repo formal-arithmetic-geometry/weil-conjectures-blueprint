@@ -9,8 +9,8 @@ over any finite admissible ring and then for towers. The orientations are
 compared on a chart adapted to both $f$ and $g$, where each is iterated
 integration along affine lines, with the coordinates ordered so that the
 two iterated integrals are the same. Applying $R\varprojlim$ then gives the
-integral identity, and inverting $\ell$ and descending to a finite extension of
-$\mathbf Q_\ell$ give the identities for coefficient fields.
+integral identity, and inverting $\ell$, respectively extending scalars along
+$\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$, give the identities for coefficient fields.
 
 *Orientation, finite coefficients.* Both orientations are maps of
 rank one locally constant sheaves after removing twist and shift, so it

@@ -7,8 +7,10 @@ lean = ["AlgebraicGeometry.Etale.map_smoothPurityIso_hom_comp", "AlgebraicGeomet
 uses = ["definition-small-pro-etale-site", "definition-constructible-sheaves", "definition-underived-base-change-map", "definition-derived-base-change-map", "definition-torsion-sheaves", "lemma-acyclic-resolutions", "theorem-cohomology-curves", "lemma-finiteness-small-etale-topoi", "proposition-proper-base-change-projective-line", "theorem-proper-base-change-classical-pro", "proposition-composition-open-restriction-compactifications-f", "proposition-exceptional-inverse-image-smooth-morphism", "proposition-smooth-purity-finite-coefficients", "definition-trace-map", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "definition-relative-picard-functor", "lemma-finite-direct-images", "lemma-finite-morphisms-cohomology"]
 +++
 Let $f:X\to Y$ be smooth of pure relative dimension $d$, let
-$\Lambda\to\Lambda'$ be a coefficient map of
-Proposition [proposition-six-operations-change-coefficients] and let
+$\Lambda\to\Lambda'$ be one of the coefficient maps $A\to B$ of finite rings,
+$\mathcal O_E\to\mathcal O_E/\ell^n$, $\mathcal O_E\to E$ and
+$\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ of
+Proposition [proposition-six-operations-change-coefficients], and let
 $K\in D^b_{\mathrm{ctf}}(Y,\Lambda)$. Then the change-of-coefficients isomorphism
 $(f^!K)_{\Lambda'}\to f^!(K_{\Lambda'})$ carries
 $(\gamma_{f,\Lambda}(K))_{\Lambda'}$ to $\gamma_{f,\Lambda'}(K_{\Lambda'})$, the
