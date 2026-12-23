@@ -4,6 +4,7 @@ kind = "proposition"
 title = "Integral coefficients"
 order = 798004
 aliases = ["bp-r239-2"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.smoothPurityIso_baseChange"]
 +++
 Let
 $K\in D^b_{\mathrm{ctf}}(Y_{\mathrm{pro}\acute{e}t},\mathcal O_E)$. Identify the sources by

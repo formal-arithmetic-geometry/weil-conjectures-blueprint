@@ -4,6 +4,7 @@ kind = "proposition"
 title = "The adjunction $Rf_!\\dashv f^!$ on constructible towers"
 name_showing = false
 order = 780
+lean = ["WeilConjectures.ExceptionalIntegralReconstruction.exceptionalIntegralNormalizedAdjunction", "WeilConjectures.ExceptionalIntegralReconstruction.Systems.nonempty_evaluation_exceptional_iso", "WeilConjectures.ExceptionalIntegralReconstruction.exceptionalIntegralSystemExistence"]
 +++
 There is an adjunction
 

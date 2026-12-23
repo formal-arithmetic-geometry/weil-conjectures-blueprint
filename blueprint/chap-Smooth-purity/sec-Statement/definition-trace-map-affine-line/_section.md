@@ -3,6 +3,7 @@ id = "definition-trace-map-affine-line"
 kind = "definition"
 title = "Trace map of the affine line"
 order = 729
+lean = ["AlgebraicGeometry.Etale.affineLineTrace", "AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.affineLineTrace", "AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.affineLineTrace", "AlgebraicGeometry.ProEtale.CondensedRing.affineLineTrace"]
 +++
 The *trace map of the affine line* is the composite
 

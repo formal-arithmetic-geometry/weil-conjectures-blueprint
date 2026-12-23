@@ -3,6 +3,7 @@ id = "corollary-cohomology-geometric-fibres"
 kind = "corollary"
 title = "Cohomology of geometric fibres"
 order = 406
+lean = ["AlgebraicGeometry.Etale.cohomology_geometricFibres", "AlgebraicGeometry.Etale.sheafFiberRightDerivedLowerStarIsoOfIsProper"]
 uses = ["definition-torsion-sheaves"]
 +++
 Under the hypotheses of Theorem [theorem-proper-base-change-classical-pro], for every

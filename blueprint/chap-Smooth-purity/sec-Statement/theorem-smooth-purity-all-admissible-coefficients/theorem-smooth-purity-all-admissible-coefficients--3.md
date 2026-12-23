@@ -4,6 +4,7 @@ kind = "theorem"
 title = "Purity isomorphism: finite extension of $\\Ql$"
 order = 731006
 aliases = ["bp-r220-3"]
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.standardSmoothPurityIso", "AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.smoothPurityIso"]
 +++
 For $K\in D^b_{\mathrm{ctf}}(Y_{\mathrm{pro}\acute{e}t},E)$, the specified natural isomorphism is
 

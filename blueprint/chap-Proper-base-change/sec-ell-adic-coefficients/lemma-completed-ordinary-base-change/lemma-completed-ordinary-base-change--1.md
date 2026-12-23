@@ -5,6 +5,7 @@ title = "Completed and ordinary base change (1)"
 name_showing = false
 order = 420001
 aliases = ["bp-r128-1"]
+lean = ["AlgebraicGeometry.ProEtale.completionUnit_app_comp_completedDerivedBaseChangeMap_app"]
 +++
 In the setting of
 Proposition [proposition-proper-base-change-complete-integral], the square

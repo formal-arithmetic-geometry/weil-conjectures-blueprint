@@ -5,6 +5,7 @@ title = "The adjunction $Rf_!\\dashv f^!$ on constructible towers (1)"
 name_showing = false
 order = 780001
 aliases = ["bp-r235-1"]
+lean = ["WeilConjectures.ExceptionalIntegralReconstruction.exceptionalIntegralNormalizedAdjunction", "WeilConjectures.ExceptionalIntegralReconstruction.Systems.nonempty_evaluation_exceptional_iso"]
 +++
 There is an adjunction
 
