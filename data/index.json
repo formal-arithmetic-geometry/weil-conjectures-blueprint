@@ -634,6 +634,11 @@
    "file": "data/09c896a4d55b10fbe567c0607290506f67cc3ba3.json",
    "date": "2026-12-23"},
   {"summary":
+   {"total": 1744, "proved": 1688, "byStatus": {"proved": 1688, "absent": 56}},
+   "sha": "2a0825f034af5ef51da9fa900cf0a6504b40e6e4",
+   "file": "data/2a0825f034af5ef51da9fa900cf0a6504b40e6e4.json",
+   "date": "2026-12-23"},
+  {"summary":
    {"total": 1744,
     "proved": 1686,
     "byStatus": {"proved": 1686, "missing": 2, "absent": 56}},
