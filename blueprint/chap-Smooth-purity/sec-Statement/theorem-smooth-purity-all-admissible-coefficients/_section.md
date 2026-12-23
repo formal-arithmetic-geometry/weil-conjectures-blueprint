@@ -40,7 +40,7 @@ with the following properties.
    [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.
 
 *Implementation note.* In the formalisation the orientation is built
-from Kummer classes, whose images after forgetting supports are $-c_1$, so
+from Lean's Kummer boundaries $\partial\kappa$, whose images after forgetting supports are $-c_1$, so
 Lean's Kummer-oriented isomorphism $\gamma^{\mathrm{Lean}}_f$ is $(-1)^d$ times the $\gamma_f$ of
-this theorem. The $\gamma_f$ here is Lean's `standardSmoothPurityIso`:
-$\gamma_f=\gamma^{\mathrm{std}}_f=(-1)^d\gamma^{\mathrm{Lean}}_f$.
+this theorem. For finite, $\mathcal O_E$ and $E$ coefficients the $\gamma_f$ here is Lean's `standardSmoothPurityIso`:
+$\gamma_f=\gamma^{\mathrm{std}}_f=(-1)^d\gamma^{\mathrm{Lean}}_f$. Over $\overline{\mathbf Q}_\ell$ Lean only has the Kummer-oriented orientation (`smoothOrientation`, `IsCanonicalSmoothOrientation`), which is $(-1)^d\gamma_{f,\overline{\mathbf Q}_\ell}(\overline{\mathbf Q}_{\ell,Y})$.
