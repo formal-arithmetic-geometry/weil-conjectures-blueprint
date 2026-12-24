@@ -4506,6 +4506,35 @@
     "aliases": ["bp-r076-1"]}},
   {"source":
    {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": false},
+   "kind": "definition",
+   "id": "definition-lisse-free-local-models",
+   "depth": 0,
+   "boundary": [],
+   "body":
+   "Let $\\Lambda$ be a commutative condensed ring. A $\\Lambda_X$-module $M$ is\n*lisse with free local models* if there is a [pro-étale cover](@definition-small-pro-etale-site) $\\{U_i\\to X\\}$ such\nthat each $M|_{U_i}$ is free of finite rank, $M|_{U_i}\\simeq\\Lambda_{U_i}^{n_i}$; the\nranks $n_i$ may vary with $i$. Such a module is [lisse](@definition-lisse-sheaves), with\n$P_i=\\Lambda(*)^{n_i}$. If $\\Lambda(*)$ is a field, as for $\\Lambda=E$ and\n$\\overline{\\mathbf Q}_\\ell$, every [lisse](@definition-lisse-sheaves) module is of this form\n(Remark [remark-constructible-sheaves-coefficient-rings](3)). It is in this form that\nlisse sheaves enter the proofs for field coefficients, such as\nLemma [lemma-constructible-sheaves] and\nLemma [lemma-descent-lisse-qbar-sheaves-finite].",
+   "attrs":
+   {"title": "Lisse sheaves with free local models",
+    "order": 224.5,
+    "lean": ["AlgebraicGeometry.ProEtale.IsLisseCoefficientModule"]}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": false},
+   "kind": "definition",
+   "id": "definition-lisse-free-local-models--1",
+   "depth": 0,
+   "boundary": [],
+   "body":
+   "Let $\\Lambda$ be a commutative condensed ring. A $\\Lambda_X$-module $M$ is\n*lisse with free local models* if there is a pro-étale cover $\\{U_i\\to X\\}$ such\nthat each $M|_{U_i}$ is free of finite rank, $M|_{U_i}\\simeq\\Lambda_{U_i}^{n_i}$; the\nranks $n_i$ may vary with $i$.",
+   "attrs":
+   {"title": "Lisse sheaves with free local models (1)",
+    "order": 224501,
+    "name_showing": false,
+    "lean": ["AlgebraicGeometry.ProEtale.IsLisseCoefficientModule"]}},
+  {"source":
+   {"file":
     "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-sheaves/_section.md",
     "anonymous": false},
    "kind": "definition",
@@ -4517,7 +4546,7 @@
    "attrs":
    {"title": "Lisse sheaves",
     "order": 221,
-    "lean": ["AlgebraicGeometry.ProEtale.IsLisseCoefficientModule"]}},
+    "lean": ["AlgebraicGeometry.ProEtale.IsLisseComplex"]}},
   {"source":
    {"file":
     "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-sheaves/definition-lisse-sheaves--1.md",
@@ -4532,7 +4561,6 @@
    {"title": "Lisse sheaves (1)",
     "order": 221001,
     "name_showing": false,
-    "lean": ["AlgebraicGeometry.ProEtale.IsLisseCoefficientModule"],
     "aliases": ["bp-r064-1"]}},
   {"source":
    {"file":
@@ -10419,7 +10447,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "In the situation of\nLemma [lemma-lift-correspondence-invariant-decomposition], put\n$M=i^*K\\in D^b_{\\mathrm{ctf}}(Z,A)$, and let $u_{|Z}$ be the [cohomological\ncorrespondence](@definition-correspondence) on $(Z,M)$ for $c_Z$ whose exceptional adjoint is\n$Rc_{1Z!}c_{2Z}^*M\\simeq i^*\\Theta K\\xrightarrow{i^*\\widehat u}M$. Then\n$u_Z$ is the pushforward of $u_{|Z}$ along the proper maps $i$ and $i'$\n(Definition [definition-pushforward-correspondence]).",
+   "In the situation of\nLemma [lemma-lift-correspondence-invariant-decomposition], put\n$M=i^*K\\in D^b_{\\mathrm{ctf}}(Z,A)$, let $u_{|Z}$ be the restriction of $u$ to $c_Z$, a [cohomological\ncorrespondence](@definition-correspondence) on $(Z,M)$, and let $u_Z$ be its pushforward along the proper maps $i$ and $i'$\n(Definition [definition-pushforward-correspondence]), a [cohomological correspondence](@definition-correspondence) on $(X,K_Z)$. Then\n$u_Z\\circ c_2^*(\\eta)=c_1^!(\\eta)\\circ u$ for the unit $\\eta:K\\to K_Z$, and $u_Z$ is the only\n[cohomological correspondence](@definition-correspondence) on $(X,K_Z)$ with this property.",
    "attrs":
    {"title": "The closed piece as a pushforward",
     "order": 940,
@@ -10434,7 +10462,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "In the situation of\nLemma [lemma-lift-correspondence-invariant-decomposition], put\n$M=i^*K\\in D^b_{\\mathrm{ctf}}(Z,A)$, and let $u_{|Z}$ be the cohomological\ncorrespondence on $(Z,M)$ for $c_Z$ whose exceptional adjoint is\n$Rc_{1Z!}c_{2Z}^*M\\simeq i^*\\Theta K\\xrightarrow{i^*\\widehat u}M$. Then\n$u_Z$ is the pushforward of $u_{|Z}$ along the proper maps $i$ and $i'$\n(Definition [definition-pushforward-correspondence]).",
+   "In the situation of\nLemma [lemma-lift-correspondence-invariant-decomposition], put\n$M=i^*K\\in D^b_{\\mathrm{ctf}}(Z,A)$, let $u_{|Z}$ be the restriction of $u$ to $c_Z$, a cohomological\ncorrespondence on $(Z,M)$, and let $u_Z$ be its pushforward along the proper maps $i$ and $i'$\n(Definition [definition-pushforward-correspondence]), a cohomological correspondence on $(X,K_Z)$. Then\n$u_Z\\circ c_2^*(\\eta)=c_1^!(\\eta)\\circ u$ for the unit $\\eta:K\\to K_Z$, and $u_Z$ is the only\ncohomological correspondence on $(X,K_Z)$ with this property.",
    "attrs":
    {"title": "The closed piece as a pushforward (1)",
     "order": 940001,
@@ -12836,32 +12864,6 @@
     "aliases": ["bp-r366-3"]}},
   {"source":
    {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-filtered-trace-morphism/_section.md",
-    "anonymous": false},
-   "kind": "lemma",
-   "id": "lemma-filtered-trace-morphism",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "Let $c:C\\to X\\times X$ be a [correspondence](@definition-correspondence) and let $\\mathcal K$ be a\nfinitely filtered complex on $X$ with underlying complex $K$ and graded\npieces $K_a$ in [$D^b_{\\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves). There is a morphism of filtered complexes\n\n$$\n\\operatorname{tr}_F:\n\\cHom_F(c_2^*\\mathcal K,c_1^!\\mathcal K)\\longrightarrow\nRi_{c*}\\omega_{\\Fix(c)},\n$$\n\nwith the target in weight zero, whose underlying morphism is the [trace\nmorphism](@definition-trace-morphism) for $K$, and whose restriction to $F^0$ factors through\n\n$$\n\\operatorname{gr}^0\\cHom_F(c_2^*\\mathcal K,c_1^!\\mathcal K)\n\\simeq\\bigoplus_a\\cHom(c_2^*K_a,c_1^!K_a)\n$$\n\nby a map whose restriction to the summand $a$ is the [trace morphism](@definition-trace-morphism)\nfor $K_a$.",
-   "attrs": {"title": "Filtered trace morphism", "order": 934}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-filtered-trace-morphism/lemma-filtered-trace-morphism--1.md",
-    "anonymous": false},
-   "kind": "lemma",
-   "id": "lemma-filtered-trace-morphism--1",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "Let $c:C\\to X\\times X$ be a correspondence and let $\\mathcal K$ be a\nfinitely filtered complex on $X$ with underlying complex $K$ and graded\npieces $K_a$ in $D^b_{\\mathrm{ctf}}(X,A)$. There is a morphism of filtered complexes\n\n$$\n\\operatorname{tr}_F:\n\\cHom_F(c_2^*\\mathcal K,c_1^!\\mathcal K)\\longrightarrow\nRi_{c*}\\omega_{\\Fix(c)},\n$$\n\nwith the target in weight zero, whose underlying morphism is the trace\nmorphism for $K$, and whose restriction to $F^0$ factors through\n\n$$\n\\operatorname{gr}^0\\cHom_F(c_2^*\\mathcal K,c_1^!\\mathcal K)\n\\simeq\\bigoplus_a\\cHom(c_2^*K_a,c_1^!K_a)\n$$\n\nby a map whose restriction to the summand $a$ is the trace morphism\nfor $K_a$.",
-   "attrs":
-   {"title": "Filtered trace morphism (1)",
-    "order": 934001,
-    "name_showing": false,
-    "aliases": ["bp-r284-1"]}},
-  {"source":
-   {"file":
     "blueprint/chap-Weights/sec-Weil-sheaves-and-weights/lemma-filtrations-spectra/_section.md",
     "anonymous": false},
    "kind": "lemma",
@@ -14003,77 +14005,6 @@
      "AlgebraicGeometry.nonempty_commonModification",
      "AlgebraicGeometry.CommonModification.dense_range_j_of_qcqs"],
     "aliases": ["bp-r454-1"]}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/_section.md",
-    "anonymous": false},
-   "kind": "lemma",
-   "id": "lemma-graded-pieces-filtered-operations",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "For finitely filtered complexes $\\mathcal M,\\mathcal N,\\mathcal K$ on $X$\nwith graded pieces in [$D^b_{\\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves) there are isomorphisms\n\n$$\n\\begin{aligned}\n\\operatorname{gr}^r\\cHom_F(\\mathcal M,\\mathcal N)\n&\\simeq\\bigoplus_a\\cHom(M_a,N_{a+r}),\\\\\n\\operatorname{gr}^r\\mathbb D_F\\mathcal K&\\simeq \\mathbb D_XK_{-r},\\\\\n\\operatorname{gr}^r(\\mathcal M\\otimes_F\\mathcal N)\n&\\simeq\\bigoplus_{a+b=r}M_a\\otimes^{\\mathbf L} N_b.\n\\end{aligned}\n$$\n\nUnder these isomorphisms, the restriction of the filtered evaluation\n$\\mathcal K\\otimes_F\\mathbb D_F\\mathcal K\\to\\omega_X$ to the summand\n$K_a\\otimes^{\\mathbf L}\\mathbb D_XK_a$ of $\\operatorname{gr}^0$ is the\nevaluation of $K_a$.",
-   "attrs": {"title": "Graded pieces of filtered operations", "order": 931}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--1.md",
-    "anonymous": false},
-   "kind": "lemma",
-   "id": "lemma-graded-pieces-filtered-operations--1",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "For finitely filtered complexes $\\mathcal M,\\mathcal N,\\mathcal K$ on $X$\nwith graded pieces in $D^b_{\\mathrm{ctf}}(X,A)$ there are isomorphisms\n\n$$\n\\begin{aligned}\n\\operatorname{gr}^r\\cHom_F(\\mathcal M,\\mathcal N)\n&\\simeq\\bigoplus_a\\cHom(M_a,N_{a+r}),\n\\end{aligned}\n$$",
-   "attrs":
-   {"title": "Graded pieces of filtered operations (1)",
-    "order": 931001,
-    "name_showing": false,
-    "aliases": ["bp-r283-1"]}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--2.md",
-    "anonymous": false},
-   "kind": "lemma",
-   "id": "lemma-graded-pieces-filtered-operations--2",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "$$\n\\begin{aligned}\n\\operatorname{gr}^r\\mathbb D_F\\mathcal K&\\simeq \\mathbb D_XK_{-r},\n\\end{aligned}\n$$",
-   "attrs":
-   {"title": "Graded pieces of filtered operations (2)",
-    "order": 931003,
-    "name_showing": false,
-    "aliases": ["bp-r283-2"]}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--3.md",
-    "anonymous": false},
-   "kind": "lemma",
-   "id": "lemma-graded-pieces-filtered-operations--3",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "$$\n\\begin{aligned}\n\\operatorname{gr}^r(\\mathcal M\\otimes_F\\mathcal N)\n&\\simeq\\bigoplus_{a+b=r}M_a\\otimes^{\\mathbf L} N_b.\n\\end{aligned}\n$$",
-   "attrs":
-   {"title": "Graded pieces of filtered operations (3)",
-    "order": 931005,
-    "name_showing": false,
-    "aliases": ["bp-r283-3"]}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--4.md",
-    "anonymous": false},
-   "kind": "lemma",
-   "id": "lemma-graded-pieces-filtered-operations--4",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "Under these isomorphisms, the restriction of the filtered evaluation\n$\\mathcal K\\otimes_F\\mathbb D_F\\mathcal K\\to\\omega_X$ to the summand\n$K_a\\otimes^{\\mathbf L}\\mathbb D_XK_a$ of $\\operatorname{gr}^0$ is the\nevaluation of $K_a$.",
-   "attrs":
-   {"title": "Graded pieces of filtered operations (4)",
-    "order": 931007,
-    "name_showing": false,
-    "aliases": ["bp-r283-4"]}},
   {"source":
    {"file":
     "blueprint/chap-Pure-sheaves-on-curves/sec-Growth-of-squared-traces/lemma-growth-finite-corrections/_section.md",
@@ -15806,7 +15737,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "Let $c:C\\to X\\times X$ be a [correspondence](@definition-correspondence), $i:Z\\to X$ a closed\nimmersion with open complement $j:U\\to X$, and suppose\n\n$$\nc_1^{-1}(Z)\\subset c_2^{-1}(Z),\n\\qquad\\text{equivalently }c_2^{-1}(U)\\subset c_1^{-1}(U).\n$$\n\nLet $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$, and write\n$K_U=j_!j^*K$ and $K_Z=Ri_*i^*K$ for the two pieces of the [localization\ntriangle](@proposition-extension-zero-restriction-closed-subscheme) $K_U\\to K\\to K_Z$. Then $u$ has a lift, unique up to\ncontractible choice, to a [cohomological correspondence](@definition-correspondence) $\\tilde u$ in the\nfiltered derived category on the two-step filtered complex given by this\ntriangle. Its graded pieces are [cohomological correspondences](@definition-correspondence) $u_U$ on\n$(X,K_U)$ and $u_Z$ on $(X,K_Z)$, and $\\widehat u_Z$ restricted to $Z$ is\n\n$$\nRc_{1Z!}c_{2Z}^*i^*K\\simeq i^*\\Theta K\n\\xrightarrow{i^*\\widehat u}i^*K.\n$$",
+   "Let $c:C\\to X\\times X$ be a [correspondence](@definition-correspondence), $i:Z\\to X$ a closed\nimmersion with open complement $j:U\\to X$, and suppose\n\n$$\nc_1^{-1}(Z)\\subset c_2^{-1}(Z),\n\\qquad\\text{equivalently }c_2^{-1}(U)\\subset c_1^{-1}(U).\n$$\n\nLet $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$, and write\n$K_U=j_!j^*K$ and $K_Z=Ri_*i^*K$ for the two pieces of the [localization\ntriangle](@proposition-extension-zero-restriction-closed-subscheme) $K_U\\xrightarrow{\\varepsilon}K\\xrightarrow{\\eta}K_Z$. Then:\n\n1. there is a unique [cohomological correspondence](@definition-correspondence) $u_U$ on $(X,K_U)$\n   with $c_1^!(\\varepsilon)\\circ u_U=u\\circ c_2^*(\\varepsilon)$; it is the extension by\n   zero of the restriction of $u$ to $c_U$;\n2. the restriction $u_{|Z}$ of $u$ to $c_Z$, the [cohomological correspondence](@definition-correspondence) on\n   $(Z,i^*K)$ given by\n   $c_{2Z}^*i^*K\\simeq i'^*c_2^*K\\xrightarrow{i'^*u}i'^*c_1^!K\\to c_{1Z}^!i^*K$, the last\n   map being the exceptional base change map, has exceptional adjoint\n   $$\n   Rc_{1Z!}c_{2Z}^*i^*K\\simeq i^*\\Theta K\n   \\xrightarrow{i^*\\widehat u}i^*K.\n   $$",
    "attrs":
    {"title": "Lifting a correspondence to an invariant decomposition",
     "order": 937,
@@ -15824,7 +15755,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "Let $c:C\\to X\\times X$ be a correspondence, $i:Z\\to X$ a closed\nimmersion with open complement $j:U\\to X$, and suppose\n\n$$\nc_1^{-1}(Z)\\subset c_2^{-1}(Z),\n\\qquad\\text{equivalently }c_2^{-1}(U)\\subset c_1^{-1}(U).\n$$\n\nLet $u$ be a cohomological correspondence on $(X,K)$, and write\n$K_U=j_!j^*K$ and $K_Z=Ri_*i^*K$ for the two pieces of the localization\ntriangle $K_U\\to K\\to K_Z$. Then $u$ has a lift, unique up to\ncontractible choice, to a cohomological correspondence $\\tilde u$ in the\nfiltered derived category on the two-step filtered complex given by this\ntriangle. Its graded pieces are cohomological correspondences $u_U$ on\n$(X,K_U)$ and $u_Z$ on $(X,K_Z)$, and $\\widehat u_Z$ restricted to $Z$ is\n\n$$\nRc_{1Z!}c_{2Z}^*i^*K\\simeq i^*\\Theta K\n\\xrightarrow{i^*\\widehat u}i^*K.\n$$",
+   "Let $c:C\\to X\\times X$ be a correspondence, $i:Z\\to X$ a closed\nimmersion with open complement $j:U\\to X$, and suppose\n\n$$\nc_1^{-1}(Z)\\subset c_2^{-1}(Z),\n\\qquad\\text{equivalently }c_2^{-1}(U)\\subset c_1^{-1}(U).\n$$\n\nLet $u$ be a cohomological correspondence on $(X,K)$, and write\n$K_U=j_!j^*K$ and $K_Z=Ri_*i^*K$ for the two pieces of the localization\ntriangle $K_U\\xrightarrow{\\varepsilon}K\\xrightarrow{\\eta}K_Z$. Then:\n\n1. there is a unique cohomological correspondence $u_U$ on $(X,K_U)$\n   with $c_1^!(\\varepsilon)\\circ u_U=u\\circ c_2^*(\\varepsilon)$; it is the extension by\n   zero of the restriction of $u$ to $c_U$;\n2. the restriction $u_{|Z}$ of $u$ to $c_Z$, the cohomological correspondence on\n   $(Z,i^*K)$ given by\n   $c_{2Z}^*i^*K\\simeq i'^*c_2^*K\\xrightarrow{i'^*u}i'^*c_1^!K\\to c_{1Z}^!i^*K$, the last\n   map being the exceptional base change map, has exceptional adjoint\n   $$\n   Rc_{1Z!}c_{2Z}^*i^*K\\simeq i^*\\Theta K\n   \\xrightarrow{i^*\\widehat u}i^*K.\n   $$",
    "attrs":
    {"title": "Lifting a correspondence to an invariant decomposition (1)",
     "order": 937001,
@@ -22416,7 +22347,7 @@
    "boundary":
    [{"role": "of", "id": "lemma-additivity-open-subscheme-complement"}],
    "body":
-   "The four induced correspondences come from base change, and $R\\Gamma_c$\nof the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) is a two-step filtered object with an\nendomorphism, on which traces add.\n\nSince Frobenius preserves opens defined over the finite field, its\nsquare with $j$ is cartesian, and by base change we get the correspondences on\n$j^*K$ and $j_!j^*K$. The Frobenius square of the closed complement, however, is cartesian only after passing to reductions, and we obtain the\ncorrespondences on $i^*K$ and $Ri_*i^*K$ from\nLemma [lemma-comparison-via-relative-frobenius](1)–(2) and nilpotent invariance.\nWe then apply the functorial [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) $j_!j^*K\\to K\\to Ri_*i^*K$\nto the [Frobenius correspondence](@definition-frobenius-correspondences-their-operators) and take [direct images with\ncompact support](@proposition-construction-independence-rf-shriek). Since the triangle is functorial, the [Frobenius\ncorrespondence](@definition-frobenius-correspondences-their-operators) becomes an endomorphism of a two-step filtered object, and hence\nthe traces add by Proposition [proposition-properties-trace].\nFinally, Lemma [lemma-comparison-via-relative-frobenius](3) for $j$ and $i$ identifies the\nendomorphisms [$T_{c_m}$](@definition-frobenius-correspondences-their-operators) of the cohomology of $j_!j^*K$ and $Ri_*i^*K$ with those on $U$ and\n$Z$.",
+   "The four induced correspondences come from base change, and $R\\Gamma_c$\nof the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) is a two-step filtered object with an\nendomorphism, on which traces add.\n\nSince Frobenius preserves opens defined over the finite field, its\nsquare with $j$ is cartesian, and by base change we get the correspondences on\n$j^*K$ and $j_!j^*K$. The Frobenius square of the closed complement, however, is cartesian only after passing to reductions, and we obtain the\ncorrespondences on $i^*K$ and $Ri_*i^*K$ from\nLemma [lemma-comparison-via-relative-frobenius](1)–(2) and nilpotent invariance.\nWe then apply the functorial [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) $j_!j^*K\\to K\\to Ri_*i^*K$\nto the [Frobenius correspondence](@definition-frobenius-correspondences-their-operators) and take [direct images with\ncompact support](@proposition-construction-independence-rf-shriek). Since the triangle is functorial, the [Frobenius\ncorrespondence](@definition-frobenius-correspondences-their-operators) becomes an endomorphism of a two-step filtered object, and hence\nthe traces add by Proposition [proposition-properties-trace].\nWith coefficients $\\overline{\\mathbf Q}_\\ell$, the case of the formalisation, no filtration is needed:\nover a field the trace is additive for every endomorphism of a distinguished triangle of\nperfect complexes that commutes with all three maps, including the connecting map, and\n$R\\Gamma_c$ of the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) with the induced endomorphisms is such a triangle.\nFinally, Lemma [lemma-comparison-via-relative-frobenius](3) for $j$ and $i$ identifies the\nendomorphisms [$T_{c_m}$](@definition-frobenius-correspondences-their-operators) of the cohomology of $j_!j^*K$ and $Ri_*i^*K$ with those on $U$ and\n$Z$.",
    "attrs": {"order": 1004}},
   {"source":
    {"file":
@@ -23362,7 +23293,7 @@
    "depth": 1,
    "boundary": [{"role": "of", "id": "lemma-closed-piece-pushforward"}],
    "body":
-   "The maps $\\alpha$ and $\\beta$ of\nDefinition [definition-pushforward-correspondence] are here\n\n$$\nc_2^*Ri_*M\\xrightarrow{\\eta_{i'}}\nRi'_*i'^*c_2^*Ri_*M\n=Ri'_*c_{2Z}^*i^*Ri_*M\n\\xrightarrow{Ri'_*c_{2Z}^*\\varepsilon_i}Ri'_*c_{2Z}^*M\n$$\n\nand the map $Ri'_*c_{1Z}^!M\\to c_1^!Ri_*M$ adjoint to\n\n$$\nRc_{1!}Ri'_*c_{1Z}^!M\n=Ri_*Rc_{1Z!}c_{1Z}^!M\\xrightarrow{Ri_*\\varepsilon_{c_{1Z}}}Ri_*M.\n$$\n\nThe exceptional adjoint of the [pushforward](@definition-pushforward-correspondence) is thus a map\n$\\Theta Ri_*M\\to Ri_*M$. After applying $i^*$ and the [base change](@proposition-composition-base-change-rf-shriek)\nidentity $i^*\\Theta Ri_*M\\simeq Rc_{1Z!}c_{2Z}^*M$, it becomes the\nexceptional adjoint of $u_{|Z}$. By\nLemma [lemma-lift-correspondence-invariant-decomposition] the same\nholds for $\\widehat u_Z$. Since $K_Z=Ri_*M$ and a map into $Ri_*M$ is\ndetermined by its adjoint under $i^*\\dashv Ri_*$, the two [correspondences](@definition-correspondence)\nagree.",
+   "The maps $\\alpha$ and $\\beta$ of\nDefinition [definition-pushforward-correspondence] are here\n\n$$\nc_2^*Ri_*M\\xrightarrow{\\eta_{i'}}\nRi'_*i'^*c_2^*Ri_*M\n=Ri'_*c_{2Z}^*i^*Ri_*M\n\\xrightarrow{Ri'_*c_{2Z}^*\\varepsilon_i}Ri'_*c_{2Z}^*M\n$$\n\nand the map $Ri'_*c_{1Z}^!M\\to c_1^!Ri_*M$ adjoint to\n\n$$\nRc_{1!}Ri'_*c_{1Z}^!M\n=Ri_*Rc_{1Z!}c_{1Z}^!M\\xrightarrow{Ri_*\\varepsilon_{c_{1Z}}}Ri_*M.\n$$\n\nThe exceptional adjoint of the [pushforward](@definition-pushforward-correspondence) is thus a map\n$\\widehat u_Z:\\Theta Ri_*M\\to Ri_*M$. After applying $i^*$ and the [base change](@proposition-composition-base-change-rf-shriek)\nidentity $i^*\\Theta Ri_*M\\simeq Rc_{1Z!}c_{2Z}^*M$, it becomes the\nexceptional adjoint of $u_{|Z}$, which is $i^*\\widehat u$ by\nLemma [lemma-lift-correspondence-invariant-decomposition](2).\n\nUnder $Rc_{1!}\\dashv c_1^!$ the two sides of $u_Z\\circ c_2^*(\\eta)=c_1^!(\\eta)\\circ u$\ncorrespond to $\\widehat u_Z\\circ\\Theta\\eta$ and $\\eta\\circ\\widehat u$, two maps\n$\\Theta K\\to K_Z=Ri_*M$. A map into $Ri_*M$ is determined by its adjoint under\n$i^*\\dashv Ri_*$. The adjoint of $\\eta\\circ\\widehat u$ is $i^*\\widehat u$, and by the\npreceding paragraph, together with $i^*\\Theta\\eta$ being the isomorphism\n$i^*\\Theta K\\simeq Rc_{1Z!}c_{2Z}^*M\\simeq i^*\\Theta Ri_*M$ given by [base change](@proposition-composition-base-change-rf-shriek) and\n$i^*Ri_*\\simeq\\mathrm{id}$, so is the adjoint of $\\widehat u_Z\\circ\\Theta\\eta$. This proves the\ncompatibility.\n\nFor uniqueness, let $v$ be the difference of two such correspondences, so that\n$\\widehat v\\circ\\Theta\\eta=0$. Applying $\\Theta$ to the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme), $\\widehat v$\nfactors through $\\Theta K_U[1]$, and every map $\\Theta K_U[1]\\to K_Z$ vanishes by the\nproof of Lemma [lemma-lift-correspondence-invariant-decomposition]. Hence $\\widehat v=0$\nand $v=0$.",
    "attrs": {"order": 941}},
   {"source":
    {"file":
@@ -24926,28 +24857,6 @@
    "attrs": {"order": 1189006}},
   {"source":
    {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-filtered-trace-morphism.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/lemma-filtered-trace-morphism",
-   "depth": 1,
-   "boundary": [{"role": "of", "id": "lemma-filtered-trace-morphism"}],
-   "body":
-   "The [trace morphism](@definition-trace-morphism) is the composite of four steps: the exceptional\ntensor–Hom adjunction, external duality, the adjoint of evaluation\nalong the diagonal, and exceptional proper base change for the closed\ndiagonal. Since each is defined by units, counits and tensor evaluation,\nthe composite has a filtered version\n\n$$\n\\cHom_F(c_2^*\\mathcal K,c_1^!\\mathcal K)\n\\simeq c^!(\\mathcal K\\boxtimes_F\\mathbb D_F\\mathcal K)\n\\longrightarrow Ri_{c*}\\omega_{\\Fix(c)}\n$$\n\nwhose graded pieces, computed by\nLemma [lemma-graded-pieces-filtered-operations], are the unfiltered\nversions. In particular the filtered comparison for external duality is\nan isomorphism, because each of its graded maps is a finite sum of the\nisomorphisms in Lemma [lemma-external-duality-trace-morphism], and\ngraded pieces detect isomorphisms of finitely filtered complexes.\nForgetting the filtration we recover the [trace morphism](@definition-trace-morphism) for $K$.\n\nThe target is pure of weight zero, so $\\operatorname{tr}_F$ vanishes on\n$F^1$, and its restriction to $F^0$ factors through $\\operatorname{gr}^0$.\nThis factorization holds on filtered dg models, hence also in the\nfiltered derived category. By Lemma [lemma-graded-pieces-filtered-operations],\n$\\operatorname{gr}^0$ of the source is $\\bigoplus_a\\cHom(c_2^*K_a,c_1^!K_a)$.\nNow the steps for internal Hom and external duality preserve the two indices, and on a pair of equal indices evaluation along the diagonal is the\nevaluation of $K_a$. Hence the map on the summand $a$ is the [trace\nmorphism](@definition-trace-morphism) for $K_a$.",
-   "attrs": {"order": 935}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-filtered-trace-morphism/lemma-filtered-trace-morphism--1.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/lemma-filtered-trace-morphism--1",
-   "depth": 1,
-   "boundary": [{"role": "of", "id": "lemma-filtered-trace-morphism--1"}],
-   "body":
-   "This clause is proved by the proof of Lemma [lemma-filtered-trace-morphism], with the hypotheses and choices shared there.",
-   "attrs": {"order": 934002}},
-  {"source":
-   {"file":
     "blueprint/chap-Weights/sec-Weil-sheaves-and-weights/lemma-filtrations-spectra.proof.md",
     "anonymous": false},
    "kind": "proof",
@@ -25652,66 +25561,6 @@
    "body":
    "This clause is proved by the proof of Lemma [lemma-gluing-after-admissible-blow-ups], with the hypotheses and choices shared there.",
    "attrs": {"order": 1458002}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/lemma-graded-pieces-filtered-operations",
-   "depth": 1,
-   "boundary":
-   [{"role": "of", "id": "lemma-graded-pieces-filtered-operations"}],
-   "body":
-   "The operations are derived using filtered flat and filtered injective\nresolutions. For finite filtrations these resolutions can be built successively on the graded pieces by mapping cylinders, and on them\nthe three formulas hold termwise. For the evaluation, recall that the filtered evaluation is the tensor–Hom adjoint of $\\operatorname{id}_{\\mathcal K}$, whose graded\nmap in weight zero is $\\operatorname{id}_{K_a}$ on each summand. Hence on\n$K_a\\otimes^{\\mathbf L}\\mathbb D_XK_a$ it is the ordinary evaluation.\nMoreover, the Koszul signs are those of the underlying complexes, and the\nfiltration weights contribute no signs.",
-   "attrs": {"order": 932}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--1.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/lemma-graded-pieces-filtered-operations--1",
-   "depth": 1,
-   "boundary":
-   [{"role": "of", "id": "lemma-graded-pieces-filtered-operations--1"}],
-   "body":
-   "This clause is proved by the proof of Lemma [lemma-graded-pieces-filtered-operations], with the hypotheses and choices shared there.",
-   "attrs": {"order": 931002}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--2.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/lemma-graded-pieces-filtered-operations--2",
-   "depth": 1,
-   "boundary":
-   [{"role": "of", "id": "lemma-graded-pieces-filtered-operations--2"}],
-   "body":
-   "This clause is proved by the proof of Lemma [lemma-graded-pieces-filtered-operations], with the hypotheses and choices shared there.",
-   "attrs": {"order": 931004}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--3.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/lemma-graded-pieces-filtered-operations--3",
-   "depth": 1,
-   "boundary":
-   [{"role": "of", "id": "lemma-graded-pieces-filtered-operations--3"}],
-   "body":
-   "This clause is proved by the proof of Lemma [lemma-graded-pieces-filtered-operations], with the hypotheses and choices shared there.",
-   "attrs": {"order": 931006}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--4.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/lemma-graded-pieces-filtered-operations--4",
-   "depth": 1,
-   "boundary":
-   [{"role": "of", "id": "lemma-graded-pieces-filtered-operations--4"}],
-   "body":
-   "This clause is proved by the proof of Lemma [lemma-graded-pieces-filtered-operations], with the hypotheses and choices shared there.",
-   "attrs": {"order": 931008}},
   {"source":
    {"file":
     "blueprint/chap-Pure-sheaves-on-curves/sec-Growth-of-squared-traces/lemma-growth-finite-corrections.proof.md",
@@ -26863,7 +26712,7 @@
    "boundary":
    [{"role": "of", "id": "lemma-lift-correspondence-invariant-decomposition"}],
    "body":
-   "By the hypothesis $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$, [base change](@proposition-composition-base-change-rf-shriek) of\n[$Rc_{1!}$](@proposition-construction-independence-rf-shriek) along $i$, and the adjunction $i^*\\dashv Ri_*$, we have\n\n$$\ni^*\\Theta K_U=0,\\qquad\nR\\operatorname{Hom}_X(\\Theta K_U,K_Z)\n\\simeq R\\operatorname{Hom}_Z(i^*\\Theta K_U,i^*K)=0.\n$$\n\nThe second vanishing is that of the whole mapping complex, including\nall shifts. Hence the composite $\\Theta K_U\\to\\Theta K\\xrightarrow{\\widehat u}K$\nfactors through $K_U\\to K$, with a contractible space of choices. The\ncoherent cofibre of this factorization is a morphism of two-step\nfiltered objects\n\n$$\n\\begin{array}{ccccc}\n\\Theta K_U&\\longrightarrow&\\Theta K&\\longrightarrow&\\Theta K_Z\\\\\n\\downarrow&&\\downarrow \\widehat u&&\\downarrow\\\\\nK_U&\\longrightarrow&K&\\longrightarrow&K_Z.\n\\end{array}\n$$\n\nSince this cofibre includes the homotopy, it is a morphism in the filtered derived\ncategory, and its adjoint under the filtered adjunction\n$Rc_{1!}\\dashv c_1^!$ is the lift $\\tilde u$. By [base change](@proposition-composition-base-change-rf-shriek), composition\nand nilpotent invariance (which lets us use the reduced scheme $C_Z$),\n\n$$\n\\Theta K_U\\simeq j_!Rc_{1U!}c_{2U}^*j^*K,\n\\qquad i^*\\Theta K\\simeq Rc_{1Z!}c_{2Z}^*i^*K.\n$$\n\nApplying $i^*$ to the right-hand square and using $i^*\\Theta K_U=0$, so\nthat $i^*\\Theta K\\simeq i^*\\Theta K_Z$, we obtain the formula for\n$\\widehat u_Z$ restricted to $Z$.",
+   "By the hypothesis $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$, [base change](@proposition-composition-base-change-rf-shriek) of\n[$Rc_{1!}$](@proposition-construction-independence-rf-shriek) along $i$, and the adjunction $i^*\\dashv Ri_*$, we have\n\n$$\ni^*\\Theta K_U=0,\\qquad\nR\\operatorname{Hom}_X(\\Theta K_U,K_Z)\n\\simeq R\\operatorname{Hom}_Z(i^*\\Theta K_U,i^*K)=0.\n$$\n\nThe second vanishing is that of the whole mapping complex, including\nall shifts. Applying $\\operatorname{Hom}(\\Theta K_U,-)$ to the [localization\ntriangle](@proposition-extension-zero-restriction-closed-subscheme), composition with $\\varepsilon$ is therefore a bijection\n$\\operatorname{Hom}(\\Theta K_U,K_U)\\to\\operatorname{Hom}(\\Theta K_U,K)$. So the composite\n$\\Theta K_U\\xrightarrow{\\Theta\\varepsilon}\\Theta K\\xrightarrow{\\widehat u}K$ factors through\n$\\varepsilon$ by a unique map $\\widehat u_U:\\Theta K_U\\to K_U$. Under the adjunction\n$Rc_{1!}\\dashv c_1^!$ the maps $\\varepsilon\\circ\\widehat u_U$ and\n$\\widehat u\\circ\\Theta\\varepsilon$ correspond to $c_1^!(\\varepsilon)\\circ u_U$ and\n$u\\circ c_2^*(\\varepsilon)$, where $u_U$ is adjoint to $\\widehat u_U$; this proves the\nexistence and uniqueness in (1). By [base change](@proposition-composition-base-change-rf-shriek) for the open immersion\n$j$, $\\Theta K_U\\simeq j_!Rc_{1U!}c_{2U}^*j^*K$, and the extension by zero of the\nrestriction of $u$ to $c_U$ is compatible with $\\varepsilon$, so by uniqueness it is $u_U$.\n\nFor (2), [base change](@proposition-composition-base-change-rf-shriek) for the cartesian square formed by $i'$, $c_1$, $c_{1Z}$ and\n$i$, together with nilpotent invariance (which lets us use the reduced\nscheme $C_Z$) and $c_2\\circ i'=i\\circ c_{2Z}$, gives\n\n$$\ni^*\\Theta K\\simeq Rc_{1Z!}i'^*c_2^*K\\simeq Rc_{1Z!}c_{2Z}^*i^*K.\n$$\n\nThe exceptional base change map $i'^*c_1^!K\\to c_{1Z}^!i^*K$ is the transpose of\n$Rc_{1Z!}i'^*c_1^!K\\simeq i^*Rc_{1!}c_1^!K\\xrightarrow{i^*\\varepsilon_{c_1}}i^*K$. Transposing\nthe composite defining $u_{|Z}$ under $Rc_{1Z!}\\dashv c_{1Z}^!$ therefore gives\n$i^*(\\varepsilon_{c_1}\\circ Rc_{1!}(u))=i^*\\widehat u$, read through the isomorphism above.",
    "attrs": {"order": 938}},
   {"source":
    {"file":
@@ -30116,7 +29965,7 @@
    "depth": 1,
    "boundary": [{"role": "of", "id": "proposition-additivity-trace-classes"}],
    "body":
-   "For (1), the section $A_C\\to\\cHom_F(c_2^*\\mathcal K,c_1^!\\mathcal K)$\ndefined by $\\tilde u$ comes from the unit in weight zero, so it lands in\n$F^0$, and its image in $\\operatorname{gr}^0$ is the tuple $(u_a)_a$.\nComposing with the filtered trace morphism of\nLemma [lemma-filtered-trace-morphism] and forgetting the filtration\ngives on the one hand [$\\operatorname{Tr}_c(u)$](@definition-trace-class-local-terms), and on the other hand,\nby the factorization through $\\operatorname{gr}^0$, the sum of the [trace\nclasses](@definition-trace-class-local-terms) [$\\operatorname{Tr}_c(u_a)$](@definition-trace-class-local-terms). For (2) we apply (1) to the lift\n$\\tilde u$ of Lemma [lemma-lift-correspondence-invariant-decomposition].",
+   "For (1), write $P_{M,N}=M\\boxtimes\\mathbb D_XN$ on $X\\times X$. By\nLemma [lemma-external-duality-trace-morphism] and adjunction, a [cohomological\ncorrespondence](@definition-correspondence) $v$ on $(X,M)$ is a section $\\sigma_v:Rc_!A_C\\to P_{M,M}$, and by\nDefinition [definition-trace-class-local-terms] its [trace class](@definition-trace-class-local-terms) is the image of\n$e_M\\circ\\sigma_v:Rc_!A_C\\to R\\Delta_{X*}\\omega_X$, with $e_M$ the evaluation kernel of\nDefinition [definition-trace-morphism]. Since $-\\boxtimes N$ is exact, the triangle\ngives three distinguished rows\n\n$$\nP_{K',N}\\longrightarrow P_{K,N}\\longrightarrow P_{K'',N}\\longrightarrow P_{K',N}[1],\n\\qquad N=K,\\;K',\\;K'',\n$$\n\nconnected by $\\mathrm{id}\\boxtimes\\mathbb D_X\\varepsilon$ from the row of $K$ to that of $K'$,\nand by $\\mathrm{id}\\boxtimes\\mathbb D_X\\eta$ from the row of $K''$ to that of $K$; their composite vanishes because\n$\\eta\\circ\\varepsilon=0$. The evaluation kernels are dinatural,\n\n$$\ne_K\\circ(\\varepsilon\\boxtimes\\mathrm{id})=e_{K'}\\circ(\\mathrm{id}\\boxtimes\\mathbb D_X\\varepsilon),\n\\qquad\ne_K\\circ(\\mathrm{id}\\boxtimes\\mathbb D_X\\eta)=e_{K''}\\circ(\\eta\\boxtimes\\mathrm{id}),\n$$\n\nand the compatibilities of $u'$ and $u''$ with $u$ give\n$(\\mathrm{id}\\boxtimes\\mathbb D_X\\varepsilon)\\circ\\sigma_u=(\\varepsilon\\boxtimes\\mathrm{id})\\circ\\sigma_{u'}$ and\n$(\\eta\\boxtimes\\mathrm{id})\\circ\\sigma_u=(\\mathrm{id}\\boxtimes\\mathbb D_X\\eta)\\circ\\sigma_{u''}$, by naturality of the\nsections in both variables. Now the following holds in any triangulated category. Pull back the\nrow of $K$ along $\\mathrm{id}\\boxtimes\\mathbb D_X\\eta:P_{K'',K''}\\to P_{K'',K}$ to an object $G$. The\nsection $\\sigma_u$ lifts to $G$, and the defect\n$e_K\\circ\\sigma_u-e_{K'}\\circ\\sigma_{u'}-e_{K''}\\circ\\sigma_{u''}$, computed on $G$, vanishes on the\npieces coming from $P_{K',K}$ and from $P_{K,K''}$. The first three vanishing hypotheses make the\nlifts used here exist and agree, and the defect then factors through the corner\n$P_{K',K''}[1]\\to R\\Delta_{X*}\\omega_X$, which is zero by the fourth. Hence\n$e_K\\circ\\sigma_u=e_{K'}\\circ\\sigma_{u'}+e_{K''}\\circ\\sigma_{u''}$, which is (1).\n\nFor (2), apply (1) to the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) $K_U\\xrightarrow{\\varepsilon}K\\xrightarrow{\\eta}K_Z\\to$ with\n$u'=u_U$ and $u''=u_Z$. The two compatibilities are\nLemma [lemma-lift-correspondence-invariant-decomposition](1) and\nLemma [lemma-closed-piece-pushforward]. The four groups vanish for reasons of\nsupport. Since $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$, [base change](@proposition-composition-base-change-rf-shriek) gives\n$i^*Rc_{1!}c_2^*K_U=0$, and this kills the morphisms from $Rc_!A_C$. The other three groups\ninvolve the corners $K_Z\\boxtimes\\mathbb D_XK_U$ and $K_U\\boxtimes\\mathbb D_XK_Z$. These are supported on\n$Z\\times X$ and $U\\times Z$, and are built from $Ri_*$ and $j_!$. Moreover\n$K_U\\otimes^{\\mathbf L}\\mathbb D_XK_Z=0$, so the second corner has no morphisms to\n$R\\Delta_{X*}\\omega_X$. The morphisms of degree $-1$ into the first corner are computed\nthrough the [Künneth formula](@lemma-kunneth-formula-compact-supports) and the adjunctions for $i$ and $j$, and they vanish\nbecause $U$ and $Z$ are disjoint.",
    "attrs": {"order": 944}},
   {"source":
    {"file":
@@ -30821,7 +30670,7 @@
    [{"role": "of",
      "id": "proposition-compatibility-purity-change-coefficients"}],
    "body":
-   "We treat the coefficient maps of the statement one at a time. For a map\n$A\\to B$ of finite rings the assertion for [$\\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) is\n(9.17), and the assertion for the traces follows from\nit and the counit identity (9.16). A continuous map\n$\\mathcal O_E\\to A$ factors through $\\mathcal O_E/\\ell^n$ for some $n$, so by the\nfinite case it suffices to treat $\\mathcal O_E\\to\\mathcal O_E/\\ell^n$. By construction\n(Subsection [subsec-Integral-coefficients-2]), [$\\operatorname{red}_X$](@lemma-sp-tower-adjunction-foundation) carries\n[$\\gamma_{f,\\mathcal O_E}(K)$](@theorem-smooth-purity-all-admissible-coefficients) to $\\gamma_{f,\\bullet}(\\operatorname{red}_YK)$,\nwhose level $n$ is [$\\gamma_{f,\\mathcal O_E/\\ell^n}(K/\\ell^n)$](@proposition-smooth-purity-finite-coefficients). Here the\ntargets are identified by the isomorphism\n$\\operatorname{red}_Xf^!_{\\mathcal O_E}K\\simeq f^!_\\bullet\\operatorname{red}_YK$,\nwhose level $n$ is an isomorphism\n$(f^!_{\\mathcal O_E}K)/\\ell^n\\simeq f^!_{\\mathcal O_E/\\ell^n}(K/\\ell^n)$, and this\nidentification is the change-of-coefficients map of\nProposition [proposition-six-operations-change-coefficients]. Indeed,\nthe integral counit reduces to the finite one, namely to level $n$ of the\ncounit on towers (Subsection [subsec-Base-change-and-composition] and\nProposition [proposition-sp-tower-geometric]), and both maps are\ntransposes of that counit composed with the comparison for [$Rf_!$](@proposition-construction-independence-rf-shriek). So this\ncase follows from the finite one. For $\\mathcal O_E\\to E$ the assertion holds by\nconstruction, because [$\\gamma_{f,E}$](@theorem-smooth-purity-all-admissible-coefficients) was defined by inverting $\\ell$ in the\nintegral adjunction (Subsection [subsec-Field-coefficients]). For\n$\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ it holds by definition as well:\n[$\\gamma_{f,\\overline{\\mathbf Q}_\\ell}$](@theorem-smooth-purity-all-admissible-coefficients) is the extension of scalars of the canonical integral\norientation $\\gamma_{f,\\mathbf Z_\\ell}(\\mathbf Z_{\\ell,Y})$, followed by the tensor map\n$\\mu$ of (9.4), and $\\mu$ commutes with extension of scalars because it is built from the\nprojection formula and the counit. In every case the statement for\nthe traces follows from the one for [$\\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients), because the change-of-coefficients\nmaps for [$Rf_!$](@proposition-construction-independence-rf-shriek) and [$f^!$](@theorem-existence-exceptional-inverse-image) are compatible with the counits.",
+   "We treat the coefficient maps of the statement one at a time. For a map\n$A\\to B$ of finite rings the assertion for [$\\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) is\n(9.17), and the assertion for the traces follows from\nit and the counit identity (9.16). A continuous map\n$\\mathcal O_E\\to A$ factors through $\\mathcal O_E/\\ell^n$ for some $n$, so by the\nfinite case it suffices to treat $\\mathcal O_E\\to\\mathcal O_E/\\ell^n$. By construction\n(Subsection [subsec-Integral-coefficients-2]), [$\\operatorname{red}_X$](@lemma-sp-tower-adjunction-foundation) carries\n[$\\gamma_{f,\\mathcal O_E}(K)$](@theorem-smooth-purity-all-admissible-coefficients) to $\\gamma_{f,\\bullet}(\\operatorname{red}_YK)$,\nwhose level $n$ is [$\\gamma_{f,\\mathcal O_E/\\ell^n}(K/\\ell^n)$](@proposition-smooth-purity-finite-coefficients). Here the\ntargets are identified by the isomorphism\n$\\operatorname{red}_Xf^!_{\\mathcal O_E}K\\simeq f^!_\\bullet\\operatorname{red}_YK$,\nwhose level $n$ is an isomorphism\n$(f^!_{\\mathcal O_E}K)/\\ell^n\\simeq f^!_{\\mathcal O_E/\\ell^n}(K/\\ell^n)$, and this\nidentification is the change-of-coefficients map of\nProposition [proposition-six-operations-change-coefficients]. Indeed,\nthe integral counit reduces to the finite one, namely to level $n$ of the\ncounit on towers (Subsection [subsec-Base-change-and-composition] and\nProposition [proposition-sp-tower-geometric]), and both maps are\ntransposes of that counit composed with the comparison for [$Rf_!$](@proposition-construction-independence-rf-shriek). So this\ncase follows from the finite one. For $\\mathcal O_E\\to E$ the assertion holds by\nconstruction, because [$\\gamma_{f,E}$](@theorem-smooth-purity-all-admissible-coefficients) was defined by inverting $\\ell$ in the\nintegral adjunction (Subsection [subsec-Field-coefficients]). For\n$\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ it holds by definition as well:\n[$\\gamma_{f,\\overline{\\mathbf Q}_\\ell}$](@theorem-smooth-purity-all-admissible-coefficients) is the extension of scalars of the canonical integral\norientation $\\gamma_{f,\\mathbf Z_\\ell}(\\mathbf Z_{\\ell,Y})$, followed by the tensor map\n$\\mu$ of (9.4), and $\\mu$ commutes with extension of scalars because it is built from the\nprojection formula and the counit. In every case of the statement the assertion for\nthe traces follows from the one for [$\\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients), because the change-of-coefficients\nmaps for [$Rf_!$](@proposition-construction-independence-rf-shriek) and [$f^!$](@theorem-existence-exceptional-inverse-image) are compatible with the counits.",
    "attrs": {"order": 813}},
   {"source":
    {"file":
@@ -30862,19 +30711,6 @@
    "body":
    "This holds by the definition of $\\gamma_{f,\\overline{\\mathbf Q}_\\ell}$ in Subsection [subsec-Field-coefficients]. At $K=\\mathbf Z_{\\ell,Y}$ it is the definition: $\\gamma_{f,\\overline{\\mathbf Q}_\\ell}(\\overline{\\mathbf Q}_{\\ell,Y})$ is the extension of scalars of the canonical integral orientation $\\gamma_{f,\\mathbf Z_\\ell}(\\mathbf Z_{\\ell,Y})$, read through the comparison for $f^!$. For general $K$ both $\\gamma_{f,\\mathbf Z_\\ell}(K)$ and $\\gamma_{f,\\overline{\\mathbf Q}_\\ell}(K_{\\overline{\\mathbf Q}_\\ell})$ are the tensor map $\\mu$ of (9.4) precomposed with $f^*K\\otimes^{\\mathbf L}$ the orientation, and $\\mu$ is built from the projection formula and the counit, which commute with extension of scalars by Proposition [proposition-six-operations-change-coefficients].\n\n*Source:* the proof of Proposition [proposition-compatibility-purity-change-coefficients].",
    "attrs": {"order": 812023}},
-  {"source":
-   {"file":
-    "blueprint/chap-Smooth-purity/sec-Compatibilities/subsec-Change-of-coefficients/proposition-compatibility-purity-change-coefficients/proposition-compatibility-purity-change-coefficients--12.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/proposition-compatibility-purity-change-coefficients--12",
-   "depth": 1,
-   "boundary":
-   [{"role": "of",
-     "id": "proposition-compatibility-purity-change-coefficients--12"}],
-   "body":
-   "By Definition [definition-trace-map], the trace is $\\varepsilon_f\\circ Rf_!(\\gamma_f)$. Scalar extension carries $\\gamma_f$ to the required purity map by clause [proposition-compatibility-purity-change-coefficients--11]. Proposition [proposition-six-operations-change-coefficients] identifies the $Rf_!$ comparison and carries the counit to the counit over the new coefficient ring. Applying these identifications to the composite gives precisely the new trace, proving the statement.\n\n*Source:* the proof of Proposition [proposition-compatibility-purity-change-coefficients].",
-   "attrs": {"order": 812025}},
   {"source":
    {"file":
     "blueprint/chap-Smooth-purity/sec-Compatibilities/subsec-Change-of-coefficients/proposition-compatibility-purity-change-coefficients/proposition-compatibility-purity-change-coefficients--2.proof.md",
@@ -32376,7 +32212,7 @@
    "depth": 1,
    "boundary": [{"role": "of", "id": "proposition-frobenius-local-term-curve"}],
    "body":
-   "Let $i:\\{y\\}\\hookrightarrow X$ and $j:U=X\\setminus\\{y\\}\\hookrightarrow X$.\nWe split $\\psi$ along the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) and compute the two [local\nterms](@definition-trace-class-local-terms) separately.\n\n*Splitting $\\psi$.* Both pieces are stable under $\\Phi_X^m$, and in\nfact $((\\Phi_X^m)^{-1}\\{y\\})_{\\mathrm{red}}=\\{y\\}$. In the enhanced derived\ncategory, the functorial [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) is a two-step filtered\nobject,\n\n$$\nK_U=j_!j^*K\\longrightarrow K\\longrightarrow i_*i^*K\n\\xrightarrow{+1},\n$$\n\nand $\\psi$ induces a coherent map from the $(\\Phi_X^m)^*$-pullback of this\nfiltration to the filtration itself, with induced correspondences\n$\\psi_U$ and $i_*\\psi_{\\bar y}$ on the pieces. This rests on two base\nchange identities. For the open part,\n$(\\Phi_X^m)^*j_!\\simeq j_!(\\Phi_X^m|_U)^*$ by base change along inverse\nimages in the cartesian square. The square for the point, by contrast, is cartesian only after passing to reductions, so there [proper base change](@theorem-proper-base-change-classical-pro) followed by\nnilpotent invariance gives $(\\Phi_X^m)^*i_*\\simeq i_*(\\Phi_X^m|_y)^*$. Both\ncomparisons are mates of the adjunction units for $j$ and $i$ used in the\ntriangle, which is why the induced maps are compatible with the filtration.\n\n*Additivity.* The second half of\nProposition [proposition-additivity-trace-classes] applies to the\ngraph $c_m$, because its hypothesis $\\Phi_X^m(\\{y\\})\\subset\\{y\\}$ holds for\nthe fixed point $y$. It gives\n\n$$\n\\operatorname{LT}_y(\\psi)\n=\\operatorname{LT}_y(\\psi_U)\n+\\operatorname{LT}_y(i_*\\psi_{\\bar y}).\n$$\n\n*The two [local terms](@definition-trace-class-local-terms).* The first term is zero by\nLemma [lemma-vanishing-local-term-zero-stalk], since\n$(K_U)_{\\bar y}=0$. For the second, the description of the closed piece\n$u_Z$ in Proposition [proposition-additivity-trace-classes] shows that\n$i_*\\psi_{\\bar y}$ is the [pushforward](@definition-pushforward-correspondence) along $i$ of the [cohomological\ncorrespondence](@definition-correspondence) $\\psi_{\\bar y}$ on $(y,K_{\\bar y})$ for the identity\ncorrespondence of $y$. Its [local term](@definition-trace-class-local-terms) is therefore\n[$\\operatorname{tr}_A(\\psi_{\\bar y}\\mid K_{\\bar y})$](@definition-categorical-trace), the trace on\nthe perfect complex $K_{\\bar y}$, by the compatibility with proper\npushforward in Theorem [theorem-proper-pushforward-lefschetz-verdier]\nand Lemma [lemma-local-terms-point].",
+   "Let $i:\\{y\\}\\hookrightarrow X$ and $j:U=X\\setminus\\{y\\}\\hookrightarrow X$.\nWe split $\\psi$ along the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) and compute the two [local\nterms](@definition-trace-class-local-terms) separately.\n\n*Splitting $\\psi$.* Both pieces are stable under $\\Phi_X^m$, and in\nfact $((\\Phi_X^m)^{-1}\\{y\\})_{\\mathrm{red}}=\\{y\\}$. Consider the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme)\n\n$$\nK_U=j_!j^*K\\xrightarrow{\\ \\varepsilon\\ }K\\xrightarrow{\\ \\eta\\ }i_*i^*K\n\\xrightarrow{+1}.\n$$\n\nTwo base change identities restrict $\\psi$ to the pieces. For the open part,\n$(\\Phi_X^m)^*j_!\\simeq j_!(\\Phi_X^m|_U)^*$ by base change along inverse\nimages in the cartesian square. The square for the point, by contrast, is cartesian only after passing to reductions, so there [proper base change](@theorem-proper-base-change-classical-pro) followed by\nnilpotent invariance gives $(\\Phi_X^m)^*i_*\\simeq i_*(\\Phi_X^m|_y)^*$. The resulting\ncorrespondences $\\psi_U$ on $K_U$ and $i_*\\psi_{\\bar y}$ on $i_*i^*K$ are the $u_U$ of\nLemma [lemma-lift-correspondence-invariant-decomposition](1) and the $u_Z$ of\nLemma [lemma-closed-piece-pushforward] for the graph $c_m$: they are compatible with $\\psi$\nalong $\\varepsilon$ and $\\eta$. This compatibility is all that the second half of\nProposition [proposition-additivity-trace-classes] needs.\n\n*Additivity.* The second half of\nProposition [proposition-additivity-trace-classes] applies to the\ngraph $c_m$, because its hypothesis $\\Phi_X^m(\\{y\\})\\subset\\{y\\}$ holds for\nthe fixed point $y$. It gives\n\n$$\n\\operatorname{LT}_y(\\psi)\n=\\operatorname{LT}_y(\\psi_U)\n+\\operatorname{LT}_y(i_*\\psi_{\\bar y}).\n$$\n\n*The two [local terms](@definition-trace-class-local-terms).* The first term is zero by\nLemma [lemma-vanishing-local-term-zero-stalk], since\n$(K_U)_{\\bar y}=0$. For the second, the description of the closed piece\n$u_Z$ in Proposition [proposition-additivity-trace-classes] shows that\n$i_*\\psi_{\\bar y}$ is the [pushforward](@definition-pushforward-correspondence) along $i$ of the [cohomological\ncorrespondence](@definition-correspondence) $\\psi_{\\bar y}$ on $(y,K_{\\bar y})$ for the identity\ncorrespondence of $y$. Its [local term](@definition-trace-class-local-terms) is therefore\n[$\\operatorname{tr}_A(\\psi_{\\bar y}\\mid K_{\\bar y})$](@definition-categorical-trace), the trace on\nthe perfect complex $K_{\\bar y}$, by the compatibility with proper\npushforward in Theorem [theorem-proper-pushforward-lefschetz-verdier]\nand Lemma [lemma-local-terms-point].",
    "attrs": {"order": 995}},
   {"source":
    {"file":
@@ -32818,19 +32654,6 @@
    "body":
    "The three kinds of coefficients are reached from finite ones in three\ndifferent ways: $\\mathcal O_E$ by completion, $E$ by inverting $\\ell$, and\n$\\overline{\\mathbf Q}_\\ell$ as a colimit over finite extensions. We treat them in this order,\neach case using the previous one.\n\nLet $\\Lambda=\\mathcal O_E$, and put $C=\\Cone(\\theta(K))$; we must show\n$C=0$. Since the complexes $F(K)$ and $G(K)$ lie in [$\\Dbc(Y,\\mathcal O_E)$](@definition-constructible-sheaves), they are [derived $\\pi_E$-complete](@definition-derived-adic-completeness) by\nProposition [proposition-integral-constructibility-criterion]. Moreover, [derived complete](@definition-derived-adic-completeness) complexes are closed under cones, and so $C$ is [derived complete](@definition-derived-adic-completeness)\ntoo. Derived Nakayama (Lemma [lemma-reduction-derived-nakayama]) therefore reduces $C=0$ to $C/\\pi_E=0$. Now reduction modulo $\\pi_E$ is a change of coefficients along $\\mathcal O_E\\to\\mathcal O_E/\\pi_E$. By the\ncompatibility assumed in the statement, it identifies $\\theta(K)/\\pi_E$\nwith $\\theta_{\\mathcal O_E/\\pi_E}(K/\\pi_E)$. This is an isomorphism by the\nhypothesis for finite rings, applied to $A=\\mathcal O_E/\\pi_E$. Thus\n$C/\\pi_E=0$, and so $C=0$. In particular, the case $E=\\mathbf Q_\\ell$ gives $\\Lambda=\\mathbf Z_\\ell$.\n\nLet $\\Lambda=E$. Here [completeness](@definition-derived-adic-completeness) is of no help, since a complex over\n$E$ is killed by reduction modulo $\\pi_E$. Instead we use integral models.\nBoth $F_E$ and $G_E$ are exact and $\\theta_E$ is a transformation of exact\nfunctors. Hence the objects $K$ for which $\\theta_E(K)$ is an isomorphism\nform a triangulated subcategory. By Lemma [lemma-integral-models](4),\nevery object of [$\\Dbc(X,E)$](@definition-constructible-sheaves) is built by finitely many cones and shifts from\nobjects $K_0[1/\\ell]$ with $K_0\\in\\Dbc(X,\\mathcal O_E)$. It therefore\nsuffices to treat these. Inverting $\\ell$ is the change of coefficients\nalong $\\mathcal O_E\\to E$. By hypothesis, $\\theta_E(K_0[1/\\ell])$ is\ntherefore identified with $\\theta_{\\mathcal O_E}(K_0)[1/\\ell]$. This is an\nisomorphism by the integral case.\n\nLet $\\Lambda=\\overline{\\mathbf Q}_\\ell$. By Proposition [proposition-dctf-x-qbar-2-colimit], every $K$ is\nisomorphic to $K_E\\otimes_E\\overline{\\mathbf Q}_\\ell$ for some finite $E$ and some\n$K_E\\in D^b_{\\mathrm{ctf}}(X,E)$. By hypothesis, applied to $E\\to\\overline{\\mathbf Q}_\\ell$, the map\n$\\theta_{\\overline{\\mathbf Q}_\\ell}(K)$ is identified with $\\theta_E(K_E)\\otimes_E\\overline{\\mathbf Q}_\\ell$, which\nis an isomorphism by the case of $E$. Again $E=\\mathbf Q_\\ell$ is included.",
    "attrs": {"order": 655}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-six-operations-on-Dbctf/sec-Reduction-to-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients--1.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/proposition-isomorphisms-reduce-finite-coefficients--1",
-   "depth": 1,
-   "boundary":
-   [{"role": "of",
-     "id": "proposition-isomorphisms-reduce-finite-coefficients--1"}],
-   "body":
-   "The coefficient comparisons for the six operations are those of Proposition [proposition-six-operations-change-coefficients]. That proposition identifies their units, counits and composition maps after scalar extension. Associativity identifies the tensor comparisons as well. Thus any comparison obtained from the specified units, counits, composition and tensor maps commutes with scalar extension: apply these equalities to each constituent map and then compose them. This verifies the compatibility input without assuming that the comparison itself is an isomorphism.\n\n*Source:* the proof of Proposition [proposition-isomorphisms-reduce-finite-coefficients].",
-   "attrs": {"order": 654003}},
   {"source":
    {"file":
     "blueprint/chap-The-six-operations-on-Dbctf/sec-Reduction-to-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients--2.proof.md",
@@ -36086,7 +35909,7 @@
    "boundary":
    [{"role": "of", "id": "theorem-contracting-correspondences-local-terms"}],
    "body":
-   "We split $K$ by the triangle $j_!j^*K\\to K\\to Ri_*i^*K$ and use\n[additivity of trace classes](@proposition-additivity-trace-classes). The piece supported on $Z$ gives the trace\nof $u_Z$. The piece $j_!j^*K$, on the other hand, has zero trace, which we show by deforming\nto the normal cone.\n\n*Reductions.* We may assume that $W=C$, that $\\Fix(c)=F_0$ and that\nthe ideal inclusions hold on $C$. Indeed, by\nRemark [remark-reduction-connected-fixed-point-scheme], restricting $C$ to $W$\nand removing the other connected components of [$\\Fix(c)$](@definition-correspondence) changes neither\nthe [trace class](@definition-trace-class-local-terms) on $F_0$ nor $u_Z$ near $F_{0,Z}$.\nBy Lemma [lemma-fixed-point-scheme-deformation], the common map\n$\\Fix(c)\\to X$ maps set-theoretically into $Z$. The same lemma shows\nthat after base change from $T$ to $S$ the reduction of the [fixed scheme](@definition-correspondence)\nof the deformed [correspondence](@definition-correspondence) is $(\\Fix(c)\\times S)_{\\mathrm{red}}$, as\nCorollary [corollary-specialization-when-fixed-point-scheme] requires.\n\n*The case $i^*K=0$.* We show that $\\operatorname{Tr}_c(u)=0$. First,\nthe specialized complex vanishes on the zero section,\n\n$$\n\\operatorname{Sp}_{X,Z}(K)|_Z=0,\n$$\n\nbecause Verdier's theorem on the zero section\n(Theorem [theorem-verdier-s-theorem-specialization-zero]) identifies the restriction of\n$\\operatorname{Sp}_{X,Z}(K)$ to the zero section with the restriction\nof $K$ to $Z$, and invariance under the nilpotent thickening\n$Z_{\\mathrm{red}}\\to Z$ passes from $Z$ to $Z_{\\mathrm{red}}$.\n\nNext, consider the leg $\\gamma_2$ of the [correspondence](@definition-correspondence) on the special\nfibre, along which we take ordinary pullback. It maps set-theoretically\ninto the zero section by\nLemma [lemma-normal-cones-contracting-ideals](2). Invariance under\nnilpotent thickenings therefore gives $\\gamma_2^*\\operatorname{Sp}_{X,Z}(K)=0$.\nSo the specialized morphism has zero source, and its trace is zero.\n\nFinally, we relate this trace to [$\\operatorname{Tr}_c(u)$](@definition-trace-class-local-terms). The generic\nfibre of the deformed [correspondence](@definition-correspondence) is $c$ over $\\eta$. So\nProposition [proposition-specialization-trace-class] identifies the\nzero trace with the specialization of the pullback of\n[$\\operatorname{Tr}_c(u)$](@definition-trace-class-local-terms) to the generic fibre. By\nCorollary [corollary-specialization-when-fixed-point-scheme],\n[specialization](@proposition-specialization-trace-class) is the identity under the identifications for constant\nfamilies, and these carry that pullback to [$\\operatorname{Tr}_c(u)$](@definition-trace-class-local-terms).\nHence $\\operatorname{Tr}_c(u)=0$.\n\n*General $K$.* We apply Proposition [proposition-additivity-trace-classes](2)\nto the triangle\n\n$$\nj_!j^*K\\longrightarrow K\\longrightarrow Ri_*i^*K,\n\\qquad j:X\\setminus Z_{\\mathrm{red}}\\hookrightarrow X,\n$$\n\nwhose hypothesis $c_1^{-1}(Z_{\\mathrm{red}})\\subset c_2^{-1}(Z_{\\mathrm{red}})$\nfollows from $I_2\\subset I_1$.\nThe open piece has zero trace by the case just treated, while the closed\ngraded piece is the proper [pushforward](@definition-pushforward-correspondence) of $u_Z$ along $i$ and $i'$, by\nLemma [lemma-closed-piece-pushforward], and\nTheorem [theorem-proper-pushforward-lefschetz-verdier] identifies its trace with the\n[pushforward](@definition-pushforward-correspondence) of the [trace class](@definition-trace-class-local-terms) of $u_Z$.\nTo compare with $F_0$, note that the map $h_{F_0}$ is an isomorphism after reduction, because [$\\Fix(c)$](@definition-correspondence) lies\nin $c_1^{-1}(Z)$ set-theoretically by\nLemma [lemma-fixed-point-scheme-deformation]. This proves the displayed formula.\nIf $F_0$ is proper, then so is $F_{0,Z}$, and pushing both sides forward to\n$\\operatorname{Spec}k$ and composing with the trace map of\nDefinition [definition-trace-class-local-terms] gives the equality of\n[local terms](@definition-trace-class-local-terms).",
+   "We split $K$ by the triangle $j_!j^*K\\to K\\to Ri_*i^*K$ and use\n[additivity of trace classes](@proposition-additivity-trace-classes). The piece supported on $Z$ gives the trace\nof $u_Z$. The piece $j_!j^*K$, on the other hand, has zero trace, which we show by deforming\nto the normal cone.\n\n*Reductions.* We may assume that $W=C$, that $\\Fix(c)=F_0$ and that\nthe ideal inclusions hold on $C$. Indeed, by\nRemark [remark-reduction-connected-fixed-point-scheme], restricting $C$ to $W$\nand removing the other connected components of [$\\Fix(c)$](@definition-correspondence) changes neither\nthe [trace class](@definition-trace-class-local-terms) on $F_0$ nor $u_Z$ near $F_{0,Z}$.\nBy Lemma [lemma-fixed-point-scheme-deformation], the common map\n$\\Fix(c)\\to X$ maps set-theoretically into $Z$. The same lemma shows\nthat after base change from $T$ to $S$ the reduction of the [fixed scheme](@definition-correspondence)\nof the deformed [correspondence](@definition-correspondence) is $(\\Fix(c)\\times S)_{\\mathrm{red}}$, as\nCorollary [corollary-specialization-when-fixed-point-scheme] requires.\n\n*The case $i^*K=0$.* We show that $\\operatorname{Tr}_c(u)=0$. First,\nthe specialized complex vanishes on the zero section,\n\n$$\n\\operatorname{Sp}_{X,Z}(K)|_Z=0,\n$$\n\nbecause Verdier's theorem on the zero section\n(Theorem [theorem-verdier-s-theorem-specialization-zero]) identifies the restriction of\n$\\operatorname{Sp}_{X,Z}(K)$ to the zero section with the restriction\nof $K$ to $Z$, and invariance under the nilpotent thickening\n$Z_{\\mathrm{red}}\\to Z$ passes from $Z$ to $Z_{\\mathrm{red}}$.\n\nNext, consider the leg $\\gamma_2$ of the [correspondence](@definition-correspondence) on the special\nfibre, along which we take ordinary pullback. It maps set-theoretically\ninto the zero section by\nLemma [lemma-normal-cones-contracting-ideals](2). Invariance under\nnilpotent thickenings therefore gives $\\gamma_2^*\\operatorname{Sp}_{X,Z}(K)=0$.\nSo the specialized morphism has zero source, and its trace is zero.\n\nFinally, we relate this trace to [$\\operatorname{Tr}_c(u)$](@definition-trace-class-local-terms). The generic\nfibre of the deformed [correspondence](@definition-correspondence) is $c$ over $\\eta$. So\nProposition [proposition-specialization-trace-class] identifies the\nzero trace with the specialization of the pullback of\n[$\\operatorname{Tr}_c(u)$](@definition-trace-class-local-terms) to the generic fibre. By\nCorollary [corollary-specialization-when-fixed-point-scheme],\n[specialization](@proposition-specialization-trace-class) is the identity under the identifications for constant\nfamilies, and these carry that pullback to [$\\operatorname{Tr}_c(u)$](@definition-trace-class-local-terms).\nHence $\\operatorname{Tr}_c(u)=0$.\n\n*General $K$.* We apply Proposition [proposition-additivity-trace-classes](2)\nto the triangle\n\n$$\nj_!j^*K\\longrightarrow K\\longrightarrow Ri_*i^*K,\n\\qquad j:X\\setminus Z_{\\mathrm{red}}\\hookrightarrow X,\n$$\n\nwhose hypothesis $c_1^{-1}(Z_{\\mathrm{red}})\\subset c_2^{-1}(Z_{\\mathrm{red}})$\nfollows from $I_2\\subset I_1$.\nThe open piece has zero trace by the case just treated, while the closed\npiece is the proper [pushforward](@definition-pushforward-correspondence) of $u_Z$ along $i$ and $i'$, by\nLemma [lemma-closed-piece-pushforward], and\nTheorem [theorem-proper-pushforward-lefschetz-verdier] identifies its trace with the\n[pushforward](@definition-pushforward-correspondence) of the [trace class](@definition-trace-class-local-terms) of $u_Z$.\nTo compare with $F_0$, note that the map $h_{F_0}$ is an isomorphism after reduction, because [$\\Fix(c)$](@definition-correspondence) lies\nin $c_1^{-1}(Z)$ set-theoretically by\nLemma [lemma-fixed-point-scheme-deformation]. This proves the displayed formula.\nIf $F_0$ is proper, then so is $F_{0,Z}$, and pushing both sides forward to\n$\\operatorname{Spec}k$ and composing with the trace map of\nDefinition [definition-trace-class-local-terms] gives the equality of\n[local terms](@definition-trace-class-local-terms).",
    "attrs": {"order": 1713}},
   {"source":
    {"file":
@@ -37603,7 +37426,7 @@
    "boundary":
    [{"role": "of", "id": "theorem-smooth-purity-all-admissible-coefficients"}],
    "body":
-   "We recall $\\gamma_f$ for each kind of coefficient ring, prove the trace\nnormalization (1) first with finite and then with integral coefficients,\nand cite (2)–(4).\n\n*The isomorphisms $\\gamma_f$.* For finite $A$ it is $\\gamma_{f,A}$ of\nProposition [proposition-smooth-purity-finite-coefficients]. For $\\mathcal O_E$\n(and $\\mathbf Z_\\ell$) it is $R\\varprojlim$ of the map on towers\n(9.19), which is an isomorphism with target [$f^!$](@theorem-existence-exceptional-inverse-image) by\nProposition [proposition-sp-integral-adjunction]. For $E$ (and $\\mathbf Q_\\ell$) it is the\ninverse of the counit-preserving isomorphism of\nProposition [proposition-sp-unique-adjoint] between [$f^!$](@theorem-existence-exceptional-inverse-image) and the right adjoint\nof Proposition [proposition-sp-rational]. For $\\overline{\\mathbf Q}_\\ell$ it is the\nextension of scalars along $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ of the canonical integral\norientation $\\gamma_{f,\\mathbf Z_\\ell}(\\mathbf Z_{\\ell,Y})$, followed by the tensor map\n$\\mu_K$ (Subsection [subsec-Field-coefficients]). In\nevery case, therefore, $\\gamma_f$ is natural in $K$.\n\n*Property (1), finite coefficients.* Here (1) holds because the\norientation obtained from the diagonal agrees on the chart $\\mathbf A^1_Y$\nwith the one given by the adjunction in coordinates, whose counit at the\nconstant sheaf is [$\\operatorname{Tr}_p$](@definition-trace-map-affine-line) (the comparison following\nProposition [proposition-relative-dualizing-complex]).\n\n*Property (1), integral and rational coefficients.* For\n$\\Lambda=\\mathcal O_E$ we write the left side $\\phi$ of (1) as\n$u\\circ\\operatorname{Tr}_p$ and show that $u=1$ by reducing modulo $\\ell^n$.\n\nFirst, the trace map [$\\operatorname{Tr}_p$](@definition-trace-map-affine-line) of\n(9.1) is an isomorphism, and this is what\nmakes $u$ well defined. Its reduction modulo $\\ell$ is the trace map with\ncoefficients $\\mathcal O_E/\\ell$, because the trace of\nProposition [proposition-ell-adic-cycle-class-diagonal] lifts the\nfinite ones, and this reduction is an isomorphism. Indeed, it is obtained by\n[extension of scalars](@definition-sp-scalar-extension) along the free map $\\mathbf Z/\\ell\\to\\mathcal O_E/\\ell$\nfrom the trace map with coefficients $\\mathbf Z/\\ell$, which is an\nisomorphism (Section [sec-The-trace-map-of-affine-space]). So the cone $C$ of\n[$\\operatorname{Tr}_p$](@definition-trace-map-affine-line) has $C/\\ell=0$, and hence\n$C/\\pi_E=(C/\\ell)\\otimes^{\\mathbf L}_{\\mathcal O_E/\\ell}\\mathcal O_E/\\pi_E=0$.\nSince the source and target of [$\\operatorname{Tr}_p$](@definition-trace-map-affine-line) lie in\n[$\\Dbc(Y,\\mathcal O_E)$](@definition-constructible-sheaves), the complex $C$ is [derived complete](@definition-derived-adic-completeness), and derived Nakayama\n(Lemma [lemma-reduction-derived-nakayama]) gives $C=0$. Thus\n$\\phi=u\\circ\\operatorname{Tr}_p$ for a unique endomorphism $u$ of\n[$\\mathcal O_{E,Y}$](@lemma-comparison-completed-coefficients), that is, for an element\n$u\\in H^0(Y,\\mathcal O_E)=\\varprojlim_nH^0(Y,\\mathcal O_E/\\ell^n)$.\n\nNext, we show that $u\\equiv1$ modulo $\\ell^n$ for every $n$, so that $u=1$.\nThe trace part of\nProposition [proposition-compatibility-purity-change-coefficients] for\n$\\mathcal O_E\\to\\mathcal O_E/\\ell^n$ shows that the reduction of $\\phi$\nmodulo $\\ell^n$ is the left side of (1) with coefficients\n$\\mathcal O_E/\\ell^n$, which by the finite case equals the trace map with\nthese coefficients. This is also the reduction of [$\\operatorname{Tr}_p$](@definition-trace-map-affine-line),\nand that reduction is an isomorphism. Hence $u\\equiv1$ modulo $\\ell^n$.\nFor $E$ and $\\overline{\\mathbf Q}_\\ell$ both sides are obtained from the integral ones by inverting\n$\\ell$, respectively by extending scalars along $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$.\n\n*Properties (2)–(4).* These are\nPropositions [proposition-compatibility-purity-base-change],\n[proposition-compatibility-purity-composition]\nand [proposition-compatibility-purity-change-coefficients].",
+   "We recall $\\gamma_f$ for each kind of coefficient ring, prove the trace\nnormalization (1) first with finite and then with integral coefficients,\nand cite (2)–(4).\n\n*The isomorphisms $\\gamma_f$.* For finite $A$ it is $\\gamma_{f,A}$ of\nProposition [proposition-smooth-purity-finite-coefficients]. For $\\mathcal O_E$\n(and $\\mathbf Z_\\ell$) it is $R\\varprojlim$ of the map on towers\n(9.19), which is an isomorphism with target [$f^!$](@theorem-existence-exceptional-inverse-image) by\nProposition [proposition-sp-integral-adjunction]. For $E$ (and $\\mathbf Q_\\ell$) it is the\ninverse of the counit-preserving isomorphism of\nProposition [proposition-sp-unique-adjoint] between [$f^!$](@theorem-existence-exceptional-inverse-image) and the right adjoint\nof Proposition [proposition-sp-rational]. For $\\overline{\\mathbf Q}_\\ell$ it is the\nextension of scalars along $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ of the canonical integral\norientation $\\gamma_{f,\\mathbf Z_\\ell}(\\mathbf Z_{\\ell,Y})$, followed by the tensor map\n$\\mu_K$ (Subsection [subsec-Field-coefficients]). In\nevery case, therefore, $\\gamma_f$ is natural in $K$.\n\n*Property (1), finite coefficients.* Here (1) holds because the\norientation obtained from the diagonal agrees on the chart $\\mathbf A^1_Y$\nwith the one given by the adjunction in coordinates, whose counit at the\nconstant sheaf is [$\\operatorname{Tr}_p$](@definition-trace-map-affine-line) (the comparison following\nProposition [proposition-relative-dualizing-complex]).\n\n*Property (1), integral and rational coefficients.* For\n$\\Lambda=\\mathcal O_E$ we write the left side $\\phi$ of (1) as\n$u\\circ\\operatorname{Tr}_p$ and show that $u=1$ by reducing modulo $\\ell^n$.\n\nFirst, the trace map [$\\operatorname{Tr}_p$](@definition-trace-map-affine-line) of\n(9.1) is an isomorphism, and this is what\nmakes $u$ well defined. Its reduction modulo $\\ell$ is the trace map with\ncoefficients $\\mathcal O_E/\\ell$, because the trace of\nProposition [proposition-ell-adic-cycle-class-diagonal] lifts the\nfinite ones, and this reduction is an isomorphism. Indeed, it is obtained by\n[extension of scalars](@definition-sp-scalar-extension) along the free map $\\mathbf Z/\\ell\\to\\mathcal O_E/\\ell$\nfrom the trace map with coefficients $\\mathbf Z/\\ell$, which is an\nisomorphism (Section [sec-The-trace-map-of-affine-space]). So the cone $C$ of\n[$\\operatorname{Tr}_p$](@definition-trace-map-affine-line) has $C/\\ell=0$, and hence\n$C/\\pi_E=(C/\\ell)\\otimes^{\\mathbf L}_{\\mathcal O_E/\\ell}\\mathcal O_E/\\pi_E=0$.\nSince the source and target of [$\\operatorname{Tr}_p$](@definition-trace-map-affine-line) lie in\n[$\\Dbc(Y,\\mathcal O_E)$](@definition-constructible-sheaves), the complex $C$ is [derived complete](@definition-derived-adic-completeness), and derived Nakayama\n(Lemma [lemma-reduction-derived-nakayama]) gives $C=0$. Thus\n$\\phi=u\\circ\\operatorname{Tr}_p$ for a unique endomorphism $u$ of\n[$\\mathcal O_{E,Y}$](@lemma-comparison-completed-coefficients), that is, for an element\n$u\\in H^0(Y,\\mathcal O_E)=\\varprojlim_nH^0(Y,\\mathcal O_E/\\ell^n)$.\n\nNext, we show that $u\\equiv1$ modulo $\\ell^n$ for every $n$, so that $u=1$.\nThe trace part of\nProposition [proposition-compatibility-purity-change-coefficients] for\n$\\mathcal O_E\\to\\mathcal O_E/\\ell^n$ shows that the reduction of $\\phi$\nmodulo $\\ell^n$ is the left side of (1) with coefficients\n$\\mathcal O_E/\\ell^n$, which by the finite case equals the trace map with\nthese coefficients. This is also the reduction of [$\\operatorname{Tr}_p$](@definition-trace-map-affine-line),\nand that reduction is an isomorphism. Hence $u\\equiv1$ modulo $\\ell^n$.\nFor $E$ both sides are obtained from the integral ones by inverting $\\ell$. Over\n$\\overline{\\mathbf Q}_\\ell$ property (1) is not asserted.\n\n*Properties (2)–(4).* These are\nPropositions [proposition-compatibility-purity-base-change],\n[proposition-compatibility-purity-composition]\nand [proposition-compatibility-purity-change-coefficients].",
    "attrs": {"order": 816}},
   {"source":
    {"file":
@@ -37722,19 +37545,6 @@
    "body":
    "The purity map over $E$ is obtained from the one over $\\mathcal O_E$ by inverting $\\ell$, and the affine-line trace over $E$ is the extension of scalars of the one over $\\mathcal O_E$. Proposition [proposition-compatibility-purity-change-coefficients] for $\\mathcal O_E\\to E$ identifies these maps, and Proposition [proposition-six-operations-change-coefficients] identifies the counit and $Rp_!$ comparison. Apply scalar extension to the equality $\\varepsilon_p\\circ Rp_!(\\gamma_p)=\\operatorname{Tr}_p$ of clause [theorem-smooth-purity-all-admissible-coefficients--6]. After those identifications, it is exactly the equality of this clause.\n\n*Source:* the proof of Proposition [proposition-compatibility-purity-change-coefficients].",
    "attrs": {"order": 731015}},
-  {"source":
-   {"file":
-    "blueprint/chap-Smooth-purity/sec-Statement/theorem-smooth-purity-all-admissible-coefficients/theorem-smooth-purity-all-admissible-coefficients--8.proof.md",
-    "anonymous": false},
-   "kind": "proof",
-   "id": "proof/theorem-smooth-purity-all-admissible-coefficients--8",
-   "depth": 1,
-   "boundary":
-   [{"role": "of",
-     "id": "theorem-smooth-purity-all-admissible-coefficients--8"}],
-   "body":
-   "The purity map over $\\overline{\\mathbf Q}_\\ell$ is the extension of scalars along $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ of the integral isomorphism $\\gamma_{p,\\mathbf Z_\\ell}$, and the affine-line trace over $\\overline{\\mathbf Q}_\\ell$ is the extension of scalars of $\\operatorname{Tr}_p$ over $\\mathbf Z_\\ell$. Proposition [proposition-compatibility-purity-change-coefficients] for $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ identifies the purity maps, and Proposition [proposition-six-operations-change-coefficients] identifies the counit and $Rp_!$ comparison. Apply scalar extension to the equality $\\varepsilon_p\\circ Rp_!(\\gamma_p)=\\operatorname{Tr}_p$ of clause [theorem-smooth-purity-all-admissible-coefficients--6] for $E=\\mathbf Q_\\ell$. After those identifications, it is exactly the equality of this clause.\n\n*Source:* the proof of Proposition [proposition-compatibility-purity-change-coefficients].",
-   "attrs": {"order": 731017}},
   {"source":
    {"file":
     "blueprint/chap-Smooth-purity/sec-Statement/theorem-smooth-purity-all-admissible-coefficients/theorem-smooth-purity-all-admissible-coefficients--9.proof.md",
@@ -38468,7 +38278,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "Let $c:C\\to X\\times X$ be a [correspondence](@definition-correspondence).\n\n1. Let $\\mathcal K$ be a finitely filtered complex on $X$ with\n   underlying complex $K$ and graded pieces $K_a$ in [$D^b_{\\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves), and let\n   $\\tilde u:c_2^*\\mathcal K\\to c_1^!\\mathcal K$ be a [cohomological\n   correspondence](@definition-correspondence) in the filtered derived category, with underlying\n   [correspondence](@definition-correspondence) $u$ on $K$ and graded pieces $u_a$ on $K_a$. Then\n   $$\n   \\operatorname{Tr}_c(u)=\\sum_a\\operatorname{Tr}_c(u_a)\n   \\quad\\text{in }H^0(\\Fix(c),\\omega_{\\Fix(c)}).\n   $$\n2. Let $i:Z\\to X$ be a closed immersion with open complement $U$ such\n   that $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$, let $K\\in D^b_{\\mathrm{ctf}}(X,A)$, and let\n   $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$. Then\n   $$\n   \\operatorname{Tr}_c(u)=\\operatorname{Tr}_c(u_U)+\\operatorname{Tr}_c(u_Z),\n   $$\n   where $u_U$ and $u_Z$ are the graded pieces of the lift of\n   Lemma [lemma-lift-correspondence-invariant-decomposition], and $u_Z$\n   is the [pushforward](@definition-pushforward-correspondence) along $i$ and $C_Z\\to C$ of the [correspondence](@definition-correspondence)\n   $u_{|Z}$ on $(Z,i^*K)$ for $c_Z:C_Z=(c_1^{-1}(Z))_{\\mathrm{red}}\\to\nZ\\times Z$ (Lemma [lemma-closed-piece-pushforward]).",
+   "Let $c:C\\to X\\times X$ be a [correspondence](@definition-correspondence).\n\n1. Let $K'\\xrightarrow{\\varepsilon}K\\xrightarrow{\\eta}K''\\to K'[1]$ be a distinguished\n   triangle in [$D^b_{\\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves), let $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$,\n   and let $u'$ and $u''$ be [cohomological correspondences](@definition-correspondence) on $(X,K')$ and $(X,K'')$ with\n   $$\n   u\\circ c_2^*(\\varepsilon)=c_1^!(\\varepsilon)\\circ u',\\qquad\n   u''\\circ c_2^*(\\eta)=c_1^!(\\eta)\\circ u.\n   $$\n   Suppose that there are no nonzero morphisms\n   $$\n   Rc_!A_C\\to(K''\\boxtimes\\mathbb D_XK')[-1],\\quad\n   K'\\boxtimes\\mathbb D_XK\\to(K''\\boxtimes\\mathbb D_XK')[-1],\\quad\n   K\\boxtimes\\mathbb D_XK''\\to(K''\\boxtimes\\mathbb D_XK')[-1],\\quad\n   (K'\\boxtimes\\mathbb D_XK'')[1]\\to R\\Delta_{X*}\\omega_X\n   $$\n   in $D^b_{\\mathrm{ctf}}(X\\times X,A)$. Then\n   $$\n   \\operatorname{Tr}_c(u)=\\operatorname{Tr}_c(u')+\\operatorname{Tr}_c(u'')\n   \\quad\\text{in }H^0(\\Fix(c),\\omega_{\\Fix(c)}).\n   $$\n2. Let $i:Z\\to X$ be a closed immersion with open complement $U$ such\n   that $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$, let $K\\in D^b_{\\mathrm{ctf}}(X,A)$, and let\n   $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$. Then\n   $$\n   \\operatorname{Tr}_c(u)=\\operatorname{Tr}_c(u_U)+\\operatorname{Tr}_c(u_Z),\n   $$\n   where $u_U$ is the [cohomological correspondence](@definition-correspondence) on $K_U$ of\n   Lemma [lemma-lift-correspondence-invariant-decomposition], and $u_Z$\n   is the [pushforward](@definition-pushforward-correspondence) along $i$ and $C_Z\\to C$ of the restriction\n   $u_{|Z}$ of $u$ to $c_Z:C_Z=(c_1^{-1}(Z))_{\\mathrm{red}}\\to\nZ\\times Z$ (Lemma [lemma-closed-piece-pushforward]).",
    "attrs":
    {"title": "Additivity of trace classes",
     "order": 943,
@@ -38486,7 +38296,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "Let $\\mathcal K$ be a finitely filtered complex on $X$ with\nunderlying complex $K$ and graded pieces $K_a$ in $D^b_{\\mathrm{ctf}}(X,A)$, and let\n$\\tilde u:c_2^*\\mathcal K\\to c_1^!\\mathcal K$ be a cohomological\ncorrespondence in the filtered derived category, with underlying\ncorrespondence $u$ on $K$ and graded pieces $u_a$ on $K_a$. Then\n\n$$\n\\operatorname{Tr}_c(u)=\\sum_a\\operatorname{Tr}_c(u_a)\n\\quad\\text{in }H^0(\\Fix(c),\\omega_{\\Fix(c)}).\n$$",
+   "Let $K'\\xrightarrow{\\varepsilon}K\\xrightarrow{\\eta}K''\\to K'[1]$ be a distinguished\ntriangle in $D^b_{\\mathrm{ctf}}(X,A)$, let $u$ be a cohomological correspondence on $(X,K)$,\nand let $u'$ and $u''$ be cohomological correspondences on $(X,K')$ and $(X,K'')$ with\n\n$$\nu\\circ c_2^*(\\varepsilon)=c_1^!(\\varepsilon)\\circ u',\\qquad\nu''\\circ c_2^*(\\eta)=c_1^!(\\eta)\\circ u.\n$$\n\nSuppose that there are no nonzero morphisms\n\n$$\nRc_!A_C\\to(K''\\boxtimes\\mathbb D_XK')[-1],\\quad\nK'\\boxtimes\\mathbb D_XK\\to(K''\\boxtimes\\mathbb D_XK')[-1],\\quad\nK\\boxtimes\\mathbb D_XK''\\to(K''\\boxtimes\\mathbb D_XK')[-1],\\quad\n(K'\\boxtimes\\mathbb D_XK'')[1]\\to R\\Delta_{X*}\\omega_X\n$$\n\nin $D^b_{\\mathrm{ctf}}(X\\times X,A)$. Then\n\n$$\n\\operatorname{Tr}_c(u)=\\operatorname{Tr}_c(u')+\\operatorname{Tr}_c(u'')\n\\quad\\text{in }H^0(\\Fix(c),\\omega_{\\Fix(c)}).\n$$",
    "attrs":
    {"title": "Additivity of trace classes (1)",
     "order": 943002,
@@ -38503,7 +38313,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "Let $i:Z\\to X$ be a closed immersion with open complement $U$ such\nthat $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$, let $K\\in D^b_{\\mathrm{ctf}}(X,A)$, and let\n$u$ be a cohomological correspondence on $(X,K)$. Then\n\n$$\n\\operatorname{Tr}_c(u)=\\operatorname{Tr}_c(u_U)+\\operatorname{Tr}_c(u_Z),\n$$\n\nwhere $u_U$ and $u_Z$ are the graded pieces of the lift of\nLemma [lemma-lift-correspondence-invariant-decomposition], and $u_Z$\nis the pushforward along $i$ and $C_Z\\to C$ of the correspondence\n$u_{|Z}$ on $(Z,i^*K)$ for $c_Z:C_Z=(c_1^{-1}(Z))_{\\mathrm{red}}\\to\nZ\\times Z$ (Lemma [lemma-closed-piece-pushforward]).",
+   "Let $i:Z\\to X$ be a closed immersion with open complement $U$ such\nthat $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$, let $K\\in D^b_{\\mathrm{ctf}}(X,A)$, and let\n$u$ be a cohomological correspondence on $(X,K)$. Then\n\n$$\n\\operatorname{Tr}_c(u)=\\operatorname{Tr}_c(u_U)+\\operatorname{Tr}_c(u_Z),\n$$\n\nwhere $u_U$ is the cohomological correspondence on $K_U$ of\nLemma [lemma-lift-correspondence-invariant-decomposition], and $u_Z$\nis the pushforward along $i$ and $C_Z\\to C$ of the restriction\n$u_{|Z}$ of $u$ to $c_Z:C_Z=(c_1^{-1}(Z))_{\\mathrm{red}}\\to\nZ\\times Z$ (Lemma [lemma-closed-piece-pushforward]).",
    "attrs":
    {"title": "Additivity of trace classes (2)",
     "order": 943004,
@@ -39501,7 +39311,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "Let $f:X\\to Y$ be smooth of pure relative dimension $d$, let\n$\\Lambda\\to\\Lambda'$ be one of the coefficient maps $A\\to B$ of finite rings,\n$\\mathcal O_E\\to\\mathcal O_E/\\ell^n$, $\\mathcal O_E\\to E$ and\n$\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ of\nProposition [proposition-six-operations-change-coefficients], and let\n$K\\in D^b_{\\mathrm{ctf}}(Y,\\Lambda)$. Then the change-of-coefficients isomorphism\n$(f^!K)_{\\Lambda'}\\to f^!(K_{\\Lambda'})$ carries\n$(\\gamma_{f,\\Lambda}(K))_{\\Lambda'}$ to $\\gamma_{f,\\Lambda'}(K_{\\Lambda'})$, the\nsources being identified by the [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.\nThe same holds for the [trace maps](@definition-trace-map): the [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for\n[$Rf_!$](@proposition-construction-independence-rf-shriek) carries $(\\operatorname{Tr}_{f,\\Lambda}(K))_{\\Lambda'}$ to\n$\\operatorname{Tr}_{f,\\Lambda'}(K_{\\Lambda'})$.",
+   "Let $f:X\\to Y$ be smooth of pure relative dimension $d$, let\n$\\Lambda\\to\\Lambda'$ be one of the coefficient maps $A\\to B$ of finite rings,\n$\\mathcal O_E\\to\\mathcal O_E/\\ell^n$, $\\mathcal O_E\\to E$ and\n$\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ of\nProposition [proposition-six-operations-change-coefficients], and let\n$K\\in D^b_{\\mathrm{ctf}}(Y,\\Lambda)$. Then the change-of-coefficients isomorphism\n$(f^!K)_{\\Lambda'}\\to f^!(K_{\\Lambda'})$ carries\n$(\\gamma_{f,\\Lambda}(K))_{\\Lambda'}$ to $\\gamma_{f,\\Lambda'}(K_{\\Lambda'})$, the\nsources being identified by the [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.\nFor the coefficient maps other than $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ the same holds for the\n[trace maps](@definition-trace-map): the [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for\n[$Rf_!$](@proposition-construction-independence-rf-shriek) carries $(\\operatorname{Tr}_{f,\\Lambda}(K))_{\\Lambda'}$ to\n$\\operatorname{Tr}_{f,\\Lambda'}(K_{\\Lambda'})$.\nFor $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ the trace compatibility holds as well, since\n$\\operatorname{Tr}_f=\\varepsilon_f\\circ Rf_!(\\gamma_f)$ and both factors commute with extension of\nscalars; it is used in the proof of Theorem [theorem-poincare-duality], but Lean does not state it.",
    "attrs":
    {"title": "Compatibility of purity with change of coefficients",
     "order": 812,
@@ -39557,20 +39367,6 @@
      "AlgebraicGeometry.ProEtale.CondensedRing.IsCanonicalSmoothOrientation",
      "AlgebraicGeometry.ProEtale.CondensedRing.isCanonicalSmoothOrientation_smoothOrientationOfSmooth"],
     "aliases": ["bp-r244-11"]}},
-  {"source":
-   {"file":
-    "blueprint/chap-Smooth-purity/sec-Compatibilities/subsec-Change-of-coefficients/proposition-compatibility-purity-change-coefficients/proposition-compatibility-purity-change-coefficients--12.md",
-    "anonymous": false},
-   "kind": "proposition",
-   "id": "proposition-compatibility-purity-change-coefficients--12",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "Assume $\\Lambda=\\mathbf Z_\\ell$ and $\\Lambda'=\\overline{\\mathbf Q}_\\ell$. The coefficient comparison for $Rf_!$ carries $(\\operatorname{Tr}_{f,\\Lambda}(K))_{\\Lambda'}$ to $\\operatorname{Tr}_{f,\\Lambda'}(K_{\\Lambda'})$.",
-   "attrs":
-   {"title": "Trace: passage to the algebraic closure",
-    "order": 812024,
-    "aliases": ["bp-r244-12"]}},
   {"source":
    {"file":
     "blueprint/chap-Smooth-purity/sec-Compatibilities/subsec-Change-of-coefficients/proposition-compatibility-purity-change-coefficients/proposition-compatibility-purity-change-coefficients--2.md",
@@ -42370,21 +42166,12 @@
    "body":
    "For each admissible $\\Lambda$ let\n$F_\\Lambda,G_\\Lambda:D^b_{\\mathrm{ctf}}(X,\\Lambda)\\to D^b_{\\mathrm{ctf}}(Y,\\Lambda)$ be exact\nfunctors and $\\theta_\\Lambda:F_\\Lambda\\to G_\\Lambda$ a natural\ntransformation of exact functors. Assume that for each coefficient map\n$\\Lambda\\to\\Lambda'$ of Proposition [proposition-six-operations-change-coefficients] there are\nisomorphisms $F_\\Lambda(K)\\otimes\\Lambda'\\simeq F_{\\Lambda'}(K\\otimes\\Lambda')$\nand $G_\\Lambda(K)\\otimes\\Lambda'\\simeq G_{\\Lambda'}(K\\otimes\\Lambda')$ carrying\n$\\theta_\\Lambda(K)\\otimes\\Lambda'$ to $\\theta_{\\Lambda'}(K\\otimes\\Lambda')$. This\nholds, by Proposition [proposition-six-operations-change-coefficients], whenever $F$, $G$ and $\\theta$ are\nbuilt from the six operations, their units and counits and [base change\nmaps](@definition-pro-etale-base-change-map), covariantly in $K$. If\n$\\theta_A(K)$ is an isomorphism for every finite ring $A$ and every\n$K\\in D^b_{\\mathrm{ctf}}(X,A)$, then $\\theta_\\Lambda(K)$ is an isomorphism for every\nadmissible $\\Lambda$ and every $K\\in D^b_{\\mathrm{ctf}}(X,\\Lambda)$.",
    "attrs":
-   {"title": "Isomorphisms reduce to finite coefficients", "order": 654}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-six-operations-on-Dbctf/sec-Reduction-to-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients--1.md",
-    "anonymous": false},
-   "kind": "proposition",
-   "id": "proposition-isomorphisms-reduce-finite-coefficients--1",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "The scalar-compatibility hypothesis in this source block holds whenever $F,G,\\theta$ are built, covariantly in $K$, from the six operations, their units and counits, and base-change maps.",
-   "attrs":
-   {"title": "Compatibility supplied by the six operations",
-    "order": 654002,
-    "aliases": ["bp-r199-1"]}},
+   {"title": "Isomorphisms reduce to finite coefficients",
+    "order": 654,
+    "lean":
+    ["AlgebraicGeometry.ProEtale.CondensedRing.isIso_of_isIso_etaleReduction_map",
+     "AlgebraicGeometry.ProEtale.isIso_app_of_squareCompatible_extendScalars",
+     "AlgebraicGeometry.ProEtale.isIso_app_of_squareCompatible_constructibleToPadicAlgCl"]}},
   {"source":
    {"file":
     "blueprint/chap-The-six-operations-on-Dbctf/sec-Reduction-to-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients--2.md",
@@ -49612,7 +49399,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "Fix a cartesian square\n\n$$\n\\begin{CD}\nX' @>{g'}>> X\\\\\n@V{f'}VV @VV{f}V\\\\\nY' @>{g}>> Y,\n\\end{CD}\n$$\n\nwith $f$ smooth of pure relative dimension $d$, and a map $A\\to B$ of\nfinite commutative rings killed by a power of $\\ell$. A subscript $B$\ndenotes extension of scalars, as in\nDefinition [definition-sp-scalar-extension].\n\n**Base change.** The statement of\nProposition [proposition-compatibility-purity-base-change] needs an\n[exceptional base change isomorphism](@definition-exceptional-base-change-map) for $\\mathbf Z_\\ell$. It is obtained as a limit of\nthe finite ones, and the limit exists once the finite isomorphisms commute\nwith the reduction maps, that is, once base change commutes with change of\ncoefficients. To state this we name the four comparison maps\ninvolved. For $M\\in D^b_{\\mathrm{ctf}}(X_{\\mathrm{pro}\\acute{e}t},A)$ and $K\\in D^b_{\\mathrm{ctf}}(Y_{\\mathrm{pro}\\acute{e}t},A)$, let\n$b^f(M):(Rf_{!,A}M)_B\\xrightarrow{\\sim}Rf_{!,B}M_B$ and\n$c^f(K):(f_A^!K)_B\\xrightarrow{\\sim}f_B^!K_B$ be the change-of-coefficients\nmaps of Lemma [lemma-sp-reduction]. With\n$g'^*:D^b_{\\mathrm{ctf}}(X_{\\mathrm{pro}\\acute{e}t},A)\\to D^b_{\\mathrm{ctf}}(X'_{\\mathrm{pro}\\acute{e}t},A)$ and\n$g^*:D^b_{\\mathrm{ctf}}(Y_{\\mathrm{pro}\\acute{e}t},A)\\to D^b_{\\mathrm{ctf}}(Y'_{\\mathrm{pro}\\acute{e}t},A)$, let\n$\\beta_{f,A}(M):g^*Rf_{!,A}M\\xrightarrow{\\sim}Rf'_{!,A}g'^*M$ be\nthe base change map for compact support, and let\n$e_{f,A}(K):g'^*f_A^!K\\xrightarrow{\\sim}f'^!_Ag^*K$ be the\n[exceptional base change isomorphism](@definition-exceptional-base-change-map) of\nProposition [proposition-exceptional-inverse-image-smooth-morphism](3). The claim is\n\n$$\n\\beta_{f,B}(M_B)\\circ g^*(b^f(M))\n=b^{f'}(g'^*M)\\circ\\bigl(\\beta_{f,A}(M)\\bigr)_B,\n\\tag{9.22}\n$$\n\n$$\nc^{f'}(g^*K)\\circ(e_{f,A}(K))_B\n=e_{f,B}(K_B)\\circ g'^*c^f(K).\n\\tag{9.23}\n$$\n\nBoth identities say that two ways of passing from $(A,Y)$ to $(B,Y')$\ngive the same map: changing coefficients first and then base, or the other\nway round. We prove the first by splitting [$Rf_!$](@proposition-construction-independence-rf-shriek) into an open and a proper\npart, and deduce the second from the first by transposition.\n\nTo prove (9.22), choose a compactification\n$f=\\bar f\\circ j$ and pull it back to $Y'$. Since $b$ and $\\beta$ for $f$\nare the composites of those for $j$ and for $\\bar f$, it suffices to treat\nthese two cases. For the open immersion $j$, extension by zero commutes\nwith pullback and with [extension of scalars](@definition-sp-scalar-extension), and both sides of\n(9.22) are this identification. For the proper map $\\bar f$, both $b^{\\bar f}$ and [proper base change](@theorem-proper-base-change-classical-pro) are\ntransposes of the counit of $L\\bar f^*\\dashv R\\bar f_*$, the first after\n[extension of scalars](@definition-sp-scalar-extension) and the second after pullback; here we work on the derived\ncategories of sheaves of $A$-modules on the [pro-étale sites](@definition-small-pro-etale-site). Therefore\nboth sides of (9.22) transpose to the\npulled-back counit with scalars extended.\n\nFor the second identity, recall that $c^f$ and $e_{f,A}$ are defined by\ntransposing the counit composed with $(b^f)^{-1}$, respectively with\n$\\beta_{f,A}^{-1}$ (see (9.16)). Transposing both\nsides of (9.23) under\n$Rf'_{!,B}\\dashv f'^!_B$ thus gives two maps\n$Rf'_{!,B}\\bigl(g'^*((f_A^!K)_B)\\bigr)\\to g^*K_B$. Each is built from the\ncounit $\\varepsilon_{f,A}(K)$, the comparisons $b$ and the base change\nmaps $\\beta$, and the counit commutes with [extension of scalars](@definition-sp-scalar-extension) and with\npullback. By naturality of $b$ and $\\beta$, the two maps therefore agree\nonce (9.22) holds.\n\nThese two identities let us assemble the finite base change maps into a\nsingle map of towers. Its levels are linked by the change-of-coefficients\nmaps along $\\mathcal O_E/\\ell^{n+1}\\to\\mathcal O_E/\\ell^n$.\n\nLet $E/\\mathbf Q_\\ell$ be a finite extension and work in the category of\ntowers of (9.18). Extension by zero and proper\nbase change define $\\beta_{f,\\bullet}:g^*Rf_{!,\\bullet}\\to Rf'_{!,\\bullet}g'^*$,\nand transposing $g^*(\\varepsilon_{f,\\bullet})\\circ\\beta_{f,\\bullet}^{-1}$\nunder the adjunction on towers for $f'$ defines\n$e_{f,\\bullet}:g'^*f_\\bullet^!\\to f'^!_\\bullet g^*$. At\nlevel $n$ these are $\\beta_{f,\\mathcal O_E/\\ell^n}$ and the [exceptional\nbase change map](@definition-exceptional-base-change-map) with coefficients $\\mathcal O_E/\\ell^n$, so they are\nisomorphisms; for the second, this is\nProposition [proposition-exceptional-inverse-image-smooth-morphism](3) with\n$\\Lambda=\\mathcal O_E/\\ell^n$. Moreover, the transition maps of [$f_\\bullet^!$](@proposition-sp-tower-geometric) are\ninduced by the change-of-coefficients maps $c$\n(Proposition [proposition-sp-tower-geometric]), and by\n(9.23) the levels of $e_{f,\\bullet}$\ncommute with them. So $e_{f,\\bullet}$ is an isomorphism of functors on\ntowers. In particular, for a normalized tower $K_\\bullet$ both\n$g'^*f_\\bullet^!K_\\bullet$ and $f'^!_\\bullet g^*K_\\bullet$\nare normalized.\n\nThe functors $\\operatorname{red}$ of Lemma [lemma-sp-tower-adjunction-foundation]\ncarry the maps over $\\mathcal O_E$ (base change, composition, counits and\ntransposes) to the maps on towers. We check this in steps. First, the functor\n[$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) is a derived pullback of ringed topoi, so it\ncommutes with $g^*$ by associativity of derived pullbacks, and it commutes\nwith extension by zero because the right adjoints commute. Next, for proper\n$\\bar f$, the comparison\n$\\operatorname{red}_YR\\bar f_*M\\to R\\bar f_{*,\\bullet}\\operatorname{red}_XM$ is the\ntranspose of [$\\operatorname{red}_X$](@lemma-sp-tower-adjunction-foundation) of the counit of $\\bar f^*\\dashv R\\bar f_*$,\nand its level $n$ is the change-of-coefficients map of\nLemma [lemma-change-coefficients-direct-image] for\n$\\mathcal O_E\\to\\mathcal O_E/\\ell^n$. As evaluations detect isomorphisms,\nthe comparison is an isomorphism for $M\\in\\Dbc(X,\\mathcal O_E)$. Composing\nwith the compatibility with $j_!$ we obtain the comparison\n$\\operatorname{red}_YRf_{!,\\mathcal O_E}M\\simeq Rf_{!,\\bullet}\\operatorname{red}_XM$\nfor a compactification $f=\\bar f\\circ j$. The formal argument in the proof of\nProposition [proposition-six-operations-change-coefficients] shows that,\nunder these comparisons, [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries the unit and counit of\n$\\bar f^*\\dashv R\\bar f_*$ over $\\mathcal O_E$ to the unit and counit on towers.\nSince the base change and composition isomorphisms of\nProposition [proposition-composition-base-change-rf-shriek] are composites\nof such units and counits and of the identifications of pullbacks and of\nextensions by zero, [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries them, with coefficients\n$\\mathcal O_E$, to $\\beta_{f,\\bullet}$ and to the corresponding composition\nisomorphisms on towers. For the counit, the adjunction of\nProposition [proposition-sp-integral-adjunction] is transported from the\nadjunction on towers, so [$\\operatorname{red}_Y$](@lemma-sp-tower-adjunction-foundation) carries\n$\\varepsilon_f(K)$ to $\\varepsilon_{f,\\bullet}(\\operatorname{red}_YK)$, once the\nsources are identified by this comparison and by the isomorphism\n$\\operatorname{red}_Xf^!_{\\mathcal O_E}K\\simeq f^!_\\bullet\\operatorname{red}_YK$\nof its proof. Since a transpose is determined by the counit, [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation)\nalso carries transposes under $Rf_{!,\\mathcal O_E}\\dashv f^!_{\\mathcal O_E}$ to\ntransposes on towers. Finally, by\nLemma [lemma-sp-tower-adjunction-foundation], $\\operatorname{red}$ is an\nequivalence on [$\\Dbc(-,\\mathcal O_E)$](@definition-constructible-sheaves) whose inverse is $R\\varprojlim$. A\nmorphism of [$\\Dbc(-,\\mathcal O_E)$](@definition-constructible-sheaves) is therefore $R\\varprojlim$ of its image under\n[$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation), up to the unit isomorphisms\n$M\\simeq R\\varprojlim\\operatorname{red}M$.\n\nLet $K\\in\\Dbc(Y,\\mathcal O_E)$, and let\n$\\operatorname{red}_YK=(K/\\ell^n)_n$ be its tower of reductions\n(Lemma [lemma-sp-tower-adjunction-foundation]). Since inverse image commutes\nwith reduction modulo $\\ell^n$, and\n$f_{\\mathcal O_E}^!K\\simeq R\\varprojlim_nf_{\\mathcal O_E/\\ell^n}^!(K/\\ell^n)$\nby Proposition [proposition-sp-integral-adjunction] and\n(9.20), both sides below are $R\\varprojlim_n$\nof the corresponding terms at level $n$ for $K/\\ell^n$. Applying\n$R\\varprojlim$ to $e_{f,\\bullet}$ at [$\\operatorname{red}_YK$](@lemma-sp-tower-adjunction-foundation) we obtain the\nintegral [exceptional base change isomorphism](@definition-exceptional-base-change-map)\n\n$$\ng'^{*}f_{\\mathcal O_E}^{!}K\n\\xrightarrow{\\sim}f'^{!}_{\\mathcal O_E}g^{*}K;\n\\tag{9.24}\n$$\n\nfor $E=\\mathbf Q_\\ell$ the coefficients are $\\mathbf Z_\\ell$. With coefficients $E$ and $\\overline{\\mathbf Q}_\\ell$\nwe define exceptional base change by inverting $\\ell$ in\n(9.24) on integral models and then extending\nscalars from a finite extension of $\\mathbf Q_\\ell$. This is possible because $f^*$,\n[$f^!$](@theorem-existence-exceptional-inverse-image) and [$Rf_!$](@proposition-construction-independence-rf-shriek) with these coefficients are obtained from the integral\nfunctors in the same way (Proposition [proposition-sp-rational] and\nTheorem [theorem-sp-qbar]).\n\nIn each case the map obtained is the exceptional base change map of\nDefinition [definition-exceptional-base-change-map]. For $\\mathcal O_E$,\nthe map of the definition is the transpose under\n$Rf'_{!,\\mathcal O_E}\\dashv f'^!_{\\mathcal O_E}$ of\n$g^*(\\varepsilon_f(K))\\circ\\beta^{-1}$. By the preceding paragraph,\n[$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries this composite to\n$g^*(\\varepsilon_{f,\\bullet})\\circ\\beta_{f,\\bullet}^{-1}$ at\n[$\\operatorname{red}_YK$](@lemma-sp-tower-adjunction-foundation), and it carries the transpose to the transpose on\ntowers, which is $e_{f,\\bullet}(\\operatorname{red}_YK)$. Hence the map of\nthe definition is $R\\varprojlim$ of $e_{f,\\bullet}(\\operatorname{red}_YK)$,\nthat is, (9.24). For $E$ and $\\overline{\\mathbf Q}_\\ell$ we argue in\nthe same way, with extension of scalars along $\\mathcal O_E\\to E$ and\n$E\\to\\overline{\\mathbf Q}_\\ell$ in place of [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation). Indeed, extension of scalars commutes\nwith $g^*$, extension by zero and $R\\bar f_*$ through the\nchange-of-coefficients maps of\nDefinition [definition-change-of-coefficients-maps], and by\nProposition [proposition-six-operations-change-coefficients] it carries the\nunits and counits of $\\bar f^*\\dashv R\\bar f_*$ and of $Rf_!\\dashv f^!$ to\nthe corresponding units and counits. So it carries the base change maps for\n[$Rf_!$](@proposition-construction-independence-rf-shriek), the counits, and therefore the [exceptional base change maps](@definition-exceptional-base-change-map) over\n$\\mathcal O_E$ to those over $E$. In the same way those over a finite\nextension of $\\mathbf Q_\\ell$ go to those over $\\overline{\\mathbf Q}_\\ell$.\n\nSince the [exceptional base change map](@definition-exceptional-base-change-map) is an isomorphism for every\nadmissible coefficient ring, we can state that [$\\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) commutes with it.\nFor $g$ the inclusion of a closed point $y$ of $Y$, this says that\n[$\\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) restricts on the fibre $X_y$ to the isomorphism [$\\gamma$](@theorem-smooth-purity-all-admissible-coefficients) of the\nsmooth $\\kappa(y)$-scheme $X_y$.",
+   "Fix a cartesian square\n\n$$\n\\begin{CD}\nX' @>{g'}>> X\\\\\n@V{f'}VV @VV{f}V\\\\\nY' @>{g}>> Y,\n\\end{CD}\n$$\n\nwith $f$ smooth of pure relative dimension $d$, and a map $A\\to B$ of\nfinite commutative rings killed by a power of $\\ell$. A subscript $B$\ndenotes extension of scalars, as in\nDefinition [definition-sp-scalar-extension].\n\n**Base change.** The statement of\nProposition [proposition-compatibility-purity-base-change] needs an\n[exceptional base change isomorphism](@definition-exceptional-base-change-map) for $\\mathbf Z_\\ell$. It is obtained as a limit of\nthe finite ones, and the limit exists once the finite isomorphisms commute\nwith the reduction maps, that is, once base change commutes with change of\ncoefficients. To state this we name the four comparison maps\ninvolved. For $M\\in D^b_{\\mathrm{ctf}}(X_{\\mathrm{pro}\\acute{e}t},A)$ and $K\\in D^b_{\\mathrm{ctf}}(Y_{\\mathrm{pro}\\acute{e}t},A)$, let\n$b^f(M):(Rf_{!,A}M)_B\\xrightarrow{\\sim}Rf_{!,B}M_B$ and\n$c^f(K):(f_A^!K)_B\\xrightarrow{\\sim}f_B^!K_B$ be the change-of-coefficients\nmaps of Lemma [lemma-sp-reduction]. With\n$g'^*:D^b_{\\mathrm{ctf}}(X_{\\mathrm{pro}\\acute{e}t},A)\\to D^b_{\\mathrm{ctf}}(X'_{\\mathrm{pro}\\acute{e}t},A)$ and\n$g^*:D^b_{\\mathrm{ctf}}(Y_{\\mathrm{pro}\\acute{e}t},A)\\to D^b_{\\mathrm{ctf}}(Y'_{\\mathrm{pro}\\acute{e}t},A)$, let\n$\\beta_{f,A}(M):g^*Rf_{!,A}M\\xrightarrow{\\sim}Rf'_{!,A}g'^*M$ be\nthe base change map for compact support, and let\n$e_{f,A}(K):g'^*f_A^!K\\xrightarrow{\\sim}f'^!_Ag^*K$ be the\n[exceptional base change isomorphism](@definition-exceptional-base-change-map) of\nProposition [proposition-exceptional-inverse-image-smooth-morphism](3). The claim is\n\n$$\n\\beta_{f,B}(M_B)\\circ g^*(b^f(M))\n=b^{f'}(g'^*M)\\circ\\bigl(\\beta_{f,A}(M)\\bigr)_B,\n\\tag{9.22}\n$$\n\n$$\nc^{f'}(g^*K)\\circ(e_{f,A}(K))_B\n=e_{f,B}(K_B)\\circ g'^*c^f(K).\n\\tag{9.23}\n$$\n\nBoth identities say that two ways of passing from $(A,Y)$ to $(B,Y')$\ngive the same map: changing coefficients first and then base, or the other\nway round. We prove the first by splitting [$Rf_!$](@proposition-construction-independence-rf-shriek) into an open and a proper\npart, and deduce the second from the first by transposition.\n\nTo prove (9.22), choose a compactification\n$f=\\bar f\\circ j$ and pull it back to $Y'$. Since $b$ and $\\beta$ for $f$\nare the composites of those for $j$ and for $\\bar f$, it suffices to treat\nthese two cases. For the open immersion $j$, extension by zero commutes\nwith pullback and with [extension of scalars](@definition-sp-scalar-extension), and both sides of\n(9.22) are this identification. For the proper map $\\bar f$, both $b^{\\bar f}$ and [proper base change](@theorem-proper-base-change-classical-pro) are\ntransposes of the counit of $L\\bar f^*\\dashv R\\bar f_*$, the first after\n[extension of scalars](@definition-sp-scalar-extension) and the second after pullback; here we work on the derived\ncategories of sheaves of $A$-modules on the [pro-étale sites](@definition-small-pro-etale-site). Therefore\nboth sides of (9.22) transpose to the\npulled-back counit with scalars extended.\n\nFor the second identity, recall that $c^f$ and $e_{f,A}$ are defined by\ntransposing the counit composed with $(b^f)^{-1}$, respectively with\n$\\beta_{f,A}^{-1}$ (see (9.16)). Transposing both\nsides of (9.23) under\n$Rf'_{!,B}\\dashv f'^!_B$ thus gives two maps\n$Rf'_{!,B}\\bigl(g'^*((f_A^!K)_B)\\bigr)\\to g^*K_B$. Each is built from the\ncounit $\\varepsilon_{f,A}(K)$, the comparisons $b$ and the base change\nmaps $\\beta$, and the counit commutes with [extension of scalars](@definition-sp-scalar-extension) and with\npullback. By naturality of $b$ and $\\beta$, the two maps therefore agree\nonce (9.22) holds.\n\nThese two identities let us assemble the finite base change maps into a\nsingle map of towers. Its levels are linked by the change-of-coefficients\nmaps along $\\mathcal O_E/\\ell^{n+1}\\to\\mathcal O_E/\\ell^n$.\n\nLet $E/\\mathbf Q_\\ell$ be a finite extension and work in the category of\ntowers of (9.18). Extension by zero and proper\nbase change define $\\beta_{f,\\bullet}:g^*Rf_{!,\\bullet}\\to Rf'_{!,\\bullet}g'^*$,\nand transposing $g^*(\\varepsilon_{f,\\bullet})\\circ\\beta_{f,\\bullet}^{-1}$\nunder the adjunction on towers for $f'$ defines\n$e_{f,\\bullet}:g'^*f_\\bullet^!\\to f'^!_\\bullet g^*$. At\nlevel $n$ these are $\\beta_{f,\\mathcal O_E/\\ell^n}$ and the [exceptional\nbase change map](@definition-exceptional-base-change-map) with coefficients $\\mathcal O_E/\\ell^n$, so they are\nisomorphisms; for the second, this is\nProposition [proposition-exceptional-inverse-image-smooth-morphism](3) with\n$\\Lambda=\\mathcal O_E/\\ell^n$. Moreover, the transition maps of [$f_\\bullet^!$](@proposition-sp-tower-geometric) are\ninduced by the change-of-coefficients maps $c$\n(Proposition [proposition-sp-tower-geometric]), and by\n(9.23) the levels of $e_{f,\\bullet}$\ncommute with them. So $e_{f,\\bullet}$ is an isomorphism of functors on\ntowers. In particular, for a normalized tower $K_\\bullet$ both\n$g'^*f_\\bullet^!K_\\bullet$ and $f'^!_\\bullet g^*K_\\bullet$\nare normalized.\n\nThe functors $\\operatorname{red}$ of Lemma [lemma-sp-tower-adjunction-foundation]\ncarry the maps over $\\mathcal O_E$ (base change, composition, counits and\ntransposes) to the maps on towers. We check this in steps. First, the functor\n[$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) is a derived pullback of ringed topoi, so it\ncommutes with $g^*$ by associativity of derived pullbacks, and it commutes\nwith extension by zero because the right adjoints commute. Next, for proper\n$\\bar f$, the comparison\n$\\operatorname{red}_YR\\bar f_*M\\to R\\bar f_{*,\\bullet}\\operatorname{red}_XM$ is the\ntranspose of [$\\operatorname{red}_X$](@lemma-sp-tower-adjunction-foundation) of the counit of $\\bar f^*\\dashv R\\bar f_*$,\nand its level $n$ is the change-of-coefficients map of\nLemma [lemma-change-coefficients-direct-image] for\n$\\mathcal O_E\\to\\mathcal O_E/\\ell^n$. As evaluations detect isomorphisms,\nthe comparison is an isomorphism for $M\\in\\Dbc(X,\\mathcal O_E)$. Composing\nwith the compatibility with $j_!$ we obtain the comparison\n$\\operatorname{red}_YRf_{!,\\mathcal O_E}M\\simeq Rf_{!,\\bullet}\\operatorname{red}_XM$\nfor a compactification $f=\\bar f\\circ j$. The formal argument in the proof of\nProposition [proposition-six-operations-change-coefficients] shows that,\nunder these comparisons, [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries the unit and counit of\n$\\bar f^*\\dashv R\\bar f_*$ over $\\mathcal O_E$ to the unit and counit on towers.\nSince the base change and composition isomorphisms of\nProposition [proposition-composition-base-change-rf-shriek] are composites\nof such units and counits and of the identifications of pullbacks and of\nextensions by zero, [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries them, with coefficients\n$\\mathcal O_E$, to $\\beta_{f,\\bullet}$ and to the corresponding composition\nisomorphisms on towers. For the counit, the adjunction of\nProposition [proposition-sp-integral-adjunction] is transported from the\nadjunction on towers, so [$\\operatorname{red}_Y$](@lemma-sp-tower-adjunction-foundation) carries\n$\\varepsilon_f(K)$ to $\\varepsilon_{f,\\bullet}(\\operatorname{red}_YK)$, once the\nsources are identified by this comparison and by the isomorphism\n$\\operatorname{red}_Xf^!_{\\mathcal O_E}K\\simeq f^!_\\bullet\\operatorname{red}_YK$\nof its proof. Since a transpose is determined by the counit, [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation)\nalso carries transposes under $Rf_{!,\\mathcal O_E}\\dashv f^!_{\\mathcal O_E}$ to\ntransposes on towers. Finally, by\nLemma [lemma-sp-tower-adjunction-foundation], $\\operatorname{red}$ is an\nequivalence on [$\\Dbc(-,\\mathcal O_E)$](@definition-constructible-sheaves) whose inverse is $R\\varprojlim$. A\nmorphism of [$\\Dbc(-,\\mathcal O_E)$](@definition-constructible-sheaves) is therefore $R\\varprojlim$ of its image under\n[$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation), up to the unit isomorphisms\n$M\\simeq R\\varprojlim\\operatorname{red}M$.\n\nLet $K\\in\\Dbc(Y,\\mathcal O_E)$, and let\n$\\operatorname{red}_YK=(K/\\ell^n)_n$ be its tower of reductions\n(Lemma [lemma-sp-tower-adjunction-foundation]). Since inverse image commutes\nwith reduction modulo $\\ell^n$, and\n$f_{\\mathcal O_E}^!K\\simeq R\\varprojlim_nf_{\\mathcal O_E/\\ell^n}^!(K/\\ell^n)$\nby Proposition [proposition-sp-integral-adjunction] and\n(9.20), both sides below are $R\\varprojlim_n$\nof the corresponding terms at level $n$ for $K/\\ell^n$. Applying\n$R\\varprojlim$ to $e_{f,\\bullet}$ at [$\\operatorname{red}_YK$](@lemma-sp-tower-adjunction-foundation) we obtain the\nintegral [exceptional base change isomorphism](@definition-exceptional-base-change-map)\n\n$$\ng'^{*}f_{\\mathcal O_E}^{!}K\n\\xrightarrow{\\sim}f'^{!}_{\\mathcal O_E}g^{*}K;\n\\tag{9.24}\n$$\n\nfor $E=\\mathbf Q_\\ell$ the coefficients are $\\mathbf Z_\\ell$. With coefficients $E$\nwe define exceptional base change by inverting $\\ell$ in\n(9.24) on integral models. This is possible because $f^*$,\n[$f^!$](@theorem-existence-exceptional-inverse-image) and [$Rf_!$](@proposition-construction-independence-rf-shriek) with coefficients $E$ are the integral functors with $\\ell$\ninverted (Proposition [proposition-sp-rational]). With coefficients $\\overline{\\mathbf Q}_\\ell$ nothing\nhas to be assembled: [$\\Dbc(X,\\overline{\\mathbf Q}_\\ell)$](@definition-constructible-sheaves) consists of modules over the condensed ring\n$\\overline{\\mathbf Q}_\\ell$ itself, on which $f^*$, [$Rf_!$](@proposition-construction-independence-rf-shriek) and [$f^!$](@theorem-existence-exceptional-inverse-image) are defined directly, and\nthe exceptional base change map is the one of\nDefinition [definition-exceptional-base-change-map] for these functors. No colimit over finite\nextensions of $\\mathbf Q_\\ell$ and no compatibility between them is needed. That it\nis an isomorphism for smooth $f$ follows from\nProposition [proposition-compatibility-purity-base-change] below, whose proof over $\\overline{\\mathbf Q}_\\ell$ does not\nuse it: with the sources identified, the map is $\\gamma_{f'}(g^*K)\\circ\\bigl(g'^*\\gamma_f(K)\\bigr)^{-1}$, a composite of isomorphisms.\n\nIn each case the map obtained is the exceptional base change map of\nDefinition [definition-exceptional-base-change-map]. For $\\mathcal O_E$,\nthe map of the definition is the transpose under\n$Rf'_{!,\\mathcal O_E}\\dashv f'^!_{\\mathcal O_E}$ of\n$g^*(\\varepsilon_f(K))\\circ\\beta^{-1}$. By the preceding paragraph,\n[$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries this composite to\n$g^*(\\varepsilon_{f,\\bullet})\\circ\\beta_{f,\\bullet}^{-1}$ at\n[$\\operatorname{red}_YK$](@lemma-sp-tower-adjunction-foundation), and it carries the transpose to the transpose on\ntowers, which is $e_{f,\\bullet}(\\operatorname{red}_YK)$. Hence the map of\nthe definition is $R\\varprojlim$ of $e_{f,\\bullet}(\\operatorname{red}_YK)$,\nthat is, (9.24). For $E$ we argue in\nthe same way, with extension of scalars along $\\mathcal O_E\\to E$ in place of [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation). Indeed, extension of scalars commutes\nwith $g^*$, extension by zero and $R\\bar f_*$ through the\nchange-of-coefficients maps of\nDefinition [definition-change-of-coefficients-maps], and by\nProposition [proposition-six-operations-change-coefficients] it carries the\nunits and counits of $\\bar f^*\\dashv R\\bar f_*$ and of $Rf_!\\dashv f^!$ to\nthe corresponding units and counits. So it carries the base change maps for\n[$Rf_!$](@proposition-construction-independence-rf-shriek), the counits, and therefore the [exceptional base change maps](@definition-exceptional-base-change-map) over\n$\\mathcal O_E$ to those over $E$. In the same way extension of scalars along\n$\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ carries those over $\\mathbf Z_\\ell$ to those over $\\overline{\\mathbf Q}_\\ell$, which\nare defined directly with the functors over $\\overline{\\mathbf Q}_\\ell$.\n\nWith the [exceptional base change map](@definition-exceptional-base-change-map) in place for every\nadmissible coefficient ring, we can state that [$\\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) commutes with it.\nFor $g$ the inclusion of a closed point $y$ of $Y$, this says that\n[$\\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) restricts on the fibre $X_y$ to the isomorphism [$\\gamma$](@theorem-smooth-purity-all-admissible-coefficients) of the\nsmooth $\\kappa(y)$-scheme $X_y$.",
    "attrs": {"title": "Base change and composition (1)", "order": 797}},
   {"source":
    {"file":
@@ -49623,7 +49410,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "**Composition.** For composition we again fix the composition\nisomorphisms for [$f^!$](@theorem-existence-exceptional-inverse-image) with every coefficient ring before comparing the maps\n[$\\gamma$](@theorem-smooth-purity-all-admissible-coefficients). From now on, $g$ no longer denotes the base change in a square: let\n$X\\xrightarrow{f}Y\\xrightarrow{g}Z$ be smooth of pure relative dimensions\n$d$ and $e$. Composing the finite adjunctions, we identify\n[$(g\\circ f)_A^!$](@theorem-existence-exceptional-inverse-image) with $f_A^!g_A^!$, compatibly with\n$R(g\\circ f)_{!,A}\\simeq Rg_{!,A}Rf_{!,A}$, and the counit of the\ncomposite adjunction is the composite of the two counits.\n\nThe change-of-coefficients maps are compatible with composition: for $M\\in D^b_{\\mathrm{ctf}}(X_{\\mathrm{pro}\\acute{e}t},A)$ and\n$K\\in D^b_{\\mathrm{ctf}}(Z_{\\mathrm{pro}\\acute{e}t},A)$,\n\n$$\nb^{g\\circ f}(M)=Rg_{!,B}(b^f(M))\\circ b^g(Rf_{!,A}M),\n\\qquad\nc^{g\\circ f}(K)=f_B^!c^g(K)\\circ c^f(g_A^!K).\n$$\n\nThe first identity holds on each free term of a resolution of $B$ over $A$,\nsince the composition isomorphism is natural, and the totalization in\nLemma [lemma-sp-reduction] extends it to arbitrary $A\\to B$. We get the\nsecond by transposing under the composite adjunction.\n\nOn towers, the composition isomorphism for $Rf_{!,\\bullet}$ is built from\nthe same constructions. The isomorphism\n$(g\\circ f)^!_\\bullet\\simeq f^!_\\bullet g^!_\\bullet$ is the isomorphism of\nright adjoints given by the composite adjunction on towers. Since evaluation at\nlevel $n$ carries the counits on towers to the finite counits\n(Proposition [proposition-sp-tower-geometric]), the level $n$ of\nthese isomorphisms is the finite one, and by the identities above they commute\nwith the transition maps, which are built from $b$ and $c$. Applying\n$R\\varprojlim$ gives the integral composition isomorphisms\n\n$$\nR(g\\circ f)_{!,\\mathcal O_E}\\simeq Rg_{!,\\mathcal O_E}Rf_{!,\\mathcal O_E},\n\\qquad\n(g\\circ f)_{\\mathcal O_E}^{!}\\simeq f_{\\mathcal O_E}^{!}g_{\\mathcal O_E}^{!},\n$$\n\nbetween [$\\Dbc(X,\\mathcal O_E)$](@definition-constructible-sheaves) and [$\\Dbc(Z,\\mathcal O_E)$](@definition-constructible-sheaves); for $E=\\mathbf Q_\\ell$ the\ncoefficients are $\\mathbf Z_\\ell$. As for base change, inverting $\\ell$ and extending\nscalars give the composition isomorphisms with coefficients $E$ and $\\overline{\\mathbf Q}_\\ell$.\nThese isomorphisms $(g\\circ f)^!\\simeq f^!g^!$ are the composition isomorphisms of\nProposition [proposition-composition-open-restriction-compactifications-f](1).\nIndeed, the isomorphism of that proposition is characterized by the following\nproperty: it carries the counit of $R(g\\circ f)_!\\dashv(g\\circ f)^!$,\ncomposed with the composition isomorphism for [$Rf_!$](@proposition-construction-independence-rf-shriek), to the composite of\nthe counits for $f$ and $g$. By [uniqueness of adjoints](@proposition-sp-unique-adjoint) it therefore\nsuffices to check this property for every coefficient ring. With finite\ncoefficients it holds by definition. On towers the composition isomorphism\nis the one of the composite adjunction, so in $D(\\operatorname{Tow})$ it\ncarries the counit on towers of $g\\circ f$ to the composite of the counits\non towers. By the comparison following the construction of $e_{f,\\bullet}$\nin Subsection [subsec-Base-change-and-composition], [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries the counits\nand the composition isomorphism for [$Rf_!$](@proposition-construction-independence-rf-shriek) with coefficients $\\mathcal O_E$\nto those on towers, and applying $R\\varprojlim$ gives the property over\n$\\mathcal O_E$. Similarly, the same comparison shows that extension of scalars along\n$\\mathcal O_E\\to E$ and $E\\to\\overline{\\mathbf Q}_\\ell$ carries the counits and the\ncomposition isomorphisms for [$Rf_!$](@proposition-construction-independence-rf-shriek) to the corresponding ones, which gives\nthe property over $E$ and $\\overline{\\mathbf Q}_\\ell$.\n\nWith these composition isomorphisms in place for every coefficient ring,\nthe statement takes the following form. In topological terms it says that\nthe orientation of a composite of submersions is the product of the\norientations.",
+   "**Composition.** For composition we again fix the composition\nisomorphisms for [$f^!$](@theorem-existence-exceptional-inverse-image) with every coefficient ring before comparing the maps\n[$\\gamma$](@theorem-smooth-purity-all-admissible-coefficients). From now on, $g$ no longer denotes the base change in a square: let\n$X\\xrightarrow{f}Y\\xrightarrow{g}Z$ be smooth of pure relative dimensions\n$d$ and $e$. Composing the finite adjunctions, we identify\n[$(g\\circ f)_A^!$](@theorem-existence-exceptional-inverse-image) with $f_A^!g_A^!$, compatibly with\n$R(g\\circ f)_{!,A}\\simeq Rg_{!,A}Rf_{!,A}$, and the counit of the\ncomposite adjunction is the composite of the two counits.\n\nThe change-of-coefficients maps are compatible with composition: for $M\\in D^b_{\\mathrm{ctf}}(X_{\\mathrm{pro}\\acute{e}t},A)$ and\n$K\\in D^b_{\\mathrm{ctf}}(Z_{\\mathrm{pro}\\acute{e}t},A)$,\n\n$$\nb^{g\\circ f}(M)=Rg_{!,B}(b^f(M))\\circ b^g(Rf_{!,A}M),\n\\qquad\nc^{g\\circ f}(K)=f_B^!c^g(K)\\circ c^f(g_A^!K).\n$$\n\nThe first identity holds on each free term of a resolution of $B$ over $A$,\nsince the composition isomorphism is natural, and the totalization in\nLemma [lemma-sp-reduction] extends it to arbitrary $A\\to B$. We get the\nsecond by transposing under the composite adjunction.\n\nOn towers, the composition isomorphism for $Rf_{!,\\bullet}$ is built from\nthe same constructions. The isomorphism\n$(g\\circ f)^!_\\bullet\\simeq f^!_\\bullet g^!_\\bullet$ is the isomorphism of\nright adjoints given by the composite adjunction on towers. Since evaluation at\nlevel $n$ carries the counits on towers to the finite counits\n(Proposition [proposition-sp-tower-geometric]), the level $n$ of\nthese isomorphisms is the finite one, and by the identities above they commute\nwith the transition maps, which are built from $b$ and $c$. Applying\n$R\\varprojlim$ gives the integral composition isomorphisms\n\n$$\nR(g\\circ f)_{!,\\mathcal O_E}\\simeq Rg_{!,\\mathcal O_E}Rf_{!,\\mathcal O_E},\n\\qquad\n(g\\circ f)_{\\mathcal O_E}^{!}\\simeq f_{\\mathcal O_E}^{!}g_{\\mathcal O_E}^{!},\n$$\n\nbetween [$\\Dbc(X,\\mathcal O_E)$](@definition-constructible-sheaves) and [$\\Dbc(Z,\\mathcal O_E)$](@definition-constructible-sheaves); for $E=\\mathbf Q_\\ell$ the\ncoefficients are $\\mathbf Z_\\ell$. As for base change, inverting $\\ell$ gives the composition\nisomorphisms with coefficients $E$. With coefficients $\\overline{\\mathbf Q}_\\ell$ they are, as with finite\ncoefficients, the isomorphisms of right adjoints given by the composite adjunction\n$R(g\\circ f)_!\\simeq Rg_!Rf_!\\dashv f^!g^!$ of the functors over $\\overline{\\mathbf Q}_\\ell$ themselves.\nThese isomorphisms $(g\\circ f)^!\\simeq f^!g^!$ are the composition isomorphisms of\nProposition [proposition-composition-open-restriction-compactifications-f](1).\nIndeed, the isomorphism of that proposition is characterized by the following\nproperty: it carries the counit of $R(g\\circ f)_!\\dashv(g\\circ f)^!$,\ncomposed with the composition isomorphism for [$Rf_!$](@proposition-construction-independence-rf-shriek), to the composite of\nthe counits for $f$ and $g$. By [uniqueness of adjoints](@proposition-sp-unique-adjoint) it therefore\nsuffices to check this property for every coefficient ring. With finite\ncoefficients it holds by definition. On towers the composition isomorphism\nis the one of the composite adjunction, so in $D(\\operatorname{Tow})$ it\ncarries the counit on towers of $g\\circ f$ to the composite of the counits\non towers. By the comparison following the construction of $e_{f,\\bullet}$\nin Subsection [subsec-Base-change-and-composition], [$\\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries the counits\nand the composition isomorphism for [$Rf_!$](@proposition-construction-independence-rf-shriek) with coefficients $\\mathcal O_E$\nto those on towers, and applying $R\\varprojlim$ gives the property over\n$\\mathcal O_E$. Similarly, the same comparison shows that extension of scalars along\n$\\mathcal O_E\\to E$ carries the counits and the\ncomposition isomorphisms for [$Rf_!$](@proposition-construction-independence-rf-shriek) to the corresponding ones, which gives\nthe property over $E$. Over $\\overline{\\mathbf Q}_\\ell$ the property holds by definition, as with finite\ncoefficients, and extension of scalars along $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$ carries the integral\ncounits and composition isomorphisms to those over $\\overline{\\mathbf Q}_\\ell$.\n\nWith these composition isomorphisms in place for every coefficient ring,\nthe statement takes the following form. In topological terms it says that\nthe orientation of a composite of submersions is the product of the\norientations.",
    "attrs": {"title": "Base change and composition (2)", "order": 800}},
   {"source":
    {"file":
@@ -50127,19 +49914,8 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "To compute [local terms](@definition-trace-class-local-terms), we cut $K$ into pieces along a decomposition of\n$X$ into an open and a closed part, both invariant under the\n[correspondence](@definition-correspondence). For this the [trace class](@definition-trace-class-local-terms) must be additive. For\nthe trace of an endomorphism of a perfect complex, additivity says that\na block triangular matrix has trace equal to the sum of the traces of\nits diagonal blocks. By Remark [remark-coherent-additivity] it can\nonly be expected for filtrations lifted to the filtered derived\ncategory. The [trace class](@definition-trace-class-local-terms) needs the same care, and we lift each step of\nthe construction of the [trace morphism](@definition-trace-morphism) to filtered complexes.\n\nIn a two-step filtration, for example, a filtered [correspondence](@definition-correspondence) is a\nblock triangular matrix\n$\\left(\\begin{smallmatrix}u_0&*\\\\0&u_1\\end{smallmatrix}\\right)$ whose\noff-diagonal entry has weight $1$. Since [$\\omega_X$](@definition-verdier-dual-evaluation) sits in filtration degree\n$0$, the [trace class](@definition-trace-class-local-terms) does not see this entry\n(Lemma [lemma-filtered-trace-morphism] below).\n\nThe operations that enter the\n[trace morphism](@definition-trace-morphism) have filtered versions, with explicit formulas for their\ngraded pieces. We use finite decreasing filtrations, the convolution filtration on tensor\nproducts, and the filtration on internal Hom given by\n\n$$\nF^r\\mathcal Hom(\\mathcal M,\\mathcal N)\n=\\{v:v(F^a\\mathcal M)\\subset F^{a+r}\\mathcal N\n\\text{ for every }a\\}.\n$$\n\nWrite $\\cHom_F$, $\\otimes_F$ and $\\mathbb D_F=\\cHom_F(-,\\omega_X)$ for\nthe derived functors on the filtered derived category, where [$\\omega_X$](@definition-verdier-dual-evaluation)\ncarries the filtration concentrated in weight zero, and $M_a$, $N_a$,\n$K_a$ for the graded pieces of $\\mathcal M$, $\\mathcal N$, $\\mathcal K$.",
+   "To compute [local terms](@definition-trace-class-local-terms), we cut $K$ into pieces along a decomposition of\n$X$ into an open and a closed part, both invariant under the\n[correspondence](@definition-correspondence). For this the [trace class](@definition-trace-class-local-terms) must be additive. For\nthe trace of an endomorphism of a perfect complex, additivity says that\na block triangular matrix has trace equal to the sum of the traces of\nits diagonal blocks. By Remark [remark-coherent-additivity] it need not hold for\nan arbitrary morphism of distinguished triangles: the off-diagonal entry\nis not determined by the diagonal ones.\n\nWe do not lift the [trace morphism](@definition-trace-morphism) to filtered complexes. Instead we\ncompare [trace classes](@definition-trace-class-local-terms) directly in the triangulated category. By\nDefinition [definition-trace-class-local-terms], $\\operatorname{Tr}_c(u)$ is\nobtained by composing the section $\\sigma_u:Rc_!A_C\\to K\\boxtimes\\mathbb D_XK$\ndefined by $u$ with the evaluation kernel $e_K:K\\boxtimes\\mathbb D_XK\\to R\\Delta_{X*}\\omega_X$\nof Definition [definition-trace-morphism]. For a distinguished triangle\n$K'\\to K\\to K''\\to K'[1]$, applying $-\\boxtimes\\mathbb D_XN$ for\n$N=K,K',K''$ gives three distinguished rows\n$K'\\boxtimes\\mathbb D_XN\\to K\\boxtimes\\mathbb D_XN\\to K''\\boxtimes\\mathbb D_XN$, which the duals of the\nmaps of the triangle connect. The evaluation kernels are dinatural and the\nsections $\\sigma$ are natural along these connecting maps. A diagram chase in the\ntriangulated category (Proposition [proposition-additivity-trace-classes](1))\nthen gives $\\operatorname{Tr}_c(u)=\\operatorname{Tr}_c(u')+\\operatorname{Tr}_c(u'')$,\nas soon as four groups of morphisms vanish. They play the role of the\noff-diagonal entry: for an invariant open–closed decomposition they vanish\nfor reasons of support.",
    "attrs": {"title": "Additivity of trace classes (1)", "order": 930}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/prose-11-17.md",
-    "anonymous": false},
-   "kind": "hidden",
-   "id": "prose-11-17",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "With these formulas we lift the trace morphism of\nDefinition [definition-trace-morphism] to filtered complexes.",
-   "attrs": {"title": "Additivity of trace classes (2)", "order": 933}},
   {"source":
    {"file":
     "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/prose-11-18.md",
@@ -50149,7 +49925,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "To apply this to an open subscheme $U$ and its closed\ncomplement $Z$, we must lift $u$ to the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme). For\nthis the [correspondence](@definition-correspondence) must respect the\ndecomposition: we need $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$.\nFor the graph of an endomorphism $\\varphi$, where\n$c_1=\\operatorname{id}_X$ and $c_2=\\varphi$, this says that\n$\\varphi(Z)\\subset Z$.\n\nIt is convenient to work with exceptional\nadjoints. Put $\\Theta=Rc_{1!}c_2^*:D^b_{\\mathrm{ctf}}(X,A)\\to D^b_{\\mathrm{ctf}}(X,A)$. In these terms a [cohomological correspondence](@definition-correspondence) $u$ on $(X,K)$ is the same as a map\n$\\widehat u:\\Theta K\\to K$, its adjoint under $Rc_{1!}\\dashv c_1^!$.\nUnder the invariance condition there are no nonzero maps from\n$\\Theta K_U$ to $K_Z$, so $u$ restricts to $K_U$ in an essentially unique\nway. Let\n\n$$\nC_U=c_2^{-1}(U),\\qquad C_Z=(c_1^{-1}(Z))_{\\mathrm{red}},\\qquad\ni':C_Z\\longrightarrow C,\n$$\n\nwith $i'$ the closed immersion. By the invariance condition both legs of\n$C_U$ land in $U$ and both legs of $C_Z$ land in $Z$; we write\n$c_U=(c_{1U},c_{2U}):C_U\\to U\\times U$ and\n$c_Z=(c_{1Z},c_{2Z}):C_Z\\to Z\\times Z$ for the restricted [correspondences](@definition-correspondence).",
+   "To apply this to an open subscheme $U$ and its closed\ncomplement $Z$, we need [cohomological correspondences](@definition-correspondence) on the two pieces of the\n[localization triangle](@proposition-extension-zero-restriction-closed-subscheme) that are compatible with $u$. For\nthis the [correspondence](@definition-correspondence) must respect the\ndecomposition: we need $c_1^{-1}(Z)\\subset c_2^{-1}(Z)$.\nFor the graph of an endomorphism $\\varphi$, where\n$c_1=\\operatorname{id}_X$ and $c_2=\\varphi$, this says that\n$\\varphi(Z)\\subset Z$.\n\nIt is convenient to work with exceptional\nadjoints. Put $\\Theta=Rc_{1!}c_2^*:D^b_{\\mathrm{ctf}}(X,A)\\to D^b_{\\mathrm{ctf}}(X,A)$. In these terms a [cohomological correspondence](@definition-correspondence) $u$ on $(X,K)$ is the same as a map\n$\\widehat u:\\Theta K\\to K$, its adjoint under $Rc_{1!}\\dashv c_1^!$.\nUnder the invariance condition there are no nonzero maps from\n$\\Theta K_U$ to $K_Z$, so $u$ restricts to $K_U$ in an essentially unique\nway. Let\n\n$$\nC_U=c_2^{-1}(U),\\qquad C_Z=(c_1^{-1}(Z))_{\\mathrm{red}},\\qquad\ni':C_Z\\longrightarrow C,\n$$\n\nwith $i'$ the closed immersion. By the invariance condition both legs of\n$C_U$ land in $U$ and both legs of $C_Z$ land in $Z$; we write\n$c_U=(c_{1U},c_{2U}):C_U\\to U\\times U$ and\n$c_Z=(c_{1Z},c_{2Z}):C_Z\\to Z\\times Z$ for the restricted [correspondences](@definition-correspondence).",
    "attrs": {"title": "Additivity of trace classes (3)", "order": 936}},
   {"source":
    {"file":
@@ -50160,7 +49936,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "The graded piece on the closed part is a [correspondence](@definition-correspondence) on $Z$ pushed\nforward to $X$. This is the form in which\nProposition [proposition-frobenius-local-term-curve] uses it,\ncombined with Theorem [theorem-proper-pushforward-lefschetz-verdier].",
+   "The [correspondence](@definition-correspondence) on the closed piece is one on $Z$ pushed\nforward to $X$. This is the form in which\nProposition [proposition-frobenius-local-term-curve] uses it,\ncombined with Theorem [theorem-proper-pushforward-lefschetz-verdier].",
    "attrs": {"title": "Additivity of trace classes (4)", "order": 939}},
   {"source":
    {"file":
@@ -56303,6 +56079,31 @@
    "boundary":
    [{"role": "src", "id": "definition-lattice"},
     {"role": "tgt", "id": "sec-Field-coefficients"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "refines",
+   "id":
+   "refines/definition-lisse-free-local-models--1/definition-lisse-free-local-models",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": true},
+   "kind": "refines",
+   "id": "refines/definition-lisse-free-local-models/sec-Constructibility",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models"},
+    {"role": "tgt", "id": "sec-Constructibility"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -63049,32 +62850,6 @@
    "attrs": {}},
   {"source":
    {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-filtered-trace-morphism/lemma-filtered-trace-morphism--1.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/lemma-filtered-trace-morphism--1/lemma-filtered-trace-morphism",
-   "depth": 1,
-   "boundary":
-   [{"role": "src", "id": "lemma-filtered-trace-morphism--1"},
-    {"role": "tgt", "id": "lemma-filtered-trace-morphism"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-filtered-trace-morphism/_section.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/lemma-filtered-trace-morphism/sec-Additivity-of-trace-classes",
-   "depth": 1,
-   "boundary":
-   [{"role": "src", "id": "lemma-filtered-trace-morphism"},
-    {"role": "tgt", "id": "sec-Additivity-of-trace-classes"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
     "blueprint/chap-Weights/sec-Weil-sheaves-and-weights/lemma-filtrations-spectra/lemma-filtrations-spectra--1.md",
     "anonymous": true},
    "kind": "refines",
@@ -63945,71 +63720,6 @@
    "boundary":
    [{"role": "src", "id": "lemma-gluing-after-admissible-blow-ups"},
     {"role": "tgt", "id": "sec-Separation-by-blow-ups"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--1.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/lemma-graded-pieces-filtered-operations--1/lemma-graded-pieces-filtered-operations",
-   "depth": 1,
-   "boundary":
-   [{"role": "src", "id": "lemma-graded-pieces-filtered-operations--1"},
-    {"role": "tgt", "id": "lemma-graded-pieces-filtered-operations"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--2.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/lemma-graded-pieces-filtered-operations--2/lemma-graded-pieces-filtered-operations",
-   "depth": 1,
-   "boundary":
-   [{"role": "src", "id": "lemma-graded-pieces-filtered-operations--2"},
-    {"role": "tgt", "id": "lemma-graded-pieces-filtered-operations"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--3.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/lemma-graded-pieces-filtered-operations--3/lemma-graded-pieces-filtered-operations",
-   "depth": 1,
-   "boundary":
-   [{"role": "src", "id": "lemma-graded-pieces-filtered-operations--3"},
-    {"role": "tgt", "id": "lemma-graded-pieces-filtered-operations"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/lemma-graded-pieces-filtered-operations--4.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/lemma-graded-pieces-filtered-operations--4/lemma-graded-pieces-filtered-operations",
-   "depth": 1,
-   "boundary":
-   [{"role": "src", "id": "lemma-graded-pieces-filtered-operations--4"},
-    {"role": "tgt", "id": "lemma-graded-pieces-filtered-operations"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/lemma-graded-pieces-filtered-operations/_section.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/lemma-graded-pieces-filtered-operations/sec-Additivity-of-trace-classes",
-   "depth": 1,
-   "boundary":
-   [{"role": "src", "id": "lemma-graded-pieces-filtered-operations"},
-    {"role": "tgt", "id": "sec-Additivity-of-trace-classes"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -70132,21 +69842,6 @@
    "attrs": {}},
   {"source":
    {"file":
-    "blueprint/chap-Smooth-purity/sec-Compatibilities/subsec-Change-of-coefficients/proposition-compatibility-purity-change-coefficients/proposition-compatibility-purity-change-coefficients--12.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/proposition-compatibility-purity-change-coefficients--12/proposition-compatibility-purity-change-coefficients",
-   "depth": 1,
-   "boundary":
-   [{"role": "src",
-     "id": "proposition-compatibility-purity-change-coefficients--12"},
-    {"role": "tgt",
-     "id": "proposition-compatibility-purity-change-coefficients"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
     "blueprint/chap-Smooth-purity/sec-Compatibilities/subsec-Change-of-coefficients/proposition-compatibility-purity-change-coefficients/proposition-compatibility-purity-change-coefficients--2.md",
     "anonymous": true},
    "kind": "refines",
@@ -72488,21 +72183,6 @@
    "boundary":
    [{"role": "src", "id": "proposition-inverting-ell"},
     {"role": "tgt", "id": "sec-Inverting-ell"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-six-operations-on-Dbctf/sec-Reduction-to-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients/proposition-isomorphisms-reduce-finite-coefficients--1.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/proposition-isomorphisms-reduce-finite-coefficients--1/proposition-isomorphisms-reduce-finite-coefficients",
-   "depth": 1,
-   "boundary":
-   [{"role": "src",
-     "id": "proposition-isomorphisms-reduce-finite-coefficients--1"},
-    {"role": "tgt",
-     "id": "proposition-isomorphisms-reduce-finite-coefficients"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -79773,18 +79453,6 @@
    "depth": 1,
    "boundary":
    [{"role": "src", "id": "prose-11-16"},
-    {"role": "tgt", "id": "sec-Additivity-of-trace-classes"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
-    "blueprint/chap-The-Lefschetz-Verdier-formula/sec-Additivity-of-trace-classes/prose-11-17.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id": "refines/prose-11-17/sec-Additivity-of-trace-classes",
-   "depth": 1,
-   "boundary":
-   [{"role": "src", "id": "prose-11-17"},
     {"role": "tgt", "id": "sec-Additivity-of-trace-classes"}],
    "body": "",
    "attrs": {}},
@@ -88328,20 +87996,6 @@
    "attrs": {}},
   {"source":
    {"file":
-    "blueprint/chap-Smooth-purity/sec-Statement/theorem-smooth-purity-all-admissible-coefficients/theorem-smooth-purity-all-admissible-coefficients--8.md",
-    "anonymous": true},
-   "kind": "refines",
-   "id":
-   "refines/theorem-smooth-purity-all-admissible-coefficients--8/theorem-smooth-purity-all-admissible-coefficients",
-   "depth": 1,
-   "boundary":
-   [{"role": "src",
-     "id": "theorem-smooth-purity-all-admissible-coefficients--8"},
-    {"role": "tgt", "id": "theorem-smooth-purity-all-admissible-coefficients"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
     "blueprint/chap-Smooth-purity/sec-Statement/theorem-smooth-purity-all-admissible-coefficients/theorem-smooth-purity-all-admissible-coefficients--9.md",
     "anonymous": true},
    "kind": "refines",
@@ -89303,7 +88957,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "The coherence condition is needed over a general ring: three\nendomorphisms of a distinguished triangle whose squares commute only in\nthe triangulated category need not satisfy trace additivity\n[Stacks, [087J](https://stacks.math.columbia.edu/tag/087J)]. Every [localization sequence](@proposition-extension-zero-restriction-closed-subscheme) we use below is obtained\nfunctorially from the Frobenius correspondence and the filtration by an open\nsubscheme and its closed complement, and hence it lifts to the filtered derived category.",
+   "The coherence condition is needed over a general ring: three\nendomorphisms of a distinguished triangle whose squares commute only in\nthe triangulated category need not satisfy trace additivity\n[Stacks, [087J](https://stacks.math.columbia.edu/tag/087J)]. For the [localization sequences](@proposition-extension-zero-restriction-closed-subscheme) we use below,\nProposition [proposition-additivity-trace-classes] replaces this coherence condition by\nthe vanishing of a few groups of morphisms, which holds for reasons of support.",
    "attrs":
    {"title": "Additivity needs a filtered endomorphism", "order": 899}},
   {"source":
@@ -89315,7 +88969,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "The coherence condition is needed over a general ring: three\nendomorphisms of a distinguished triangle whose squares commute only in\nthe triangulated category need not satisfy trace additivity\n[Stacks, [087J](https://stacks.math.columbia.edu/tag/087J)]. Every localization sequence we use below is obtained\nfunctorially from the Frobenius correspondence and the filtration by an open\nsubscheme and its closed complement, and hence it lifts to the filtered derived category.",
+   "The coherence condition is needed over a general ring: three\nendomorphisms of a distinguished triangle whose squares commute only in\nthe triangulated category need not satisfy trace additivity\n[Stacks, [087J](https://stacks.math.columbia.edu/tag/087J)]. For the localization sequences we use below,\nProposition [proposition-additivity-trace-classes] replaces this coherence condition by\nthe vanishing of a few groups of morphisms, which holds for reasons of support.",
    "attrs":
    {"title": "Additivity needs a filtered endomorphism (1)",
     "order": 899001,
@@ -94953,7 +94607,7 @@
    "depth": 0,
    "boundary": [],
    "body":
-   "Let $f:X\\to Y$ be smooth of pure relative dimension $d$. For every\nadmissible coefficient ring $\\Lambda\\in\\{A,\\mathbf Z_\\ell,\\mathcal O_E,\\mathbf Q_\\ell,E,\\overline{\\mathbf Q}_\\ell\\}$,\nwith $A$ finite, there are isomorphisms, natural in $K\\in D^b_{\\mathrm{ctf}}(Y,\\Lambda)$,\n\n$$\n\\gamma_f(K):\nf^{*}K(d)[2d]\\xrightarrow{\\sim}f^{!}K,\n\\tag{9.2}\n$$\n\nwith the following properties.\n\n1. If $f$ is the projection $p:\\mathbf A^1_Y\\to Y$, then\n   $\\varepsilon_p(\\Lambda_Y)\\circ Rp_!\\bigl(\\gamma_p(\\Lambda_Y)\\bigr)$ is the\n   [trace map](@definition-trace-map-affine-line) (9.1).\n2. For $g:Y'\\to Y$ as in\n   Definition [definition-exceptional-base-change-map], with exceptional\n   base change map $\\beta:g'^*f^!K\\to f'^!g^*K$, we have\n   $\\beta\\circ g'^*\\gamma_f(K)=\\gamma_{f'}(g^*K)$, the sources being\n   identified by $g'^*f^*\\simeq f'^*g^*$.\n3. For a smooth morphism $h:Y\\to Z$ of pure relative dimension $e$ and\n   $K\\in D^b_{\\mathrm{ctf}}(Z,\\Lambda)$, the map $\\gamma_{h\\circ f}(K)$ is the composite of\n   $f^*(\\gamma_h(K))(d)[2d]$ and $\\gamma_f(h^!K)$, the sources being identified\n   by $(h\\circ f)^*\\simeq f^*h^*$ and the targets by the composition\n   isomorphism $f^!h^!\\simeq(h\\circ f)^!$ of\n   Proposition [proposition-composition-open-restriction-compactifications-f](1).\n4. For each of the coefficient maps $\\Lambda\\to\\Lambda'$ given by a map $A\\to B$ of\n   finite rings, $\\mathcal O_E\\to\\mathcal O_E/\\ell^n$, $\\mathcal O_E\\to E$ and\n   $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$, the\n   change-of-coefficients isomorphism $(f^!K)_{\\Lambda'}\\to f^!(K_{\\Lambda'})$\n   of Proposition [proposition-six-operations-change-coefficients] carries $(\\gamma_{f,\\Lambda}(K))_{\\Lambda'}$ to\n   $\\gamma_{f,\\Lambda'}(K_{\\Lambda'})$, the sources being identified by the\n   [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.\n\n*Implementation note.* In the formalisation the orientation is built\nfrom Lean's Kummer boundaries $\\partial\\kappa$, whose images after forgetting supports are $-c_1$, so\nLean's Kummer-oriented isomorphism $\\gamma^{\\mathrm{Lean}}_f$ is $(-1)^d$ times the $\\gamma_f$ of\nthis theorem. For finite, $\\mathcal O_E$ and $E$ coefficients the $\\gamma_f$ here is Lean's `standardSmoothPurityIso`:\n$\\gamma_f=\\gamma^{\\mathrm{std}}_f=(-1)^d\\gamma^{\\mathrm{Lean}}_f$. Over $\\overline{\\mathbf Q}_\\ell$ Lean only has the Kummer-oriented orientation (`smoothOrientation`, `IsCanonicalSmoothOrientation`), which is $(-1)^d\\gamma_{f,\\overline{\\mathbf Q}_\\ell}(\\overline{\\mathbf Q}_{\\ell,Y})$.",
+   "Let $f:X\\to Y$ be smooth of pure relative dimension $d$. For every\nadmissible coefficient ring $\\Lambda\\in\\{A,\\mathbf Z_\\ell,\\mathcal O_E,\\mathbf Q_\\ell,E,\\overline{\\mathbf Q}_\\ell\\}$,\nwith $A$ finite, there are isomorphisms, natural in $K\\in D^b_{\\mathrm{ctf}}(Y,\\Lambda)$,\n\n$$\n\\gamma_f(K):\nf^{*}K(d)[2d]\\xrightarrow{\\sim}f^{!}K,\n\\tag{9.2}\n$$\n\nwith the following properties.\n\n1. If $f$ is the projection $p:\\mathbf A^1_Y\\to Y$ and $\\Lambda\\neq\\overline{\\mathbf Q}_\\ell$, then\n   $\\varepsilon_p(\\Lambda_Y)\\circ Rp_!\\bigl(\\gamma_p(\\Lambda_Y)\\bigr)$ is the\n   [trace map](@definition-trace-map-affine-line) (9.1). Over $\\overline{\\mathbf Q}_\\ell$, $\\gamma_{f,\\overline{\\mathbf Q}_\\ell}$ is instead the\n   extension of scalars of the integral orientation followed by the tensor map $\\mu$\n   (see (4) and the construction in Subsection [subsec-Field-coefficients]).\n2. For $g:Y'\\to Y$ as in\n   Definition [definition-exceptional-base-change-map], with exceptional\n   base change map $\\beta:g'^*f^!K\\to f'^!g^*K$, we have\n   $\\beta\\circ g'^*\\gamma_f(K)=\\gamma_{f'}(g^*K)$, the sources being\n   identified by $g'^*f^*\\simeq f'^*g^*$.\n3. For a smooth morphism $h:Y\\to Z$ of pure relative dimension $e$ and\n   $K\\in D^b_{\\mathrm{ctf}}(Z,\\Lambda)$, the map $\\gamma_{h\\circ f}(K)$ is the composite of\n   $f^*(\\gamma_h(K))(d)[2d]$ and $\\gamma_f(h^!K)$, the sources being identified\n   by $(h\\circ f)^*\\simeq f^*h^*$ and the targets by the composition\n   isomorphism $f^!h^!\\simeq(h\\circ f)^!$ of\n   Proposition [proposition-composition-open-restriction-compactifications-f](1).\n4. For each of the coefficient maps $\\Lambda\\to\\Lambda'$ given by a map $A\\to B$ of\n   finite rings, $\\mathcal O_E\\to\\mathcal O_E/\\ell^n$, $\\mathcal O_E\\to E$ and\n   $\\mathbf Z_\\ell\\to\\overline{\\mathbf Q}_\\ell$, the\n   change-of-coefficients isomorphism $(f^!K)_{\\Lambda'}\\to f^!(K_{\\Lambda'})$\n   of Proposition [proposition-six-operations-change-coefficients] carries $(\\gamma_{f,\\Lambda}(K))_{\\Lambda'}$ to\n   $\\gamma_{f,\\Lambda'}(K_{\\Lambda'})$, the sources being identified by the\n   [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.\n\n*Implementation note.* In the formalisation the orientation is built\nfrom Lean's Kummer boundaries $\\partial\\kappa$, whose images after forgetting supports are $-c_1$, so\nLean's Kummer-oriented isomorphism $\\gamma^{\\mathrm{Lean}}_f$ is $(-1)^d$ times the $\\gamma_f$ of\nthis theorem. For finite, $\\mathcal O_E$ and $E$ coefficients the $\\gamma_f$ here is Lean's `standardSmoothPurityIso`:\n$\\gamma_f=\\gamma^{\\mathrm{std}}_f=(-1)^d\\gamma^{\\mathrm{Lean}}_f$. Over $\\overline{\\mathbf Q}_\\ell$ Lean only has the Kummer-oriented orientation (`smoothOrientation`, `IsCanonicalSmoothOrientation`), which is $(-1)^d\\gamma_{f,\\overline{\\mathbf Q}_\\ell}(\\overline{\\mathbf Q}_{\\ell,Y})$.",
    "attrs":
    {"title": "Smooth purity for all admissible coefficients", "order": 731}},
   {"source":
@@ -95098,20 +94752,6 @@
     "lean":
     ["AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.smoothPurityTrace_standardSmoothPurityIso_affineLine"],
     "aliases": ["bp-r220-7"]}},
-  {"source":
-   {"file":
-    "blueprint/chap-Smooth-purity/sec-Statement/theorem-smooth-purity-all-admissible-coefficients/theorem-smooth-purity-all-admissible-coefficients--8.md",
-    "anonymous": false},
-   "kind": "theorem",
-   "id": "theorem-smooth-purity-all-admissible-coefficients--8",
-   "depth": 0,
-   "boundary": [],
-   "body":
-   "For $p:\\mathbf A^1_Y\\to Y$, $\\varepsilon_{p,\\overline{\\mathbf Q}_\\ell}(\\overline{\\mathbf Q}_{\\ell,Y})\\circ Rp_{!,\\overline{\\mathbf Q}_\\ell}(\\gamma_{p,\\overline{\\mathbf Q}_\\ell}(\\overline{\\mathbf Q}_{\\ell,Y}))=\\operatorname{Tr}_p$, the trace map (9.1) over $\\overline{\\mathbf Q}_\\ell$, which is the extension of scalars of the trace map with coefficients in $\\mathbf Z_\\ell$.",
-   "attrs":
-   {"title": "Affine-line normalization: algebraically closed coefficients",
-    "order": 731016,
-    "aliases": ["bp-r220-8"]}},
   {"source":
    {"file":
     "blueprint/chap-Smooth-purity/sec-Statement/theorem-smooth-purity-all-admissible-coefficients/theorem-smooth-purity-all-admissible-coefficients--9.md",
@@ -97206,6 +96846,19 @@
     "blueprint/chap-Constructible-complexes/sec-Field-coefficients/corollary-coefficient-heart-b/corollary-coefficient-heart-b--2.md",
     "anonymous": true},
    "kind": "uses",
+   "id":
+   "uses/corollary-coefficient-heart-b--2/definition-lisse-free-local-models--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "corollary-coefficient-heart-b--2"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/corollary-coefficient-heart-b/corollary-coefficient-heart-b--2.md",
+    "anonymous": true},
+   "kind": "uses",
    "id": "uses/corollary-coefficient-heart-b--2/definition-lisse-sheaves",
    "depth": 1,
    "boundary":
@@ -97363,6 +97016,19 @@
    "boundary":
    [{"role": "src", "id": "corollary-coefficient-heart-b"},
     {"role": "tgt", "id": "definition-ind-etale-pro-etale-weakly"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/corollary-coefficient-heart-b/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/corollary-coefficient-heart-b/definition-lisse-free-local-models",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "corollary-coefficient-heart-b"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -143599,6 +143265,247 @@
    "attrs": {}},
   {"source":
    {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models--1/corollary-finite-quotients-their-transition-maps--3",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt",
+     "id": "corollary-finite-quotients-their-transition-maps--3"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models--1/definition-ind-etale-pro-etale-weakly--3",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "definition-ind-etale-pro-etale-weakly--3"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models--1/definition-small-pro-etale-site--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "definition-small-pro-etale-site--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models--1/example-locally-constant-functions-w-local--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "example-locally-constant-functions-w-local--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models--1/lemma-inverse-image-coefficient-sheaves--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "lemma-inverse-image-coefficient-sheaves--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/definition-lisse-free-local-models--1/lemma-stability--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "lemma-stability--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/definition-lisse-free-local-models--1/lemma-stability--2",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "lemma-stability--2"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/definition-lisse-free-local-models--1/lemma-stability--5",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "lemma-stability--5"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/definition-lisse-free-local-models--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models--1/proposition-topos-functoriality--2",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models--1"},
+    {"role": "tgt", "id": "proposition-topos-functoriality--2"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models/corollary-finite-quotients-their-transition-maps",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models"},
+    {"role": "tgt", "id": "corollary-finite-quotients-their-transition-maps"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models/definition-ind-etale-pro-etale-weakly",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models"},
+    {"role": "tgt", "id": "definition-ind-etale-pro-etale-weakly"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models/definition-small-pro-etale-site",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models"},
+    {"role": "tgt", "id": "definition-small-pro-etale-site"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models/example-locally-constant-functions-w-local",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models"},
+    {"role": "tgt", "id": "example-locally-constant-functions-w-local"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models/lemma-inverse-image-coefficient-sheaves",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models"},
+    {"role": "tgt", "id": "lemma-inverse-image-coefficient-sheaves"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/definition-lisse-free-local-models/lemma-stability",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models"},
+    {"role": "tgt", "id": "lemma-stability"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-free-local-models/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/definition-lisse-free-local-models/proposition-topos-functoriality",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-free-local-models"},
+    {"role": "tgt", "id": "proposition-topos-functoriality"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-sheaves/definition-lisse-sheaves--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/definition-lisse-sheaves--1/definition-constructible-sheaves--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-sheaves--1"},
+    {"role": "tgt", "id": "definition-constructible-sheaves--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-sheaves/definition-lisse-sheaves--2.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/definition-lisse-sheaves--2/definition-constructible-sheaves--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-sheaves--2"},
+    {"role": "tgt", "id": "definition-constructible-sheaves--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-sheaves/definition-lisse-sheaves--2.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/definition-lisse-sheaves--2/definition-lisse-sheaves--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-sheaves--2"},
+    {"role": "tgt", "id": "definition-lisse-sheaves--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
     "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-sheaves/_section.md",
     "anonymous": true},
    "kind": "uses",
@@ -143608,6 +143515,18 @@
    "boundary":
    [{"role": "src", "id": "definition-lisse-sheaves"},
     {"role": "tgt", "id": "corollary-finite-quotients-their-transition-maps"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Constructibility/definition-lisse-sheaves/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/definition-lisse-sheaves/definition-constructible-sheaves",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "definition-lisse-sheaves"},
+    {"role": "tgt", "id": "definition-constructible-sheaves"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -185236,6 +185155,19 @@
     "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--1.md",
     "anonymous": true},
    "kind": "uses",
+   "id":
+   "uses/lemma-constructible-sheaves--1/definition-lisse-free-local-models--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-constructible-sheaves--1"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--1.md",
+    "anonymous": true},
+   "kind": "uses",
    "id": "uses/lemma-constructible-sheaves--1/definition-lisse-sheaves",
    "depth": 1,
    "boundary":
@@ -185395,6 +185327,19 @@
    "boundary":
    [{"role": "src", "id": "lemma-constructible-sheaves--2"},
     {"role": "tgt", "id": "definition-ind-etale-pro-etale-weakly--3"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--2.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/lemma-constructible-sheaves--2/definition-lisse-free-local-models--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-constructible-sheaves--2"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models--1"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -185568,6 +185513,19 @@
     "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--3.md",
     "anonymous": true},
    "kind": "uses",
+   "id":
+   "uses/lemma-constructible-sheaves--3/definition-lisse-free-local-models--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-constructible-sheaves--3"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--3.md",
+    "anonymous": true},
+   "kind": "uses",
    "id": "uses/lemma-constructible-sheaves--3/definition-lisse-sheaves",
    "depth": 1,
    "boundary":
@@ -185734,6 +185692,19 @@
     "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--4.md",
     "anonymous": true},
    "kind": "uses",
+   "id":
+   "uses/lemma-constructible-sheaves--4/definition-lisse-free-local-models--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-constructible-sheaves--4"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--4.md",
+    "anonymous": true},
+   "kind": "uses",
    "id": "uses/lemma-constructible-sheaves--4/definition-lisse-sheaves",
    "depth": 1,
    "boundary":
@@ -185893,6 +185864,19 @@
    "boundary":
    [{"role": "src", "id": "lemma-constructible-sheaves--5"},
     {"role": "tgt", "id": "definition-ind-etale-pro-etale-weakly--3"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--5.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/lemma-constructible-sheaves--5/definition-lisse-free-local-models--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-constructible-sheaves--5"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models--1"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -186232,6 +186216,19 @@
     "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--7.md",
     "anonymous": true},
    "kind": "uses",
+   "id":
+   "uses/lemma-constructible-sheaves--7/definition-lisse-free-local-models--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-constructible-sheaves--7"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/lemma-constructible-sheaves--7.md",
+    "anonymous": true},
+   "kind": "uses",
    "id": "uses/lemma-constructible-sheaves--7/definition-lisse-sheaves",
    "depth": 1,
    "boundary":
@@ -186542,6 +186539,18 @@
    "boundary":
    [{"role": "src", "id": "lemma-constructible-sheaves"},
     {"role": "tgt", "id": "definition-ind-etale-pro-etale-weakly"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-constructible-sheaves/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id": "uses/lemma-constructible-sheaves/definition-lisse-free-local-models",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-constructible-sheaves"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -193576,6 +193585,19 @@
     "anonymous": true},
    "kind": "uses",
    "id":
+   "uses/lemma-descent-lisse-qbar-sheaves-finite--1/definition-lisse-free-local-models--1",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-descent-lisse-qbar-sheaves-finite--1"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models--1"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-descent-lisse-qbar-sheaves-finite/lemma-descent-lisse-qbar-sheaves-finite--1.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
    "uses/lemma-descent-lisse-qbar-sheaves-finite--1/definition-lisse-sheaves",
    "depth": 1,
    "boundary":
@@ -193682,6 +193704,19 @@
    "boundary":
    [{"role": "src", "id": "lemma-descent-lisse-qbar-sheaves-finite"},
     {"role": "tgt", "id": "definition-ind-etale-pro-etale-weakly"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-Constructible-complexes/sec-Field-coefficients/lemma-descent-lisse-qbar-sheaves-finite/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/lemma-descent-lisse-qbar-sheaves-finite/definition-lisse-free-local-models",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "lemma-descent-lisse-qbar-sheaves-finite"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -404245,21 +404280,6 @@
    "attrs": {}},
   {"source":
    {"file":
-    "blueprint/chap-Smooth-purity/sec-Compatibilities/subsec-Change-of-coefficients/proposition-compatibility-purity-change-coefficients/proposition-compatibility-purity-change-coefficients--12.proof.md",
-    "anonymous": true},
-   "kind": "uses",
-   "id":
-   "uses/proof~proposition-compatibility-purity-change-coefficients--12/proposition-compatibility-purity-change-coefficients--11",
-   "depth": 2,
-   "boundary":
-   [{"role": "src",
-     "id": "proof/proposition-compatibility-purity-change-coefficients--12"},
-    {"role": "tgt",
-     "id": "proposition-compatibility-purity-change-coefficients--11"}],
-   "body": "",
-   "attrs": {}},
-  {"source":
-   {"file":
     "blueprint/chap-Smooth-purity/sec-Compatibilities/subsec-Change-of-coefficients/proposition-compatibility-purity-change-coefficients/proposition-compatibility-purity-change-coefficients--4.proof.md",
     "anonymous": true},
    "kind": "uses",
@@ -509884,6 +509904,19 @@
    "boundary":
    [{"role": "src", "id": "proposition-dctf-x-qbar-2-colimit"},
     {"role": "tgt", "id": "definition-ind-etale-pro-etale-weakly"}],
+   "body": "",
+   "attrs": {}},
+  {"source":
+   {"file":
+    "blueprint/chap-The-six-operations-on-Dbctf/sec-Change-of-coefficients/proposition-dctf-x-qbar-2-colimit/_section.md",
+    "anonymous": true},
+   "kind": "uses",
+   "id":
+   "uses/proposition-dctf-x-qbar-2-colimit/definition-lisse-free-local-models",
+   "depth": 1,
+   "boundary":
+   [{"role": "src", "id": "proposition-dctf-x-qbar-2-colimit"},
+    {"role": "tgt", "id": "definition-lisse-free-local-models"}],
    "body": "",
    "attrs": {}},
   {"source":
@@ -851850,7 +851883,6 @@
    "theorem-sp-qbar": "proved",
    "theorem-smooth-purity-all-admissible-coefficients--text-1": "absent",
    "theorem-smooth-purity-all-admissible-coefficients--9": "absent",
-   "theorem-smooth-purity-all-admissible-coefficients--8": "absent",
    "theorem-smooth-purity-all-admissible-coefficients--7": "proved",
    "theorem-smooth-purity-all-admissible-coefficients--6": "proved",
    "theorem-smooth-purity-all-admissible-coefficients--5": "proved",
@@ -852546,7 +852578,6 @@
    "prose-11-20": "absent",
    "prose-11-19": "absent",
    "prose-11-18": "absent",
-   "prose-11-17": "absent",
    "prose-11-16": "absent",
    "prose-11-15": "absent",
    "prose-11-14": "absent",
@@ -853129,8 +853160,7 @@
    "proposition-isomorphisms-reduce-finite-coefficients--4": "proved",
    "proposition-isomorphisms-reduce-finite-coefficients--3": "proved",
    "proposition-isomorphisms-reduce-finite-coefficients--2": "proved",
-   "proposition-isomorphisms-reduce-finite-coefficients--1": "absent",
-   "proposition-isomorphisms-reduce-finite-coefficients": "absent",
+   "proposition-isomorphisms-reduce-finite-coefficients": "proved",
    "proposition-inverting-ell-full-derived-categories--1": "proved",
    "proposition-inverting-ell-full-derived-categories": "proved",
    "proposition-inverting-ell--2": "proved",
@@ -853305,7 +853335,6 @@
    "proposition-compatibility-purity-change-coefficients--4": "absent",
    "proposition-compatibility-purity-change-coefficients--3": "absent",
    "proposition-compatibility-purity-change-coefficients--2": "proved",
-   "proposition-compatibility-purity-change-coefficients--12": "absent",
    "proposition-compatibility-purity-change-coefficients--11": "proved",
    "proposition-compatibility-purity-change-coefficients--10": "proved",
    "proposition-compatibility-purity-change-coefficients--1": "proved",
@@ -853790,11 +853819,6 @@
    "lemma-h-1-structure-sheaf-product": "proved",
    "lemma-growth-finite-corrections--1": "proved",
    "lemma-growth-finite-corrections": "proved",
-   "lemma-graded-pieces-filtered-operations--4": "absent",
-   "lemma-graded-pieces-filtered-operations--3": "absent",
-   "lemma-graded-pieces-filtered-operations--2": "absent",
-   "lemma-graded-pieces-filtered-operations--1": "absent",
-   "lemma-graded-pieces-filtered-operations": "absent",
    "lemma-gluing-after-admissible-blow-ups--1": "proved",
    "lemma-gluing-after-admissible-blow-ups": "proved",
    "lemma-global-lattice-normal-scheme--1": "proved",
@@ -853864,8 +853888,6 @@
    "lemma-filtrations-spectra--2": "proved",
    "lemma-filtrations-spectra--1": "proved",
    "lemma-filtrations-spectra": "proved",
-   "lemma-filtered-trace-morphism--1": "absent",
-   "lemma-filtered-trace-morphism": "absent",
    "lemma-extreme-degrees-affine-curve--3": "proved",
    "lemma-extreme-degrees-affine-curve--2": "proved",
    "lemma-extreme-degrees-affine-curve--1": "proved",
@@ -854398,8 +854420,10 @@
    "definition-local-cohomology--1": "proved",
    "definition-local-cohomology": "proved",
    "definition-lisse-sheaves--2": "proved",
-   "definition-lisse-sheaves--1": "proved",
+   "definition-lisse-sheaves--1": "absent",
    "definition-lisse-sheaves": "proved",
+   "definition-lisse-free-local-models--1": "proved",
+   "definition-lisse-free-local-models": "proved",
    "definition-lattice--1": "proved",
    "definition-lattice": "proved",
    "definition-kunneth-map--2": "proved",
@@ -854734,8 +854758,6 @@
     "theorem-sp-qbar": {"total": 1, "proved": 1},
     "theorem-smooth-purity-all-admissible-coefficients--9":
     {"total": 1, "proved": 0},
-    "theorem-smooth-purity-all-admissible-coefficients--8":
-    {"total": 1, "proved": 0},
     "theorem-smooth-purity-all-admissible-coefficients--7":
     {"total": 1, "proved": 1},
     "theorem-smooth-purity-all-admissible-coefficients--6":
@@ -854755,7 +854777,7 @@
     "theorem-smooth-purity-all-admissible-coefficients--1":
     {"total": 1, "proved": 1},
     "theorem-smooth-purity-all-admissible-coefficients":
-    {"total": 11, "proved": 7},
+    {"total": 10, "proved": 7},
     "theorem-smooth-base-change-classical-torsion-2--1":
     {"total": 1, "proved": 1},
     "theorem-smooth-base-change-classical-torsion-2": {"total": 1, "proved": 1},
@@ -854985,7 +855007,7 @@
     "subsec-Condensed-rings": {"total": 3, "proved": 3},
     "subsec-Coefficient-sheaves": {"total": 20, "proved": 19},
     "subsec-Change-of-finite-coefficients": {"total": 7, "proved": 7},
-    "subsec-Change-of-coefficients": {"total": 8, "proved": 5},
+    "subsec-Change-of-coefficients": {"total": 7, "proved": 5},
     "subsec-Central-elements": {"total": 8, "proved": 8},
     "subsec-Base-change-and-composition": {"total": 8, "proved": 8},
     "subsec-Arbitrary-base-change": {"total": 2, "proved": 2},
@@ -855025,7 +855047,7 @@
     "sec-The-Artin-Schreier-sheaf": {"total": 13, "proved": 13},
     "sec-The-Artin-Schreier-sequence": {"total": 8, "proved": 8},
     "sec-Tate-modules": {"total": 10, "proved": 10},
-    "sec-Statement": {"total": 15, "proved": 11},
+    "sec-Statement": {"total": 14, "proved": 11},
     "sec-Stability-of-Dbctf": {"total": 18, "proved": 16},
     "sec-Specialization-to-the-normal-cone": {"total": 15, "proved": 15},
     "sec-Specialization-of-the-trace-class": {"total": 9, "proved": 9},
@@ -855037,7 +855059,7 @@
     "sec-Repleteness-and-limits": {"total": 7, "proved": 7},
     "sec-Relative-affine-curves": {"total": 1, "proved": 1},
     "sec-Reductive-Lie-algebras": {"total": 4, "proved": 4},
-    "sec-Reduction-to-finite-coefficients": {"total": 4, "proved": 3},
+    "sec-Reduction-to-finite-coefficients": {"total": 3, "proved": 3},
     "sec-Reduction-to-curves": {"total": 7, "proved": 7},
     "sec-Reduction-to-constant-coefficients": {"total": 2, "proved": 2},
     "sec-Rationality-and-the-functional-equation": {"total": 27, "proved": 27},
@@ -855103,9 +855125,9 @@
     "sec-Continuous-cohomology": {"total": 2, "proved": 2},
     "sec-Continuity-of-Ext": {"total": 4, "proved": 4},
     "sec-Constructible-sheaves": {"total": 9, "proved": 9},
-    "sec-Constructibility": {"total": 8, "proved": 8},
+    "sec-Constructibility": {"total": 9, "proved": 8},
     "sec-Composition-and-restriction": {"total": 8, "proved": 6},
-    "sec-Compatibilities": {"total": 18, "proved": 15},
+    "sec-Compatibilities": {"total": 17, "proved": 15},
     "sec-Comparison-with-the-etale-site": {"total": 7, "proved": 7},
     "sec-Compactness-of-constructible-complexes": {"total": 26, "proved": 26},
     "sec-Compactness-for-finite-coefficients": {"total": 9, "proved": 9},
@@ -855124,7 +855146,7 @@
     "sec-Arbitrary-curves": {"total": 8, "proved": 8},
     "sec-Affine-curves": {"total": 4, "proved": 4},
     "sec-Affine-bases": {"total": 5, "proved": 5},
-    "sec-Additivity-of-trace-classes": {"total": 9, "proved": 4},
+    "sec-Additivity-of-trace-classes": {"total": 4, "proved": 4},
     "proposition-weights-under-usual-operations--9": {"total": 1, "proved": 1},
     "proposition-weights-under-usual-operations--8": {"total": 1, "proved": 1},
     "proposition-weights-under-usual-operations--7": {"total": 1, "proved": 1},
@@ -855476,10 +855498,8 @@
     {"total": 1, "proved": 1},
     "proposition-isomorphisms-reduce-finite-coefficients--2":
     {"total": 1, "proved": 1},
-    "proposition-isomorphisms-reduce-finite-coefficients--1":
-    {"total": 1, "proved": 0},
     "proposition-isomorphisms-reduce-finite-coefficients":
-    {"total": 4, "proved": 3},
+    {"total": 3, "proved": 3},
     "proposition-inverting-ell-full-derived-categories--1":
     {"total": 1, "proved": 1},
     "proposition-inverting-ell-full-derived-categories":
@@ -855718,8 +855738,6 @@
     {"total": 1, "proved": 0},
     "proposition-compatibility-purity-change-coefficients--2":
     {"total": 1, "proved": 1},
-    "proposition-compatibility-purity-change-coefficients--12":
-    {"total": 1, "proved": 0},
     "proposition-compatibility-purity-change-coefficients--11":
     {"total": 1, "proved": 1},
     "proposition-compatibility-purity-change-coefficients--10":
@@ -855727,7 +855745,7 @@
     "proposition-compatibility-purity-change-coefficients--1":
     {"total": 1, "proved": 1},
     "proposition-compatibility-purity-change-coefficients":
-    {"total": 8, "proved": 5},
+    {"total": 7, "proved": 5},
     "proposition-compatibility-purity-base-change--4":
     {"total": 1, "proved": 1},
     "proposition-compatibility-purity-base-change--3":
@@ -855808,7 +855826,7 @@
     "proposition-additivity-trace-classes": {"total": 2, "proved": 2},
     "part-Weights-and-the-Riemann-hypothesis": {"total": 225, "proved": 222},
     "part-The-six-operations": {"total": 572, "proved": 561},
-    "part-Duality-and-the-trace-formula": {"total": 262, "proved": 247},
+    "part-Duality-and-the-trace-formula": {"total": 255, "proved": 247},
     "part-Appendices": {"total": 209, "proved": 208},
     "lemma-weil-sheaves-point-mixed--2": {"total": 1, "proved": 1},
     "lemma-weil-sheaves-point-mixed--1": {"total": 1, "proved": 1},
@@ -856237,11 +856255,6 @@
     "lemma-h-1-structure-sheaf-product": {"total": 1, "proved": 1},
     "lemma-growth-finite-corrections--1": {"total": 1, "proved": 1},
     "lemma-growth-finite-corrections": {"total": 1, "proved": 1},
-    "lemma-graded-pieces-filtered-operations--4": {"total": 1, "proved": 0},
-    "lemma-graded-pieces-filtered-operations--3": {"total": 1, "proved": 0},
-    "lemma-graded-pieces-filtered-operations--2": {"total": 1, "proved": 0},
-    "lemma-graded-pieces-filtered-operations--1": {"total": 1, "proved": 0},
-    "lemma-graded-pieces-filtered-operations": {"total": 4, "proved": 0},
     "lemma-gluing-after-admissible-blow-ups--1": {"total": 1, "proved": 1},
     "lemma-gluing-after-admissible-blow-ups": {"total": 1, "proved": 1},
     "lemma-global-lattice-normal-scheme--1": {"total": 1, "proved": 1},
@@ -856311,8 +856324,6 @@
     "lemma-filtrations-spectra--2": {"total": 1, "proved": 1},
     "lemma-filtrations-spectra--1": {"total": 1, "proved": 1},
     "lemma-filtrations-spectra": {"total": 5, "proved": 5},
-    "lemma-filtered-trace-morphism--1": {"total": 1, "proved": 0},
-    "lemma-filtered-trace-morphism": {"total": 1, "proved": 0},
     "lemma-extreme-degrees-affine-curve--3": {"total": 1, "proved": 1},
     "lemma-extreme-degrees-affine-curve--2": {"total": 1, "proved": 1},
     "lemma-extreme-degrees-affine-curve--1": {"total": 1, "proved": 1},
@@ -856689,8 +856700,10 @@
     "definition-local-cohomology--1": {"total": 1, "proved": 1},
     "definition-local-cohomology": {"total": 1, "proved": 1},
     "definition-lisse-sheaves--2": {"total": 1, "proved": 1},
-    "definition-lisse-sheaves--1": {"total": 1, "proved": 1},
-    "definition-lisse-sheaves": {"total": 2, "proved": 2},
+    "definition-lisse-sheaves--1": {"total": 1, "proved": 0},
+    "definition-lisse-sheaves": {"total": 2, "proved": 1},
+    "definition-lisse-free-local-models--1": {"total": 1, "proved": 1},
+    "definition-lisse-free-local-models": {"total": 1, "proved": 1},
     "definition-lattice--1": {"total": 1, "proved": 1},
     "definition-lattice": {"total": 1, "proved": 1},
     "definition-kunneth-map--2": {"total": 1, "proved": 1},
@@ -856934,16 +856947,16 @@
     "chap-Weights": {"total": 37, "proved": 37},
     "chap-Verdier-and-Poincare-duality": {"total": 80, "proved": 77},
     "chap-The-trace-formula": {"total": 83, "proved": 83},
-    "chap-The-six-operations-on-Dbctf": {"total": 71, "proved": 67},
+    "chap-The-six-operations-on-Dbctf": {"total": 70, "proved": 67},
     "chap-The-pro-etale-site": {"total": 150, "proved": 149},
     "chap-The-Picard-scheme-of-a-curve": {"total": 42, "proved": 42},
-    "chap-The-Lefschetz-Verdier-formula": {"total": 34, "proved": 29},
+    "chap-The-Lefschetz-Verdier-formula": {"total": 29, "proved": 29},
     "chap-The-Fourier-transform": {"total": 43, "proved": 43},
     "chap-The-Deligne-Laumon-theorem-in-general": {"total": 17, "proved": 17},
     "chap-The-Deligne-Laumon-theorem-for-curves": {"total": 19, "proved": 19},
     "chap-Specialization-and-contracting-correspondences":
     {"total": 52, "proved": 51},
-    "chap-Smooth-purity": {"total": 65, "proved": 58},
+    "chap-Smooth-purity": {"total": 63, "proved": 58},
     "chap-Smooth-base-change": {"total": 24, "proved": 24},
     "chap-Purity-of-real-sheaves": {"total": 43, "proved": 43},
     "chap-Pure-sheaves-on-curves": {"total": 33, "proved": 30},
@@ -856951,7 +856964,7 @@
     "chap-Proof-of-the-Weil-conjectures": {"total": 33, "proved": 33},
     "chap-Nagata-compactification-and-Chows-lemma": {"total": 34, "proved": 34},
     "chap-Construction-of-f": {"total": 121, "proved": 119},
-    "chap-Constructible-complexes": {"total": 54, "proved": 54},
+    "chap-Constructible-complexes": {"total": 55, "proved": 54},
     "chap-Constructibility-of-f": {"total": 78, "proved": 76},
     "chap-Cohomology-of-torsion-sheaves-on-curves": {"total": 36, "proved": 36},
     "chap-Algebraic-groups-in-characteristic-zero": {"total": 17, "proved": 17},
@@ -857041,8 +857054,6 @@
     "theorem-sp-qbar--1": {"total": 1, "proved": 1},
     "theorem-sp-qbar": {"total": 1, "proved": 1},
     "theorem-smooth-purity-all-admissible-coefficients--9":
-    {"total": 1, "proved": 0},
-    "theorem-smooth-purity-all-admissible-coefficients--8":
     {"total": 1, "proved": 0},
     "theorem-smooth-purity-all-admissible-coefficients--7":
     {"total": 1, "proved": 1},
@@ -857619,10 +857630,8 @@
     {"total": 1, "proved": 1},
     "proposition-isomorphisms-reduce-finite-coefficients--2":
     {"total": 1, "proved": 1},
-    "proposition-isomorphisms-reduce-finite-coefficients--1":
-    {"total": 1, "proved": 0},
     "proposition-isomorphisms-reduce-finite-coefficients":
-    {"total": 1, "proved": 0},
+    {"total": 1, "proved": 1},
     "proposition-inverting-ell-full-derived-categories--1":
     {"total": 1, "proved": 1},
     "proposition-inverting-ell-full-derived-categories":
@@ -857861,8 +857870,6 @@
     {"total": 1, "proved": 0},
     "proposition-compatibility-purity-change-coefficients--2":
     {"total": 1, "proved": 1},
-    "proposition-compatibility-purity-change-coefficients--12":
-    {"total": 1, "proved": 0},
     "proposition-compatibility-purity-change-coefficients--11":
     {"total": 1, "proved": 1},
     "proposition-compatibility-purity-change-coefficients--10":
@@ -858376,11 +858383,6 @@
     "lemma-h-1-structure-sheaf-product": {"total": 1, "proved": 1},
     "lemma-growth-finite-corrections--1": {"total": 1, "proved": 1},
     "lemma-growth-finite-corrections": {"total": 1, "proved": 1},
-    "lemma-graded-pieces-filtered-operations--4": {"total": 1, "proved": 0},
-    "lemma-graded-pieces-filtered-operations--3": {"total": 1, "proved": 0},
-    "lemma-graded-pieces-filtered-operations--2": {"total": 1, "proved": 0},
-    "lemma-graded-pieces-filtered-operations--1": {"total": 1, "proved": 0},
-    "lemma-graded-pieces-filtered-operations": {"total": 1, "proved": 0},
     "lemma-gluing-after-admissible-blow-ups--1": {"total": 1, "proved": 1},
     "lemma-gluing-after-admissible-blow-ups": {"total": 1, "proved": 1},
     "lemma-global-lattice-normal-scheme--1": {"total": 1, "proved": 1},
@@ -858450,8 +858452,6 @@
     "lemma-filtrations-spectra--2": {"total": 1, "proved": 1},
     "lemma-filtrations-spectra--1": {"total": 1, "proved": 1},
     "lemma-filtrations-spectra": {"total": 1, "proved": 1},
-    "lemma-filtered-trace-morphism--1": {"total": 1, "proved": 0},
-    "lemma-filtered-trace-morphism": {"total": 1, "proved": 0},
     "lemma-extreme-degrees-affine-curve--3": {"total": 1, "proved": 1},
     "lemma-extreme-degrees-affine-curve--2": {"total": 1, "proved": 1},
     "lemma-extreme-degrees-affine-curve--1": {"total": 1, "proved": 1},
@@ -858827,8 +858827,10 @@
     "definition-local-cohomology--1": {"total": 1, "proved": 1},
     "definition-local-cohomology": {"total": 1, "proved": 1},
     "definition-lisse-sheaves--2": {"total": 1, "proved": 1},
-    "definition-lisse-sheaves--1": {"total": 1, "proved": 1},
+    "definition-lisse-sheaves--1": {"total": 1, "proved": 0},
     "definition-lisse-sheaves": {"total": 1, "proved": 1},
+    "definition-lisse-free-local-models--1": {"total": 1, "proved": 1},
+    "definition-lisse-free-local-models": {"total": 1, "proved": 1},
     "definition-lattice--1": {"total": 1, "proved": 1},
     "definition-lattice": {"total": 1, "proved": 1},
     "definition-kunneth-map--2": {"total": 1, "proved": 1},
