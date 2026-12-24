@@ -2,7 +2,7 @@
 id = "definition-lisse-free-local-models"
 kind = "definition"
 title = "Lisse sheaves with free local models"
-order = 225
+order = 224.5
 lean = ["AlgebraicGeometry.ProEtale.IsLisseCoefficientModule"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves"]
 +++

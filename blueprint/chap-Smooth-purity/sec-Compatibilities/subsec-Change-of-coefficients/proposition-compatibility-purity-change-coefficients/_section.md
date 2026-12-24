@@ -19,3 +19,6 @@ For the coefficient maps other than $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$
 [trace maps](@definition-trace-map): the [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for
 [$Rf_!$](@proposition-construction-independence-rf-shriek) carries $(\operatorname{Tr}_{f,\Lambda}(K))_{\Lambda'}$ to
 $\operatorname{Tr}_{f,\Lambda'}(K_{\Lambda'})$.
+For $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ the trace compatibility holds as well, since
+$\operatorname{Tr}_f=\varepsilon_f\circ Rf_!(\gamma_f)$ and both factors commute with extension of
+scalars; it is used in the proof of Theorem [theorem-poincare-duality], but Lean does not state it.

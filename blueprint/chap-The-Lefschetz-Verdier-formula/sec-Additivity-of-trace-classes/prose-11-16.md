@@ -19,9 +19,9 @@ Definition [definition-trace-class-local-terms], $\operatorname{Tr}_c(u)$ is
 obtained by composing the section $\sigma_u:Rc_!A_C\to K\boxtimes\mathbb D_XK$
 defined by $u$ with the evaluation kernel $e_K:K\boxtimes\mathbb D_XK\to R\Delta_{X*}\omega_X$
 of Definition [definition-trace-morphism]. For a distinguished triangle
-$K'\to K\to K''\to K'[1]$, applying $-\boxtimes N$ for
-$N=\mathbb D_XK,\mathbb D_XK',\mathbb D_XK''$ gives three distinguished rows
-$K'\boxtimes N\to K\boxtimes N\to K''\boxtimes N$, which the duals of the
+$K'\to K\to K''\to K'[1]$, applying $-\boxtimes\mathbb D_XN$ for
+$N=K,K',K''$ gives three distinguished rows
+$K'\boxtimes\mathbb D_XN\to K\boxtimes\mathbb D_XN\to K''\boxtimes\mathbb D_XN$, which the duals of the
 maps of the triangle connect. The evaluation kernels are dinatural and the
 sections $\sigma$ are natural along these connecting maps. A diagram chase in the
 triangulated category (Proposition [proposition-additivity-trace-classes](1))

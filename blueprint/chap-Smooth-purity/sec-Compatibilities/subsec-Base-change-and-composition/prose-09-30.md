@@ -163,7 +163,7 @@ we define exceptional base change by inverting $\ell$ in
 inverted (Proposition [proposition-sp-rational]). With coefficients $\overline{\mathbf Q}_\ell$ nothing
 has to be assembled: [$\Dbc(X,\overline{\mathbf Q}_\ell)$](@definition-constructible-sheaves) consists of modules over the condensed ring
 $\overline{\mathbf Q}_\ell$ itself, on which $f^*$, [$Rf_!$](@proposition-construction-independence-rf-shriek) and [$f^!$](@theorem-existence-exceptional-inverse-image) are defined directly, and
-the [exceptional base change map](@definition-exceptional-base-change-map) is the one of
+the exceptional base change map is the one of
 Definition [definition-exceptional-base-change-map] for these functors. No colimit over finite
 extensions of $\mathbf Q_\ell$ and no compatibility between them is needed. That it
 is an isomorphism for smooth $f$ follows from
