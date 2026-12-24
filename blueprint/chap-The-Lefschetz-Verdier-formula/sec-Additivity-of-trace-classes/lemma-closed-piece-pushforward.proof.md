@@ -22,10 +22,22 @@ Rc_{1!}Ri'_*c_{1Z}^!M
 $$
 
 The exceptional adjoint of the [pushforward](@definition-pushforward-correspondence) is thus a map
-$\Theta Ri_*M\to Ri_*M$. After applying $i^*$ and the [base change](@proposition-composition-base-change-rf-shriek)
+$\widehat u_Z:\Theta Ri_*M\to Ri_*M$. After applying $i^*$ and the [base change](@proposition-composition-base-change-rf-shriek)
 identity $i^*\Theta Ri_*M\simeq Rc_{1Z!}c_{2Z}^*M$, it becomes the
-exceptional adjoint of $u_{|Z}$. By
-Lemma [lemma-lift-correspondence-invariant-decomposition] the same
-holds for $\widehat u_Z$. Since $K_Z=Ri_*M$ and a map into $Ri_*M$ is
-determined by its adjoint under $i^*\dashv Ri_*$, the two [correspondences](@definition-correspondence)
-agree.
+exceptional adjoint of $u_{|Z}$, which is $i^*\widehat u$ by
+Lemma [lemma-lift-correspondence-invariant-decomposition](2).
+
+Under $Rc_{1!}\dashv c_1^!$ the two sides of $u_Z\circ c_2^*(\eta)=c_1^!(\eta)\circ u$
+correspond to $\widehat u_Z\circ\Theta\eta$ and $\eta\circ\widehat u$, two maps
+$\Theta K\to K_Z=Ri_*M$. A map into $Ri_*M$ is determined by its adjoint under
+$i^*\dashv Ri_*$. The adjoint of $\eta\circ\widehat u$ is $i^*\widehat u$, and by the
+preceding paragraph, together with $i^*\Theta\eta$ being the isomorphism
+$i^*\Theta K\simeq Rc_{1Z!}c_{2Z}^*M\simeq i^*\Theta Ri_*M$ given by [base change](@proposition-composition-base-change-rf-shriek) and
+$i^*Ri_*\simeq\mathrm{id}$, so is the adjoint of $\widehat u_Z\circ\Theta\eta$. This proves the
+compatibility.
+
+For uniqueness, let $v$ be the difference of two such correspondences, so that
+$\widehat v\circ\Theta\eta=0$. Applying $\Theta$ to the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme), $\widehat v$
+factors through $\Theta K_U[1]$, and every map $\Theta K_U[1]\to K_Z$ vanishes by the
+proof of Lemma [lemma-lift-correspondence-invariant-decomposition]. Hence $\widehat v=0$
+and $v=0$.

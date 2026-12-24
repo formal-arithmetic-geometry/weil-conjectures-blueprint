@@ -17,9 +17,10 @@ $$
 
 with the following properties.
 
-1. If $f$ is the projection $p:\mathbf A^1_Y\to Y$, then
+1. If $f$ is the projection $p:\mathbf A^1_Y\to Y$ and $\Lambda\neq\overline{\mathbf Q}_\ell$, then
    $\varepsilon_p(\Lambda_Y)\circ Rp_!\bigl(\gamma_p(\Lambda_Y)\bigr)$ is the
-   [trace map](@definition-trace-map-affine-line) (9.1).
+   [trace map](@definition-trace-map-affine-line) (9.1). Over $\overline{\mathbf Q}_\ell$ the isomorphism $\gamma_f$ is
+   instead fixed by (4) for $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$.
 2. For $g:Y'\to Y$ as in
    Definition [definition-exceptional-base-change-map], with exceptional
    base change map $\beta:g'^*f^!K\to f'^!g^*K$, we have

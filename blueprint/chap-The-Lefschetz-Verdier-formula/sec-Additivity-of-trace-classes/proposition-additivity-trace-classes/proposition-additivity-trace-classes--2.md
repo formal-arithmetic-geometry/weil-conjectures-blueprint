@@ -16,8 +16,8 @@ $$
 \operatorname{Tr}_c(u)=\operatorname{Tr}_c(u_U)+\operatorname{Tr}_c(u_Z),
 $$
 
-where $u_U$ and $u_Z$ are the graded pieces of the lift of
+where $u_U$ is the cohomological correspondence on $K_U$ of
 Lemma [lemma-lift-correspondence-invariant-decomposition], and $u_Z$
-is the pushforward along $i$ and $C_Z\to C$ of the correspondence
-$u_{|Z}$ on $(Z,i^*K)$ for $c_Z:C_Z=(c_1^{-1}(Z))_{\mathrm{red}}\to
+is the pushforward along $i$ and $C_Z\to C$ of the restriction
+$u_{|Z}$ of $u$ to $c_Z:C_Z=(c_1^{-1}(Z))_{\mathrm{red}}\to
 Z\times Z$ (Lemma [lemma-closed-piece-pushforward]).

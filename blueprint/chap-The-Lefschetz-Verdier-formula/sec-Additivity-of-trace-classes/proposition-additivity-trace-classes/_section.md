@@ -8,13 +8,23 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 +++
 Let $c:C\to X\times X$ be a [correspondence](@definition-correspondence).
 
-1. Let $\mathcal K$ be a finitely filtered complex on $X$ with
-   underlying complex $K$ and graded pieces $K_a$ in [$D^b_{\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves), and let
-   $\tilde u:c_2^*\mathcal K\to c_1^!\mathcal K$ be a [cohomological
-   correspondence](@definition-correspondence) in the filtered derived category, with underlying
-   [correspondence](@definition-correspondence) $u$ on $K$ and graded pieces $u_a$ on $K_a$. Then
+1. Let $K'\xrightarrow{\varepsilon}K\xrightarrow{\eta}K''\to K'[1]$ be a distinguished
+   triangle in [$D^b_{\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves), let $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$,
+   and let $u'$ and $u''$ be [cohomological correspondences](@definition-correspondence) on $(X,K')$ and $(X,K'')$ with
    $$
-   \operatorname{Tr}_c(u)=\sum_a\operatorname{Tr}_c(u_a)
+   u\circ c_2^*(\varepsilon)=c_1^!(\varepsilon)\circ u',\qquad
+   u''\circ c_2^*(\eta)=c_1^!(\eta)\circ u.
+   $$
+   Suppose that there are no nonzero morphisms
+   $$
+   Rc_!A_C\to(K''\boxtimes\mathbb D_XK')[-1],\quad
+   K'\boxtimes\mathbb D_XK\to(K''\boxtimes\mathbb D_XK')[-1],\quad
+   K\boxtimes\mathbb D_XK''\to(K''\boxtimes\mathbb D_XK')[-1],\quad
+   (K'\boxtimes\mathbb D_XK'')[1]\to R\Delta_{X*}\omega_X
+   $$
+   in $D^b_{\mathrm{ctf}}(X\times X,A)$. Then
+   $$
+   \operatorname{Tr}_c(u)=\operatorname{Tr}_c(u')+\operatorname{Tr}_c(u'')
    \quad\text{in }H^0(\Fix(c),\omega_{\Fix(c)}).
    $$
 2. Let $i:Z\to X$ be a closed immersion with open complement $U$ such
@@ -23,8 +33,8 @@ Let $c:C\to X\times X$ be a [correspondence](@definition-correspondence).
    $$
    \operatorname{Tr}_c(u)=\operatorname{Tr}_c(u_U)+\operatorname{Tr}_c(u_Z),
    $$
-   where $u_U$ and $u_Z$ are the graded pieces of the lift of
+   where $u_U$ is the [cohomological correspondence](@definition-correspondence) on $K_U$ of
    Lemma [lemma-lift-correspondence-invariant-decomposition], and $u_Z$
-   is the [pushforward](@definition-pushforward-correspondence) along $i$ and $C_Z\to C$ of the [correspondence](@definition-correspondence)
-   $u_{|Z}$ on $(Z,i^*K)$ for $c_Z:C_Z=(c_1^{-1}(Z))_{\mathrm{red}}\to
+   is the [pushforward](@definition-pushforward-correspondence) along $i$ and $C_Z\to C$ of the restriction
+   $u_{|Z}$ of $u$ to $c_Z:C_Z=(c_1^{-1}(Z))_{\mathrm{red}}\to
 Z\times Z$ (Lemma [lemma-closed-piece-pushforward]).

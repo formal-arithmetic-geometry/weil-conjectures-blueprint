@@ -29,6 +29,6 @@ $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ it holds by definition as well:
 [$\gamma_{f,\overline{\mathbf Q}_\ell}$](@theorem-smooth-purity-all-admissible-coefficients) is the extension of scalars of the canonical integral
 orientation $\gamma_{f,\mathbf Z_\ell}(\mathbf Z_{\ell,Y})$, followed by the tensor map
 $\mu$ of (9.4), and $\mu$ commutes with extension of scalars because it is built from the
-projection formula and the counit. In every case the statement for
+projection formula and the counit. In every case of the statement the assertion for
 the traces follows from the one for [$\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients), because the change-of-coefficients
 maps for [$Rf_!$](@proposition-construction-independence-rf-shriek) and [$f^!$](@theorem-existence-exceptional-inverse-image) are compatible with the counits.

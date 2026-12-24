@@ -894,7 +894,7 @@ Of the 649 arrows between chapters, sections and subsections, 389 are witnessed 
 - `subsec-A-uniform-bound-for-Ext` uses `sec-Unbounded-complexes`: `prose-05-07` cites `definition-cohomological-dimension`
 - `subsec-Base-change-and-composition` uses `subsec-Integral-coefficients-2`: `prose-09-30` cites `proposition-sp-tower-geometric`
 - `subsec-Central-elements` uses `sec-Lie-algebras`: `proof/lemma-identity-component` cites `lemma-stable-subspaces-center`
-- `subsec-Change-of-coefficients` uses `sec-Change-of-coefficients`: `proof/proposition-compatibility-purity-change-coefficients--14` cites `proposition-six-operations-change-coefficients`
+- `subsec-Change-of-coefficients` uses `sec-Change-of-coefficients`: `proof/proposition-compatibility-purity-change-coefficients` cites `proposition-six-operations-change-coefficients`
 - `subsec-Change-of-coefficients` uses `subsec-Base-change-and-composition`: `proof/proposition-compatibility-purity-change-coefficients` cites `subsec-Base-change-and-composition`
 - `subsec-Change-of-coefficients` uses `subsec-Change-of-finite-coefficients`: `prose-09-34` cites `lemma-sp-reduction`
 - `subsec-Change-of-coefficients` uses `subsec-Field-coefficients`: `proof/proposition-compatibility-purity-change-coefficients` cites `subsec-Field-coefficients`

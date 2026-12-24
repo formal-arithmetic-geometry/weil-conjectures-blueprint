@@ -15,6 +15,7 @@ $K\in D^b_{\mathrm{ctf}}(Y,\Lambda)$. Then the change-of-coefficients isomorphis
 $(f^!K)_{\Lambda'}\to f^!(K_{\Lambda'})$ carries
 $(\gamma_{f,\Lambda}(K))_{\Lambda'}$ to $\gamma_{f,\Lambda'}(K_{\Lambda'})$, the
 sources being identified by the [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for $f^*$.
-The same holds for the [trace maps](@definition-trace-map): the [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for
+For the coefficient maps other than $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ the same holds for the
+[trace maps](@definition-trace-map): the [change-of-coefficients isomorphism](@definition-change-of-coefficients-maps) for
 [$Rf_!$](@proposition-construction-independence-rf-shriek) carries $(\operatorname{Tr}_{f,\Lambda}(K))_{\Lambda'}$ to
 $\operatorname{Tr}_{f,\Lambda'}(K_{\Lambda'})$.

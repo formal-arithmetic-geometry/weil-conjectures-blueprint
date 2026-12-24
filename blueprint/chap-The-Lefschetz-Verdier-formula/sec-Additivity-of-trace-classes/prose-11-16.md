@@ -9,30 +9,23 @@ $X$ into an open and a closed part, both invariant under the
 [correspondence](@definition-correspondence). For this the [trace class](@definition-trace-class-local-terms) must be additive. For
 the trace of an endomorphism of a perfect complex, additivity says that
 a block triangular matrix has trace equal to the sum of the traces of
-its diagonal blocks. By Remark [remark-coherent-additivity] it can
-only be expected for filtrations lifted to the filtered derived
-category. The [trace class](@definition-trace-class-local-terms) needs the same care, and we lift each step of
-the construction of the [trace morphism](@definition-trace-morphism) to filtered complexes.
+its diagonal blocks. By Remark [remark-coherent-additivity] it need not hold for
+an arbitrary morphism of distinguished triangles: the off-diagonal entry
+is not determined by the diagonal ones.
 
-In a two-step filtration, for example, a filtered [correspondence](@definition-correspondence) is a
-block triangular matrix
-$\left(\begin{smallmatrix}u_0&*\\0&u_1\end{smallmatrix}\right)$ whose
-off-diagonal entry has weight $1$. Since [$\omega_X$](@definition-verdier-dual-evaluation) sits in filtration degree
-$0$, the [trace class](@definition-trace-class-local-terms) does not see this entry
-(Lemma [lemma-filtered-trace-morphism] below).
-
-The operations that enter the
-[trace morphism](@definition-trace-morphism) have filtered versions, with explicit formulas for their
-graded pieces. We use finite decreasing filtrations, the convolution filtration on tensor
-products, and the filtration on internal Hom given by
-
-$$
-F^r\mathcal Hom(\mathcal M,\mathcal N)
-=\{v:v(F^a\mathcal M)\subset F^{a+r}\mathcal N
-\text{ for every }a\}.
-$$
-
-Write $\cHom_F$, $\otimes_F$ and $\mathbb D_F=\cHom_F(-,\omega_X)$ for
-the derived functors on the filtered derived category, where [$\omega_X$](@definition-verdier-dual-evaluation)
-carries the filtration concentrated in weight zero, and $M_a$, $N_a$,
-$K_a$ for the graded pieces of $\mathcal M$, $\mathcal N$, $\mathcal K$.
+We do not lift the [trace morphism](@definition-trace-morphism) to filtered complexes. Instead we
+compare [trace classes](@definition-trace-class-local-terms) directly in the triangulated category. By
+Definition [definition-trace-class-local-terms], $\operatorname{Tr}_c(u)$ is
+obtained by composing the section $\sigma_u:Rc_!A_C\to K\boxtimes\mathbb D_XK$
+defined by $u$ with the evaluation kernel $e_K:K\boxtimes\mathbb D_XK\to R\Delta_{X*}\omega_X$
+of Definition [definition-trace-morphism]. For a distinguished triangle
+$K'\to K\to K''\to K'[1]$, applying $-\boxtimes N$ for
+$N=\mathbb D_XK,\mathbb D_XK',\mathbb D_XK''$ gives three distinguished rows
+$K'\boxtimes N\to K\boxtimes N\to K''\boxtimes N$, which the duals of the
+maps of the triangle connect. The evaluation kernels are dinatural and the
+sections $\sigma$ are natural along these connecting maps. A diagram chase in the
+triangulated category (Proposition [proposition-additivity-trace-classes](1))
+then gives $\operatorname{Tr}_c(u)=\operatorname{Tr}_c(u')+\operatorname{Tr}_c(u'')$,
+as soon as four groups of morphisms vanish. They play the role of the
+off-diagonal entry: for an invariant open–closed decomposition they vanish
+for reasons of support.
