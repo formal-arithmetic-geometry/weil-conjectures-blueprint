@@ -18,13 +18,16 @@ $$
 
 Let $u$ be a cohomological correspondence on $(X,K)$, and write
 $K_U=j_!j^*K$ and $K_Z=Ri_*i^*K$ for the two pieces of the localization
-triangle $K_U\to K\to K_Z$. Then $u$ has a lift, unique up to
-contractible choice, to a cohomological correspondence $\tilde u$ in the
-filtered derived category on the two-step filtered complex given by this
-triangle. Its graded pieces are cohomological correspondences $u_U$ on
-$(X,K_U)$ and $u_Z$ on $(X,K_Z)$, and $\widehat u_Z$ restricted to $Z$ is
+triangle $K_U\xrightarrow{\varepsilon}K\xrightarrow{\eta}K_Z$. Then:
 
-$$
-Rc_{1Z!}c_{2Z}^*i^*K\simeq i^*\Theta K
-\xrightarrow{i^*\widehat u}i^*K.
-$$
+1. there is a unique cohomological correspondence $u_U$ on $(X,K_U)$
+   with $c_1^!(\varepsilon)\circ u_U=u\circ c_2^*(\varepsilon)$; it is the extension by
+   zero of the restriction of $u$ to $c_U$;
+2. the restriction $u_{|Z}$ of $u$ to $c_Z$, the cohomological correspondence on
+   $(Z,i^*K)$ given by
+   $c_{2Z}^*i^*K\simeq i'^*c_2^*K\xrightarrow{i'^*u}i'^*c_1^!K\to c_{1Z}^!i^*K$, the last
+   map being the exceptional base change map, has exceptional adjoint
+   $$
+   Rc_{1Z!}c_{2Z}^*i^*K\simeq i^*\Theta K
+   \xrightarrow{i^*\widehat u}i^*K.
+   $$

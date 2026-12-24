@@ -19,6 +19,14 @@ there (`blueprint extract` at `0dd0a42`: 1610 names, none missing).
 | not formalized | 61 | 0 |
 | **total** | **616** | **397** (519 names) |
 
+Later deletions: the blueprint has since dropped nine of these clauses, all counted above as *not
+formalized*: `proposition-compatibility-purity-change-coefficients--5`, `--6`, `--7`, `--8`, `--13`,
+`--14` (PR #302, smooth purity over Q̄_ℓ by scalar extension), and
+`proposition-compatibility-purity-change-coefficients--12`,
+`theorem-smooth-purity-all-admissible-coefficients--8` and
+`proposition-isomorphisms-reduce-finite-coefficients--1` (not on the Lean route). Their rows are
+removed from the tables below; the counts above are those of the review.
+
 - **The declaration's own name.** The clause is what one of the declaration's names states, often
   the whole declaration (a single clause) or one conjunct of a bundle. The name now sits on the
   declaration and on the clause, and a bundle's name on each clause it states. Until now no name sat
@@ -1248,16 +1256,9 @@ Those folder entries are project names, not Mathlib names.
 | `proposition-compatibility-purity-change-coefficients--2` | the declaration's own name | `AlgebraicGeometry.Etale.map_smoothPurityTrace` |  Parent name AlgebraicGeometry.Etale.map_smoothPurityTrace (EtaleCohomology/Purity/Smooth/Reduction.lean:160): Ψ_Y(Tr^sm_{f,K}) = Tr^sm_{f,ΨK}∘Rf_!(v0)∘ψ for finite Λ→Λ'. It is derived from the purity square hγ and the counit compatibility hS, which are both … |
 | `proposition-compatibility-purity-change-coefficients--3` | not formalized |  |  Not formalized. The integral stage uses a non-canonical orientation (nonempty_iso_integralTateTwist_upperShriekUnit). |
 | `proposition-compatibility-purity-change-coefficients--4` | not formalized |  |  Not formalized. |
-| `proposition-compatibility-purity-change-coefficients--5` | not formalized |  |  Not formalized. |
-| `proposition-compatibility-purity-change-coefficients--6` | not formalized |  |  Not formalized. |
-| `proposition-compatibility-purity-change-coefficients--7` | not formalized |  |  Not formalized. |
-| `proposition-compatibility-purity-change-coefficients--8` | not formalized |  |  Not formalized. |
 | `proposition-compatibility-purity-change-coefficients--9` | not formalized |  |  Not formalized. |
 | `proposition-compatibility-purity-change-coefficients--10` | not formalized |  |  Not formalized. |
 | `proposition-compatibility-purity-change-coefficients--11` | not formalized |  |  Not formalized. In Lean the Qbar orientation is built from the integral one, skipping E. |
-| `proposition-compatibility-purity-change-coefficients--12` | not formalized |  |  Not formalized. |
-| `proposition-compatibility-purity-change-coefficients--13` | not formalized |  |  Not formalized. |
-| `proposition-compatibility-purity-change-coefficients--14` | not formalized |  |  Not formalized. |
 | `proposition-compatibility-purity-composition--1` | not formalized |  |  Not formalized. The chart and iterated-integration argument is absent. |
 | `proposition-compatibility-purity-composition--2` | not formalized |  |  Not formalized. |
 | `proposition-compatibility-purity-composition--3` | not formalized |  |  Not formalized. |
@@ -1271,7 +1272,6 @@ Those folder entries are project names, not Mathlib names.
 | `theorem-smooth-purity-all-admissible-coefficients--5` | not formalized |  |  Lean normalizes on the zero-section fundamental class of A^1 rather than through the trace (9.1) built from P^1. |
 | `theorem-smooth-purity-all-admissible-coefficients--6` | not formalized |  |  Not formalized. |
 | `theorem-smooth-purity-all-admissible-coefficients--7` | not formalized |  |  Not formalized. |
-| `theorem-smooth-purity-all-admissible-coefficients--8` | not formalized |  |  Not formalized. The Qbar orientation is normalized only along open immersions. |
 | `theorem-smooth-purity-all-admissible-coefficients--10` | partial |  | Conflicts: AlgebraicGeometry.ProEtale.CondensedRing.smoothOrientation_comp_openImmersion; AlgebraicGeometry.ProEtale.CondensedRing.smoothPurityIso_comp_openImmersion The only composition statements for the designated γ are the Qbar, K = unit case where h is an open immersion: SmoothPurity/Defs.lean:358 and :483. Both are already on proposition-compatibility-purity-composition. AlgebraicGeometry.Etale.smoothPurityTrace_com… |
 | `theorem-smooth-purity-all-admissible-coefficients--11` | partial |  | Conflicts: AlgebraicGeometry.Etale.map_smoothPurityIso_hom_comp AlgebraicGeometry.Etale.map_smoothPurityIso_hom_comp (EtaleCohomology/Purity/Smooth/Reduction.lean:90) is already on proposition-compatibility-purity-change-coefficients. It covers only finite Λ→Λ' and is conditional: the compatibilities htw, hθ, hφ of the co… |
 | `theorem-sp-qbar--1` | the declaration's own name | `AlgebraicGeometry.ProEtale.CondensedRing.isIso_smoothPurityMap`<br>`AlgebraicGeometry.ProEtale.CondensedRing.isIso_upperShriekUnitTensorMap_of_smooth` |  The clause equals the parent. Parent names isIso_smoothPurityMap (SmoothPurity/Defs.lean:440, Qbar unit purity) and isIso_upperShriekUnitTensorMap_of_smooth (TraceFormula/PurityDevissage.lean:209, f^!K ≅ f^*K ⊗ f^!Qbar). Together they give f^! ≅ f^*(d)[2d], … |
@@ -1495,7 +1495,6 @@ Those folder entries are project names, not Mathlib names.
 | `lemma-change-coefficients-direct-image--6` | partial |  | Conflicts: AlgebraicGeometry.ProEtale.CondensedRing.derivedPushHom_comp_app WeilConjectures/SixFunctors/ProEtale/ModuleObject/ChangeOfCoefficientsComp.lean:120 states the decomposition of the (Push) comparison for c = a then b into those for a and b (on proposition-six-operations-change-coefficients--9). The iso conclusion for compos… |
 | `lemma-extension-scalars-preserves-dctf--1` | the declaration's own name | `AlgebraicGeometry.ProEtale.constructibleFiniteTor_leftDerivedSheafExtendScalars` | Conflicts: AlgebraicGeometry.ProEtale.boundedConstructible_leftDerivedExtendScalars_obj; AlgebraicGeometry.ProEtale.boundedConstructible_derivedExtendScalars_residueField; AlgebraicGeometry.ProEtale.boundedConstructible_derivedExtendScalars_integersModPowReduction Clause = whole lemma. Parent's AlgebraicGeometry.ProEtale.constructibleFiniteTor_leftDerivedSheafExtendScalars (WeilConjectures/SixFunctors/ProEtale/FiniteCoefficient/Derived/ExtendScalars/Constructible.lean:58) covers finite A -> B. The l-adic maps (flat ext… |
 | `proposition-dctf-x-qbar-2-colimit--1` | the declaration's own name | `AlgebraicGeometry.ProEtale.constructibleCocone_isFilteredTwoColimit` | Left out, would close a cycle: `AlgebraicGeometry.ProEtale.constructibleCocone`. The parent's AlgebraicGeometry.ProEtale.constructibleCocone_isFilteredTwoColimit (WeilConjectures/SixFunctors/ProEtale/ModuleObject/Colimit/TwoColimit.lean:574) states that the cocone constructibleCocone of the Dbc(X,E) under scalar extension is a filtered 2-… |
-| `proposition-isomorphisms-reduce-finite-coefficients--1` | not formalized |  |  Lean only formalizes the integral conservativity step of the parent. |
 | `proposition-isomorphisms-reduce-finite-coefficients--2` | partial |  |  WeilConjectures/SixFunctors/ProEtale/ModuleObject/ReductionNakayama.lean:89: a morphism of Dbc(X,O_E) complexes (X noetherian) is an isomorphism if its derived reduction mod pi_E is - exactly the derived-Nakayama step of this clause. WeilConjectures/SixFunct… |
 | `proposition-isomorphisms-reduce-finite-coefficients--3` | not formalized |  |  Not formalized. |
 | `proposition-isomorphisms-reduce-finite-coefficients--4` | not formalized |  |  Not formalized. |

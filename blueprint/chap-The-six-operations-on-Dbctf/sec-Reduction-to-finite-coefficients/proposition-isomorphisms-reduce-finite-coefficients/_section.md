@@ -3,6 +3,7 @@ id = "proposition-isomorphisms-reduce-finite-coefficients"
 kind = "proposition"
 title = "Isomorphisms reduce to finite coefficients"
 order = 654
+lean = ["AlgebraicGeometry.ProEtale.CondensedRing.isIso_of_isIso_etaleReduction_map", "AlgebraicGeometry.ProEtale.isIso_app_of_squareCompatible_extendScalars", "AlgebraicGeometry.ProEtale.isIso_app_of_squareCompatible_constructibleToPadicAlgCl"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "lemma-extremally-disconnected-covers", "proposition-comparison-morphism-inverse-image", "proposition-pro-etale-site-separably-closed", "lemma-constructible-sheaves", "lemma-extension-scalars-preserves-dctf"]
 +++
 For each admissible $\Lambda$ let

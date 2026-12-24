@@ -5,7 +5,8 @@ title = "Additivity of trace classes (3)"
 order = 936
 +++
 To apply this to an open subscheme $U$ and its closed
-complement $Z$, we must lift $u$ to the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme). For
+complement $Z$, we need [cohomological correspondences](@definition-correspondence) on the two pieces of the
+[localization triangle](@proposition-extension-zero-restriction-closed-subscheme) that are compatible with $u$. For
 this the [correspondence](@definition-correspondence) must respect the
 decomposition: we need $c_1^{-1}(Z)\subset c_2^{-1}(Z)$.
 For the graph of an endomorphism $\varphi$, where

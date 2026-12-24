@@ -44,8 +44,10 @@ R(g\circ f)_{!,\mathcal O_E}\simeq Rg_{!,\mathcal O_E}Rf_{!,\mathcal O_E},
 $$
 
 between [$\Dbc(X,\mathcal O_E)$](@definition-constructible-sheaves) and [$\Dbc(Z,\mathcal O_E)$](@definition-constructible-sheaves); for $E=\mathbf Q_\ell$ the
-coefficients are $\mathbf Z_\ell$. As for base change, inverting $\ell$ and extending
-scalars give the composition isomorphisms with coefficients $E$ and $\overline{\mathbf Q}_\ell$.
+coefficients are $\mathbf Z_\ell$. As for base change, inverting $\ell$ gives the composition
+isomorphisms with coefficients $E$. With coefficients $\overline{\mathbf Q}_\ell$ they are, as with finite
+coefficients, the isomorphisms of right adjoints given by the composite adjunction
+$R(g\circ f)_!\simeq Rg_!Rf_!\dashv f^!g^!$ of the functors over $\overline{\mathbf Q}_\ell$ themselves.
 These isomorphisms $(g\circ f)^!\simeq f^!g^!$ are the composition isomorphisms of
 Proposition [proposition-composition-open-restriction-compactifications-f](1).
 Indeed, the isomorphism of that proposition is characterized by the following
@@ -61,9 +63,11 @@ in Subsection [subsec-Base-change-and-composition], [$\operatorname{red}$](@lemm
 and the composition isomorphism for [$Rf_!$](@proposition-construction-independence-rf-shriek) with coefficients $\mathcal O_E$
 to those on towers, and applying $R\varprojlim$ gives the property over
 $\mathcal O_E$. Similarly, the same comparison shows that extension of scalars along
-$\mathcal O_E\to E$ and $E\to\overline{\mathbf Q}_\ell$ carries the counits and the
+$\mathcal O_E\to E$ carries the counits and the
 composition isomorphisms for [$Rf_!$](@proposition-construction-independence-rf-shriek) to the corresponding ones, which gives
-the property over $E$ and $\overline{\mathbf Q}_\ell$.
+the property over $E$. Over $\overline{\mathbf Q}_\ell$ the property holds by definition, as with finite
+coefficients, and extension of scalars along $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ carries the integral
+counits and composition isomorphisms to those over $\overline{\mathbf Q}_\ell$.
 
 With these composition isomorphisms in place for every coefficient ring,
 the statement takes the following form. In topological terms it says that

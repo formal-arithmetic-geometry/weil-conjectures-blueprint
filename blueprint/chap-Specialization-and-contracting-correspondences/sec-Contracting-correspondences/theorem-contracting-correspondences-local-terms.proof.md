@@ -61,7 +61,7 @@ $$
 whose hypothesis $c_1^{-1}(Z_{\mathrm{red}})\subset c_2^{-1}(Z_{\mathrm{red}})$
 follows from $I_2\subset I_1$.
 The open piece has zero trace by the case just treated, while the closed
-graded piece is the proper [pushforward](@definition-pushforward-correspondence) of $u_Z$ along $i$ and $i'$, by
+piece is the proper [pushforward](@definition-pushforward-correspondence) of $u_Z$ along $i$ and $i'$, by
 Lemma [lemma-closed-piece-pushforward], and
 Theorem [theorem-proper-pushforward-lefschetz-verdier] identifies its trace with the
 [pushforward](@definition-pushforward-correspondence) of the [trace class](@definition-trace-class-local-terms) of $u_Z$.

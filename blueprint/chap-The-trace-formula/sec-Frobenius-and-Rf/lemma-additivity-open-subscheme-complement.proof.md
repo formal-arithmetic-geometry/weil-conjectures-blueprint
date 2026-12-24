@@ -18,6 +18,10 @@ to the [Frobenius correspondence](@definition-frobenius-correspondences-their-op
 compact support](@proposition-construction-independence-rf-shriek). Since the triangle is functorial, the [Frobenius
 correspondence](@definition-frobenius-correspondences-their-operators) becomes an endomorphism of a two-step filtered object, and hence
 the traces add by Proposition [proposition-properties-trace].
+With coefficients $\overline{\mathbf Q}_\ell$, the case of the formalisation, no filtration is needed:
+over a field the trace is additive for every endomorphism of a distinguished triangle of
+perfect complexes that commutes with all three maps, including the connecting map, and
+$R\Gamma_c$ of the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) with the induced endomorphisms is such a triangle.
 Finally, Lemma [lemma-comparison-via-relative-frobenius](3) for $j$ and $i$ identifies the
 endomorphisms [$T_{c_m}$](@definition-frobenius-correspondences-their-operators) of the cohomology of $j_!j^*K$ and $Ri_*i^*K$ with those on $U$ and
 $Z$.

@@ -156,13 +156,19 @@ g'^{*}f_{\mathcal O_E}^{!}K
 \tag{9.24}
 $$
 
-for $E=\mathbf Q_\ell$ the coefficients are $\mathbf Z_\ell$. With coefficients $E$ and $\overline{\mathbf Q}_\ell$
+for $E=\mathbf Q_\ell$ the coefficients are $\mathbf Z_\ell$. With coefficients $E$
 we define exceptional base change by inverting $\ell$ in
-(9.24) on integral models and then extending
-scalars from a finite extension of $\mathbf Q_\ell$. This is possible because $f^*$,
-[$f^!$](@theorem-existence-exceptional-inverse-image) and [$Rf_!$](@proposition-construction-independence-rf-shriek) with these coefficients are obtained from the integral
-functors in the same way (Proposition [proposition-sp-rational] and
-Theorem [theorem-sp-qbar]).
+(9.24) on integral models. This is possible because $f^*$,
+[$f^!$](@theorem-existence-exceptional-inverse-image) and [$Rf_!$](@proposition-construction-independence-rf-shriek) with coefficients $E$ are the integral functors with $\ell$
+inverted (Proposition [proposition-sp-rational]). With coefficients $\overline{\mathbf Q}_\ell$ nothing
+has to be assembled: [$\Dbc(X,\overline{\mathbf Q}_\ell)$](@definition-constructible-sheaves) consists of modules over the condensed ring
+$\overline{\mathbf Q}_\ell$ itself, on which $f^*$, [$Rf_!$](@proposition-construction-independence-rf-shriek) and [$f^!$](@theorem-existence-exceptional-inverse-image) are defined directly, and
+the exceptional base change map is the one of
+Definition [definition-exceptional-base-change-map] for these functors. No colimit over finite
+extensions of $\mathbf Q_\ell$ and no compatibility between them is needed. That it
+is an isomorphism for smooth $f$ follows from
+Proposition [proposition-compatibility-purity-base-change] below, whose proof over $\overline{\mathbf Q}_\ell$ does not
+use it: with the sources identified, the map is $\gamma_{f'}(g^*K)\circ\bigl(g'^*\gamma_f(K)\bigr)^{-1}$, a composite of isomorphisms.
 
 In each case the map obtained is the exceptional base change map of
 Definition [definition-exceptional-base-change-map]. For $\mathcal O_E$,
@@ -174,9 +180,8 @@ $g^*(\varepsilon_{f,\bullet})\circ\beta_{f,\bullet}^{-1}$ at
 [$\operatorname{red}_YK$](@lemma-sp-tower-adjunction-foundation), and it carries the transpose to the transpose on
 towers, which is $e_{f,\bullet}(\operatorname{red}_YK)$. Hence the map of
 the definition is $R\varprojlim$ of $e_{f,\bullet}(\operatorname{red}_YK)$,
-that is, (9.24). For $E$ and $\overline{\mathbf Q}_\ell$ we argue in
-the same way, with extension of scalars along $\mathcal O_E\to E$ and
-$E\to\overline{\mathbf Q}_\ell$ in place of [$\operatorname{red}$](@lemma-sp-tower-adjunction-foundation). Indeed, extension of scalars commutes
+that is, (9.24). For $E$ we argue in
+the same way, with extension of scalars along $\mathcal O_E\to E$ in place of [$\operatorname{red}$](@lemma-sp-tower-adjunction-foundation). Indeed, extension of scalars commutes
 with $g^*$, extension by zero and $R\bar f_*$ through the
 change-of-coefficients maps of
 Definition [definition-change-of-coefficients-maps], and by
@@ -184,10 +189,11 @@ Proposition [proposition-six-operations-change-coefficients] it carries the
 units and counits of $\bar f^*\dashv R\bar f_*$ and of $Rf_!\dashv f^!$ to
 the corresponding units and counits. So it carries the base change maps for
 [$Rf_!$](@proposition-construction-independence-rf-shriek), the counits, and therefore the [exceptional base change maps](@definition-exceptional-base-change-map) over
-$\mathcal O_E$ to those over $E$. In the same way those over a finite
-extension of $\mathbf Q_\ell$ go to those over $\overline{\mathbf Q}_\ell$.
+$\mathcal O_E$ to those over $E$. In the same way extension of scalars along
+$\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$ carries those over $\mathbf Z_\ell$ to those over $\overline{\mathbf Q}_\ell$, which
+are defined directly with the functors over $\overline{\mathbf Q}_\ell$.
 
-Since the [exceptional base change map](@definition-exceptional-base-change-map) is an isomorphism for every
+With the [exceptional base change map](@definition-exceptional-base-change-map) in place for every
 admissible coefficient ring, we can state that [$\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) commutes with it.
 For $g$ the inclusion of a closed point $y$ of $Y$, this says that
 [$\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) restricts on the fibre $X_y$ to the isomorphism [$\gamma$](@theorem-smooth-purity-all-admissible-coefficients) of the

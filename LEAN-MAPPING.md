@@ -88,7 +88,7 @@ How the `lean` and `uses` attributes of `blueprint/` were filled in, and how sur
 | Declaration | Lean names (with its clauses) | Confidence | Note |
 |---|---|---|---|
 | `definition-constructible-sheaves` | 11 | medium | Old sk-def-sfb-constructible plus constant-model defs whose docstrings cite its clauses 1-2; Tor amplitude defs. 10 of the names are on its clauses. |
-| `definition-lisse-sheaves` | 3 | medium | Condition (1) on X itself (locally finitely presented); IsLisseCoefficientModule is the lisse (locally free) predicate used for field coefficients. 1 of the names are on its clauses. |
+| `definition-lisse-sheaves` | 1 | medium | Condition (1) on X itself; that condition is `HasFiniteConstantLocalModel`, on definition-constructible-sheaves--1, so the clause --1 is untagged. The parent and --2 carry IsLisseComplex. IsLisseCoefficientModule (locally free) is on the separate node definition-lisse-free-local-models. |
 | `remark-constructible-sheaves-coefficient-rings` | 0 | — | Remark (sk-rem-n-constructible); no Lean statement of exactly it. |
 | `example-integral-criterion-point` | 0 | — | Example; nothing formalizes it. |
 | `lemma-bounds-finite-reductions` | 1 | high | Lean theorem cites sk-lem-integral-finite-levels; statement matches. |
@@ -347,8 +347,6 @@ How the `lean` and `uses` attributes of `blueprint/` were filled in, and how sur
 | `definition-pushforward-correspondence` | 8 | high | pushforward u'=δ∘Rg_*u∘γ, induced h on fixed loci, h_* on Borel–Moore sections 8 of the names are on its clauses. |
 | `theorem-proper-pushforward-lefschetz-verdier` | 4 | high | Varshavsky 1.2.5 pushforward compatibility and Lefschetz–Verdier formula / local-term sum 2 of the names are on its clauses. |
 | `example-correspondence-on-point` | 0 | — | example |
-| `lemma-graded-pieces-filtered-operations` | 0 | — | filtered derived category not formalized |
-| `lemma-filtered-trace-morphism` | 0 | — | filtered derived category not formalized |
 | `lemma-lift-correspondence-invariant-decomposition` | 1 | low | only Z = rational point, no filtered lift: open piece u_U compatible with counit |
 | `lemma-closed-piece-pushforward` | 1 | low | only Z = rational point: closed piece is pushforward of restricted u_Z, compatible with unit |
 | `proposition-additivity-trace-classes` | 3 | medium | (1) triangle additivity under Hom-vanishing hypotheses; (2) only for Z a rational point 1 of the names are on its clauses. |
@@ -758,7 +756,7 @@ The clauses with Lean names, in the order of the notes. *aligned*: the clause te
 | `definition-constructible-sheaves--4` | `AlgebraicGeometry.ProEtale.ConstantModelBoundedConstructible`<br>`AlgebraicGeometry.ProEtale.constantModelBoundedConstructible` | states the clause | #211 |
 | `definition-constructible-sheaves--5` | `DerivedCategory.torAmplitudeIn` | states the clause | #211 |
 | `definition-constructible-sheaves--6` | `AlgebraicGeometry.ProEtale.ConstantModelConstructibleFiniteTor`<br>`DerivedCategory.finiteTorAmplitude` | states the clause | #211 |
-| `definition-lisse-sheaves--1` | `AlgebraicGeometry.ProEtale.HasFiniteConstantLocalModel` | states the clause | #211 |
+| `definition-lisse-sheaves--1` | — | names the condition of definition-constructible-sheaves--1, which carries `AlgebraicGeometry.ProEtale.HasFiniteConstantLocalModel` | #211, moved in #303 |
 | `proposition-integral-constructibility-criterion--1` | `AlgebraicGeometry.ProEtale.internal_integral_residue_criterion` | partial: Lean states a special case | #211 |
 | `lemma-flat-models-generators--1` | `AlgebraicGeometry.Etale.DerivedCategory.exists_flatConstructibleModel_of_boundedConstructibleFiniteTor`<br>`AlgebraicGeometry.Etale.hasTorAmplitudeIn_iff_exists_flatConstructibleModel` | partial: Lean states a special case | #211 |
 | `lemma-lattices-lisse-e-sheaves--2` | `AlgebraicGeometry.ProEtale.CondensedRing.continuousLisse_etale_lattice`<br>`AlgebraicGeometry.ProEtale.exists_lisse_lattice_etale_local` | aligned (text taken from the PR) | #211 |
@@ -1548,7 +1546,7 @@ The clauses with Lean names, in the order of the notes. *aligned*: the clause te
 | `sec-Trace-classes-and-local-terms` | `sec-Correspondences` | T_c(u), pushforward of correspondences and local terms are defined for cohomological correspondences and their fixed loci. | definition-action-correspondence; definition-pushforward-correspondence; definition-trace-class-local-terms |
 | `sec-Trace-classes-and-local-terms` | `sec-The-exceptional-Kunneth-formula` | Trace class: u is a section of c^!(K⊠D_XK) by external duality, composed with the trace morphism. | prose-11-11; definition-trace-class-local-terms; proof of lemma-local-terms-point |
 | `sec-Additivity-of-trace-classes` | `sec-Correspondences` | Lifting a correspondence to an invariant open/closed decomposition restricts c to c_U, c_Z and uses Θ=Rc_{1!}c_2^*. | prose-11-18; lemma-lift-correspondence-invariant-decomposition |
-| `sec-Additivity-of-trace-classes` | `sec-The-exceptional-Kunneth-formula` | The trace morphism of Definition trace-morphism and external duality are lifted to filtered complexes. | prose-11-17; proof of lemma-filtered-trace-morphism |
+| `sec-Additivity-of-trace-classes` | `sec-The-exceptional-Kunneth-formula` | Additivity compares the evaluation kernel of Definition trace-morphism along the rows K'⊠D N→K⊠D N→K''⊠D N of a distinguished triangle (TraceClassTriangle.lean); no filtered lift. | prose-11-16; proof of proposition-additivity-trace-classes |
 | `sec-Additivity-of-trace-classes` | `sec-Trace-classes-and-local-terms` | Additivity is for trace classes Tr_c(u); the closed piece is a pushforward of correspondences (Definition pushforward-correspondence). | proposition-additivity-trace-classes; lemma-closed-piece-pushforward |
 | `sec-Frobenius-correspondences` | `sec-Weil-complexes` | Compares Φ_X with the semilinear Fr_X of Weil structures: T_{c_m}(ψ_m)=Frob_{X,K}^m (Definitions weil-structure, frobenius-operator). | lemma-scheme-frobenius-geometric-frobenius; prose-12-04 |
 | `sec-Frobenius-correspondences` | `sec-Correspondences` | ψ_m is a cohomological correspondence for the graph c_m=(id,Φ_X^m). | definition-frobenius-correspondences-their-operators |

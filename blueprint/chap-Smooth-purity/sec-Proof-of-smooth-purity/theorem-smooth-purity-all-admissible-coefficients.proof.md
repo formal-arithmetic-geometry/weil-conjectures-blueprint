@@ -57,8 +57,8 @@ modulo $\ell^n$ is the left side of (1) with coefficients
 $\mathcal O_E/\ell^n$, which by the finite case equals the trace map with
 these coefficients. This is also the reduction of [$\operatorname{Tr}_p$](@definition-trace-map-affine-line),
 and that reduction is an isomorphism. Hence $u\equiv1$ modulo $\ell^n$.
-For $E$ and $\overline{\mathbf Q}_\ell$ both sides are obtained from the integral ones by inverting
-$\ell$, respectively by extending scalars along $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$.
+For $E$ both sides are obtained from the integral ones by inverting $\ell$. Over
+$\overline{\mathbf Q}_\ell$ property (1) is not asserted.
 
 *Properties (2)–(4).* These are
 Propositions [proposition-compatibility-purity-base-change],
