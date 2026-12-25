@@ -372,7 +372,7 @@
   "sources":
   {".lake/packages/weil-conjectures/":
    {"url": "https://github.com/formal-arithmetic-geometry/weil-conjectures",
-    "rev": "122104adf5bc88c3bba4546e77d79c0d33aec2bb"},
+    "rev": "b988f822db1b1518966fb7132770eca742bd381f"},
    ".lake/packages/proofwidgets/":
    {"url": "https://github.com/leanprover-community/ProofWidgets4",
     "rev": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a"},
