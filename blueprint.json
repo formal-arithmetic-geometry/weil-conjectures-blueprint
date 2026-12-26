@@ -372,7 +372,7 @@
   "sources":
   {".lake/packages/weil-conjectures/":
    {"url": "https://github.com/formal-arithmetic-geometry/weil-conjectures",
-    "rev": "b988f822db1b1518966fb7132770eca742bd381f"},
+    "rev": "bb2fb27501a24870553692d319ac18c14a6aafc3"},
    ".lake/packages/proofwidgets/":
    {"url": "https://github.com/leanprover-community/ProofWidgets4",
     "rev": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a"},
@@ -387,7 +387,7 @@
     "rev": "8ed31b1765ebc5b43f2076e6c166c578db04cc12"},
    ".lake/packages/blueprint/":
    {"url": "https://github.com/chrisflav/blueprint",
-    "rev": "5735b4a58d1c2bf0acaa16757b9c0b5bb3362e0f"},
+    "rev": "76eedd5865957a7a227f660b5d0c0c5020239167"},
    ".lake/packages/batteries/":
    {"url": "https://github.com/leanprover-community/batteries",
     "rev": "7ff8340f517efe4a0ffb8c43926d8e464bfe982b"},
@@ -784290,10 +784290,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.exists_isIso_isCanonicalSmoothOrientation.{u} (ℓ : ℕ)\n  [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] [NeZero ↑ℓ] {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom] (f : X ⟶ Y) (d : ℕ)\n  [AlgebraicGeometry.SmoothOfRelativeDimension d (CategoryTheory.Over.Hom.left f)] :\n  ∃ φ,\n    CategoryTheory.IsIso φ ∧\n      AlgebraicGeometry.ProEtale.CondensedRing.IsCanonicalSmoothOrientation ℓ f d φ",
    "range":
-   {"startLine": 96,
+   {"startLine": 103,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/WeilSheaf/SmoothPurityCanonicalCompatible.lean",
-    "endLine": 101},
+    "endLine": 108},
    "module": "WeilConjectures.WeilSheaf.SmoothPurityCanonicalCompatible",
    "kind": "theorem",
    "exists": true,
