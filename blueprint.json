@@ -372,7 +372,7 @@
   "sources":
   {".lake/packages/weil-conjectures/":
    {"url": "https://github.com/formal-arithmetic-geometry/weil-conjectures",
-    "rev": "bb2fb27501a24870553692d319ac18c14a6aafc3"},
+    "rev": "e2f436d850508d1ff1c180e7a0749c69e0bbb8f0"},
    ".lake/packages/proofwidgets/":
    {"url": "https://github.com/leanprover-community/ProofWidgets4",
     "rev": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a"},
@@ -766438,10 +766438,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible_rightDerivedLowerStar_padicIntegersRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (ringChar k ≠ ℓ)]\n  {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType Y.hom] [AlgebraicGeometry.QuasiCompact Y.hom]\n  [AlgebraicGeometry.IsSeparated Y.hom] (E : Type) [Field E] [Algebra E (PadicAlgCl ℓ)]\n  [Algebra ℚ_[ℓ] E] [IsScalarTower ℚ_[ℓ] E (PadicAlgCl ℓ)] [FiniteDimensional ℚ_[ℓ] E] (p : X ⟶ Y)\n  [AlgebraicGeometry.IsProper (CategoryTheory.Over.Hom.left p)] :\n  (∀\n      (M :\n        DerivedCategory\n          (CategoryTheory.Mod\n            (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n            (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ E)\n              X.left))),\n      AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n          (Profinite.padicIntegersRingObj ℓ E) X.left M →\n        AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n          (Profinite.padicIntegersRingObj ℓ E) Y.left\n          ((AlgebraicGeometry.ProEtale.CondensedRing.lowerStar (Profinite.padicIntegersRingObj ℓ E)\n                  (CategoryTheory.Over.Hom.left p)).rightDerivedFunctor.obj\n            M)) ∧\n    (AlgebraicGeometry.ProEtale.CondensedRing.lowerStar (Profinite.padicIntegersRingObj ℓ E)\n            (CategoryTheory.Over.Hom.left p)).rightDerivedFunctor.PreservesCoproductsOn\n      (AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n        (Profinite.padicIntegersRingObj ℓ E) X.left)",
    "range":
-   {"startLine": 174,
+   {"startLine": 169,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 185},
+    "endLine": 184},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -766523,10 +766523,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible_lowerStar_lowerShriek_padicAlgClRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X Y X' : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom]\n  [AlgebraicGeometry.LocallyOfFiniteType X'.hom] [AlgebraicGeometry.QuasiCompact X'.hom]\n  [AlgebraicGeometry.IsSeparated X'.hom] :\n  (∀ (p : X ⟶ Y) [AlgebraicGeometry.IsProper (CategoryTheory.Over.Hom.left p)],\n      (∀\n          (M :\n            DerivedCategory\n              (CategoryTheory.Mod\n                (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n                (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ)\n                  X.left))),\n          AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n              (Profinite.padicAlgClRingObj ℓ) X.left M →\n            AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n              (Profinite.padicAlgClRingObj ℓ) Y.left\n              ((AlgebraicGeometry.ProEtale.CondensedRing.lowerStar (Profinite.padicAlgClRingObj ℓ)\n                      (CategoryTheory.Over.Hom.left p)).rightDerivedFunctor.obj\n                M)) ∧\n        (AlgebraicGeometry.ProEtale.CondensedRing.lowerStar (Profinite.padicAlgClRingObj ℓ)\n                (CategoryTheory.Over.Hom.left p)).rightDerivedFunctor.PreservesCoproductsOn\n          (AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n            (Profinite.padicAlgClRingObj ℓ) X.left)) ∧\n    ∀ (j : X' ⟶ X) [inst : AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left j)],\n      AlgebraicGeometry.ProEtale.boundedConstructible\n            (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X'.left) ≤\n          (AlgebraicGeometry.ProEtale.boundedConstructible\n                (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ)\n                  X.left)).inverseImage\n            (AlgebraicGeometry.ProEtale.CondensedRing.openImmersionLowerShriek\n                (Profinite.padicAlgClRingObj ℓ)\n                (CategoryTheory.Over.Hom.left j)).mapDerivedCategory ∧\n        (∀ (J : Type (u + 1)),\n            CategoryTheory.Limits.PreservesColimitsOfShape (CategoryTheory.Discrete J)\n              (AlgebraicGeometry.ProEtale.CondensedRing.openImmersionLowerShriek\n                  (Profinite.padicAlgClRingObj ℓ)\n                  (CategoryTheory.Over.Hom.left j)).mapDerivedCategory) ∧\n          AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n              (Profinite.padicAlgClRingObj ℓ) X'.left ≤\n            (AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n                  (Profinite.padicAlgClRingObj ℓ) X.left).inverseImage\n              (AlgebraicGeometry.ProEtale.CondensedRing.openImmersionLowerShriek\n                  (Profinite.padicAlgClRingObj ℓ)\n                  (CategoryTheory.Over.Hom.left j)).mapDerivedCategory",
    "range":
-   {"startLine": 430,
+   {"startLine": 469,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 450},
+    "endLine": 493},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -766612,10 +766612,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible_lowerStar_lowerShriek_continuousMapRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X Y X' : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom]\n  [AlgebraicGeometry.LocallyOfFiniteType X'.hom] [AlgebraicGeometry.QuasiCompact X'.hom]\n  [AlgebraicGeometry.IsSeparated X'.hom] (E : PadicAlgCl.FiniteIntermediateField ℓ) :\n  (∀ (p : X ⟶ Y) [AlgebraicGeometry.IsProper (CategoryTheory.Over.Hom.left p)],\n      (∀\n          (M :\n            DerivedCategory\n              (CategoryTheory.Mod\n                (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n                (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E)\n                  X.left))),\n          AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n              (Profinite.continuousMapRingObj ↥↑E) X.left M →\n            AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n              (Profinite.continuousMapRingObj ↥↑E) Y.left\n              ((AlgebraicGeometry.ProEtale.CondensedRing.lowerStar\n                      (Profinite.continuousMapRingObj ↥↑E)\n                      (CategoryTheory.Over.Hom.left p)).rightDerivedFunctor.obj\n                M)) ∧\n        (AlgebraicGeometry.ProEtale.CondensedRing.lowerStar (Profinite.continuousMapRingObj ↥↑E)\n                (CategoryTheory.Over.Hom.left p)).rightDerivedFunctor.PreservesCoproductsOn\n          (AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n            (Profinite.continuousMapRingObj ↥↑E) X.left)) ∧\n    ∀ (j : X' ⟶ X) [inst : AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left j)],\n      AlgebraicGeometry.ProEtale.boundedConstructible\n            (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E)\n              X'.left) ≤\n          (AlgebraicGeometry.ProEtale.boundedConstructible\n                (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E)\n                  X.left)).inverseImage\n            (AlgebraicGeometry.ProEtale.CondensedRing.openImmersionLowerShriek\n                (Profinite.continuousMapRingObj ↥↑E)\n                (CategoryTheory.Over.Hom.left j)).mapDerivedCategory ∧\n        (∀ (J : Type (u + 1)),\n            CategoryTheory.Limits.PreservesColimitsOfShape (CategoryTheory.Discrete J)\n              (AlgebraicGeometry.ProEtale.CondensedRing.openImmersionLowerShriek\n                  (Profinite.continuousMapRingObj ↥↑E)\n                  (CategoryTheory.Over.Hom.left j)).mapDerivedCategory) ∧\n          AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n              (Profinite.continuousMapRingObj ↥↑E) X'.left ≤\n            (AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n                  (Profinite.continuousMapRingObj ↥↑E) X.left).inverseImage\n              (AlgebraicGeometry.ProEtale.CondensedRing.openImmersionLowerShriek\n                  (Profinite.continuousMapRingObj ↥↑E)\n                  (CategoryTheory.Over.Hom.left j)).mapDerivedCategory",
    "range":
-   {"startLine": 268,
+   {"startLine": 276,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 288},
+    "endLine": 301},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -777246,10 +777246,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.isIso_baseChangeMap_of_localizing_padicAlgClRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X Y X' Y' : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom]\n  [AlgebraicGeometry.LocallyOfFiniteType X'.hom] [AlgebraicGeometry.QuasiCompact X'.hom]\n  [AlgebraicGeometry.IsSeparated X'.hom] [AlgebraicGeometry.LocallyOfFiniteType Y'.hom]\n  [AlgebraicGeometry.QuasiCompact Y'.hom] [AlgebraicGeometry.IsSeparated Y'.hom] {p : X ⟶ Y}\n  {g : Y' ⟶ Y} {p' : X' ⟶ Y'} {g' : X' ⟶ X}\n  [AlgebraicGeometry.IsProper (CategoryTheory.Over.Hom.left p)]\n  (sq : CategoryTheory.IsPullback g' p' p g)\n  {K :\n    DerivedCategory\n      (CategoryTheory.Mod (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n        (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X.left))}\n  (hK :\n    AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n      (Profinite.padicAlgClRingObj ℓ) X.left K) :\n  CategoryTheory.IsIso\n    ((AlgebraicGeometry.ProEtale.CondensedRing.baseChangeMap (Profinite.padicAlgClRingObj ℓ) ⋯).app\n      K)",
    "range":
-   {"startLine": 489,
+   {"startLine": 537,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 506},
+    "endLine": 559},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -777476,10 +777476,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.isIso_baseChangeMap_of_localizing_continuousMapRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X Y X' Y' : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom]\n  [AlgebraicGeometry.LocallyOfFiniteType X'.hom] [AlgebraicGeometry.QuasiCompact X'.hom]\n  [AlgebraicGeometry.IsSeparated X'.hom] [AlgebraicGeometry.LocallyOfFiniteType Y'.hom]\n  [AlgebraicGeometry.QuasiCompact Y'.hom] [AlgebraicGeometry.IsSeparated Y'.hom]\n  (E : PadicAlgCl.FiniteIntermediateField ℓ) {p : X ⟶ Y} {g : Y' ⟶ Y} {p' : X' ⟶ Y'} {g' : X' ⟶ X}\n  [AlgebraicGeometry.IsProper (CategoryTheory.Over.Hom.left p)]\n  (sq : CategoryTheory.IsPullback g' p' p g)\n  {K :\n    DerivedCategory\n      (CategoryTheory.Mod (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n        (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E) X.left))}\n  (hK :\n    AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible\n      (Profinite.continuousMapRingObj ↥↑E) X.left K) :\n  CategoryTheory.IsIso\n    ((AlgebraicGeometry.ProEtale.CondensedRing.baseChangeMap (Profinite.continuousMapRingObj ↥↑E)\n          ⋯).app\n      K)",
    "range":
-   {"startLine": 333,
+   {"startLine": 356,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 351},
+    "endLine": 380},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -789492,10 +789492,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructible_tensor_padicIntegersRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k]\n  {X : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom] (E : Type)\n  [Field E] [Algebra E (PadicAlgCl ℓ)] [Algebra ℚ_[ℓ] E] [IsScalarTower ℚ_[ℓ] E (PadicAlgCl ℓ)]\n  [FiniteDimensional ℚ_[ℓ] E]\n  {K L :\n    DerivedCategory\n      (CategoryTheory.Mod (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n        (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ E) X.left))}\n  (hK :\n    AlgebraicGeometry.ProEtale.boundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ E) X.left) K)\n  (hL :\n    AlgebraicGeometry.ProEtale.boundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ E) X.left) L) :\n  AlgebraicGeometry.ProEtale.boundedConstructible\n    (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ E) X.left)\n    (CategoryTheory.MonoidalCategoryStruct.tensorObj K L)",
    "range":
-   {"startLine": 138,
+   {"startLine": 125,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 145},
+    "endLine": 135},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -789674,10 +789674,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructible_rightDerivedLowerStar_openImmersion_padicIntegersRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (ringChar k ≠ ℓ)]\n  {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom] (E : Type) [Field E]\n  [Algebra E (PadicAlgCl ℓ)] [Algebra ℚ_[ℓ] E] [IsScalarTower ℚ_[ℓ] E (PadicAlgCl ℓ)]\n  [FiniteDimensional ℚ_[ℓ] E] (j : X ⟶ Y)\n  [AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left j)]\n  [AlgebraicGeometry.QuasiCompact (CategoryTheory.Over.Hom.left j)]\n  {K :\n    DerivedCategory\n      (CategoryTheory.Mod (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n        (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ E) X.left))}\n  (hK :\n    AlgebraicGeometry.ProEtale.boundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ E) X.left) K) :\n  AlgebraicGeometry.ProEtale.boundedConstructible\n    (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ E) Y.left)\n    ((AlgebraicGeometry.ProEtale.CondensedRing.lowerStar (Profinite.padicIntegersRingObj ℓ E)\n            (CategoryTheory.Over.Hom.left j)).rightDerivedFunctor.obj\n      K)",
    "range":
-   {"startLine": 211,
+   {"startLine": 212,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 219},
+    "endLine": 225},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -789739,10 +789739,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructible_rightDerivedLowerStar_openImmersion_padicAlgClRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (ringChar k ≠ ℓ)]\n  {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom] (j : X ⟶ Y)\n  [AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left j)]\n  [AlgebraicGeometry.QuasiCompact (CategoryTheory.Over.Hom.left j)]\n  {K :\n    DerivedCategory\n      (CategoryTheory.Mod (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n        (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X.left))}\n  (hK :\n    AlgebraicGeometry.ProEtale.boundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X.left) K) :\n  AlgebraicGeometry.ProEtale.boundedConstructible\n    (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) Y.left)\n    ((AlgebraicGeometry.ProEtale.CondensedRing.lowerStar (Profinite.padicAlgClRingObj ℓ)\n            (CategoryTheory.Over.Hom.left j)).rightDerivedFunctor.obj\n      K)",
    "range":
-   {"startLine": 509,
+   {"startLine": 561,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 515},
+    "endLine": 570},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -789828,10 +789828,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructible_rightDerivedLowerStar_openImmersion_continuousMapRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (ringChar k ≠ ℓ)]\n  {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom]\n  (E : PadicAlgCl.FiniteIntermediateField ℓ) (j : X ⟶ Y)\n  [AlgebraicGeometry.IsOpenImmersion (CategoryTheory.Over.Hom.left j)]\n  [AlgebraicGeometry.QuasiCompact (CategoryTheory.Over.Hom.left j)]\n  {K :\n    DerivedCategory\n      (CategoryTheory.Mod (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X.left) Ab)\n        (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E) X.left))}\n  (hK :\n    AlgebraicGeometry.ProEtale.boundedConstructible\n      (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E) X.left) K) :\n  AlgebraicGeometry.ProEtale.boundedConstructible\n    (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E) Y.left)\n    ((AlgebraicGeometry.ProEtale.CondensedRing.lowerStar (Profinite.continuousMapRingObj ↥↑E)\n            (CategoryTheory.Over.Hom.left j)).rightDerivedFunctor.obj\n      K)",
    "range":
-   {"startLine": 354,
+   {"startLine": 382,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LocalizingInputs.lean",
-    "endLine": 365},
+    "endLine": 397},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LocalizingInputs",
    "kind": "theorem",
@@ -798492,10 +798492,10 @@
    "signature":
    "def AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.upperShriekBaseChange.{u} (ℓ : ℕ)\n  [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X Y X' Y' : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom]\n  [AlgebraicGeometry.LocallyOfFiniteType X'.hom] [AlgebraicGeometry.QuasiCompact X'.hom]\n  [AlgebraicGeometry.IsSeparated X'.hom] [AlgebraicGeometry.LocallyOfFiniteType Y'.hom]\n  [AlgebraicGeometry.QuasiCompact Y'.hom] [AlgebraicGeometry.IsSeparated Y'.hom] {f : X ⟶ Y}\n  {g : Y' ⟶ Y} {f' : X' ⟶ Y'} {g' : X' ⟶ X} (E : Type) [Field E] [Algebra E (PadicAlgCl ℓ)]\n  [Algebra ℚ_[ℓ] E] [IsScalarTower ℚ_[ℓ] E (PadicAlgCl ℓ)] [FiniteDimensional ℚ_[ℓ] E]\n  (sq : CategoryTheory.IsPullback g' f' f g) :\n  (AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.boundedConstructibleUpperShriek ℓ E\n          f).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n        (Profinite.padicIntegersRingObj ℓ E) ℓ g') ⟶\n    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n          (Profinite.padicIntegersRingObj ℓ E) ℓ g).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.PadicIntegersRingObj.boundedConstructibleUpperShriek\n        ℓ E f')",
    "range":
-   {"startLine": 167,
+   {"startLine": 177,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SmoothPurity/UpperShriekBaseChangeReduction.lean",
-    "endLine": 180},
+    "endLine": 190},
    "module": "WeilConjectures.SmoothPurity.UpperShriekBaseChangeReduction",
    "kind": "definition",
    "exists": true,
@@ -821662,10 +821662,10 @@
    "signature":
    "def AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.upperShriekBaseChange.{u} (ℓ : ℕ)\n  [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X Y X' Y' : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom]\n  [AlgebraicGeometry.LocallyOfFiniteType X'.hom] [AlgebraicGeometry.QuasiCompact X'.hom]\n  [AlgebraicGeometry.IsSeparated X'.hom] [AlgebraicGeometry.LocallyOfFiniteType Y'.hom]\n  [AlgebraicGeometry.QuasiCompact Y'.hom] [AlgebraicGeometry.IsSeparated Y'.hom] {f : X ⟶ Y}\n  {g : Y' ⟶ Y} {f' : X' ⟶ Y'} {g' : X' ⟶ X} (E : PadicAlgCl.FiniteIntermediateField ℓ)\n  (sq : CategoryTheory.IsPullback g' f' f g) :\n  (AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.boundedConstructibleUpperShriek ℓ E\n          f).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n        (Profinite.continuousMapRingObj ↥↑E) ℓ g') ⟶\n    (AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleUpperStar\n          (Profinite.continuousMapRingObj ↥↑E) ℓ g).comp\n      (AlgebraicGeometry.ProEtale.CondensedRing.ContinuousMapRingObj.boundedConstructibleUpperShriek\n        ℓ E f')",
    "range":
-   {"startLine": 192,
+   {"startLine": 202,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SmoothPurity/UpperShriekBaseChangeReduction.lean",
-    "endLine": 203},
+    "endLine": 213},
    "module": "WeilConjectures.SmoothPurity.UpperShriekBaseChangeReduction",
    "kind": "definition",
    "exists": true,
