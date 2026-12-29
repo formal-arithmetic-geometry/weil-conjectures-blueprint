@@ -372,7 +372,7 @@
   "sources":
   {".lake/packages/weil-conjectures/":
    {"url": "https://github.com/formal-arithmetic-geometry/weil-conjectures",
-    "rev": "e2f436d850508d1ff1c180e7a0749c69e0bbb8f0"},
+    "rev": "87f502c3c4df317abcd36def111a6a5e41bb1cd3"},
    ".lake/packages/proofwidgets/":
    {"url": "https://github.com/leanprover-community/ProofWidgets4",
     "rev": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a"},
@@ -728095,10 +728095,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.spTwists_locallyFree.{u} (X : AlgebraicGeometry.Scheme) (ℓ : ℕ)\n  [Fact (Nat.Prime ℓ)] [(x : ↥X) → Invertible ↑ℓ] (E : PadicAlgCl.FiniteIntermediateField ℓ) :\n  (AlgebraicGeometry.ProEtale.spSignedTwist X\n          (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicIntegersRingObj ℓ ↥↑E) X)\n          (AlgebraicGeometry.ProEtale.spIntegralTwist X ℓ E) 1).IsFiniteLocallyFreeOfRank\n      1 ∧\n    (AlgebraicGeometry.ProEtale.spSignedTwist X\n            (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj ↥↑E) X)\n            (AlgebraicGeometry.ProEtale.spRationalTwist X ℓ E) 1).IsFiniteLocallyFreeOfRank\n        1 ∧\n      (AlgebraicGeometry.ProEtale.spSignedTwist X\n            (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X)\n            (AlgebraicGeometry.ProEtale.spQbarTwist X ℓ) 1).IsFiniteLocallyFreeOfRank\n        1",
    "range":
-   {"startLine": 208,
+   {"startLine": 207,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/ProEtale/Tate/ProEtaleTateTwists.lean",
-    "endLine": 232},
+    "endLine": 231},
    "module":
    "WeilConjectures.AlgebraicGeometry.ProEtale.Tate.ProEtaleTateTwists",
    "kind": "theorem",
@@ -766684,10 +766684,10 @@
    "signature":
    "def AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible.{u}\n  (Λ : CategoryTheory.Sheaf (CategoryTheory.coherentTopology Profinite) Ab)\n  [CategoryTheory.MonObj Λ] (X : AlgebraicGeometry.Scheme) :\n  CategoryTheory.ObjectProperty\n    (DerivedCategory\n      (CategoryTheory.Mod (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X) Ab)\n        (AlgebraicGeometry.ProEtale.condensedRingObj Λ X)))",
    "range":
-   {"startLine": 96,
+   {"startLine": 95,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/UpperShriekLocalizing.lean",
-    "endLine": 103},
+    "endLine": 102},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.UpperShriekLocalizing",
    "kind": "definition",
@@ -778382,10 +778382,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.isIndConstructibleHeart_padicAlgClRingObj.{u} (ℓ : ℕ)\n  [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] {X : AlgebraicGeometry.Scheme}\n  (aX : X ⟶ AlgebraicGeometry.Spec ↧k) [AlgebraicGeometry.LocallyOfFiniteType aX]\n  [AlgebraicGeometry.QuasiCompact aX] [AlgebraicGeometry.IsSeparated aX] :\n  AlgebraicGeometry.ProEtale.IsIndConstructibleHeart\n    (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X)",
    "range":
-   {"startLine": 992,
+   {"startLine": 991,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/CompactConstructibleEllAdic.lean",
-    "endLine": 1003},
+    "endLine": 1002},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.CompactConstructibleEllAdic",
    "kind": "theorem",
@@ -778520,10 +778520,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.isIndConstructibleHeart_continuousMapRingObj.{u} (ℓ : ℕ)\n  [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] (E : Type) [NormedField E] [NormedAlgebra ℚ_[ℓ] E]\n  [FiniteDimensional ℚ_[ℓ] E] {X : AlgebraicGeometry.Scheme} (aX : X ⟶ AlgebraicGeometry.Spec ↧k)\n  [AlgebraicGeometry.LocallyOfFiniteType aX] [AlgebraicGeometry.QuasiCompact aX]\n  [AlgebraicGeometry.IsSeparated aX] :\n  AlgebraicGeometry.ProEtale.IsIndConstructibleHeart\n    (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj E) X)",
    "range":
-   {"startLine": 909,
+   {"startLine": 908,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/CompactConstructibleEllAdic.lean",
-    "endLine": 921},
+    "endLine": 920},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.CompactConstructibleEllAdic",
    "kind": "theorem",
@@ -781464,10 +781464,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.hasUniformConstructibleExtBound_padicAlgClRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] {X : AlgebraicGeometry.Scheme}\n  (aX : X ⟶ AlgebraicGeometry.Spec ↧k) [AlgebraicGeometry.LocallyOfFiniteType aX]\n  [AlgebraicGeometry.QuasiCompact aX] [AlgebraicGeometry.IsSeparated aX]\n  (hk : Finite k ∨ IsSepClosed k) :\n  AlgebraicGeometry.ProEtale.HasUniformConstructibleExtBound\n    (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.padicAlgClRingObj ℓ) X)",
    "range":
-   {"startLine": 1006,
+   {"startLine": 1005,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/CompactConstructibleEllAdic.lean",
-    "endLine": 1013},
+    "endLine": 1012},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.CompactConstructibleEllAdic",
    "kind": "theorem",
@@ -781725,10 +781725,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.hasUniformConstructibleExtBound_continuousMapRingObj.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] (E : Type) [NormedField E]\n  [NormedAlgebra ℚ_[ℓ] E] [FiniteDimensional ℚ_[ℓ] E] {X : AlgebraicGeometry.Scheme}\n  (aX : X ⟶ AlgebraicGeometry.Spec ↧k) [AlgebraicGeometry.LocallyOfFiniteType aX]\n  [AlgebraicGeometry.QuasiCompact aX] [AlgebraicGeometry.IsSeparated aX]\n  (hk : Finite k ∨ IsSepClosed k) :\n  AlgebraicGeometry.ProEtale.HasUniformConstructibleExtBound\n    (AlgebraicGeometry.ProEtale.condensedRingObj (Profinite.continuousMapRingObj E) X)",
    "range":
-   {"startLine": 924,
+   {"startLine": 923,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/CompactConstructibleEllAdic.lean",
-    "endLine": 933},
+    "endLine": 932},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.CompactConstructibleEllAdic",
    "kind": "theorem",
@@ -783091,10 +783091,10 @@
    "signature":
    "theorem AlgebraicGeometry.ProEtale.CondensedRing.exists_skeleton_boundedConstructible.{u}\n  (Λ : CategoryTheory.Sheaf (CategoryTheory.coherentTopology Profinite) Ab)\n  [CategoryTheory.MonObj Λ] [CategoryTheory.IsCommMonObj Λ] (X : AlgebraicGeometry.Scheme)\n  [TopologicalSpace.NoetherianSpace ↥X] :\n  ∃ ι S,\n    (∀ (i : ι),\n        AlgebraicGeometry.ProEtale.boundedConstructible\n          (AlgebraicGeometry.ProEtale.condensedRingObj Λ X) (S i)) ∧\n      ∀\n        (K :\n          DerivedCategory\n            (CategoryTheory.Mod\n              (CategoryTheory.Sheaf (AlgebraicGeometry.Scheme.ProEt.topology X) Ab)\n              (AlgebraicGeometry.ProEtale.condensedRingObj Λ X))),\n        AlgebraicGeometry.ProEtale.boundedConstructible\n            (AlgebraicGeometry.ProEtale.condensedRingObj Λ X) K →\n          ∃ i, Nonempty (S i ≅ K)",
    "range":
-   {"startLine": 203,
+   {"startLine": 202,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/UpperShriekLocalizing.lean",
-    "endLine": 220},
+    "endLine": 219},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.UpperShriekLocalizing",
    "kind": "theorem",
@@ -795031,10 +795031,10 @@
    "signature":
    "def AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriekOfCompactificationIso'_padicAlgCl.{u}\n  (ℓ : ℕ) [Fact (Nat.Prime ℓ)] {k : Type u} [Field k] [Fact (Nat.Prime (ringChar k))]\n  [Fact (ringChar k ≠ ℓ)] {X Y : CategoryTheory.Over (AlgebraicGeometry.Spec ↧k)}\n  [AlgebraicGeometry.LocallyOfFiniteType X.hom] [AlgebraicGeometry.QuasiCompact X.hom]\n  [AlgebraicGeometry.IsSeparated X.hom] [AlgebraicGeometry.LocallyOfFiniteType Y.hom]\n  [AlgebraicGeometry.QuasiCompact Y.hom] [AlgebraicGeometry.IsSeparated Y.hom] {f : X ⟶ Y}\n  (c₁ c₂ : AlgebraicGeometry.Compactification (CategoryTheory.Over.Hom.left f)) :\n  AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriekOfCompactification ℓ c₁ ≅\n    AlgebraicGeometry.ProEtale.CondensedRing.boundedConstructibleLowerShriekOfCompactification ℓ c₂",
    "range":
-   {"startLine": 187,
+   {"startLine": 188,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/ProEtale/ModuleObject/Derived/LowerShriekIndependence.lean",
-    "endLine": 196},
+    "endLine": 197},
    "module":
    "WeilConjectures.SixFunctors.ProEtale.ModuleObject.Derived.LowerShriekIndependence",
    "kind": "definition",
@@ -836640,10 +836640,10 @@
    "signature":
    "theorem AlgebraicGeometry.Etale.ordinaryFiniteP1_diagonal_integral.{u} (N : ℕ) (A : Type (u + 1))\n  [CommRing A] (hA : ↑N = 0) (t : AlgebraicGeometry.Etale.OrdinaryFiniteTwistTransport A N hA)\n  (c : AlgebraicGeometry.Etale.OrdinaryFiniteP1ChernFamily A N hA)\n  (b :\n    (S : AlgebraicGeometry.Scheme) →\n      [AlgebraicGeometry.IsNoetherian S] →\n        IsUnit ↑N →\n          (AlgebraicGeometry.Etale.ordinaryFiniteLine A N hA S⟦2⟧ ⊞\n              AlgebraicGeometry.Etale.ordinaryFiniteUnit A S ≅\n            (AlgebraicGeometry.Etale.ordinaryFinitePushforward A\n                  (AlgebraicGeometry.ProjectiveLine S ↘ S)).obj\n              (AlgebraicGeometry.Etale.ordinaryFiniteLine A N hA\n                  (AlgebraicGeometry.ProjectiveLine S)⟦2⟧)))\n  (hb :\n    ∀ (S : AlgebraicGeometry.Scheme) [inst : AlgebraicGeometry.IsNoetherian S] (hS : IsUnit ↑N),\n      (b S hS).hom = AlgebraicGeometry.Etale.ordinaryFiniteP1KummerMap A N hA t c S hS)\n  (hN : 0 < N) [Finite A] (hc : AlgebraicGeometry.Etale.OrdinaryFiniteP1ChernFamilySpec A N hA c)\n  (S : AlgebraicGeometry.Scheme) [AlgebraicGeometry.IsNoetherian S] (hS : IsUnit ↑N) :\n  have this := ⋯;\n  have this_1 := ⋯;\n  have this := ⋯;\n  ∃ (hI :\n    (AlgebraicGeometry.Scheme.Hom.ker\n        (CategoryTheory.Limits.pullback.diagonal\n          (AlgebraicGeometry.ProjectiveLine S ↘ S))).IsInvertible),\n    ∃ κ,\n      AlgebraicGeometry.Etale.SupportedKummerBoundary A N hA\n          (CategoryTheory.Limits.pullback.diagonal (AlgebraicGeometry.ProjectiveLine S ↘ S)) hI ⋯\n          κ ∧\n        ∀ (a : Bool),\n          CategoryTheory.CategoryStruct.comp\n              (AlgebraicGeometry.Etale.ordinaryFiniteP1DiagonalSupportedMap A N hA S a κ)\n              (CategoryTheory.CategoryStruct.comp\n                (AlgebraicGeometry.Etale.ordinaryFiniteP1DiagonalChartMap A N hA t S hS a)\n                (CategoryTheory.CategoryStruct.comp (b (AlgebraicGeometry.ProjectiveLine S) ⋯).inv\n                  CategoryTheory.Limits.biprod.snd)) =\n            CategoryTheory.CategoryStruct.id\n              (AlgebraicGeometry.Etale.ordinaryFiniteUnit A (AlgebraicGeometry.ProjectiveLine S))",
    "range":
-   {"startLine": 93,
+   {"startLine": 94,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/AlgebraicGeometry/OrdinaryFiniteP1DiagonalIntegral.lean",
-    "endLine": 143},
+    "endLine": 144},
    "module":
    "WeilConjectures.AlgebraicGeometry.OrdinaryFiniteP1DiagonalIntegral",
    "kind": "theorem",
@@ -841683,10 +841683,10 @@
    "signature":
    "theorem AlgebraicGeometry.Etale.isIso_rightDerivedLowerShriekBaseChangeMap.{u} (Λ : Type (u + 1))\n  [CommRing Λ] {X Y X' Y' : AlgebraicGeometry.Scheme} {g' : X' ⟶ X} {f' : X' ⟶ Y'} {f : X ⟶ Y}\n  {g : Y' ⟶ Y} [Finite Λ] [AlgebraicGeometry.HasCompactification f]\n  [AlgebraicGeometry.HasCompactification f'] [AlgebraicGeometry.QuasiCompact f']\n  (sq : CategoryTheory.IsPullback g' f' f g) :\n  CategoryTheory.IsIso (AlgebraicGeometry.Etale.rightDerivedLowerShriekBaseChangeMap Λ sq)",
    "range":
-   {"startLine": 124,
+   {"startLine": 123,
     "file":
     ".lake/packages/weil-conjectures/WeilConjectures/SixFunctors/Etale/Derived/Exchange.lean",
-    "endLine": 146},
+    "endLine": 145},
    "module": "WeilConjectures.SixFunctors.Etale.Derived.Exchange",
    "kind": "theorem",
    "exists": true,
