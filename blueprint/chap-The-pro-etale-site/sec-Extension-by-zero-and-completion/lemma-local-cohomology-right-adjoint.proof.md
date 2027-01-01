@@ -3,7 +3,7 @@ kind = "proof"
 of = "lemma-local-cohomology-right-adjoint"
 order = 206
 +++
-We first compute [$R\underline\Gamma_Z$](@definition-local-cohomology). Represent $K$ by a K-injective
+We first compute [$R\underline\Gamma_Z$](@definition-local-cohomology). Represent $K$ by a [K-injective](stacks:070H)
 complex $J$ with injective terms, so that $Rj_*j^*K$ is represented by
 $j_*j^*J$. The unit $J\to j_*j^*J$ is surjective in each degree: for an
 injective $\mathcal R$-module $I$ and an object $V$, a section of

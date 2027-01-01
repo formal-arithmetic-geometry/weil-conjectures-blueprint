@@ -7,7 +7,7 @@ lean = ["AlgebraicGeometry.ProEtale.exists_rightAdjoint_rightDerivedLowerShriekL
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "proposition-comparison-morphism-inverse-image", "definition-cohomological-dimension", "proposition-pro-etale-site-separably-closed", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "definition-constructible-sheaves", "lemma-constructible-sheaves", "definition-localizing-subcategory", "proposition-construction-independence-rf-shriek", "definition-compactification-refinement"]
 +++
 Let $\Lambda\in\{A,\mathbf Z_\ell,\mathcal O_E,\mathbf Q_\ell,E,\overline{\mathbf Q}_\ell\}$ be any admissible
-coefficient ring. For every separated morphism of finite type $f:X\to Y$,
+coefficient ring. For every [separated](stacks:01KK) morphism [of finite type](stacks:01T1) $f:X\to Y$,
 the coproduct-preserving functor
 $Rf_!:\Loc(D^b_{\mathrm{ctf}}(X,\Lambda))\to\Loc(D^b_{\mathrm{ctf}}(Y,\Lambda))$ has an exact
 right adjoint

@@ -9,7 +9,7 @@ and the essential image is then the set of objects on which the counit is
 an isomorphism. We check both on [pro-étale affines](@definition-ind-etale-pro-etale-weakly), where
 (2.6) computes [$\nu_X^*$](@proposition-comparison-morphism-inverse-image).
 
-Evaluating (2.5) on an étale object
+Evaluating (2.5) on an [étale](stacks:02GI) object
 $V$ gives $F(V)$, so $F\xrightarrow{\sim}\nu_{X,*}\nu_X^*F$, which proves
 full faithfulness. Moreover,
 every [$\nu_X^*F$](@proposition-comparison-morphism-inverse-image) is [classical](@definition-classical-pro-etale-sheaves) by (2.6).

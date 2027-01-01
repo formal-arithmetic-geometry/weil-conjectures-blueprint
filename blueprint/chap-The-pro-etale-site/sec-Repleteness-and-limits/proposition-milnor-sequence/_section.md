@@ -25,5 +25,5 @@ $$
 \tag{2.2}
 $$
 
-If the transitions of a tower of modules are epimorphisms, its derived
-limit is its ordinary limit in degree zero.
+If the transitions of a tower of modules are epimorphisms, its [derived
+limit](stacks:08TC) is its ordinary limit in degree zero.

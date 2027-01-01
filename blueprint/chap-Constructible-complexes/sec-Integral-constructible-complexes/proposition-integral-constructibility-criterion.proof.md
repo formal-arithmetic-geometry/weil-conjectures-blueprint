@@ -7,7 +7,7 @@ uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "de
 The substantial implication is (2)$\Rightarrow$(3), which is
 Proposition [proposition-local-structure-integral-constructible-complexes]. The others hold because
 the complexes $\mathcal O_{E,S}\otimes_{\mathcal O_E}P^\bullet$ are [complete](@definition-derived-adic-completeness), have [finite Tor amplitude](@definition-constructible-sheaves), and have
-[constructible](@definition-constructible-sheaves) reductions. These properties survive extension by zero
+[constructible](@definition-constructible-sheaves) reductions. These properties survive [extension by zero](stacks:03S3)
 from strata. We prove (1)$\Rightarrow$(2)$\Rightarrow$(3)$\Rightarrow$(1) and
 (3)$\Leftrightarrow$(4).
 
@@ -22,19 +22,19 @@ $\mathcal O_{E,U_i}$ on a member $U_i$ of the cover in
 Definition [definition-constructible-sheaves](1) is [derived complete](@definition-derived-adic-completeness). Indeed, it is
 the limit of its finite quotients by Lemma [lemma-comparison-completed-coefficients],
 and since the transition maps between these quotients are surjective, this
-limit agrees with the derived limit by Proposition [proposition-milnor-sequence].
+limit agrees with the [derived limit](stacks:08TC) by Proposition [proposition-milnor-sequence].
 As [completeness](@definition-derived-adic-completeness) is preserved by finite sums and cones, the
 modules $\mathcal O_{E,U_i}\otimes_{\mathcal O_E}P_i$ of
 Definition [definition-constructible-sheaves](1) are [complete](@definition-derived-adic-completeness), and their
 reductions are bounded locally constant finite complexes. We may check
 these assertions on a [pro-étale cover](@definition-small-pro-etale-site), because restriction to an object
-is a localization of the topos, and it preserves limits and the cones
+is a localization of the [topos](stacks:00XA), and it preserves limits and the cones
 defining the reductions.
 
-For a [constructible sheaf](@definition-constructible-sheaves), choose a finite stratification as in the
+For a [constructible sheaf](@definition-constructible-sheaves), choose a finite [stratification](stacks:09Y1) as in the
 definition. Then for a stratum $a:S\hookrightarrow X$, factored as
-$a=i\circ j$ as in Section [sec-Derived-functors], the open immersion $j$ is
-quasi-compact because $X$ is Noetherian. Extension by zero $a_!=i_*j_!$ preserves
+$a=i\circ j$ as in Section [sec-Derived-functors], the [open immersion](stacks:01IO) $j$ is
+[quasi-compact](stacks:01K3) because $X$ is [Noetherian](stacks:01OV). [Extension by zero](stacks:03S3) $a_!=i_*j_!$ preserves
 [completeness](@definition-derived-adic-completeness), because it is exact, commutes
 with the cones defining the reductions, and preserves limits. Here, for $j_!$ the
 last point is the assertion about limits in Proposition [proposition-extension-zero-restriction-closed-subscheme], see
@@ -49,10 +49,10 @@ using the bounded Postnikov triangles, we obtain (2).
 This is Proposition [proposition-local-structure-integral-constructible-complexes].
 
 *(3) implies (1).*
-Each of the finitely many strata is quasi-compact, so the local isomorphisms of (3)
+Each of the finitely many strata is [quasi-compact](stacks:005A), so the local isomorphisms of (3)
 can be taken on a finite covering by quasi-compact pro-étale objects,
 and their bounds give a common cohomological interval. Since the map from
-the constant sheaf with value the discrete ring $\mathcal O_E$ to
+the [constant sheaf](stacks:093Q) with value the discrete ring $\mathcal O_E$ to
 $\mathcal O_{E,S}$ is flat [Stacks, [099L](https://stacks.math.columbia.edu/tag/099L)], the cohomology of
 $\mathcal O_{E,S}\otimes_{\mathcal O_E}P^\bullet$ is
 $\mathcal O_{E,S}\otimes_{\mathcal O_E}H^q(P^\bullet)$. Here
@@ -61,7 +61,7 @@ the condition of Definition [definition-constructible-sheaves](1). This proves (
 
 *(3) is equivalent to (4).*
 The complexes $\mathcal O_{E,S}\otimes_{\mathcal O_E}P^\bullet$ have [finite Tor
-amplitude](@definition-constructible-sheaves), and since the stratification is finite there is a common interval.
+amplitude](@definition-constructible-sheaves), and since the [stratification](stacks:09Y1) is finite there is a common interval.
 Since the restrictions to the strata are exact and jointly conservative, they
 detect vanishing after tensoring with any sheaf of modules, and (3) implies (4).
 Conversely, (4) implies (1) by definition of [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves), and hence (3) by

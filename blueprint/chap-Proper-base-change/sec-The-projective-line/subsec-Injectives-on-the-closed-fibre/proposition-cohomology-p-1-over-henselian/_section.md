@@ -6,7 +6,7 @@ order = 375
 lean = ["AlgebraicGeometry.Etale.bijective_cohomologyMap_projectiveLine_residueField"]
 uses = ["definition-torsion-sheaves"]
 +++
-Let $R$ be a henselian local ring with residue field $\kappa$. For every
+Let $R$ be a [henselian](stacks:04GF) [local ring](stacks:07BI) with [residue field](stacks:07BI) $\kappa$. For every
 [torsion](@definition-torsion-sheaves) abelian sheaf $F$ on $\mathbf P^1_{R,\acute{e}t}$, restriction
 induces isomorphisms, natural in $F$, with
 $F_0=i^*F$,

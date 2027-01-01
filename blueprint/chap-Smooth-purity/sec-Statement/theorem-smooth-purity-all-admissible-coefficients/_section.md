@@ -5,7 +5,7 @@ title = "Smooth purity for all admissible coefficients"
 order = 731
 uses = ["definition-ind-etale-pro-etale-weakly", "proposition-etale-implications", "lemma-stability", "definition-small-pro-etale-site", "proposition-pro-etale-coverings", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "proposition-pro-etale-site-separably-closed", "corollary-finite-quotients-their-transition-maps", "definition-tate-twists", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves", "theorem-f-shriek-ell-adic-coefficients", "proposition-six-operations-dctf", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "proposition-compactifying-union-two-opens", "lemma-affine-covers-dense-intersection", "definition-relative-picard-functor"]
 +++
-Let $f:X\to Y$ be smooth of pure relative dimension $d$. For every
+Let $f:X\to Y$ be [smooth](stacks:01V5) of pure [relative dimension](stacks:02NJ) $d$. For every
 admissible coefficient ring $\Lambda\in\{A,\mathbf Z_\ell,\mathcal O_E,\mathbf Q_\ell,E,\overline{\mathbf Q}_\ell\}$,
 with $A$ finite, there are isomorphisms, natural in $K\in D^b_{\mathrm{ctf}}(Y,\Lambda)$,
 
@@ -27,7 +27,7 @@ with the following properties.
    base change map $\beta:g'^*f^!K\to f'^!g^*K$, we have
    $\beta\circ g'^*\gamma_f(K)=\gamma_{f'}(g^*K)$, the sources being
    identified by $g'^*f^*\simeq f'^*g^*$.
-3. For a smooth morphism $h:Y\to Z$ of pure relative dimension $e$ and
+3. For a [smooth](stacks:01V5) morphism $h:Y\to Z$ of pure [relative dimension](stacks:02NJ) $e$ and
    $K\in D^b_{\mathrm{ctf}}(Z,\Lambda)$, the map $\gamma_{h\circ f}(K)$ is the composite of
    $f^*(\gamma_h(K))(d)[2d]$ and $\gamma_f(h^!K)$, the sources being identified
    by $(h\circ f)^*\simeq f^*h^*$ and the targets by the composition

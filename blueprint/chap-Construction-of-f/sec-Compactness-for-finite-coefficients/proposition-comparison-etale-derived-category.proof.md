@@ -15,10 +15,10 @@ In our case, Proposition [proposition-unbounded-comparison-finite-coefficients] 
 functor on unbounded complexes and that it is compatible with direct
 images, and on $D^b_{\mathrm{ctf}}$ it is the equivalence of
 Corollary [corollary-finite-tor-amplitude-under-comparison]. Finally, inverse images commute with [$\nu^*$](@proposition-comparison-morphism-inverse-image) because both composites are
-inverse images along the same morphism of topoi.
+inverse images along the same [morphism of topoi](stacks:00XA).
 
-For the equality with the whole étale derived category, let
-$u:U\to X$ range over a basis of quasi-compact separated étale
+For the equality with the whole étale [derived category](stacks:05RU), let
+$u:U\to X$ range over a basis of quasi-compact [separated](stacks:01KK) étale
 objects. The free representable module sheaves $u_!A_U$ are flat
 constructible, hence belong to $D^b_{\mathrm{ctf}}(X_{\acute{e}t},A)$. We have
 $R\!\operatorname{Hom}_X(u_!A_U,K)=R\Gamma(U,K)$. It follows that their shifts
@@ -28,6 +28,6 @@ of $U\mapsto H^n(U,K)$. These objects are also compact in all of
 $D(X_{\acute{e}t},A)$. The reason is that $R\Gamma(U,-)$ commutes with
 direct sums, since $\operatorname{cd}_\ell(U)<\infty$, as in the étale part of the
 proof of Proposition [proposition-compactness-finite-coefficients]. A set of
-compact objects whose shifts detect zero objects generates a
-triangulated category with direct sums as a localizing subcategory.
-Hence these objects generate the entire étale derived category.
+[compact objects](stacks:07LS) whose shifts detect zero objects generates a
+[triangulated category](stacks:0145) with direct sums as a localizing subcategory.
+Hence these objects generate the entire étale [derived category](stacks:05RU).

@@ -21,10 +21,10 @@ $$
 compatible with the [local Frobenius operators](@theorem-trace-formula-euler-product). The restriction of $F$ to
 the fibre is again [pure](@definition-weights) of weight $w$, because a residue extension
 raises both an eigenvalue and the residue cardinality to the same
-power. The fibre is a smooth affine curve over $\kappa(y)$, so
+power. The fibre is a [smooth](stacks:01V5) [affine](stacks:01HW) curve over $\kappa(y)$, so
 Theorem [theorem-weight-bound-curve] shows that $H_c^i(U_{\bar y},F)$ has
 [weights at most](@definition-weights) $w+i$. After a finite extension of $\kappa(y)$ the
-components of the fibre are geometrically connected.
+components of the fibre are [geometrically connected](stacks:0362).
 Lemma [lemma-extreme-degrees-affine-curve], applied to each of them
 with $j$ the identity, shows that these groups vanish outside degrees
 $1$ and $2$.

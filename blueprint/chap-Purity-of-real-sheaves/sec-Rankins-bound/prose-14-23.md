@@ -11,7 +11,7 @@ Lemma [lemma-degree-zero-top-cohomology] computes it by [Poincaré
 duality](@theorem-poincare-duality) as the coinvariants of the geometric monodromy.
 
 Rankin's argument uses one fact from each side of the [trace
-formula](@theorem-trace-formula-euler-product). On the cohomological side, an affine curve has $H^0_c=0$, so
+formula](@theorem-trace-formula-euler-product). On the cohomological side, an [affine](stacks:01HW) curve has $H^0_c=0$, so
 only $H^2_c$ can produce poles of the [$L$-function](@theorem-trace-formula-euler-product), and we can compute
 this group without knowing anything about $H^1_c$: its eigenvalues are
 $q$ times eigenvalues of Frobenius on a quotient of the generic fibre. On

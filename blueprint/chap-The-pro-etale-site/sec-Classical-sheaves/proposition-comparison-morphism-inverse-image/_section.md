@@ -6,7 +6,7 @@ order = 112
 lean = ["AlgebraicGeometry.Scheme.toProEt", "AlgebraicGeometry.ProEtale.comparisonLowerStar", "AlgebraicGeometry.ProEtale.isColimit_comparisonUpperStar_mapCocone"]
 uses = ["definition-small-pro-etale-site"]
 +++
-Inclusion of étale objects defines a morphism of topoi
+Inclusion of [étale](stacks:02GI) objects defines a [morphism of topoi](stacks:00XA)
 
 $$
 \nu_X:X_{\mathrm{pro}\acute{e}t}\longrightarrow X_{\acute{e}t}.

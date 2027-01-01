@@ -5,9 +5,9 @@ title = "The origin in the affine line"
 order = 748
 +++
 Let $S=\operatorname{Spec}k$, $V=\mathbf A^1_k$ with coordinate $x$, and let
-$s$ be the origin. The blowup of $V\times\mathbf A^1=\mathbf A^2$, with
+$s$ be the origin. The [blowup](stacks:01OG) of $V\times\mathbf A^1=\mathbf A^2$, with
 coordinates $(x,t)$, at the origin is covered by two charts. On the chart with
-coordinates $(u,t)$ and $x=tu$ the exceptional divisor is $t=0$; on the chart
+coordinates $(u,t)$ and $x=tu$ the [exceptional divisor](stacks:01OG) is $t=0$; on the chart
 with coordinates $(x,v)$ and $t=xv$ it is $x=0$, and the strict transform of
 the line $V\times\{0\}=\{t=0\}$ is $v=0$. Since a point of the second chart with
 $v\neq0$ lies on the first chart, with $u=1/v$, removing the strict

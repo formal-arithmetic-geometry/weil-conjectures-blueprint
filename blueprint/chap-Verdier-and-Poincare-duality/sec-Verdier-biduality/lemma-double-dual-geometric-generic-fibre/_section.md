@@ -7,7 +7,7 @@ lean = ["AlgebraicGeometry.Etale.exists_iso_leftDerivedUpperStar_dualizingComple
 uses = ["definition-constructible-sheaves", "proposition-exceptional-inverse-image-smooth-morphism", "definition-verdier-dual-evaluation", "definition-compactification-refinement"]
 +++
 In the setting of Lemma [lemma-restriction-geometric-generic-fibre],
-let $B=\mathbf A^1_k$ and $K\in D^b_{\mathrm{ctf}}(X,A)$. For every affine open $V$
+let $B=\mathbf A^1_k$ and $K\in D^b_{\mathrm{ctf}}(X,A)$. For every [affine](stacks:01HW) open $V$
 of $X$ there is an isomorphism
 $g_V^*\omega_V\simeq\omega_{V_{\bar\eta}}(1)[2]$, and the
 isomorphism

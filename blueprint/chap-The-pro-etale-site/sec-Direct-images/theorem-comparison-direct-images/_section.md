@@ -6,7 +6,7 @@ order = 133
 lean = ["AlgebraicGeometry.ProEtale.rightDerivedLowerStarComparisonPlusBaseChange", "AlgebraicGeometry.ProEtale.rightDerivedLowerStarComparisonPlusIso", "AlgebraicGeometry.ProEtale.isIso_rightDerivedLowerStarComparisonPlusBaseChange"]
 uses = ["definition-small-pro-etale-site", "proposition-topos-functoriality", "proposition-comparison-morphism-inverse-image"]
 +++
-If $g$ is quasi-compact and quasi-separated, the canonical natural
+If $g$ is [quasi-compact](stacks:01K3) and [quasi-separated](stacks:01KK), the canonical natural
 transformation
 
 $$

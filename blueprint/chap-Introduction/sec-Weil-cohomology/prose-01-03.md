@@ -15,11 +15,11 @@ idea was to count these fixed points as in topology.
 Suppose that we had a cohomology theory with compact supports, assigning to
 $X$ finite-dimensional vector spaces $H^i_c(X)$ over a field of
 characteristic zero on which $F$ acts. Compact supports are needed because
-the trace formula below has to hold for every $X_0$, proper or not: point
-counts are additive when $X_0$ is cut into an open subscheme and its
+the trace formula below has to hold for every $X_0$, [proper](stacks:01W1) or not: point
+counts are additive when $X_0$ is cut into an [open subscheme](stacks:01IO) and its
 complement, and compactly supported cohomology has the matching long exact
-sequence. For proper $X_0$ we write $H^i(X)=H^i_c(X)$; for the conjectures,
-which concern smooth proper varieties, this is the only cohomology we need.
+sequence. For [proper](stacks:01W1) $X_0$ we write $H^i(X)=H^i_c(X)$; for the conjectures,
+which concern [smooth](stacks:01V5) [proper](stacks:01W1) [varieties](stacks:020D), this is the only cohomology we need.
 Suppose that the theory satisfies the following.
 
 - (a) *Finiteness.* $H^i_c(X)=0$ unless $0\le i\le 2\dim X$.
@@ -28,12 +28,12 @@ Suppose that the theory satisfies the following.
   $$
   \#X_0(\mathbf F_{q^m})=\sum_i(-1)^i\operatorname{Tr}\bigl(F^m\mid H^i_c(X)\bigr).
   $$
-- (c) *Poincaré duality.* For smooth proper $X_0$ of pure dimension
+- (c) *Poincaré duality.* For [smooth](stacks:01V5) [proper](stacks:01W1) $X_0$ of pure dimension
   $d$, cup product gives a perfect pairing between $H^i$ and $H^{2d-i}$,
   and $\langle Fx,Fy\rangle=q^d\langle x,y\rangle$. The factor $q^d$ is
   the degree of $F$. It is the scalar by which $F$ acts on the
-  one-dimensional space $H^{2d}$ when $X$ is connected.
-- (d) *Purity.* For smooth proper $X_0$, the eigenvalues of $F$ on
+  one-dimensional space $H^{2d}$ when $X$ is [connected](stacks:004S).
+- (d) *Purity.* For [smooth](stacks:01V5) [proper](stacks:01W1) $X_0$, the eigenvalues of $F$ on
   $H^i(X)$ are algebraic integers all of whose complex conjugates have
   absolute value $q^{i/2}$.
 
@@ -60,7 +60,7 @@ Z(X_0,T)=\prod_i\det\bigl(1-TF\mid H^i_c(X)\bigr)^{(-1)^{i+1}},
 $$
 
 a finite product by (a). In particular $Z(X_0,T)$ is rational, and for
-smooth proper $X_0$ the polynomial $P_i(T)$ of the conjectures is
+[smooth](stacks:01V5) [proper](stacks:01W1) $X_0$ the polynomial $P_i(T)$ of the conjectures is
 $\det(1-TF\mid H^i(X))$. By duality, the
 eigenvalues in degree $2d-i$ are the numbers $q^d/\alpha$ for the
 eigenvalues $\alpha$ in degree $i$, and this gives the functional equation.
@@ -72,9 +72,9 @@ absolute values, so no cancellation can occur in the alternating product.
 Each factor is therefore determined by $Z(X_0,T)$ alone, and so is its
 degree $b_i$.
 
-Which cohomology could this be? On an irreducible scheme a constant sheaf
+Which cohomology could this be? On an [irreducible](stacks:004V) [scheme](stacks:01IJ) a [constant sheaf](stacks:093Q)
 is flasque, so its Zariski cohomology vanishes in positive degrees. It
-cannot see the $2g$ independent loops of a curve of genus $g$. Coherent
+cannot see the $2g$ independent loops of a curve of [genus](stacks:0BY7) $g$. Coherent
 cohomology sees $H^1(C,\mathcal O_C)$, of dimension $g$. But this is a
 vector space over $\overline{\mathbf F}_q$, and traces on it determine
 numbers of points only modulo $p$.
@@ -93,16 +93,16 @@ $D\otimes K$ is a division algebra. For $\ell\neq p$, on the other hand,
 $D\otimes\mathbf Q_\ell\simeq M_2(\mathbf Q_\ell)$, and the argument does not exclude $\mathbf Q_\ell$.
 
 The theory that works is étale cohomology. Its idea is to replace the
-open subsets of the Zariski topology by étale maps $U\to X$, which play the
+open subsets of the Zariski topology by [étale](stacks:02GI) maps $U\to X$, which play the
 role of small open neighbourhoods in topology: like a covering space, an
-étale map is a local isomorphism in the sense of the implicit function
-theorem. A sheaf in this topology assigns a group to every étale map
+[étale](stacks:02GI) map is a local isomorphism in the sense of the implicit function
+theorem. A sheaf in this topology assigns a group to every [étale](stacks:02GI) map
 $U\to X$, compatibly with restriction, and étale cohomology is the derived
-functor of global sections. Because there are many more étale maps than
+functor of global sections. Because there are many more [étale](stacks:02GI) maps than
 open subsets, a sheaf can now have nonzero cohomology in positive degrees.
 
 For a curve we can already see the missing loops in degree one. Let $C$ be
-a smooth projective connected curve of genus $g$ over $\overline{\mathbf F}_q$,
+a [smooth](stacks:01V5) [projective](stacks:01W8) [connected](stacks:004S) curve of [genus](stacks:0BY7) $g$ over $\overline{\mathbf F}_q$,
 and let $n$ be prime to $q$. Three étale sheaves are involved: $\mathbf G_m$,
 which sends $U\to C$ to the unit group $\mathcal O(U)^\times$; the same sheaf
 with the $n$th power map $t\mapsto t^n$; and its kernel $\mu_n$, the sheaf of
@@ -114,7 +114,7 @@ $$
 
 is exact in the étale topology. Indeed, surjectivity of a map of sheaves
 only has to hold locally, and an $n$th root of a unit $a$ exists on the
-étale cover defined by $t^n=a$, which is étale because $n$ is invertible.
+[étale](stacks:02GI) cover defined by $t^n=a$, which is [étale](stacks:02GI) because $n$ is invertible.
 (In the Zariski topology the last map is not surjective.) As in the Zariski
 topology, $H^1(C_{\acute{e}t},\mathbf G_m)$ is the Picard group of $C$ (Hilbert's
 Theorem 90). The global units of $C$ are $\overline{\mathbf F}_q^\times$, in which
@@ -125,7 +125,7 @@ $H^1(C_{\acute{e}t},\mathbf G_m)=\operatorname{Pic}(C)$.
 
 To compute this kernel we use the degree. It gives an exact sequence
 $0\to\operatorname{Pic}^0(C)\to\operatorname{Pic}(C)\xrightarrow{\deg}\mathbf Z\to0$,
-and since $\mathbf Z$ has no torsion, every line bundle killed by $n$ has
+and since $\mathbf Z$ has no torsion, every [line bundle](stacks:01CS) killed by $n$ has
 degree zero. So $\operatorname{Pic}(C)[n]=\operatorname{Pic}^0(C)[n]$. The group
 $\operatorname{Pic}^0(C)$ is the group of points of the *Jacobian* $J$ of
 $C$, an abelian variety of dimension $g$ (Section [sec-The-Jacobian]), and on an
@@ -191,10 +191,10 @@ $\widehat{\mathbf Z}\to A$. For $A=\mathbf Z/\ell^k$ this is $\mathbf Z/\ell^k$,
 and the limit of these groups is $\mathbf Z_\ell$. But the étale topology sees $\mathbf Z_\ell$
 only as a discrete group, and a continuous homomorphism from the compact group
 $\widehat{\mathbf Z}$ to the discrete torsion-free group $\mathbf Z_\ell$ is zero, so
-the constant sheaf $\mathbf Z_\ell$ has $H^1=0$. What one wants, therefore, is the limit of the
+the [constant sheaf](stacks:093Q) $\mathbf Z_\ell$ has $H^1=0$. What one wants, therefore, is the limit of the
 cohomology groups, not the cohomology of the limit sheaf. After inverting
 $\ell$ this gives a theory with coefficients in $\mathbf Q_\ell$. However, the eigenvalues of
-Frobenius lie in an algebraic closure $\overline{\mathbf Q}_\ell$ of $\mathbf Q_\ell$ rather than in $\mathbf Q_\ell$
+Frobenius lie in an [algebraic closure](stacks:09GS) $\overline{\mathbf Q}_\ell$ of $\mathbf Q_\ell$ rather than in $\mathbf Q_\ell$
 itself, and so we also allow coefficients in $\overline{\mathbf Q}_\ell$, where characteristic
 polynomials split.
 
@@ -207,7 +207,7 @@ $\ell$-adic Fourier transform [laumon87] (see also [katz88], [kiehl-weissauer01]
 [Deligne–Laumon theorem](@theorem-weights-rf-shriek). Our proof uses the Fourier transform as Laumon does,
 but it is organized differently in places.
 
-For geometrically connected $X_0$ we prove the [functional equation](@corollary-functional-equation) (2)
+For [geometrically connected](stacks:0362) $X_0$ we prove the [functional equation](@corollary-functional-equation) (2)
 and, of statement (4), that $b_i=b_{2d-i}$. We also prove that
 $b_i=\dim H^i(X,\mathbf Q_\ell)$ for every $\ell$ not dividing $q$; in particular this
 dimension does not depend on $\ell$

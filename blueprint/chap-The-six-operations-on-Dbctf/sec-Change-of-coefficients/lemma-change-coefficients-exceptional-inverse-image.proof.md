@@ -7,11 +7,11 @@ uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "de
 Since [$f^!$](@theorem-existence-exceptional-inverse-image) is only known through its adjunction, there is no formula into
 which we could substitute $K_{\Lambda'}$ directly. Instead we show that
 $\beta_{f,K}$ is an isomorphism in two cases where [$f^!$](@theorem-existence-exceptional-inverse-image) has been computed:
-closed immersions and the projection $\mathbf P^1_Y\to Y$. We then factor
+[closed immersions](stacks:01IO) and the projection $\mathbf P^1_Y\to Y$. We then factor
 a general $f$ locally into such maps, using that $\beta$ is compatible
 with composition and with restriction to opens.
 
-*Closed immersions.* For a closed immersion $i$ with open complement
+*[Closed immersions](stacks:01IO).* For a [closed immersion](stacks:01IO) $i$ with open complement
 $j$, the functor [$i^!$](@theorem-existence-exceptional-inverse-image) is determined by the localization triangle
 
 $$
@@ -45,10 +45,10 @@ compatible with extension of scalars. Under this identification, finally, $\beta
 Definition [definition-change-of-coefficients-maps](1) for $q^*$,
 twisted by $(1)[2]$.
 
-*General $f$.* The open immersion
+*General $f$.* The [open immersion](stacks:01IO)
 $\mathbf A^1_Y\hookrightarrow\mathbf P^1_Y$ is a case of restriction to
 opens, and so $\beta$ is an isomorphism for $\mathbf A^1_Y\to Y$. Since the projection $\mathbf A^d_Y\to Y$ is a composite of $d$ projections of this kind, the compatibility of $\beta$ with composition gives the case of affine space. In general, whether $\beta_{f,K}$ is an isomorphism may be
-checked locally on $X$. Using a finite affine cover, we may therefore
-assume that $f$ factors as a closed immersion into an affine space over
+checked locally on $X$. Using a finite [affine](stacks:01HW) cover, we may therefore
+assume that $f$ factors as a [closed immersion](stacks:01IO) into an affine space over
 $Y$ followed by the projection. Then the two cases already treated and
 compatibility with composition give the claim.

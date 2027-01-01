@@ -8,4 +8,4 @@ On the [pro-étale site](@definition-small-pro-etale-site) we use the same const
 be any coefficient ring pulled back from the point, not only a torsion
 ring. For such $\Lambda$ inverse images are exact
 (Lemma [lemma-inverse-image-coefficient-sheaves]), and the adjunction
-$f^*\dashv Rf_*$ exists on the unbounded derived categories.
+$f^*\dashv Rf_*$ exists on the unbounded [derived categories](stacks:05RU).

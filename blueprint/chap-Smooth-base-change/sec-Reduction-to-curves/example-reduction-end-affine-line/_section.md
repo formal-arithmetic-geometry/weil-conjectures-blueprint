@@ -6,9 +6,9 @@ order = 685
 +++
 The square of the lemma is itself an instance of [smooth base change](@theorem-smooth-base-change-classical-torsion), and
 the simplest case shows what remains to be proved. Let $Y=S=\operatorname{Spec}L$
-with $L$ algebraically closed, let $g:Y'=C=\mathbf A^1_L\to Y$ be the
+with $L$ [algebraically closed](stacks:09GQ), let $g:Y'=C=\mathbf A^1_L\to Y$ be the
 structure map, and take direct image along
-$f:X=\operatorname{Spec}\Omega\to Y$ for an algebraically closed extension
+$f:X=\operatorname{Spec}\Omega\to Y$ for an [algebraically closed](stacks:09GQ) extension
 $\Omega$ of $L$, so that $X'=\mathbf A^1_\Omega$ and $f'=h$. The sheaf
 $R^qf_*\mathbf Z/m$ on $\operatorname{Spec}L$ is
 $H^q(\operatorname{Spec}\Omega,\mathbf Z/m)$, which vanishes for $q\geq1$.
@@ -25,7 +25,7 @@ $\operatorname{Pic}(\mathbf A^1_\Omega)=0$. However, the presheaf whose
 sheafification is $R^1h_*\mathbf Z/m$ has other sections. For example, on
 the open $U=\mathbf G_{m,L}$ of $C$ the group
 $H^1(\mathbf G_{m,\Omega},\mathbf Z/m)$ is cyclic of order $m$, and such a
-class has to be killed by an étale
+class has to be killed by an [étale](stacks:02GI)
 covering of $U$, as we shall see after the statement of the proposition.
 
 For $m=p$ in characteristic $p$ the argument breaks down already over $C$

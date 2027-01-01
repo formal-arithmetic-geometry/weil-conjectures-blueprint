@@ -5,7 +5,7 @@ order = 955
 uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "definition-w-local-w-strictly-local", "proposition-w-local-components", "theorem-pro-etale-refinements-weakly-etale", "proposition-construction-independence-rf-shriek", "proposition-composition-base-change-rf-shriek", "proposition-six-operations-dctf", "proposition-sp-unique-adjoint", "theorem-nagata-s-compactification-theorem", "lemma-passing-schematic-closure"]
 +++
 The maps $\Phi_X$ and $\operatorname{Fr}_X$ differ by the
-absolute Frobenius, and pullback along the absolute Frobenius is
+[absolute Frobenius](stacks:03SM), and pullback along the [absolute Frobenius](stacks:03SM) is
 naturally the identity on étale sheaves. This gives $\kappa_m$, and we then compare the two pullback maps on one
 compactification.
 On coordinate rings the two maps are
@@ -16,16 +16,16 @@ $$
 $$
 
 so that $\Phi_X=F_X\operatorname{Fr}_X$, where
-$F_X$ is the absolute $q$-power Frobenius of $X$. The absolute Frobenius
-commutes with every morphism of schemes over $\mathbf F_p$, so also
+$F_X$ is the absolute $q$-power Frobenius of $X$. The [absolute Frobenius](stacks:03SM)
+commutes with every [morphism of schemes](stacks:01IJ) over $\mathbf F_p$, so also
 $\Phi_X^m=\operatorname{Fr}_X^mF_X^m$. On the classical constructible
-category, pullback along absolute Frobenius is naturally isomorphic to the
-identity, because for an étale object its relative Frobenius is an
+category, pullback along [absolute Frobenius](stacks:03SM) is naturally isomorphic to the
+identity, because for an [étale](stacks:02GI) object its [relative Frobenius](stacks:0CC9) is an
 isomorphism, functorial in that object. Transporting this natural
 isomorphism to [$D^b_{\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves) by the comparison with the [pro-étale site](@definition-small-pro-etale-site),
 we obtain $\theta:F_X^*\simeq\mathrm{id}$. It is compatible with pullback
 along every morphism $h$, that is, $h^*\theta=\theta h^*$ under
-$h^*F^*=F^*h^*$, since relative Frobenius of étale objects is
+$h^*F^*=F^*h^*$, since [relative Frobenius](stacks:0CC9) of [étale](stacks:02GI) objects is
 compatible with base change. Let $\theta^m:(F_X^m)^*\simeq\mathrm{id}$ be
 its $m$-fold composite and put
 
@@ -56,7 +56,7 @@ For the pullback maps on [compact cohomology](@proposition-construction-independ
 be the base change of a compactification of $X_0$ over $k_0$, and use the
 pullback maps $\operatorname{pb}_h$ of Section [sec-Weil-complexes]. The
 endomorphisms $\Phi_{\bar X}$, $\operatorname{Fr}_{\bar X}$ and
-$F_{\bar X}$ of the scheme $\bar X$ restrict to $\Phi_X$,
+$F_{\bar X}$ of the [scheme](stacks:01IJ) $\bar X$ restrict to $\Phi_X$,
 $\operatorname{Fr}_X$ and $F_X$. Each of them has inverse image $X$ of $X$,
 so each commutes with $j_!$, and
 $\Phi_{\bar X}^m=\operatorname{Fr}_{\bar X}^mF_{\bar X}^m$. Put
@@ -64,7 +64,7 @@ $L=j_!K$, so that $R\Gamma_c(X,K)=R\Gamma(\bar X,L)$.
 
 First, the map $(\Phi_X^m)^*$ of
 Definition [definition-frobenius-correspondences-their-operators] is
-$\operatorname{pb}_{\Phi_{\bar X}^m,L}$. Indeed, $\Phi_X^m$ is finite, so
+$\operatorname{pb}_{\Phi_{\bar X}^m,L}$. Indeed, $\Phi_X^m$ is [finite](stacks:01WH), so
 $R(\Phi_X^m)_!=R(\Phi_X^m)_*$, and the square $j\Phi_X^m=\Phi_{\bar X}^mj$
 is cartesian, so $j_!R(\Phi_X^m)_*\simeq R(\Phi_{\bar X}^m)_*j_!$. Under
 this isomorphism the identification
@@ -75,15 +75,15 @@ and the unit for $\Phi_X^m$ corresponds to the unit for $\Phi_{\bar X}^m$.
 Second, by transitivity,
 $\operatorname{pb}_{\Phi_{\bar X}^m,L}
  =\operatorname{pb}_{F_{\bar X}^m,(\operatorname{Fr}_{\bar X}^m)^*L}\circ
- \operatorname{pb}_{\operatorname{Fr}_{\bar X}^m,L}$. The absolute Frobenius
+ \operatorname{pb}_{\operatorname{Fr}_{\bar X}^m,L}$. The [absolute Frobenius](stacks:03SM)
 $F_{\bar X}^m$ satisfies the hypothesis of [Stacks, [03SP](https://stacks.math.columbia.edu/tag/03SP)], since its
-relative Frobenius over each étale object is an isomorphism, functorial
-in that object. Since $A$ is finite, we may compute on the étale site
+[relative Frobenius](stacks:0CC9) over each [étale](stacks:02GI) object is an isomorphism, functorial
+in that object. Since $A$ is finite, we may compute on the [étale site](stacks:021B)
 (Proposition [proposition-comparison-etale-derived-category]). There
 the formal argument of [Stacks, [03SP](https://stacks.math.columbia.edu/tag/03SP)] identifies $(F_{\bar X}^m)_*$ and
-$(F_{\bar X}^m)^{-1}$ with the identity functors of the topos, compatibly
+$(F_{\bar X}^m)^{-1}$ with the identity functors of the [topos](stacks:00XA), compatibly
 with the unit, and this identification is $\theta^m$, since both come from
-the relative Frobenius isomorphisms of étale objects. Hence for every
+the [relative Frobenius](stacks:0CC9) isomorphisms of [étale](stacks:02GI) objects. Hence for every
 $N\in D^b_{\mathrm{ctf}}(\bar X,A)$ the pullback map
 $\operatorname{pb}_{F_{\bar X}^m,N}$ followed by
 $R\Gamma(\bar X,\theta^m_N)$ is the identity of $R\Gamma(\bar X,N)$. With $N=(\operatorname{Fr}_{\bar X}^m)^*L$

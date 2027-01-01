@@ -4,7 +4,7 @@ kind = "hidden"
 title = "The Plancherel formula (2)"
 order = 1243
 +++
-For the constant sheaf $E$ on the line and $n=1$, formula
+For the [constant sheaf](stacks:093Q) $E$ on the line and $n=1$, formula
 (16.3) gives the trace $-\sum_x\psi(xy)$, which is $-q$ at
 $y=0$ and $0$ elsewhere, in agreement with
 $\operatorname{FT}_\psi(E)=\delta_0(-1)[-1]$. Both sides of [Plancherel](@corollary-plancherel)

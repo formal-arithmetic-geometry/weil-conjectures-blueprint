@@ -6,8 +6,8 @@ order = 1000
 lean = ["AlgebraicGeometry.isFinite_relativeFrobenius", "AlgebraicGeometry.isUniversalHomeomorphism_relativeFrobenius", "AlgebraicGeometry.isFinite_and_isUniversalHomeomorphism_relativeFrobenius", "AlgebraicGeometry.ProEtale.CondensedRing.lowerShriekFrobeniusComparison", "AlgebraicGeometry.ProEtale.CondensedRing.lowerShriekFrobeniusComparison_add", "AlgebraicGeometry.ProEtale.CondensedRing.lowerShriekFrobeniusCoefficient", "AlgebraicGeometry.ProEtale.CondensedRing.frobeniusCoefficientIterate_lowerShriekFrobeniusCoefficient", "AlgebraicGeometry.ProEtale.CondensedRing.frobeniusCompactOperator_lowerShriekFrobeniusCoefficient", "AlgebraicGeometry.ProEtale.CondensedRing.stalk_lowerShriekFrobeniusCoefficient_iterate"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves", "lemma-integral-models", "proposition-proper-direct-image-constructible-complexes", "lemma-inverse-image-tensor-product", "proposition-composition-base-change-rf-shriek", "proposition-six-operations-dctf", "proposition-sp-unique-adjoint", "definition-frobenius-correspondences-their-operators", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-passing-schematic-closure", "proposition-compactifying-union-two-opens", "lemma-affine-covers-dense-intersection"]
 +++
-Let $f_0:X_0\to Y_0$ be a morphism of separated schemes of finite
-type over $k_0$, write $f:X\to Y$ for its geometric base change, and
+Let $f_0:X_0\to Y_0$ be a morphism of [separated](stacks:01KK) [schemes](stacks:01IJ) [of finite
+type](stacks:01T1) over $k_0$, write $f:X\to Y$ for its geometric base change, and
 let $m\geq1$. Put
 
 $$
@@ -18,7 +18,7 @@ $$
 
 where $p_m$ and $f'_m$ are the two projections.
 
-1. The relative Frobenius $r_m$ is a finite universal homeomorphism,
+1. The [relative Frobenius](stacks:0CC9) $r_m$ is a [finite](stacks:01WH) [universal homeomorphism](stacks:04DD),
    $p_mr_m=\Phi_X^m$ and $f'_mr_m=f$, and there are natural isomorphisms
    $$
    \begin{aligned}
@@ -47,5 +47,5 @@ where $p_m$ and $f'_m$ are the two projections.
    \left(R\Gamma_c(X_{\bar y},K|_{X_{\bar y}}),
    T_{c_1}(\psi_m|_{X_{\bar y}})\right),
    $$
-   where the fibre is regarded as a scheme over $\mathbf F_{q^m}$, with
-   the $q^m$-power Frobenius as its scheme Frobenius.
+   where the fibre is regarded as a [scheme](stacks:01IJ) over $\mathbf F_{q^m}$, with
+   the $q^m$-power Frobenius as its [scheme](stacks:01IJ) Frobenius.

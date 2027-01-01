@@ -4,7 +4,7 @@ of = "lemma-finite-morphisms-cohomology"
 order = 1600
 uses = ["lemma-finite-direct-images"]
 +++
-On the étale sites, Lemma [lemma-finite-direct-images] shows that $h_*$
+On the [étale sites](stacks:021B), Lemma [lemma-finite-direct-images] shows that $h_*$
 is exact and that its stalks are finite products of stalks of $G$.  Since $h_*$ is exact, the Leray spectral
 sequence gives $H^q(C,h_*G)=H^q(Y,G)$.  The [comparison of classical
 direct images](@theorem-comparison-direct-images) and

@@ -17,10 +17,10 @@ we can remove the constant term since $a\mapsto a^p-a$ is surjective on $k$.
 For uniqueness, note that a nonconstant polynomial $h^p-h$ has
 degree divisible by $p$.  In particular the quotient is infinite, because the
 classes of $t^m$ for positive $m$ prime to $p$ are $\mathbf F_p$-linearly
-independent.  For an algebraically closed extension $k\subsetneq k'$
+independent.  For an [algebraically closed](stacks:09GQ) extension $k\subsetneq k'$
 and $a\in k'\setminus k$, the class of $at$ is not in the image of the
 quotient over $k$. Indeed, the reduction of a polynomial in $k[t]$ uses only
 $p$th roots and roots of $x^p-x=c$ in $k$, so its reduced representative
 lies in $k[t]$, whereas $at$ is already reduced. Thus finiteness and
 invariance under field extension in degree one fail for $p$-torsion
-coefficients on an affine curve.
+coefficients on an [affine](stacks:01HW) curve.

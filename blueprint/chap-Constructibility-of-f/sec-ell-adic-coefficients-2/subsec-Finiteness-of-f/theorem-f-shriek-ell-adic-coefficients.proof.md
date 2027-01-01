@@ -4,13 +4,13 @@ of = "theorem-f-shriek-ell-adic-coefficients"
 order = 617
 uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "definition-w-local-w-strictly-local", "lemma-extremally-disconnected-covers", "proposition-splitting-ind-etale-covers", "theorem-existence-contractible-covers", "theorem-pro-etale-refinements-weakly-etale", "proposition-pro-etale-affines-form-basis", "lemma-w-contractible-affines-projective", "definition-weak-contractibility", "proposition-exact-products", "proposition-milnor-sequence", "proposition-comparison-morphism-inverse-image", "theorem-classical-sheaves-essential-image", "theorem-bounded-below-cohomology-comparison", "proposition-comparison-immersions", "proposition-locally-constant-sheaves-finite-presentation", "lemma-reduction-derived-nakayama", "definition-constructible-sheaves", "lemma-descent-finite-coefficient-field", "proposition-inverting-ell", "definition-underived-base-change-map", "definition-derived-base-change-map", "lemma-identity-pasting", "definition-torsion-sheaves", "lemma-acyclic-resolutions", "theorem-cohomology-curves", "lemma-finiteness-small-etale-topoi", "proposition-proper-base-change-projective-line", "lemma-finite-morphisms", "lemma-finite-cover-projective-space", "theorem-proper-base-change-classical-pro", "corollary-cohomology-geometric-fibres", "proposition-comparison-etale-derived-category", "proposition-composition-base-change-rf-shriek", "proposition-forgetting-supports-composition", "proposition-composition-open-restriction-compactifications-f", "proposition-exceptional-inverse-image-smooth-morphism", "corollary-open-direct-image-over-field", "lemma-extension-scalars-preserves-dctf", "proposition-dctf-x-qbar-2-colimit", "proposition-sp-unique-adjoint", "definition-sp-scalar-extension", "lemma-uniqueness-maps-dense-open", "definition-relative-picard-functor", "theorem-riemann-roch-coherent-serre-duality", "lemma-coherent-base-change-invertible-sheaves", "theorem-picard-scheme-jacobian-over-separably", "corollary-torsion-jacobian-field-extension", "lemma-finite-direct-images", "lemma-cohomology-multiplicative-group", "proposition-p-torsion-smooth-proper-curve", "lemma-finite-morphisms-cohomology"]
 +++
-As for finite coefficients, we factor $f$ locally into a closed
-immersion and a projection from affine space, and treat the two factors
+As for finite coefficients, we factor $f$ locally into a [closed
+immersion](stacks:01IO) and a projection from affine space, and treat the two factors
 separately.
 
-Choose finite affine covers of $X$ and $Y$ and closed immersions
+Choose finite [affine](stacks:01HW) covers of $X$ and $Y$ and [closed immersions](stacks:01IO)
 $U\hookrightarrow\mathbf A^d_V$. Here $u:U\to X$ and $v:V\to Y$ are the
-inclusions of the affine opens, and $i:U\hookrightarrow\mathbf A^d_V$ and
+inclusions of the [affine](stacks:01HW) opens, and $i:U\hookrightarrow\mathbf A^d_V$ and
 $p:\mathbf A^d_V\to V$ are the two factors. Then $u^*f^!\simeq i^!p^!v^*$
 (Proposition [proposition-composition-open-restriction-compactifications-f]), and being in [$\Dbc$](@definition-constructible-sheaves) is local
 on $X$, so it suffices to show that [$p^!$](@theorem-existence-exceptional-inverse-image) and [$i^!$](@theorem-existence-exceptional-inverse-image) preserve [$\Dbc$](@definition-constructible-sheaves).

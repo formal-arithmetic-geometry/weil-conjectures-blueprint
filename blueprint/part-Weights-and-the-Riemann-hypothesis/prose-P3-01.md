@@ -5,14 +5,14 @@ title = "Weights and the Riemann hypothesis"
 order = 1051
 +++
 After Parts I and II we can write
-the number of points of a smooth proper variety as an alternating sum of
+the number of points of a [smooth](stacks:01V5) [proper](stacks:01W1) [variety](stacks:020D) as an alternating sum of
 powers of Frobenius eigenvalues. But we know nothing about the size of these
-eigenvalues, so the formula alone estimates nothing. For a curve of genus $g$
+eigenvalues, so the formula alone estimates nothing. For a curve of [genus](stacks:0BY7) $g$
 the formula reads $N_m=1+q^m-\sum_j\alpha_j^m$. It gives [Weil's bound](@corollary-point-count-estimates)
 $|N_m-1-q^m|\le2gq^{m/2}$ only once we know that $|\alpha_j|=q^{1/2}$. This Part
 proves the analogous statement in every dimension, Weil's axiom (d)
-(Corollary [corollary-purity-cohomology-smooth-proper-variety]): for smooth
-proper $X_0$ of pure dimension $d$, every eigenvalue $\alpha$ of Frobenius on
+(Corollary [corollary-purity-cohomology-smooth-proper-variety]): for [smooth](stacks:01V5)
+[proper](stacks:01W1) $X_0$ of pure dimension $d$, every eigenvalue $\alpha$ of Frobenius on
 $H^i(X,\mathbf Q_\ell)$ satisfies $|\iota(\alpha)|=q^{i/2}$ for every
 complex embedding $\iota$.
 Theorem [theorem-weil-conjectures-smooth-proper-schemes] deduces from it
@@ -26,12 +26,12 @@ Lefschetz pencil and used the monodromy of the pencil. In his second paper [deli
 > if $K$ has weights at most $w$, then so does [$Rf_!K$](@proposition-construction-independence-rf-shriek)
 
 (Theorem [theorem-weights-rf-shriek]; weights are defined in
-Definition [definition-weights]). In particular, for the constant sheaf on a smooth proper $X_0$, the theorem gives the upper bound
+Definition [definition-weights]). In particular, for the [constant sheaf](stacks:093Q) on a [smooth](stacks:01V5) [proper](stacks:01W1) $X_0$, the theorem gives the upper bound
 $|\iota(\alpha)|\le q^{i/2}$ on $H^i$. Since [Poincaré duality](@theorem-poincare-duality-frobenius) pairs $\alpha$ with $q^d/\alpha$ on $H^{2d-i}$, the upper bound on $H^{2d-i}$ gives the lower bound on $H^i$. Here we follow Laumon's proof [laumon87] of the [Deligne–Laumon theorem](@theorem-weights-rf-shriek), which replaces the Lefschetz pencil
 by the $\ell$-adic Fourier transform.
 
-The theorem has to be about sheaves because the proof fibres the variety,
-locally, in curves over a variety of smaller dimension, and along such a fibration the direct image of the constant sheaf is no longer constant.
+The theorem has to be about sheaves because the proof fibres the [variety](stacks:020D),
+locally, in curves over a [variety](stacks:020D) of smaller dimension, and along such a fibration the direct image of the [constant sheaf](stacks:093Q) is no longer constant.
 Everything therefore comes down to a pure [lisse](@definition-lisse-sheaves) sheaf $F$ of weight $w$ on a
 curve $C$. There we must show that $H^r_c(C,F)$ has weights at most $w+r$
 (Theorem [theorem-weight-bound-curve]), and only $H^1_c$ is hard.
@@ -41,7 +41,7 @@ product of local factors over the closed points, as the ratio of the
 characteristic polynomials on $H^1_c$ and $H^2_c$. The difficulty is cancellation: a large local eigenvalue gives a local factor with a pole near the origin, but the other factors might cancel it. Rankin's trick from the theory of modular forms rules this out when the traces are real, because then
 the even tensor powers have Euler factors with nonnegative coefficients. By
 Lemma [lemma-positivity-convergence], no factor of such a product can have a
-pole closer to the origin than the product itself. On an affine curve, moreover, only $H^2_c$ contributes poles, and their position is controlled by the
+pole closer to the origin than the product itself. On an [affine](stacks:01HW) curve, moreover, only $H^2_c$ contributes poles, and their position is controlled by the
 determinants. These determinants are pure because a [lisse](@definition-lisse-sheaves) sheaf of rank one has
 finite geometric monodromy (Section [sec-Sheaves-of-rank-one]). The outcome is the bound $|\iota(\alpha)|^2\le q_x^\beta$, where $\beta$ is the largest determinant weight
 (Proposition [proposition-bound-largest-determinant-weight]). Applied to exterior powers, this bound shows that every irreducible constituent of a real sheaf is

@@ -14,7 +14,7 @@ $\mathbf F_q$ (Proposition [proposition-no-frobenius-fixed-vector]).
 The construction so far works over a separably closed field and uses a
 rational point for the rigidification. However, a curve over $k$ need not
 have a $k$-point; for instance, the conic $x^2+y^2+z^2=0$ over $\mathbf R$ has none.
-We therefore define $J_0$ as the scheme representing the degree-zero part
+We therefore define $J_0$ as the [scheme](stacks:01IJ) representing the degree-zero part
 of the [fppf Picard sheaf](@definition-relative-picard-functor). Concretely, we obtain it from the [Jacobian](@theorem-picard-scheme-jacobian-over-separably) over $k_s$
 by Galois descent through a finite Galois extension $k'/k$
 (Proposition [proposition-jacobian-over-ground-field]). The Kummer sequence then

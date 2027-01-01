@@ -4,8 +4,8 @@ kind = "example"
 title = "A nonzero $R^1\\varprojlim$"
 order = 93
 +++
-Without surjective transition maps the derived limit can be nonzero in
-degree one. To see this, work over a geometric point and evaluate on the final object, which is [weakly
+Without surjective transition maps the [derived limit](stacks:08TC) can be nonzero in
+degree one. To see this, work over a [geometric point](stacks:03PO) and evaluate on the final object, which is [weakly
 contractible](@definition-weak-contractibility), so that we may compute with abelian groups. Let $M_n=\mathbf Z$
 for all $n$, with transition maps multiplication by $\ell$. Then the maps
 $M_n\to\mathbf Z$, $m\mapsto\ell^nm$, form a map to the constant tower
@@ -21,4 +21,4 @@ $$
 so the sections of $R^1\varprojlim_nM_n$ over the point form $\mathbf Z_\ell/\mathbf Z$, an
 uncountable group. If the $M_n$
 are the groups $H^{q-1}$ of a tower of complexes, this group appears in
-$H^q$ of the derived limit by (2.2).
+$H^q$ of the [derived limit](stacks:08TC) by (2.2).

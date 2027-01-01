@@ -7,7 +7,7 @@ lean = ["AlgebraicGeometry.Etale.cohomology_geometricFibres", "AlgebraicGeometry
 uses = ["definition-torsion-sheaves"]
 +++
 Under the hypotheses of Theorem [theorem-proper-base-change-classical-pro], for every
-geometric point $\bar y:\operatorname{Spec}(\Omega)\to Y$ there is a
+[geometric point](stacks:03PO) $\bar y:\operatorname{Spec}(\Omega)\to Y$ there is a
 canonical isomorphism
 
 $$

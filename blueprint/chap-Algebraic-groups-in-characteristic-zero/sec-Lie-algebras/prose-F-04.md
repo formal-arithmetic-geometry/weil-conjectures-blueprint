@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Lie algebras"
 order = 1728
 +++
-Let $G$ be a connected algebraic group with Lie algebra $\mathfrak g$.
+Let $G$ be a [connected](stacks:004S) algebraic group with Lie algebra $\mathfrak g$.
 We need two facts (Lemma [lemma-stable-subspaces-center]). First, in a
 representation, $G$ and $\mathfrak g$ have the same stable subspaces.
 Second, the Lie algebra of the identity component of the center of $G$ is
@@ -21,7 +21,7 @@ $G^\circ=Z(G^\circ)^\circ H^\circ$.
 We prove both facts by the principle of the previous section, applied
 to a stabilizer and to the kernel of the adjoint representation. Their
 Lie algebras are computed with dual numbers. The first fact needs $G$ to
-be connected. For example, the finite group $\{\pm1\}\subset\GL_1$ has
+be [connected](stacks:004S). For example, the finite group $\{\pm1\}\subset\GL_1$ has
 zero Lie algebra, so every subspace of a representation is stable under
 its Lie algebra. But if $-1$ acts on $M=\Omega^2$ by
 $\operatorname{diag}(1,-1)$, then it does not stabilize the line spanned

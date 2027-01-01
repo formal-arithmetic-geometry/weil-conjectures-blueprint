@@ -6,7 +6,7 @@ order = 483
 lean = ["AlgebraicGeometry.ProEtale.CondensedRing.properLowerStarHeartHypotheses_continuousMapRingObj", "AlgebraicGeometry.ProEtale.CondensedRing.properLowerStarHeartHypotheses_padicAlgClRingObj"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "proposition-pro-etale-site-separably-closed", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "definition-constructible-sheaves", "lemma-constructible-sheaves", "definition-relative-picard-functor"]
 +++
-Let $p:X\to Y$ be proper, and let $d$ be an integer bounding the
+Let $p:X\to Y$ be [proper](stacks:01W1), and let $d$ be an integer bounding the
 dimensions of all geometric fibres of $p$ (for instance $d=\dim X$). For
 $M\in\IndCons(X,\Lambda)$,
 

@@ -14,9 +14,9 @@ $$
 $$
 
 Here surjectivity of the $n$th power map is a local question. For a
-unit $a$ the equation $T^n=a$ defines an étale cover, since its
-derivative $nT^{n-1}$ is a unit. Moreover, the global units on the proper connected curve form the group $k^\times$, which is
-$n$-divisible because $k$ is algebraically closed. Hence the long exact
+unit $a$ the equation $T^n=a$ defines an [étale](stacks:02GI) cover, since its
+derivative $nT^{n-1}$ is a unit. Moreover, the global units on the [proper](stacks:01W1) [connected](stacks:004S) curve form the group $k^\times$, which is
+$n$-divisible because $k$ is [algebraically closed](stacks:09GQ). Hence the long exact
 sequence starts with $H^0(C,\mu_n)=\mu_n(k)$. Since the map
 $H^0(C,\mathbf G_m)\to H^0(C,\mathbf G_m)$ is onto, $H^1(C,\mu_n)$
 injects into $H^1(C,\mathbf G_m)$. Using
@@ -38,7 +38,7 @@ $$
 $$
 
 Multiplication by $n$ on [$J(C)(k)$](@theorem-picard-scheme-jacobian-over-separably) is surjective, with kernel
-[$J(C)[n](k)$](@theorem-picard-scheme-jacobian-over-separably), and [$J(C)[n]$](@theorem-picard-scheme-jacobian-over-separably) is finite étale of rank $n^{2g}$
+[$J(C)[n](k)$](@theorem-picard-scheme-jacobian-over-separably), and [$J(C)[n]$](@theorem-picard-scheme-jacobian-over-separably) is [finite](stacks:01WH) [étale](stacks:02GI) of rank $n^{2g}$
 (Corollary [corollary-torsion-jacobian-field-extension]).  Applying the snake lemma to
 multiplication by $n$ on this sequence, and using that $\mathbf Z$ is
 torsion free, we obtain $\operatorname{Pic}(C)[n]=J(C)[n](k)$ and
@@ -46,10 +46,10 @@ $\operatorname{Pic}(C)/n=\mathbf Z/n$ via the degree. In particular,
 $H^1(C,\mu_n)$ is noncanonically isomorphic to $(\mathbf Z/n)^{2g}$
 [Stacks, [03RQ](https://stacks.math.columbia.edu/tag/03RQ)].
 
-Under an algebraically closed extension $k'/k$, the schemes [$J(C)$](@theorem-picard-scheme-jacobian-over-separably) and [$J(C)[n]$](@theorem-picard-scheme-jacobian-over-separably)
+Under an [algebraically closed](stacks:09GQ) extension $k'/k$, the [schemes](stacks:01IJ) [$J(C)$](@theorem-picard-scheme-jacobian-over-separably) and [$J(C)[n]$](@theorem-picard-scheme-jacobian-over-separably)
 base change to the corresponding objects for $C_{k'}$. The map
 $J(C)[n](k)\to J(C)[n](k')$ is bijective by
 Corollary [corollary-torsion-jacobian-field-extension]. The same argument
-applies to the finite étale scheme $\mu_n$. Finally, pullback of line
-bundles preserves the degree. Hence the pullback maps on cohomology are
+applies to the [finite](stacks:01WH) [étale](stacks:02GI) [scheme](stacks:01IJ) $\mu_n$. Finally, pullback of [line
+bundles](stacks:01CS) preserves the degree. Hence the pullback maps on cohomology are
 isomorphisms.

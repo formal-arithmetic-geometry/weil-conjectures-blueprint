@@ -10,7 +10,7 @@ by the argument described at the start of this subsection.
 
 The properties of $Rp_*\circ j_!$ for a single compactification follow from
 Proposition [proposition-proper-direct-image-extension-zero] and the preservation
-of [$D^b_{\mathrm{ctf}}(-,\Lambda)$](@definition-constructible-sheaves) by proper direct image
+of [$D^b_{\mathrm{ctf}}(-,\Lambda)$](@definition-constructible-sheaves) by [proper](stacks:01W1) direct image
 (Proposition [proposition-proper-direct-image-constructible-complexes]).
 
 For independence it suffices to
@@ -22,9 +22,9 @@ compactifications have a common refinement
 
 *Refinements.* Let $j:X\to Z$ and $j':X\to Z'$ be
 compactifications over $Y$, and let $h:Z'\to Z$ be a refinement
-(Definition [definition-compactification-refinement]), that is, a proper $Y$-morphism
+(Definition [definition-compactification-refinement]), that is, a [proper](stacks:01W1) $Y$-morphism
 with $h\circ j'=j$ and $h^{-1}(X)=X$. To construct the comparison
-map, note that restriction to the open subscheme
+map, note that restriction to the [open subscheme](stacks:01IO)
 $X$ commutes with $Rh_*$. This holds because $h^{-1}(X)=X$ and
 restriction is exact and preserves K-injectives, its left adjoint $j_!$
 being exact. As $j'^*j'_!K=K$, we get $j^*Rh_*j'_!K\simeq K$. By adjunction this isomorphism
@@ -43,7 +43,7 @@ Lemma [lemma-checking-isomorphisms-constructible-complexes] we may assume that
 $K\in D^b_{\mathrm{ctf}}(X,\Lambda)$, where [proper base change](@proposition-proper-base-change-localizing-categories) is available.
 
 By the exact sequence for an open and its closed complement, applied in
-each degree [Stacks, [09AH](https://stacks.math.columbia.edu/tag/09AH)], a morphism in $D(Z_{\mathrm{pro}\acute{e}t},\Lambda)$ that is an isomorphism on $X$ and on $Z\setminus X$ is an isomorphism. On $X$ our map is the identity, so it remains to see that on $Z\setminus X$ both sides vanish. For $j_!K$ this holds by definition of extension by zero, while for $Rh_*j'_!K$ we use proper base change on [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves)
+each degree [Stacks, [09AH](https://stacks.math.columbia.edu/tag/09AH)], a morphism in $D(Z_{\mathrm{pro}\acute{e}t},\Lambda)$ that is an isomorphism on $X$ and on $Z\setminus X$ is an isomorphism. On $X$ our map is the identity, so it remains to see that on $Z\setminus X$ both sides vanish. For $j_!K$ this holds by definition of [extension by zero](stacks:03S3), while for $Rh_*j'_!K$ we use proper base change on [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves)
 (Proposition [proposition-proper-base-change-localizing-categories]) for the inclusion
 of $Z\setminus X$ into $Z$. It shows that the restriction of $Rh_*j'_!K$
 is the direct image of the
@@ -53,13 +53,13 @@ and using $R(p\circ h)_*=Rp_*Rh_*$, we obtain an isomorphism between the two
 candidate functors $Rf_!$, namely $Rp_*j_!$ and $R(ph)_*j'_!$.
 
 If $Z''\xrightarrow{k}Z'\xrightarrow{h}Z$ are two successive refinements,
-with $j'':X\to Z''$ the open immersion, then $Rh_*(e_{k,K})\circ e_{h,K}$ and $e_{hk,K}$ are maps from $j_!K$ to
+with $j'':X\to Z''$ the [open immersion](stacks:01IO), then $Rh_*(e_{k,K})\circ e_{h,K}$ and $e_{hk,K}$ are maps from $j_!K$ to
 $R(hk)_*j''_!K$ that both restrict to the identity on $X$. By the
 observation before the proposition, they are equal.
 
 *Common refinements.* Two arbitrary compactifications need not be related by a refinement, but they have a common one. Indeed, given dense compactifications $Z_1$ and
 $Z_2$, Proposition [proposition-dense-compactifications-form-cofiltered-category] provides a dense
-compactification $Z$ with proper maps $h_i:Z\to Z_i$ satisfying
+compactification $Z$ with [proper](stacks:01W1) maps $h_i:Z\to Z_i$ satisfying
 $h_i^{-1}(X)=X$, and similarly for finitely many compactifications. The refinement isomorphisms for $h_1$ and $h_2$ then compose to an isomorphism
 between the functors defined by $Z_1$ and $Z_2$, and transitivity of the refinement maps on a common refinement shows that this comparison does
 not depend on the chosen refinement and satisfies the cocycle

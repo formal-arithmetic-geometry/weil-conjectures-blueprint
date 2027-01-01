@@ -6,9 +6,9 @@ order = 839
 lean = ["AlgebraicGeometry.Etale.isIso_derivedBaseChangeMap_app_of_isOpenImmersion_of_generic", "AlgebraicGeometry.Etale.isIso_rightDerivedUpperShriekBaseChangeMap_app_of_generic", "AlgebraicGeometry.Etale.isIso_derivedHomUpperStarComparison_of_generic"]
 uses = ["definition-constructible-sheaves", "proposition-composition-open-restriction-compactifications-f", "definition-exceptional-base-change-finite", "definition-compactification-refinement"]
 +++
-In the setting above, let $X$ be a $B$-scheme of finite type, let
-$h:T\to X$ be a separated morphism of $B$-schemes of finite type, let
-$i:Z\to X$ be a closed immersion, and let $L$ on $T$ and $K,M$ on $X$
+In the setting above, let $X$ be a $B$-[scheme](stacks:01IJ) [of finite type](stacks:01T1), let
+$h:T\to X$ be a [separated](stacks:01KK) morphism of $B$-[schemes](stacks:01IJ) [of finite type](stacks:01T1), let
+$i:Z\to X$ be a [closed immersion](stacks:01IO), and let $L$ on $T$ and $K,M$ on $X$
 be bounded [constructible complexes](@definition-constructible-sheaves), with $K\in D^b_{\mathrm{ctf}}(X,A)$. The three maps
 
 $$

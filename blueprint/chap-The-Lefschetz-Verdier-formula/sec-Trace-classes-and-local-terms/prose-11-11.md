@@ -15,14 +15,14 @@ What does make sense is a class on [$\Fix(c)$](@definition-correspondence). By
 Lemma [lemma-external-duality-trace-morphism], $u$ is a section of
 $c^!(K\boxtimes\mathbb D_XK)$, and composing with the [trace morphism](@definition-trace-morphism) we
 obtain a section of [$\omega_{\Fix(c)}$](@definition-verdier-dual-evaluation). Such a section can be integrated
-over a proper piece $B$ of the [fixed locus](@definition-correspondence). Indeed,
+over a [proper](stacks:01W1) piece $B$ of the [fixed locus](@definition-correspondence). Indeed,
 $H^0(B,\omega_B)=\operatorname{Hom}(Ra_{B!}A_B,A)$, and
-$Ra_{B*}A_B=Ra_{B!}A_B$ for proper $B$. Composing with the unit
+$Ra_{B*}A_B=Ra_{B!}A_B$ for [proper](stacks:01W1) $B$. Composing with the unit
 $A\to Ra_{B*}A_B$ therefore gives an element of $A$. In the example above, $H^0(\mathbf P^1,\omega_{\mathbf P^1})=H^2(\mathbf P^1,A(1))$ and the
 degree map $H^2(\mathbf P^1,A(1))\to A$ is an isomorphism, so Theorem [theorem-proper-pushforward-lefschetz-verdier] shows that the trace class is $2$ times the class of a point.
 
 We will see that the trace class is additive in $K$
-(Proposition [proposition-additivity-trace-classes]) and compatible with proper
+(Proposition [proposition-additivity-trace-classes]) and compatible with [proper](stacks:01W1)
 pushforward (Theorem [theorem-proper-pushforward-lefschetz-verdier]). However, at an isolated fixed point the local term can still differ from the trace on the stalk
 (Remark [remark-locality-warning]). For Frobenius the two are
 shown to agree in Proposition [proposition-frobenius-local-term-curve].

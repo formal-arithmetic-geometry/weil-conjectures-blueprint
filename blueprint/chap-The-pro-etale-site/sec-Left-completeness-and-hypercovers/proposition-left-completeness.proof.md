@@ -4,7 +4,7 @@ of = "proposition-left-completeness"
 order = 98
 uses = ["proposition-exact-products", "proposition-milnor-sequence"]
 +++
-We compute the cohomology sheaves of the derived limit with the [Milnor
+We compute the cohomology sheaves of the [derived limit](stacks:08TC) with the [Milnor
 sequence](@proposition-milnor-sequence) and find that they are those of $K$.
 
 Represent $K$ by a complex and form its canonical truncation tower,

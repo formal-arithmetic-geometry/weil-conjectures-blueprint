@@ -15,9 +15,9 @@ and this proves the assertion for the coefficient rings themselves.
 
 For the twists, $\ell$ is invertible on $Y$, hence on $X$, as
 Definition [definition-tate-twists] requires. The torsion twists
-$\mu_{\ell^n}$ are then represented by finite étale group
-schemes, and these commute with base change. Their inverse limit is
-represented by the inverse limit of these schemes, so that its inverse image
+$\mu_{\ell^n}$ are then represented by [finite](stacks:01WH) [étale](stacks:02GI) [group
+schemes](stacks:022S), and these commute with base change. Their inverse limit is
+represented by the inverse limit of these [schemes](stacks:01IJ), so that its inverse image
 is represented by the base change [Stacks, [09A5](https://stacks.math.columbia.edu/tag/09A5)]. This proves the
 assertion for [$\mathcal O_E(1)$](@definition-tate-twists). For a finite $A$ killed by
 $\ell^n$, its twist is obtained from the twist at finite level by extending

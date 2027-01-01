@@ -14,5 +14,5 @@ $$
 \oplus(\mathcal A^\vee\otimes\mathcal L^{-1})
 $$
 
-is [real](@definition-real-sheaves) and [pure](@definition-weights) of weight zero, and its extension by zero along an
-open immersion is [real](@definition-real-sheaves) as well.
+is [real](@definition-real-sheaves) and [pure](@definition-weights) of weight zero, and its [extension by zero](stacks:03S3) along an
+[open immersion](stacks:01IO) is [real](@definition-real-sheaves) as well.

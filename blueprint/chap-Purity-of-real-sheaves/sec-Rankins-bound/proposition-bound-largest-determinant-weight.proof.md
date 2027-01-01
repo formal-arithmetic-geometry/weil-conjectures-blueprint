@@ -21,7 +21,7 @@ constituent of $\mathcal T$ has [determinant weight](@definition-determinant-wei
 Proposition [proposition-determinant-weights-tensor-operations](1).
 Next, Lemma [lemma-degree-zero-top-cohomology] identifies
 $H_c^2(U,\mathcal T)$ with [$T_{\pi_1(U)}(-1)$](@definition-tate-twists), where
-$T$ is the generic fibre of $\mathcal T$. The geometric fundamental group
+$T$ is the generic fibre of $\mathcal T$. The geometric [fundamental group](stacks:0BNC)
 acts trivially on $T_{\pi_1(U)}$, so its simple Weil factors are
 one-dimensional, as one sees by triangularizing the operator induced by a
 degree-one lift. Let $b$ be the eigenvalue on such a factor. Since

@@ -6,7 +6,7 @@ order = 1197
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-pro-etale-coverings", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "proposition-sp-unique-adjoint", "definition-trace-function", "definition-weights", "proposition-weights-under-usual-operations", "definition-real-sheaves"]
 +++
 Let $\mathcal F\ne0$ be [lisse](@definition-lisse-sheaves) and [pure](@definition-weights) of weight $w$ on a nonempty
-finite-type scheme over $k_0$.  There is $b\in\overline{\mathbf Q}_\ell^\times$ with
+[finite-type](stacks:01T1) [scheme](stacks:01IJ) over $k_0$.  There is $b\in\overline{\mathbf Q}_\ell^\times$ with
 $|\iota(b)|=q^{-w/2}$.  Put
 
 $$

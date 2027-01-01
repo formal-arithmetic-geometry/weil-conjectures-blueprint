@@ -4,8 +4,8 @@ of = "proposition-forgetting-supports-composition"
 order = 520
 uses = ["lemma-finite-direct-images"]
 +++
-All maps involved are maps out of an extension by zero, so each of them
-is determined by its restriction to the open subscheme, where it is
+All maps involved are maps out of an [extension by zero](stacks:03S3), so each of them
+is determined by its restriction to the [open subscheme](stacks:01IO), where it is
 an identity or an inverse counit. We use this repeatedly.
 
 Independence of the compactification reduces to a refinement $h:Z'\to Z$. The two maps
@@ -31,6 +31,6 @@ counit for $j_Y^*\dashv Rj_{Y*}$, because the interchange map restricts
 to the identity on $Y$. So the two maps agree. Applying $Rq_*$ with $M=j_!K$,
 and using naturality for $j_!K\to Rj_*K$, we get the displayed
 square for the chosen compactifications. The refinement calculation
-extends it to any choices. If $f$ is proper, the
+extends it to any choices. If $f$ is [proper](stacks:01W1), the
 compactification with $j=\mathrm{id}$ has $\eta_f$ equal to the
 identity, and the last assertion follows from the square.

@@ -5,8 +5,8 @@ title = "The trace formula (2)"
 order = 949
 +++
 For constant coefficients the [local term](@definition-trace-class-local-terms) at a transverse fixed point is $1$, so on a
-proper $X$ transversality would be enough. Two
-things stand in the way in general. First, $X$ need not be proper. If we
+[proper](stacks:01W1) $X$ transversality would be enough. Two
+things stand in the way in general. First, $X$ need not be [proper](stacks:01W1). If we
 compactify, the new fixed points at the boundary have zero stalk for $j_!K$, and
 we need their [local terms](@definition-trace-class-local-terms) to vanish. Second, a [local term](@definition-trace-class-local-terms) is computed from
 $\cHom(c_2^*K,c_1^!K)$ near the fixed point, where $c_1,c_2$ are the two projections
@@ -17,12 +17,12 @@ point where the stalk vanishes is a real statement, which transversality alone
 does not give.
 
 One computation on a curve settles both problems: Proposition [proposition-frobenius-local-term-curve] says that for any morphism
-$\psi:(\Phi_X^m)^*K\to K$ on a smooth curve, the [local term](@definition-trace-class-local-terms) at a rational point $y$
-is [$\operatorname{tr}(\psi_{\bar y}\mid K_{\bar y})$](@definition-categorical-trace). The proof, which is Grothendieck's [sga5, XV, §3], uses $d\Phi_X=0$ a second time: the graph $v=u^{q^m}$ is tangent to the axis $v=0$ and the diagonal is not, so blowing up
-$(y,y)$ separates them, and near the exceptional divisor the [local term](@definition-trace-class-local-terms) becomes a
+$\psi:(\Phi_X^m)^*K\to K$ on a [smooth](stacks:01V5) curve, the [local term](@definition-trace-class-local-terms) at a rational point $y$
+is [$\operatorname{tr}(\psi_{\bar y}\mid K_{\bar y})$](@definition-categorical-trace). The proof, which is Grothendieck's [sga5, XV, §3], uses $d\Phi_X=0$ a second time: the graph $v=u^{q^m}$ is tangent to the axis $v=0$ and the diagonal is not, so [blowing up](stacks:01OG)
+$(y,y)$ separates them, and near the [exceptional divisor](stacks:01OG) the [local term](@definition-trace-class-local-terms) becomes a
 restriction map that vanishes when $K_{\bar y}=0$
 (Remark [remark-outline-local-computation]). Since both sides of the formula
-are additive along an open subscheme and its complement
+are additive along an [open subscheme](stacks:01IO) and its complement
 (Lemma [lemma-additivity-open-subscheme-complement]) and compatible with
 [$Rf_!$](@proposition-construction-independence-rf-shriek) (Lemma [lemma-comparison-via-relative-frobenius]), we never need to
 compactify anything but $\mathbf A^1\subset\mathbf P^1$.
@@ -40,7 +40,7 @@ R\Gamma_c(X_{\mathrm{pro}\acute{e}t},K)\bigr)
 K_{\bar y}\bigr).
 $$
 
-Here $\operatorname{tr}_\Lambda$ is the trace of an endomorphism of a perfect complex
+Here $\operatorname{tr}_\Lambda$ is the trace of an endomorphism of a [perfect complex](stacks:0657)
 (Definition [definition-categorical-trace]), and $\operatorname{Frob}_{y,m}$ is the
 $m$-th iterate of the [Weil structure](@definition-weil-structure) on the stalk at the fixed point $\bar y$. For
 $K=\Lambda_X$ and $\Lambda$ a field the formula is Weil's axiom (b), and it

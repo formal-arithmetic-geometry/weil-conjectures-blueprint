@@ -4,10 +4,10 @@ kind = "example"
 title = "Weak contractibility over a point"
 order = 77
 +++
-Let $X$ be a geometric point, so that the affine objects of [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site)
-are the profinite sets
+Let $X$ be a [geometric point](stacks:03PO), so that the [affine](stacks:01HW) objects of [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site)
+are the [profinite sets](stacks:08ZX)
 (Proposition [proposition-pro-etale-site-separably-closed] below). A
-continuous surjection $S\to T$ of profinite sets is a covering, so $h_S\to h_T$
+continuous surjection $S\to T$ of [profinite sets](stacks:08ZX) is a covering, so $h_S\to h_T$
 is an epimorphism, and by the Yoneda lemma a section of it is a continuous
 map $T\to S$ that is a section of the surjection. If $T$ is finite, such a
 section exists: choose a preimage of each point; it is continuous because

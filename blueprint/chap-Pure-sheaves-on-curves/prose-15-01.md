@@ -14,7 +14,7 @@ trace is a sum of eigenvalues, and the eigenvalues can cancel. For example, on
 $\mathcal B_b\oplus\mathcal B_{-b}$ the trace at a point of degree $n$ is
 $b^n+(-b)^n$, which is zero for every odd $n$. We show that the
 cancellation cannot persist: for a nonzero [pure](@definition-weights) [lisse](@definition-lisse-sheaves) sheaf of weight $w$
-on an affine curve, $\limsup_n\frac1n\log_qS_n=w+1$
+on an [affine](stacks:01HW) curve, $\limsup_n\frac1n\log_qS_n=w+1$
 (Theorem [theorem-weights-sums-squared-traces]).
 
 The reason is positivity once more. Recall that a sheaf $\mathcal G$ is real

@@ -8,8 +8,8 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 +++
 Let $\Omega$ be a separably closed field. The category of [pro-étale
 affines](@definition-ind-etale-pro-etale-weakly) over $\operatorname{Spec}\Omega$ is equivalent to the category
-of profinite sets, with finite jointly surjective families as covers.
-Consequently its topos is, up to a set-theoretic cutoff, the topos of condensed sets. A discrete
-ring $A$ defines the classical constant sheaf, while a profinite
+of [profinite sets](stacks:08ZX), with finite jointly surjective families as covers.
+Consequently its [topos](stacks:00XA) is, up to a set-theoretic cutoff, the [topos](stacks:00XA) of condensed sets. A discrete
+ring $A$ defines the classical [constant sheaf](stacks:093Q), while a profinite
 or locally profinite coefficient ring defines its sheaf of continuous
-functions on profinite sets.
+functions on [profinite sets](stacks:08ZX).

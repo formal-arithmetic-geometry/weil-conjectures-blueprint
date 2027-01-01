@@ -11,8 +11,8 @@ extended, the calculation works with $A$ throughout. In particular, the splittin
 projective line has two free summands, and its integration and triangle
 identities keep the same normalization, since
 (9.9) is an identity of endomorphisms of a
-constant sheaf and is preserved by extension of scalars. So the local
-adjunctions compute [$f_A^!$](@theorem-existence-exceptional-inverse-image), and the arguments for vector bundles and
+[constant sheaf](stacks:093Q) and is preserved by extension of scalars. So the local
+adjunctions compute [$f_A^!$](@theorem-existence-exceptional-inverse-image), and the arguments for [vector bundles](stacks:062M) and
 deformations then show that $\omega_{f,A}\simeq A_X(d)[2d]$. We define $\gamma_{f,A}(K)$
 as the composite
 

@@ -17,5 +17,5 @@ $$
 
 Since $gf'=fg'$, the composition isomorphisms of inverse images yield
 an isomorphism $f'^*g^*\simeq g'^*f^*$ on sheaves. Inverse images are
-exact, so the same isomorphism exists on bounded below derived
-categories.
+exact, so the same isomorphism exists on bounded below [derived
+categories](stacks:05RU).

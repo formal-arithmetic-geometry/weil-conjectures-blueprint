@@ -12,7 +12,7 @@ are the only nonzero groups.
 
 The adjunction is built from the trace
 [$\operatorname{Tr}_p$](@lemma-cohomology-projective-line-trace) of (6.5) and the cycle class of the
-diagonal provided by Lemma [lemma-cycle-class-cartier-divisor]. As in all of this part of the section, we compute on the étale sites
+diagonal provided by Lemma [lemma-cycle-class-cartier-divisor]. As in all of this part of the section, we compute on the [étale sites](stacks:021B)
 (Section [sec-Conventions-2]). Let
 $p:\mathbf P^1_S\to S$ be the projection, let $p_1,p_2:\mathbf P^1_S\times_S\mathbf P^1_S\to\mathbf P^1_S$ be the
 two projections and let

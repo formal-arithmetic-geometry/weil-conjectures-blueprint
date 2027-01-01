@@ -43,7 +43,7 @@ which does not depend on $\ell$.
 
 The remaining assertions follow from [Poincaré duality](@theorem-poincare-duality-frobenius) and the
 [functional equation](@corollary-functional-equation) of Chapter [chap-The-trace-formula]. They assume
-that $X_0$ is geometrically connected, so that $X$ is connected. Then
+that $X_0$ is [geometrically connected](stacks:0362), so that $X$ is [connected](stacks:004S). Then
 $b_i=b_{2d-i}$ by Corollary [corollary-functional-equation]. By
 Theorem [theorem-trace-isomorphism-top-degree],
 $H^0(X,\mathbf Q_\ell)=\mathbf Q_\ell$, with Frobenius acting as the identity, and the [trace

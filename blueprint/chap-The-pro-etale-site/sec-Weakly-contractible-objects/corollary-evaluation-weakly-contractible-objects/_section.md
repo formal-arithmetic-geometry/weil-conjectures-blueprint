@@ -13,8 +13,8 @@ $W=\operatorname{Spec}(D)$ with $D$ [w-contractible](@definition-w-local-w-stric
    abelian groups is exact. Hence $H^q(W,F)=0$ for $q>0$, and
    $R\Gamma(W,K)\simeq K(W)$ for every complex $K$, with the right side
    computed term by term.
-2. If $W$ is affine, evaluation at $W$ preserves all limits and all
+2. If $W$ is [affine](stacks:01HW), evaluation at $W$ preserves all limits and all
    colimits of $\mathcal R$-modules.
 3. Exactness of complexes and isomorphisms of $\mathcal R$-module
-   sheaves can be tested by evaluation on all affine [weakly contractible](@definition-weak-contractibility)
+   sheaves can be tested by evaluation on all [affine](stacks:01HW) [weakly contractible](@definition-weak-contractibility)
    objects of [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site).

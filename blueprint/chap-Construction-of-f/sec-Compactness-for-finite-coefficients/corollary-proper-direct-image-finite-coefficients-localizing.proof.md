@@ -4,7 +4,7 @@ of = "corollary-proper-direct-image-finite-coefficients-localizing"
 order = 478
 uses = ["definition-ind-etale-pro-etale-weakly", "proposition-etale-implications", "lemma-stability", "proposition-pro-etale-affines-form-basis", "proposition-left-completeness", "theorem-classical-sheaves-essential-image", "theorem-bounded-below-cohomology-comparison", "theorem-comparison-direct-images", "definition-underived-base-change-map", "definition-derived-base-change-map", "definition-torsion-sheaves", "lemma-acyclic-resolutions", "theorem-cohomology-curves", "lemma-finiteness-small-etale-topoi", "proposition-proper-base-change-projective-line", "theorem-proper-base-change-classical-pro", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-finite-direct-images", "lemma-finite-morphisms-cohomology"]
 +++
-On unbounded étale derived categories, proper direct image preserves
+On unbounded étale [derived categories](stacks:05RU), [proper](stacks:01W1) direct image preserves
 arbitrary direct sums by [Stacks, [0F0D](https://stacks.math.columbia.edu/tag/0F0D)]. Forgetting coefficients gives
 the $A$-linear statement, and
 Proposition [proposition-comparison-etale-derived-category] transports it to

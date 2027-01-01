@@ -14,5 +14,5 @@ Subsection [subsec-Integral-coefficients] by reduction to torsion coefficients.
 
 Compactness enters a second time. The functor [$Rf_!$](@proposition-construction-independence-rf-shriek) also maps
 [$D^b_{\mathrm{ctf}}(X,\Lambda)$](@definition-constructible-sheaves) into [$D^b_{\mathrm{ctf}}(Y,\Lambda)$](@definition-constructible-sheaves), so it sends the compact
-generators to compact objects. For this reason the adjoint $f^!$
+generators to [compact objects](stacks:07LS). For this reason the adjoint $f^!$
 preserves direct sums (Theorem [theorem-existence-exceptional-inverse-image]).

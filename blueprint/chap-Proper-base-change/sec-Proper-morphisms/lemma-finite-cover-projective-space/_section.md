@@ -5,7 +5,7 @@ title = "A finite cover of projective space"
 order = 392
 lean = ["AlgebraicGeometry.ProjectiveSpace.exists_isFinite_surjective_projectiveLinePow"]
 +++
-For every scheme $S$ and every $n\geq1$ there is a finite surjective
+For every [scheme](stacks:01IJ) $S$ and every $n\geq1$ there is a [finite](stacks:01WH) surjective
 $S$-morphism
 
 $$

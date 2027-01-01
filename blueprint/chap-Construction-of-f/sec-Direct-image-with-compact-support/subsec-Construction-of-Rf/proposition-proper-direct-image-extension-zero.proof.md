@@ -23,7 +23,7 @@ $Rp_*K\in\Loc(D^b_{\mathrm{ctf}}(Y,\Lambda))$ form a triangulated subcategory cl
 under direct sums and containing [$D^b_{\mathrm{ctf}}(X,\Lambda)$](@definition-constructible-sheaves), and hence they form all of
 [$\Loc(D^b_{\mathrm{ctf}}(X,\Lambda))$](@definition-localizing-subcategory).
 
-Extension by zero is exact and left adjoint to $j^*$, so it preserves
+[Extension by zero](stacks:03S3) is exact and left adjoint to $j^*$, so it preserves
 direct sums. It preserves [constructibility](@definition-constructible-sheaves), since we may add the closed
 complement as a stratum on which the sheaf is zero. For finite $A$ it also preserves finite [Tor amplitude](@definition-constructible-sheaves), as one checks on stalks, while for $\mathcal O_E$, $E$ and $\overline{\mathbf Q}_\ell$ we have $D^b_{\mathrm{ctf}}=\Dbc$, so [constructibility](@definition-constructible-sheaves)
 suffices; for $\mathcal O_E$ this is Lemma [lemma-inverse-image-tensor-product]. With this, the localizing-subcategory argument shows that $j_!$ restricts as stated.

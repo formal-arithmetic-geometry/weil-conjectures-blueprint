@@ -7,12 +7,12 @@ order = 1408
 This is [Stacks, [0F41](https://stacks.math.columbia.edu/tag/0F41)], and we give the proof in
 Section [sec-Proof-of-Nagatas-theorem]. We need it in this generality
 because [proper base change](@theorem-proper-base-change-classical-pro) is proved over arbitrary qcqs bases; for
-schemes of finite type over $k$ the Noetherian case of the proof
+[schemes](stacks:01IJ) [of finite type](stacks:01T1) over $k$ the [Noetherian](stacks:01OV) case of the proof
 suffices.
 
 Density is a condition on structure sheaves. For instance, a nilpotent
 section supported on the boundary is invisible on $X$, but it prevents
-$X$ from being schematically dense. The condition does two things for
+$X$ from being [schematically dense](stacks:01RB). The condition does two things for
 us. First, morphisms between [dense compactifications](@definition-compactification-refinement) are unique and [common
 refinements](@definition-compactification-refinement) exist
 (Proposition [proposition-dense-compactifications-form-cofiltered-category]).

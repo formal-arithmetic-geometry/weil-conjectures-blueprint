@@ -13,5 +13,5 @@ $$
 
 whose outer terms are [mixed](@definition-weights) by
 Lemma [lemma-finite-quasi-finite-direct-images], since $j$ and $i$
-are quasi-finite. An extension of [mixed](@definition-weights) sheaves is [mixed](@definition-weights)
+are [quasi-finite](stacks:01TD). An extension of [mixed](@definition-weights) sheaves is [mixed](@definition-weights)
 (Proposition [proposition-weights-under-usual-operations]).

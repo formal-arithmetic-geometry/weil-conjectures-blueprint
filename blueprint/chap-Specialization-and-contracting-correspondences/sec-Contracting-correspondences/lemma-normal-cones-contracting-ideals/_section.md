@@ -16,8 +16,8 @@ I_2=c_2^{-1}(I)\mathcal O_C,\qquad Z'=V(I_1).
 $$
 
 Assume that $I_2\subset I_1$ and $I_2^n\subset I_1^{n+1}$ for some $n\geq1$.
-Over the trait $T=\operatorname{Spec}k[t]_{(t)}$, whose strict
-henselization is the trait $S$ used for nearby cycles, the two legs
+Over the trait $T=\operatorname{Spec}k[t]_{(t)}$, whose [strict
+henselization](stacks:04GQ) is the trait $S$ used for nearby cycles, the two legs
 lift to the deformations to the normal cones,
 
 $$

@@ -4,7 +4,7 @@ kind = "hidden"
 title = "$\\ell$-adic coefficients"
 order = 762
 +++
-Let $f:X\to Y$ be smooth of pure relative dimension $d$. For
+Let $f:X\to Y$ be [smooth](stacks:01V5) of pure [relative dimension](stacks:02NJ) $d$. For
 $\mathcal O_E$-coefficients we want an isomorphism of functors
 $f^*(-)(d)[2d]\simeq f^!$ on [$\Dbc(-,\mathcal O_E)$](@definition-constructible-sheaves). Here [$f^!_{\mathcal O_E}$](@theorem-existence-exceptional-inverse-image) is
 defined by Brown representability, not as a limit of the finite [$f^!$](@theorem-existence-exceptional-inverse-image).

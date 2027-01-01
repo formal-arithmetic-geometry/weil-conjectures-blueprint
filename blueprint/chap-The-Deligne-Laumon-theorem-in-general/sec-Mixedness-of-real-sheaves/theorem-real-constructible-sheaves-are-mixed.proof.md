@@ -9,15 +9,15 @@ curve on which the geometrically irreducible constituents stay
 irreducible. On that curve each constituent is [pure](@definition-weights) by
 Theorem [theorem-purity-real-sheaves-curves]. Its weight can be
 read off at $x_*$, so it does not depend on the curve. This handles a
-[lisse](@definition-lisse-sheaves) sheaf on a smooth affine scheme, and stratifying handles an
+[lisse](@definition-lisse-sheaves) sheaf on a [smooth](stacks:01V5) [affine scheme](stacks:01HW), and stratifying handles an
 arbitrary [constructible](@definition-constructible-sheaves) sheaf. Descent along constant extensions and
 gluing of strata preserve [mixedness](@definition-weights)
 (Lemmas [lemma-mixedness-descends-constant-extension]
 and [lemma-mixedness-open-closed]), so nothing about curves is used
 beyond Theorem [theorem-purity-real-sheaves-curves].
 
-*The [lisse](@definition-lisse-sheaves) case.* Suppose that $X_0$ is smooth, geometrically
-connected and affine, and that the sheaf $G$ is [lisse](@definition-lisse-sheaves). Since the curves
+*The [lisse](@definition-lisse-sheaves) case.* Suppose that $X_0$ is [smooth](stacks:01V5), [geometrically
+connected](stacks:0362) and [affine](stacks:01HW), and that the sheaf $G$ is [lisse](@definition-lisse-sheaves). Since the curves
 of Corollary [corollary-curve-preserving-geometric-irreducibility]
 preserve geometric irreducibility, we first split $G$ into
 geometrically irreducible pieces. To do so, we make the constant
@@ -30,7 +30,7 @@ conjugation-stable multiset.
 
 Fix a closed point $x_*$ of $X_0$, and let $x$ be any other closed
 point. By Corollary [corollary-curve-preserving-geometric-irreducibility], there is a curve
-through chosen geometric points above $x_*$ and $x$ on which every
+through chosen [geometric points](stacks:03PO) above $x_*$ and $x$ on which every
 $S_j$ remains irreducible. The restriction of $G$ to this curve is
 [real](@definition-real-sheaves), and Theorem [theorem-purity-real-sheaves-curves] says that the
 irreducible constituents of a [real](@definition-real-sheaves) sheaf on a curve are [pure](@definition-weights). Since the
@@ -54,18 +54,18 @@ shows that $G$ is [mixed](@definition-weights) after the constant extension, and
 Lemma [lemma-mixedness-descends-constant-extension], $G$ is [mixed](@definition-weights).
 
 *The general case.* Now let $G$ be an arbitrary [constructible](@definition-constructible-sheaves)
-[real](@definition-real-sheaves) sheaf. Since nilpotents do not change the étale site, we may
-assume that $X_0$ is reduced. In each irreducible component, choose a
-dense smooth affine open on which $G$ is [lisse](@definition-lisse-sheaves) and which avoids the
+[real](@definition-real-sheaves) sheaf. Since nilpotents do not change the [étale site](stacks:021B), we may
+assume that $X_0$ is [reduced](stacks:01J0). In each [irreducible component](stacks:004V), choose a
+dense [smooth](stacks:01V5) [affine](stacks:01HW) open on which $G$ is [lisse](@definition-lisse-sheaves) and which avoids the
 other components. Since the complement has smaller dimension, iterating we
-obtain a finite chain of closed subschemes whose differences are
-disjoint unions of smooth connected affine pieces on which $G$ is
+obtain a finite chain of [closed subschemes](stacks:01IO) whose differences are
+disjoint unions of [smooth](stacks:01V5) [connected](stacks:004S) [affine](stacks:01HW) pieces on which $G$ is
 [lisse](@definition-lisse-sheaves). After one finite constant extension these pieces are
-geometrically connected, and such an extension is allowed by
+[geometrically connected](stacks:0362), and such an extension is allowed by
 Lemma [lemma-mixedness-descends-constant-extension], and it keeps
 $G$ [real](@definition-real-sheaves). The [lisse](@definition-lisse-sheaves) case then applies
 to the positive-dimensional pieces, while at a zero-dimensional piece a
 Frobenius-stable full flag of each stalk has quotients of rank one,
 which are [pure](@definition-weights). The restriction of $G$ to every piece is therefore [mixed](@definition-weights),
 and Lemma [lemma-mixedness-open-closed], applied successively along
-the chain of closed subschemes, shows that $G$ is [mixed](@definition-weights).
+the chain of [closed subschemes](stacks:01IO), shows that $G$ is [mixed](@definition-weights).

@@ -9,7 +9,7 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 For every admissible $\Lambda$, the following statements hold on
 [$\Loc(D^b_{\mathrm{ctf}}(-,\Lambda))$](@definition-localizing-subcategory) and restrict to [$D^b_{\mathrm{ctf}}(-,\Lambda)$](@definition-constructible-sheaves).
 
-1. For separated morphisms of finite type $X\xrightarrow fY
+1. For [separated](stacks:01KK) morphisms [of finite type](stacks:01T1) $X\xrightarrow fY
   \xrightarrow gZ$ there is a canonical isomorphism
    $Rg_!\circ Rf_!\simeq R(gf)_!$. These isomorphisms are associative and
    compatible with the identity $R(\mathrm{id})_!=\mathrm{id}$.

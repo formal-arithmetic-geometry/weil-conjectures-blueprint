@@ -4,7 +4,7 @@ kind = "example"
 title = "Two factors do not suffice"
 order = 1477
 +++
-Let $E$ be an elliptic curve over an algebraically closed field, with
+Let $E$ be an elliptic curve over an [algebraically closed](stacks:09GQ) field, with
 origin $O$, and let $\Delta\subset E\times E$ be the diagonal. On
 $E\times E$ put
 
@@ -22,6 +22,6 @@ slices through $(O,O)$.
 However, $\mathcal L$ is not trivial, because for $t\neq O$ the sheaf
 $\mathcal O_E(t-O)$ is nontrivial. Indeed, a rational function with
 divisor $t-O$ would be a map $E\to\mathbf P^1$ of degree one, which is
-impossible in genus one. The set of $t$ over which the fibre is trivial
+impossible in [genus](stacks:0BY7) one. The set of $t$ over which the fibre is trivial
 is the point $O$. It is closed, as Lemma [lemma-triviality-fibres]
 below predicts, but not open.

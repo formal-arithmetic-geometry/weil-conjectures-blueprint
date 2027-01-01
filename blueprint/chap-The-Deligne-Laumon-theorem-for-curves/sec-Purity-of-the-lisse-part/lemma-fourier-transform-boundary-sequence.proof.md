@@ -18,7 +18,7 @@ the stalk of $\operatorname{FT}_\psi(j_!M)$ at $y$ is
 $R\Gamma_c(U,M\otimes\mathcal L_{\psi(yx)})[1]$, so we must show that
 only $H^1_c$ is nonzero. We apply
 Lemma [lemma-extreme-degrees-affine-curve] to the [lisse](@definition-lisse-sheaves)
-sheaf $M\otimes\mathcal L_{\psi(yx)}$ on the affine curve $U$, with $j$
+sheaf $M\otimes\mathcal L_{\psi(yx)}$ on the [affine](stacks:01HW) curve $U$, with $j$
 the identity. It shows that the group in degree zero vanishes and that
 the group in degree two is a twist of
 the coinvariants of geometric monodromy on
@@ -50,8 +50,8 @@ weight zero, and the weights of $B$ are at most $w$ by
 Proposition [proposition-weights-j-boundary-points]. Only at boundary
 points that are not rational does this need an argument. So let $s$ be a
 boundary point of
-degree $d$ and $y$ a rational point of the dual line. The geometric
-points over $s$ contribute $d$ summands to $B'_{\bar y}$, which
+degree $d$ and $y$ a rational point of the dual line. The [geometric
+points](stacks:03PO) over $s$ contribute $d$ summands to $B'_{\bar y}$, which
 $\operatorname{Frob}_y$ permutes cyclically, and its $d$th power acts
 on one summand as $\operatorname{Frob}_s$ on $B_{\bar s}$ times a root
 of unity coming from the character sheaf. Every eigenvalue
@@ -64,8 +64,8 @@ $\kappa(y)$.
 
 For a filtration of $B'$ with [pure](@definition-weights) quotients, choose for each boundary
 point, over its
-residue field, a Frobenius-stable full flag of the coefficient module,
-which exists because $\overline{\mathbf Q}_\ell$ is algebraically closed. Each successive
+[residue field](stacks:07BI), a Frobenius-stable full flag of the coefficient module,
+which exists because $\overline{\mathbf Q}_\ell$ is [algebraically closed](stacks:09GQ). Each successive
 quotient is then a line, on which Frobenius acts by one of its eigenvalues.
 Tensoring with the linear character sheaves and summing over the
 Frobenius orbit, we

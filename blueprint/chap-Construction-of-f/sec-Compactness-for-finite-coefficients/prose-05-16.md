@@ -5,7 +5,7 @@ title = "Compactness for finite coefficients (1)"
 order = 470
 +++
 In this section the coefficient ring is a finite admissible ring $A$.
-Proper direct image preserves [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves) by Proposition [proposition-proper-direct-image-finite-coefficients], and we now show that the [constructible](@definition-constructible-sheaves) generators are compact and that proper
+[Proper](stacks:01W1) direct image preserves [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves) by Proposition [proposition-proper-direct-image-finite-coefficients], and we now show that the [constructible](@definition-constructible-sheaves) generators are compact and that [proper](stacks:01W1)
 direct image preserves direct sums on the [localizing categories](@definition-localizing-subcategory). In both
 cases we reduce to the classical étale theory, using bounded flat
 [constructible](@definition-constructible-sheaves) models and the fact that étale cohomology commutes with

@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Outline"
 order = 17
 +++
-The main theorem is the Weil conjectures for smooth proper varieties over
+The main theorem is the Weil conjectures for [smooth](stacks:01V5) [proper](stacks:01W1) [varieties](stacks:020D) over
 $\mathbf F_q$ (Theorem [theorem-weil-conjectures-smooth-proper-schemes]),
 with the statement on Betti numbers as above. The proof follows Weil's plan:
 it constructs a cohomology theory satisfying the properties (a)–(d) of a
@@ -22,7 +22,7 @@ one before it.
   and the [trace formula](@theorem-grothendieck-lefschetz-trace-formula), which is (b). It ends with [rationality](@corollary-point-counting-zeta-function) and the
   [functional equation](@corollary-functional-equation). As for (a), the groups $H^i_c$ are finite because
   $Rf_!$ preserves constructibility. They vanish outside $[0,2\dim X]$, and
-  Theorem [theorem-trace-isomorphism-top-degree] treats the smooth proper
+  Theorem [theorem-trace-isomorphism-top-degree] treats the [smooth](stacks:01V5) [proper](stacks:01W1)
   case used for the Weil conjectures.
 - Part III (Chapters [chap-Weights]–[chap-Proof-of-the-Weil-conjectures])
   defines weights, proves [purity of real sheaves on curves](@theorem-purity-real-sheaves-curves), introduces the

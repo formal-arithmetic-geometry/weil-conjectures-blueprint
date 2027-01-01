@@ -13,7 +13,7 @@ $$
 $$
 
 split by the inclusion $\mathcal O_X^\times\subset
-\mathcal O_{X_\varepsilon}^\times$. The schemes $X$ and
+\mathcal O_{X_\varepsilon}^\times$. The [schemes](stacks:01IJ) $X$ and
 $X_\varepsilon$ have the same underlying space, so
 $\operatorname{Pic}(X_\varepsilon)=H^1(X,\mathcal O_{X_\varepsilon}^\times)$.
 Since the sequence is split, taking $H^1$ gives

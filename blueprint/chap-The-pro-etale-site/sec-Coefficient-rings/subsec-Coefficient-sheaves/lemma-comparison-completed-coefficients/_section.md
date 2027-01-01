@@ -16,5 +16,5 @@ $$
 \qquad \QbarX\simeq\varinjlim_E E_X,
 $$
 
-where $(\mathcal O_E/\pi_E^n)_X$ is the constant sheaf. They are
-compatible with inverse image along every morphism of schemes.
+where $(\mathcal O_E/\pi_E^n)_X$ is the [constant sheaf](stacks:093Q). They are
+compatible with inverse image along every [morphism of schemes](stacks:01IJ).

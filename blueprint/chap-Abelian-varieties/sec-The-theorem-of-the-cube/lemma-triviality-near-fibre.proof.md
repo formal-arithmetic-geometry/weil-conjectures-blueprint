@@ -19,8 +19,8 @@ vanish after shrinking $T$. Then $H^0$ of $Rf_*\mathcal L$ is free of
 rank one, as we need.
 
 *Setup.* Since $X_{\bar k}=P_{\bar k}\times Q_{\bar k}$ is a
-product of integral varieties, $X$ is geometrically integral
-[Stacks, [05P3](https://stacks.math.columbia.edu/tag/05P3)]. We may assume that $T=\operatorname{Spec}R$ is affine,
+product of [integral](stacks:01OK) [varieties](stacks:020D), $X$ is geometrically [integral](stacks:01OK)
+[Stacks, [05P3](https://stacks.math.columbia.edu/tag/05P3)]. We may assume that $T=\operatorname{Spec}R$ is [affine](stacks:01HW),
 and we let $\mathfrak p$ be the prime of $t$. Below, “shrinking $T$”
 means replacing $R$ by $R_g$ for some $g\notin\mathfrak p$; everything
 already constructed survives this. Consider the projections
@@ -34,10 +34,10 @@ $P\times q_0\times T$ and $p_0\times Q\times T$, which are trivial. The complexe
 $E_i=Rf_{i*}\mathcal L_i$ are perfect, and their formation commutes
 with base change [Stacks, [0B91](https://stacks.math.columbia.edu/tag/0B91)]. Restriction of sections gives a map
 $E\to E_1\oplus E_2$, also compatible with base change.
-Since $T$ is affine, $H^0(X\times T,\mathcal L)=H^0(E)$ and likewise for
+Since $T$ is [affine](stacks:01HW), $H^0(X\times T,\mathcal L)=H^0(E)$ and likewise for
 $E_i$.
 
-*Minimal complexes.* A perfect complex over a local ring can be
+*Minimal complexes.* A [perfect complex](stacks:0657) over a [local ring](stacks:07BI) can be
 represented by a complex of free modules whose differentials vanish
 modulo the maximal ideal; the ranks are then the dimensions of the
 cohomology of the fibre. We use this to read off the ranks from the
@@ -91,6 +91,6 @@ its generator $\sigma$ maps to a generator of
 $H^0(E\otimes^{\mathbf L}\kappa(t))=H^0(X_t,\mathcal L_t)$. Since
 $\mathcal L_t\simeq\mathcal O_{X_t}$ and $H^0(X_t,\mathcal O)=\kappa(t)$,
 the section $\sigma$ vanishes nowhere on $X_t$. Its zero locus is
-closed in $X\times T$ and disjoint from $X_t$. Since $f$ is proper,
+closed in $X\times T$ and disjoint from $X_t$. Since $f$ is [proper](stacks:01W1),
 its image in $T$ is a closed set not containing $t$. On the complement
 $U$ of this image, $\sigma$ trivializes $\mathcal L$.

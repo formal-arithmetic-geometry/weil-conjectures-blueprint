@@ -4,7 +4,7 @@ kind = "hidden"
 title = "The six operations"
 order = 22
 +++
-On the étale site the constant sheaf $\mathbf Z_\ell$ on
+On the [étale site](stacks:021B) the [constant sheaf](stacks:093Q) $\mathbf Z_\ell$ on
 $\operatorname{Spec}\mathbf F_q$ has $H^1=0$, although
 $\varprojlim_nH^1(\operatorname{Spec}\mathbf F_q,\mathbf Z/\ell^n)=\mathbf Z_\ell$
 (Section [sec-Weil-cohomology]). Moreover, Frobenius eigenvalues live in
@@ -26,8 +26,8 @@ compatibly with every change of coefficients between them
 (Section [sec-Change-of-coefficients]).
 
 What the rest of the notes needs from this part is the table of
-Section [sec-The-function-sheaf-dictionary]: for every morphism $f$ of schemes of finite
-type over $k$, the operations $f^*$, $Rf_*$, $Rf_!$, $f^!$,
+Section [sec-The-function-sheaf-dictionary]: for every morphism $f$ of [schemes](stacks:01IJ) [of finite
+type](stacks:01T1) over $k$, the operations $f^*$, $Rf_*$, $Rf_!$, $f^!$,
 $\otimes^{\mathbf L}$ and $\cHom$, with their adjunctions, base change and
 projection formulas, and the finiteness statement that each carries
 constructible complexes to constructible complexes
@@ -36,14 +36,14 @@ Proposition [proposition-six-operations-dctf]). The later parts use these
 operations as their basic tools. For example, the [trace formula](@theorem-grothendieck-lefschetz-trace-formula) of
 Part II sums trace functions over the fibres of $f$ by
 applying $Rf_!$, and [Poincaré duality](@theorem-poincare-duality) comes from the computation of
-$f^!\Lambda$ for the structure morphism $f$ of a smooth variety. Similarly,
+$f^!\Lambda$ for the structure morphism $f$ of a [smooth](stacks:01V5) [variety](stacks:020D). Similarly,
 the Fourier transform of Part III is built from $f^*$,
 $\otimes^{\mathbf L}$ and $Rf_!$.
 
 The second difficulty is to show that $f^!$ preserves constructible
 complexes, and it would be there even with finite coefficients. It arises
 because $f^!$ is given only by its universal property, and already for a
-closed immersion $i$ with open complement $j$ its value is not obvious: we know only that $i^!K$
+[closed immersion](stacks:01IO) $i$ with open complement $j$ its value is not obvious: we know only that $i^!K$
 sits in a triangle $i^!K\to i^*K\to i^*Rj_*j^*K$. To see that it is
 constructible we need to know that $Rj_*$ preserves constructibility, and this
 is [Deligne's generic base change theorem](@theorem-generic-constructibility-base-change-rj). Accordingly, we construct $f^!$ in
@@ -55,7 +55,7 @@ The two difficulties are handled separately, so that each geometric
 argument is made only once. The geometric inputs, namely [proper base change](@proposition-proper-base-change-etale-site)
 (Chapter [chap-Proper-base-change]) and the computation of $f^!$ on
 charts (Chapter [chap-Constructibility-of-f]), are proved with
-torsion coefficients on the étale site, where SGA 4 applies. They are then
+torsion coefficients on the [étale site](stacks:021B), where SGA 4 applies. They are then
 transferred to $\ell$-adic coefficients without being proved again. Two
 facts make this transfer possible
 (Chapters [chap-Constructible-complexes]

@@ -7,7 +7,7 @@ uses = ["proposition-w-local-components", "theorem-enough-affine-weakly-contract
 We take cohomology of the isomorphism (10.8);
 over a field this loses nothing, because linear duality is exact.
 More precisely, a bounded complex with finite-dimensional cohomology is
-isomorphic in the derived category to the sum of its shifted cohomology spaces, so that
+isomorphic in the [derived category](stacks:05RU) to the sum of its shifted cohomology spaces, so that
 $H^{-i}(R\!\operatorname{Hom}_\Lambda(P,\Lambda))=\Hom_\Lambda(H^i(P),
 \Lambda)$. Because of the shift $[2d]$, the source of
 (10.8) has $H^{2d-i}(X,K^\vee(d))$ in

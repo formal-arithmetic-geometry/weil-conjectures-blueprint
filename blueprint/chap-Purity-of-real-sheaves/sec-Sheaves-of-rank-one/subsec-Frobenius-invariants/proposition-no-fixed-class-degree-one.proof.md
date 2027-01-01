@@ -10,7 +10,7 @@ acts by a power of $q$, which is not $1$. The residue sequence reduces the
 open case to the proper one, and at the end we pass from integral to
 rational coefficients.
 
-*The proper case.* Let $U_0=C_0$ be proper, with Jacobian $J_0$.
+*The proper case.* Let $U_0=C_0$ be [proper](stacks:01W1), with Jacobian $J_0$.
 Here the cohomology is the dual of the Tate module, and the question is
 whether $1$ is an eigenvalue of Frobenius on it.  By
 Proposition [proposition-no-frobenius-fixed-vector], arithmetic Frobenius has no
@@ -54,8 +54,8 @@ $F^m$, and the proper case over $\mathbf F_Q$ shows that they vanish.
 *Rational coefficients.* To pass from compatible systems of classes
 to $H^1(U,E)$, we identify $H^1(U,\mathbf Q_\ell)$ with the rationalization of the
 inverse limit and check that rationalizing does not create fixed vectors. By
-Proposition [proposition-continuous-cohomology-pro-etale-cohomology], applied to the constant
-sheaves $A_n$, we have $R\Gamma(U,\mathbf Z_\ell)=R\varprojlim_nR\Gamma(U,A_n)$,
+Proposition [proposition-continuous-cohomology-pro-etale-cohomology], applied to the [constant
+sheaves](stacks:093Q) $A_n$, we have $R\Gamma(U,\mathbf Z_\ell)=R\varprojlim_nR\Gamma(U,A_n)$,
 and hence an exact sequence
 
 $$
@@ -66,8 +66,8 @@ $$
 The $\varprojlim^1$-term vanishes because the groups $H^0(U,A_n)=A_n$
 have surjective transition maps.  On [$U_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site) the sheaf $\mathbf Q_\ell$ is
 $\mathbf Z_\ell[1/\ell]$ (Lemma [lemma-comparison-completed-coefficients]), a filtered
-colimit of copies of $\mathbf Z_\ell$, and cohomology on the quasi-compact and
-quasi-separated scheme $U$ commutes with filtered colimits of sheaves
+colimit of copies of $\mathbf Z_\ell$, and cohomology on the [quasi-compact](stacks:005A) and
+[quasi-separated](stacks:01KK) [scheme](stacks:01IJ) $U$ commutes with filtered colimits of sheaves
 (Corollary [corollary-continuity-cohomology], applied to sheaves placed
 in degree zero).  So $H^1(U,\mathbf Q_\ell)=H^1(U,\mathbf Z_\ell)\otimes\mathbf Q_\ell$ is the
 rationalization of the inverse limit.

@@ -5,17 +5,17 @@ order = 974
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-comparison-morphism-inverse-image", "definition-constructible-sheaves", "lemma-cohomology-modules-underlying-abelian", "definition-underived-base-change-map", "definition-derived-base-change-map", "lemma-identity-pasting", "theorem-comparison-over-henselian-pair-degree", "proposition-proper-base-change-degree-zero", "definition-torsion-sheaves", "lemma-acyclic-resolutions", "theorem-cohomology-curves", "lemma-finiteness-small-etale-topoi", "proposition-proper-base-change-projective-line", "theorem-proper-base-change-classical-pro", "proposition-forgetting-supports-composition", "proposition-composition-open-restriction-compactifications-f", "proposition-exceptional-inverse-image-smooth-morphism", "theorem-smooth-base-change-classical-torsion", "lemma-kunneth-one-identity-factor", "proposition-relative-dualizing-complex", "proposition-sp-unique-adjoint", "lemma-punctured-surface-punctured-curve", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-affine-covers-dense-intersection", "definition-relative-picard-functor", "lemma-finite-direct-images", "lemma-finite-morphisms-cohomology"]
 +++
 The idea is that, since the monodromy is an $\ell$-group, we may filter
-the coefficients until they become the constant sheaf $\mathbf F_\ell$.
+the coefficients until they become the [constant sheaf](stacks:093Q) $\mathbf F_\ell$.
 For constant coefficients, $M_z=0$ is a statement on the strict localization
 of $X$ at $z$: restriction from the complement of $D_2$ to the punctured
 curve $D_1-z$ is an isomorphism on cohomology. This holds because a
 local equation of $D_2$ gives the generator of $H^1$ on both sides. Once we
-know that $M$ is locally constant along $D_2-z$, the vanishing of the
+know that $M$ is [locally constant](stacks:093Q) along $D_2-z$, the vanishing of the
 restriction map follows from $M_z=0$ by specialization along $D_2$.
 
 For the assertion at $z$, pass to the strict localization $S$ of
 $X$ at $z$ and write $D_{1,S},D_{2,S}$ for the two transverse divisors.
-By the formula for stalks of a direct image along an open immersion
+By the formula for stalks of a direct image along an [open immersion](stacks:01IO)
 [Stacks, [03Q7](https://stacks.math.columbia.edu/tag/03Q7)] and localization we have
 
 $$
@@ -44,7 +44,7 @@ conservativity.
 
 We turn to the local constancy of $M$ along $D_2-z$, where only the
 divisor $D_2$ remains. Since $D_1$ meets $D_2$ only at
-$z$, we have $j'_!N=N$ near $D_2-z$, so $M=Rj_*N$ there. To compute $Rj_*N$ we use Abhyankar's lemma along the regular divisor $D_2$ [Stacks, [0EYG](https://stacks.math.columbia.edu/tag/0EYG)]: étale locally on $D_2$, a finite
+$z$, we have $j'_!N=N$ near $D_2-z$, so $M=Rj_*N$ there. To compute $Rj_*N$ we use Abhyankar's lemma along the [regular](stacks:02IS) divisor $D_2$ [Stacks, [0EYG](https://stacks.math.columbia.edu/tag/0EYG)]: étale locally on $D_2$, a finite
 tame local system is trivialized by a Kummer cover of a local
 parameter of $D_2$ and an unramified cover. The lemma applies here because our finite $\ell$-group monodromy is tame, wild inertia being pro-$p$. Consequently, the
 stalks of $Rj_*N$ are the continuous cohomology of the same
@@ -53,7 +53,7 @@ are isomorphisms. Explicitly, the pro-$\ell$ part of tame inertia is
 $\mathbf Z_\ell(1)$. Its cohomology with coefficients in a finite $\ell$-primary
 module is computed by the two-term complex given by a topological
 generator minus one. On the other hand, the finite quotients of the remaining factors of tame inertia have order prime to $\ell$, so taking invariants under them is exact
-on these coefficients. Finally, we may choose the parameter and the unramified cover on an étale neighbourhood. Hence this
+on these coefficients. Finally, we may choose the parameter and the unramified cover on an [étale](stacks:02GI) neighbourhood. Hence this
 description, including the specialization maps, is locally constant.
 Applying the argument to the cohomology sheaves of $N$ and using the
 bounded spectral sequence proves the assertion for $N$.
@@ -61,8 +61,8 @@ bounded spectral sequence proves the assertion for $N$.
 The last assertion combines the two facts just proved. A global
 section of $M|_{D_2}$ specializes to every stalk. Its image at $z$ is zero,
 and along $D_2-z$ specialization is an isomorphism on stalks. To make
-this precise, choose a geometric generic point $\bar\eta$
-of the connected regular curve $D_2$, together with specialization maps
+this precise, choose a geometric [generic point](stacks:004X) $\bar\eta$
+of the [connected](stacks:004S) [regular](stacks:02IS) curve $D_2$, together with specialization maps
 from $\bar\eta$ to $z$ and to $w$. By naturality of restriction we get a
 commutative square
 

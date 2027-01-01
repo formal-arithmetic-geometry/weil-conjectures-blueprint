@@ -6,7 +6,7 @@ order = 477
 lean = ["AlgebraicGeometry.ProEtale.isIso_sigmaComparison_rightDerivedLowerStar_of_etaleOriginHomology"]
 uses = ["definition-small-pro-etale-site", "proposition-topos-functoriality", "proposition-comparison-morphism-inverse-image", "definition-relative-picard-functor"]
 +++
-Let $A$ be a finite admissible ring and let $p:X\to Y$ be proper. The
+Let $A$ be a finite admissible ring and let $p:X\to Y$ be [proper](stacks:01W1). The
 functor $Rp_*$ restricts to an exact functor
 
 $$

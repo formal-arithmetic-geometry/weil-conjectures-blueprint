@@ -50,11 +50,11 @@ $$
 
 (Proposition [proposition-lie-algebras-faithful-semisimple-representation]).
 The derived algebra lies in the Lie algebra of $H$, because commutators
-of $G$ lie in $H$. It remains to use that a closed connected subgroup of
+of $G$ lie in $H$. It remains to use that a closed [connected](stacks:004S) subgroup of
 $G^\circ$ with the full Lie algebra is all of $G^\circ$.
 
 The tools behind this argument need characteristic zero. Cartier's
-theorem that algebraic groups are smooth
+theorem that algebraic groups are [smooth](stacks:01V5)
 (Proposition [proposition-cartier-s-theorem]) lets us recognize a
 closed subgroup by its Lie algebra; this fails for
 $\mu_p\subset\mathbf G_m$ in characteristic $p$. Similarly, the decomposition of $\mathfrak g$ rests on [Cartan's criterion](@lemma-cartan-s-criterion), which fails there too. Since
@@ -62,11 +62,11 @@ the [monodromy groups](@definition-monodromy-groups) are defined over $\overline
 us. For the theorems of Lie, Engel and Cartan we refer to
 Humphreys [humphreys72].
 
-Throughout, $\Omega$ is an algebraically closed
+Throughout, $\Omega$ is an [algebraically closed](stacks:09GQ)
 field of characteristic zero, and all Lie algebras and representations
-are finite-dimensional. By an algebraic group we mean a group scheme of finite
-type over $\Omega$. In particular, stabilizers and centralizers are taken as subgroup
-schemes, and by [Cartier's theorem](@proposition-cartier-s-theorem) below they are smooth. The Lie algebra
+are finite-dimensional. By an algebraic group we mean a [group scheme](stacks:022S) [of finite
+type](stacks:01T1) over $\Omega$. In particular, stabilizers and centralizers are taken as subgroup
+[schemes](stacks:01IJ), and by [Cartier's theorem](@proposition-cartier-s-theorem) below they are [smooth](stacks:01V5). The Lie algebra
 $\operatorname{Lie}(G)$ of an algebraic group $G$ is its tangent space
 at the identity; for a closed subgroup of $\GL(V)$ we describe it by
 dual numbers in Section [sec-Lie-algebras].

@@ -5,11 +5,11 @@ order = 150
 uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "proposition-topos-functoriality", "proposition-pro-etale-affines-form-basis", "theorem-classical-sheaves-essential-image", "lemma-acyclic-resolutions"]
 +++
 The preceding proposition treats the case of a single stratum. For a finite
-stratification we argue locally, by induction on the number of strata.
+[stratification](stacks:09Y1) we argue locally, by induction on the number of strata.
 Once the sheaves are known to be [classical](@definition-classical-pro-etale-sheaves), the equivalences follow from
 full faithfulness of [$\nu_X^*$](@proposition-comparison-morphism-inverse-image) and its version for $D^+$.
 
-Given a point, we shrink to an affine open on which the stratum
+Given a point, we shrink to an [affine](stacks:01HW) open on which the stratum
 containing it is closed, with inclusion $i$ and open complement $j$.
 The exact sequence
 

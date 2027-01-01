@@ -19,7 +19,7 @@ $$
 \tag{12.1}
 $$
 
-where both sides are [categorical traces](@definition-categorical-trace) of perfect complexes over
+where both sides are [categorical traces](@definition-categorical-trace) of [perfect complexes](stacks:0657) over
 $\mathcal O_E$. Their reductions modulo $\pi_E^n$ are the
 corresponding traces of Theorem [theorem-trace-formula-frobenius-correspondence]
 for $K_n$ and the reduction $\bar\theta_n:\Phi_X^*K_n\to K_n$ of

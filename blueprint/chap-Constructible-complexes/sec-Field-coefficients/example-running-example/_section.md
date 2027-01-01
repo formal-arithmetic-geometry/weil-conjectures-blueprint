@@ -4,7 +4,7 @@ kind = "example"
 title = "A running example"
 order = 271
 +++
-We use the same few schemes throughout:
+We use the same few [schemes](stacks:01IJ) throughout:
 
 $$
 \{0\}\xrightarrow{\ i\ }\mathbf A^1_k\xleftarrow{\ j\ }\mathbf G_{m,k},
@@ -12,8 +12,8 @@ $$
 $$
 
 The sheaf $j_!\Lambda_{\mathbf G_m}$ is [constructible](@definition-constructible-sheaves) for the
-stratification $\mathbf A^1=\mathbf G_m\sqcup\{0\}$. Its stalk is
-$\Lambda$ at a geometric point of $\mathbf G_m$ and $0$ at the origin,
+[stratification](stacks:09Y1) $\mathbf A^1=\mathbf G_m\sqcup\{0\}$. Its stalk is
+$\Lambda$ at a [geometric point](stacks:03PO) of $\mathbf G_m$ and $0$ at the origin,
 so it is not [lisse](@definition-lisse-sheaves) on $\mathbf A^1$, and the sequence of part (3) is the
 [localization sequence](@proposition-extension-zero-restriction-closed-subscheme)
 

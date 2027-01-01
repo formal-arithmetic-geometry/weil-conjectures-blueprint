@@ -9,13 +9,13 @@ gives the weaker bound $a+2$ at the boundary, and tensor powers
 remove the extra $2$.
 
 The assertion is local at a point of $X_0-U_0$, so we may replace $X_0$ by an
-affine neighbourhood of that point. The complement of $U_0$ is an effective
-Cartier divisor, so after shrinking this neighbourhood it is cut out by one
-equation $f$, and then $U_0=D(f)$ is affine as well. Write
+[affine](stacks:01HW) neighbourhood of that point. The complement of $U_0$ is an [effective
+Cartier divisor](stacks:01WR), so after shrinking this neighbourhood it is cut out by one
+equation $f$, and then $U_0=D(f)$ is [affine](stacks:01HW) as well. Write
 $i:Z_0=X_0-U_0\hookrightarrow X_0$. The hypotheses are preserved by this
-replacement. Indeed, forming $j_*$ commutes with restriction to open
-subschemes, and the restriction of $\mathcal F$ is still [punctually of weights](@definition-weights)
-$\le a$. Moreover, a nonempty open of $X_0$ is still geometrically connected.
+replacement. Indeed, forming $j_*$ commutes with restriction to [open
+subschemes](stacks:01IO), and the restriction of $\mathcal F$ is still [punctually of weights](@definition-weights)
+$\le a$. Moreover, a nonempty open of $X_0$ is still [geometrically connected](stacks:0362).
 
 The boundary Euler factors of $j_*\mathcal F$ are the ratio
 $L_X/L_U$ of the two [$L$-functions](@theorem-trace-formula-euler-product) defined below. We show that $L_U$
@@ -51,9 +51,9 @@ formula](@theorem-trace-formula-euler-product) its poles come from $H^0_c$ and $
 we compute both groups.
 
 The group $H^0_c$ vanishes. Indeed, the support of a compactly supported
-section of $j_*\mathcal F$ on $X$ is closed and proper over $k$, and since $X$ is
-an affine curve, the support is finite. So the section vanishes on a dense
-open subset of $U$, and as $\mathcal F$ is [lisse](@definition-lisse-sheaves) and $U$ is connected, it vanishes
+section of $j_*\mathcal F$ on $X$ is closed and [proper](stacks:01W1) over $k$, and since $X$ is
+an [affine](stacks:01HW) curve, the support is finite. So the section vanishes on a dense
+open subset of $U$, and as $\mathcal F$ is [lisse](@definition-lisse-sheaves) and $U$ is [connected](stacks:004S), it vanishes
 on all of $U$. Since a section of $j_*\mathcal F$ is determined by its restriction
 to $U$, the section is zero.
 For $H^2_c$, note that the quotient sheaf in

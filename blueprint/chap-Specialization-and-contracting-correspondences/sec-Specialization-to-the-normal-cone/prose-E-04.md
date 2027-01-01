@@ -22,8 +22,8 @@ recovers $K|_Z$ on the zero section.
 Theorem [theorem-contracting-correspondences-local-terms] uses both
 properties.
 
-Let $X$ be a separated $k$-scheme of finite type, and let
-$i:Z\hookrightarrow X$ be a closed subscheme with ideal $I$.
+Let $X$ be a [separated](stacks:01KK) $k$-[scheme](stacks:01IJ) [of finite type](stacks:01T1), and let
+$i:Z\hookrightarrow X$ be a [closed subscheme](stacks:01IO) with ideal $I$.
 The deformation to its normal cone, over the chosen trait, is
 
 $$
@@ -41,7 +41,7 @@ N_ZX=\operatorname{Spec}_Z
 \left(\bigoplus_{r\geq0}I^r/I^{r+1}\right).
 $$
 
-The quotient by $I$ and all $a/t$ defines a closed immersion
+The quotient by $I$ and all $a/t$ defines a [closed immersion](stacks:01IO)
 $\widetilde z:Z\times S\hookrightarrow\mathcal D_ZX$, whose special
 fibre $z:Z\hookrightarrow N_ZX$ is the zero section.  For $L$ on $X$,
 let $L_\eta$ be its pullback to the generic fibre $X_\eta$ of

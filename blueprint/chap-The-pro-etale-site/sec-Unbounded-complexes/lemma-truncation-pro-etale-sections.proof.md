@@ -11,6 +11,6 @@ $\tau_{\geq-n}L$ is bounded with [classical](@definition-classical-pro-etale-she
 at most $b$, so by the hypothesis and the hypercohomology spectral
 sequence, $R\Gamma(W,\tau_{\geq-n}L)$ has no cohomology above $b+e$. The
 Milnor sequence for this tower of complexes of abelian groups, proved as
-in Proposition [proposition-milnor-sequence], expresses $H^j$ of the derived
-limit through $\varprojlim^1$ of $H^{j-1}$ and $\varprojlim$ of $H^j$ of
+in Proposition [proposition-milnor-sequence], expresses $H^j$ of the [derived
+limit](stacks:08TC) through $\varprojlim^1$ of $H^{j-1}$ and $\varprojlim$ of $H^j$ of
 the terms. Both vanish for $j>b+e+1$.

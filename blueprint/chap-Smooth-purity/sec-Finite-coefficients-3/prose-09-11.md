@@ -8,7 +8,7 @@ Since $f^!K\simeq f^*K\otimes^{\mathbf L}\omega_f$, [smooth purity with finite
 coefficients](@proposition-smooth-purity-finite-coefficients) comes down to a single global isomorphism
 $\omega_f\simeq(\mathbf Z/\ell^n\mathbf Z)_X(d)[2d]$.
 We obtain it from the diagonal $\Delta:X\to X\times_YX$, which is a section
-of the smooth projection $p_1$. Deformation to the normal bundle moves
+of the [smooth](stacks:01V5) projection $p_1$. Deformation to the normal bundle moves
 $\Delta$ to the zero section of the relative tangent bundle $T_{X/Y}$,
 where Proposition [proposition-purity-vector-bundles] gives the
 isomorphism.
@@ -21,8 +21,8 @@ this precise without choosing a tubular neighbourhood. The comparison it
 yields, Lemma [lemma-section-normal-bundle], is determined by the
 requirement that it be the identity at $t=1$.
 
-The deformation argument works for any section of a smooth morphism. Let $g:V\to S$ be smooth of pure
-relative dimension $d$ and let $s:S\to V$ be a section of $g$ that is a
-closed immersion. Then $s$ is a regular immersion of codimension $d$, and
+The deformation argument works for any section of a [smooth](stacks:01V5) morphism. Let $g:V\to S$ be [smooth](stacks:01V5) of pure
+[relative dimension](stacks:02NJ) $d$ and let $s:S\to V$ be a section of $g$ that is a
+[closed immersion](stacks:01IO). Then $s$ is a [regular immersion](stacks:063J) of [codimension](stacks:02I3) $d$, and
 we let $N_s$ be its normal bundle, with projection $\pi:N_s\to S$ and zero
 section $z:S\to N_s$.

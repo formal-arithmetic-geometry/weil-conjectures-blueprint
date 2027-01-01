@@ -8,9 +8,9 @@ order = 629
 by extending scalars (Chapter [chap-Smooth-base-change]), and later proofs
 often argue in the same way, through the reduction principle of
 Proposition [proposition-isomorphisms-reduce-finite-coefficients]. For
-this the six operations must commute with extension of scalars. For pullback, extension by zero and tensor product this is formal, since
+this the six operations must commute with extension of scalars. For pullback, [extension by zero](stacks:03S3) and tensor product this is formal, since
 extension of scalars is itself a tensor product. For $Rf_*$, by contrast, it rests on finite [cohomological dimension](@definition-cohomological-dimension) and on [continuity](@corollary-continuity-cohomology), and for [$f^!$](@theorem-existence-exceptional-inverse-image) it rests on a
-second computation of [$f^!$](@theorem-existence-exceptional-inverse-image), for closed immersions and for $\mathbf P^1$.
+second computation of [$f^!$](@theorem-existence-exceptional-inverse-image), for [closed immersions](stacks:01IO) and for $\mathbf P^1$.
 These results are collected in Proposition [proposition-six-operations-change-coefficients].
 
 A change of coefficients is derived extension of scalars along a map
@@ -36,5 +36,5 @@ We consider the following maps of coefficient rings:
 
 For $E=\mathbf Q_\ell$, the list contains $\mathbf Z_\ell\to\mathcal O_F$, $\mathbf Q_\ell\to F$, $\mathbf Z_\ell\to\mathbf Q_\ell$,
 $\mathbf Z_\ell\to A$ and $\mathbf Q_\ell\to\overline{\mathbf Q}_\ell$. Thus these maps connect all the admissible
-coefficient rings. Note that the map $A\to B$ in (1) need not be flat, and for this reason extension of scalars is derived. As a consequence, the comparison isomorphisms below hold for complexes but not degree by degree, as the following example
+coefficient rings. Note that the map $A\to B$ in (1) need not be [flat](stacks:00HB), and for this reason extension of scalars is derived. As a consequence, the comparison isomorphisms below hold for complexes but not degree by degree, as the following example
 shows.

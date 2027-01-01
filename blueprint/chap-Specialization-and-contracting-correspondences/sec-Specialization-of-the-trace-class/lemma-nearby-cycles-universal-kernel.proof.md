@@ -41,5 +41,5 @@ is monoidal and compatible with composition, the map
 $\alpha_\Delta\Delta_s^*\Pi_{K,\mathbb DK}$ is
 $\mu_X:K'\otimes^{\mathbf L} \Psi_X\mathbb DK\to \Psi_X(K\otimes^{\mathbf L} \mathbb DK)$. Hence both
 adjoints are the pairing (E.12) defining $\delta_K$.
-Since $\Delta$ is proper, the comparison map for direct image is
+Since $\Delta$ is [proper](stacks:01W1), the comparison map for direct image is
 $\chi_\Delta$.

@@ -36,14 +36,14 @@ The first group has [weights at most](@definition-weights) $w$. Indeed, the stal
 $i^*v_*G$ at the closed points of $Z_0$ have [weights at most](@definition-weights) $w$ by
 Proposition [proposition-weights-j-boundary-points], and
 $H_c^0(Z,i^*v_*G)$ is the direct sum, over the closed points $z$ of $Z_0$,
-of the stalks at the $e=[\kappa(z):k_m]$ geometric points over $z$, where
+of the stalks at the $e=[\kappa(z):k_m]$ [geometric points](stacks:03PO) over $z$, where
 $k_m$ is the constant field of $V_0$. The [geometric Frobenius](@definition-frobenius-operator) of $k_m$
 permutes these $e$ stalks cyclically, and its $e$th power on each of them
 is conjugate to the local Frobenius $F_z$. An eigenvalue $\beta$ on such a
 cycle therefore satisfies $\beta^e=\alpha$ for an eigenvalue $\alpha$ of
 $F_z$, so that $|\iota\beta|^e=|\iota\alpha|\le q_z^{w/2}=(q^m)^{ew/2}$,
 and $|\iota\beta|\le(q^m)^{w/2}$, which is weight at most $w$ over $k_m$.
-This is the case of the finite map $Z_0\to\operatorname{Spec}k_m$ in
+This is the case of the [finite](stacks:01WH) map $Z_0\to\operatorname{Spec}k_m$ in
 Lemma [lemma-finite-quasi-finite-direct-images], whose proof is the same
 computation. The last group has [weights at most](@definition-weights) $w+1$ by
 Theorem [theorem-weight-bound-affine-line]. As an extension of a

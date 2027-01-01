@@ -5,8 +5,8 @@ title = "$p$-torsion on a smooth proper curve in characteristic $p$"
 order = 1589
 lean = ["AlgebraicGeometry.Scheme.nonempty_addEquiv_sheafH_zero_constantZMod", "AlgebraicGeometry.IsCurve.exists_constantZMod_one_frobenius_baseChange_model", "AlgebraicGeometry.isZero_etaleCohomology_constantZMod_of_one_lt_of_charP", "AlgebraicGeometry.IsCurve.sheafH_one_constantZMod_of_charP"]
 +++
-Let $C$ be a smooth proper connected curve of genus $g$ over an
-algebraically closed field of characteristic $p>0$, and let $\varphi$ be
+Let $C$ be a [smooth](stacks:01V5) [proper](stacks:01W1) [connected](stacks:004S) curve of [genus](stacks:0BY7) $g$ over an
+[algebraically closed](stacks:09GQ) field of characteristic $p>0$, and let $\varphi$ be
 the Frobenius-linear endomorphism of $H^1(C,\mathcal O_C)$ induced by
 $a\mapsto a^p$ on $\mathcal O_C$.  Then
 
@@ -18,4 +18,4 @@ $$
 
 and $H^q(C,\mathbf F_p)=0$ for $q>1$.  The group $H^1(C,\mathbf F_p)$
 is finite, of $\mathbf F_p$-dimension at most $g$, and its pullback map
-is an isomorphism under algebraically closed extension.
+is an isomorphism under [algebraically closed](stacks:09GQ) extension.

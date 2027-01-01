@@ -4,14 +4,14 @@ kind = "hidden"
 title = "The Deligne–Laumon theorem for curves"
 order = 1273
 +++
-Let $F$ be a [pure](@definition-weights) [lisse](@definition-lisse-sheaves) [Weil sheaf](@definition-weil-structure) of weight $w$ on a smooth curve $C$.
+Let $F$ be a [pure](@definition-weights) [lisse](@definition-lisse-sheaves) [Weil sheaf](@definition-weil-structure) of weight $w$ on a [smooth](stacks:01V5) curve $C$.
 Why should $H^1_c(C,F)$ have [weights at most](@definition-weights) $w+1$? For the constant
-sheaf on a smooth projective curve this is Weil's theorem, proved with
+sheaf on a [smooth](stacks:01V5) [projective](stacks:01W8) curve this is Weil's theorem, proved with
 the Jacobian, and for an arbitrary $F$ there is no such object to work
 with. Yet the [Deligne–Laumon theorem](@theorem-weights-rf-shriek) comes down to exactly this bound. The theorem
 says that $H^r_c(C,F)$ has [weights at most](@definition-weights) $w+r$
 (Theorem [theorem-weight-bound-curve]), and only $r=1$ requires work.
-Indeed, on an affine curve $H^0_c$ vanishes, while by
+Indeed, on an [affine](stacks:01HW) curve $H^0_c$ vanishes, while by
 Lemma [lemma-extreme-degrees-affine-curve] $H^2_c$ is a twist of
 the coinvariants of geometric monodromy, [pure](@definition-weights) of weight $w+2$. For
 $r=1$ the bound can be strict: on $\mathbf G_m$ the group $H^1_c$ comes from the boundary

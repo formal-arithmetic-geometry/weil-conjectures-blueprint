@@ -7,6 +7,6 @@ uses = ["lemma-perfect-complexes-geometric-point"]
 As in the proof of Proposition [proposition-twisting-weight-zero-adding-dual], the local
 eigenvalues of $\mathcal A\otimes\mathcal L$ have absolute value one
 after applying $\iota$, and those of the second summand are their
-inverses, hence their complex conjugates. The extension by zero is
+inverses, hence their complex conjugates. The [extension by zero](stacks:03S3) is
 [real](@definition-real-sheaves) as well, because its stalks outside the open are zero, and so its
 local characteristic polynomials there are equal to $1$.

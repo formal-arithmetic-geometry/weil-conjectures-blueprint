@@ -10,7 +10,7 @@ and standard truncations. Recall (after
 Definition [definition-lisse-sheaves]) that a $\Lambda_X$-module is
 [constructible](@definition-constructible-sheaves) exactly when it is [lisse](@definition-lisse-sheaves), that is locally free of
 finite rank for the [pro-étale topology](@definition-small-pro-etale-site), on each stratum of a finite
-stratification of $X$. By dévissage we reduce statements about
+[stratification](stacks:09Y1) of $X$. By dévissage we reduce statements about
 [$\Dbc(X,\Lambda)$](@definition-constructible-sheaves) to the simplest [constructible sheaves](@definition-constructible-sheaves), namely [lisse sheaves](@definition-lisse-sheaves)
 extended by zero from a stratum, the sheaves $a_!L$ of
 Section [sec-Derived-functors]. This dévissage first splits a complex into its
@@ -18,7 +18,7 @@ cohomology sheaves by truncation, and then filters each [constructible sheaf](@d
 strata.
 
 For this dévissage we need [constructible sheaves](@definition-constructible-sheaves) to form an
-abelian category (Lemma [lemma-constructible-sheaves]). In the proof we
+[abelian category](stacks:0109) (Lemma [lemma-constructible-sheaves]). In the proof we
 reduce a morphism of [lisse](@definition-lisse-sheaves) $E$-sheaves to a morphism of integral lattices,
 and for $\overline{\mathbf Q}_\ell$ we first descend the morphism to a finite $E$. To prepare for this, in the next two
 lemmas we construct the lattices locally and carry out the descent.

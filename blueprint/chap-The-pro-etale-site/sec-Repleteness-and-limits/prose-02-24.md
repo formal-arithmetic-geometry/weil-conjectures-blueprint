@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Repleteness and limits (4)"
 order = 94
 +++
-More generally, the $R^1\varprojlim$ term vanishes if, on every affine
+More generally, the $R^1\varprojlim$ term vanishes if, on every [affine](stacks:01HW)
 [weakly contractible](@definition-weak-contractibility) $W$, the tower of section modules satisfies the
 Mittag–Leffler condition. To see this, note that evaluation on $W$
 preserves cokernels

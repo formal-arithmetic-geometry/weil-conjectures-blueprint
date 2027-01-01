@@ -35,14 +35,14 @@ says that $Rf_*$ commutes with a filtered colimit. This holds because the
 terms are uniformly bounded below.
 
 Internal Hom causes a further difficulty, because it hides the [exceptional
-inverse image](@theorem-existence-exceptional-inverse-image). For a closed immersion $i$ we have
+inverse image](@theorem-existence-exceptional-inverse-image). For a [closed immersion](stacks:01IO) $i$ we have
 
 $$
 \cHom(i_*\Lambda,K)\simeq i_*i^!K .
 $$
 
 Before we can say anything about $\cHom(K,L)\otimes^{\mathbf L}\Lambda'$, we
-must therefore know how [$i^!$](@theorem-existence-exceptional-inverse-image) behaves under change of coefficients. The comparison map for [$f^!$](@theorem-existence-exceptional-inverse-image) is defined by adjunction, and to show that it is an isomorphism we compute [$f^!$](@theorem-existence-exceptional-inverse-image) once more, for a closed immersion and for
+must therefore know how [$i^!$](@theorem-existence-exceptional-inverse-image) behaves under change of coefficients. The comparison map for [$f^!$](@theorem-existence-exceptional-inverse-image) is defined by adjunction, and to show that it is an isomorphism we compute [$f^!$](@theorem-existence-exceptional-inverse-image) once more, for a [closed immersion](stacks:01IO) and for
 $\mathbf P^1$. For $\mathbf P^1$, for instance, it comes down to the compatibility of the
 [cycle class of the diagonal](@proposition-ell-adic-cycle-class-diagonal) and of the [trace](@proposition-ell-adic-cycle-class-diagonal) with change of coefficients
 (Proposition [proposition-six-operations-change-coefficients]).
@@ -51,11 +51,11 @@ The first requirement needs no construction: on the [pro-étale site](@definitio
 six operations are the ordinary derived functors of sheaves of modules, and
 we only check that they preserve [$D^b_{\mathrm{ctf}}(-,\Lambda)$](@definition-constructible-sheaves)
 (Proposition [proposition-six-operations-dctf]).
-For torsion coefficients on the étale site, these finiteness theorems are in SGA 4 and
+For torsion coefficients on the [étale site](stacks:021B), these finiteness theorems are in SGA 4 and
 SGA 4$\tfrac12$ [sga4], [sga4-5]. In general, the work is in $Rf_*$ and in $\cHom$ (Section [sec-Stability-of-Dbctf]). There, a compactification reduces $Rf_*$ to proper direct image and $Rj_*$, while the formula above and its
-analogue for open immersions express $\cHom$ through $Ra_*$, [$a^!$](@theorem-existence-exceptional-inverse-image) and
+analogue for [open immersions](stacks:01IO) express $\cHom$ through $Ra_*$, [$a^!$](@theorem-existence-exceptional-inverse-image) and
 tensor products. Tensor products, finally, are handled by the local description of a
-complex of [finite Tor amplitude](@definition-constructible-sheaves): on the strata of a finite stratification
+complex of [finite Tor amplitude](@definition-constructible-sheaves): on the strata of a finite [stratification](stacks:09Y1)
 it is locally $\Lambda_S\otimes P$ with $P$ perfect
 (Section [sec-Finite-Tor-amplitude]).
 

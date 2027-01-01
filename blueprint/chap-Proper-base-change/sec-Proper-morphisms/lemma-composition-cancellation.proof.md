@@ -50,8 +50,8 @@ u^*I\hookrightarrow J
 $$
 
 with $J$ injective on $X$, and let $\iota:I\to u_*J$ be its adjoint.
-The map $\iota$ is a monomorphism. To see this, given a geometric point
-$\bar y$, choose a geometric point $\bar x$ above it, which exists because
+The map $\iota$ is a monomorphism. To see this, given a [geometric point](stacks:03PO)
+$\bar y$, choose a [geometric point](stacks:03PO) $\bar x$ above it, which exists because
 $u$ is surjective. Then the composite
 
 $$

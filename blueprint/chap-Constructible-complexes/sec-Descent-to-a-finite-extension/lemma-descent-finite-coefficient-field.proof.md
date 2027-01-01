@@ -34,7 +34,7 @@ $k$. The subquotient $N_k/N_{k-1}=a_!L$ descends, because $L$ does by
 Lemma [lemma-descent-lisse-qbar-sheaves-finite] and $a_!$ commutes with
 extension of scalars. Suppose $N_{k-1}$ and
 $N_k/N_{k-1}$ descend to $E$. Then the extension
-$0\to N_{k-1}\to N_k\to N_k/N_{k-1}\to0$ gives a distinguished triangle,
+$0\to N_{k-1}\to N_k\to N_k/N_{k-1}\to0$ gives a [distinguished triangle](stacks:0145),
 classified by a morphism $N_k/N_{k-1}\to N_{k-1}[1]$. By (1) this
 morphism descends after a finite extension of $E$. The fibre of the
 descended morphism, that is, its cone shifted by $[-1]$, is a model of

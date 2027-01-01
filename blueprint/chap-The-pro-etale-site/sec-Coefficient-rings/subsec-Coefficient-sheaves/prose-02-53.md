@@ -22,22 +22,22 @@ $$
 $$
 
 For a condensed ring $\Lambda$ we write $\operatorname{Mod}(X_{\mathrm{pro}\acute{e}t},\Lambda)$ for the
-category of $\Lambda_X$-modules. Its derived category is
+category of $\Lambda_X$-modules. Its [derived category](stacks:05RU) is
 $D(X_{\mathrm{pro}\acute{e}t},\Lambda)$.
 
-Duality and the trace map need, besides the constant sheaf, its twists
+Duality and the trace map need, besides the [constant sheaf](stacks:093Q), its twists
 by roots of unity. The reason is already visible on $\mathbf P^1$ over an
-algebraically closed field $k$, for $n$ invertible in $k$. The Kummer
+[algebraically closed](stacks:09GQ) field $k$, for $n$ invertible in $k$. The Kummer
 sequence $0\to\mu_n\to\mathbf G_m\xrightarrow{n}\mathbf G_m\to0$ gives
 an isomorphism
 $H^2(\mathbf P^1,\mu_n)\simeq\operatorname{Pic}(\mathbf P^1)/n=\mathbf Z/n$,
-given by the degree of a line bundle. This isomorphism involves no choice,
+given by the degree of a [line bundle](stacks:01CS). This isomorphism involves no choice,
 and it sends the class of a point to $1$. An identification of
 $H^2(\mathbf P^1,\mathbf Z/n)$ with $\mathbf Z/n$, on the other hand,
 requires an isomorphism $\mu_n\simeq\mathbf Z/n$, that is, a choice of a
 primitive $n$th root of unity. Frobenius does not respect such a choice.
 
-To see this, let $k$ be an algebraic closure of $\mathbf F_q$. The
+To see this, let $k$ be an [algebraic closure](stacks:09GS) of $\mathbf F_q$. The
 arithmetic Frobenius acts on $\mu_{\ell^n}(k)$ by $\zeta\mapsto\zeta^q$.
 The geometric Frobenius is the inverse of the arithmetic Frobenius in
 $\operatorname{Gal}(k/\mathbf F_q)$. Hence it acts on $\Lambda(1)$ by

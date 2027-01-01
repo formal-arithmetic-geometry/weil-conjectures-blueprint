@@ -7,6 +7,6 @@ lean = ["AlgebraicGeometry.Etale.isIso_baseChangeHomologyMap_of_isIntegralHom_of
 uses = ["definition-derived-base-change-map"]
 +++
 Assume $\mathrm{BC}(g,n,q-1)$. A failure of base change in degree $q$
-persists after an integral surjective change of the source of the
-morphism along which we take direct image. It also persists after an integral
+persists after an [integral](stacks:01WH) surjective change of the source of the
+morphism along which we take direct image. It also persists after an [integral](stacks:01WH)
 change of the base through which this morphism factors.

@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Abstract"
 order = 1
 +++
-Let $X$ be a smooth projective variety of dimension $d$ over $\mathbf F_q$.
+Let $X$ be a [smooth](stacks:01V5) [projective](stacks:01W8) [variety](stacks:020D) of dimension $d$ over $\mathbf F_q$.
 The [Weil conjectures](@theorem-weil-conjectures-smooth-proper-schemes) assert that its zeta function, which counts the points
 of $X$ over all the fields $\mathbf F_{q^m}$, is a rational function, that it
 satisfies a functional equation, and that its zeros lie on the circles
@@ -32,5 +32,5 @@ Deligne took from Rankin bound the weights.
 The documents speak some of the most important definitions and theorems in our lean formalization. They quote some
 foundational results from algebraic geometry and from étale cohomology with
 torsion coefficients, each stated precisely. We assume a first course in
-algebraic geometry and some familiarity with derived categories and singular
+algebraic geometry and some familiarity with [derived categories](stacks:05RU) and singular
 cohomology, but no étale cohomology.

@@ -9,8 +9,8 @@ for this [abelian variety](@definition-abelian-variety), and the [degree sequenc
 $\operatorname{Pic}(C)$.
 
 By Proposition [proposition-multiplication-n], the kernel [$J(C)[n]$](@definition-abelian-variety)
-is finite étale of rank $n^{2g}$. A finite étale scheme of rank $r$
-over the algebraically closed field $k$ is a disjoint union of $r$
+is [finite](stacks:01WH) [étale](stacks:02GI) of rank $n^{2g}$. A [finite](stacks:01WH) [étale](stacks:02GI) [scheme](stacks:01IJ) of rank $r$
+over the [algebraically closed](stacks:09GQ) field $k$ is a disjoint union of $r$
 copies of $\operatorname{Spec}k$, a description stable under base
 extension. By Theorem [theorem-picard-scheme-jacobian-over-separably]
 the formation of the [Jacobian](@theorem-picard-scheme-jacobian-over-separably) and of [$[n]$](@definition-abelian-variety) commutes with base change, so

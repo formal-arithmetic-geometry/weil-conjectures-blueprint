@@ -18,9 +18,9 @@ with $\kappa_{M\otimes^{\mathbf L}_Ak,\,Q\otimes^{\mathbf L}_Ak}$, which is
 an isomorphism by
 Lemma [lemma-kunneth-field-coefficients]. This means that
 $N\otimes^{\mathbf L}_A k=0$ for every maximal ideal. Since the
-Artinian ring $A$ is a product of local rings, derived Nakayama for the
-perfect complex $N_{\bar z}$ at a geometric point $\bar z$ shows that
+[Artinian](stacks:00J5) ring $A$ is a product of [local rings](stacks:07BI), derived Nakayama for the
+[perfect complex](stacks:0657) $N_{\bar z}$ at a [geometric point](stacks:03PO) $\bar z$ shows that
 $N_{\bar z}=0$. Finally, since $N$ lies in [$D^b_{\mathrm{ctf}}(Y\times T,A)$](@definition-constructible-sheaves), it comes
-from a complex on the small étale site by
+from a complex on the [small étale site](stacks:021B) by
 Theorem [theorem-comparison-constructible-sheaves], where vanishing is
 detected on geometric stalks, so $N=0$.

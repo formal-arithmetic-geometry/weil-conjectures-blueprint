@@ -22,5 +22,5 @@ particular with inverting $\ell$, and the rational statement follows. For
 the constant étale sheaf with value the discrete group $\mathbf Q_\ell$,
 on the other hand, the first cohomology is
 $\operatorname{Hom}_{\mathrm{cont}}(\widehat{\mathbf Z},\mathbf Q_\ell)=0$,
-because a continuous homomorphism from a profinite group to a discrete
+because a continuous homomorphism from a [profinite group](stacks:0BR2) to a discrete
 torsion-free group has finite, hence zero, image.

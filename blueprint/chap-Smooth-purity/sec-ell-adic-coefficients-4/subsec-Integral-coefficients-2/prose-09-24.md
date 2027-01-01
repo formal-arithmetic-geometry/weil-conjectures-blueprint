@@ -5,8 +5,8 @@ title = "Integral coefficients (4)"
 order = 782
 +++
 The orientation passes to towers as well. By the finite case each level of
-$\omega_{f,\bullet}[-2d]$ is an invertible sheaf, so it is an invertible
-sheaf of towers. Moreover, the comparisons for vector bundles and for the deformation
+$\omega_{f,\bullet}[-2d]$ is an [invertible sheaf](stacks:01CS), so it is an [invertible
+sheaf](stacks:01CS) of towers. Moreover, the comparisons for [vector bundles](stacks:062M) and for the deformation
 family are maps of sheaves of towers in degree zero, and equality of such maps
 can be tested level by level, unlike equality of maps in
 $D(\operatorname{Tow})$ in general. Hence the uniqueness in
@@ -40,7 +40,7 @@ H_{f,\mathcal O_E}(K)=R\varprojlim_n f_{\mathcal O_E/\ell^n}^!(K/\ell^n)\in\Dbc(
 \tag{9.20}
 $$
 
-the derived limit of the normalized tower $f_\bullet^!\operatorname{red}_YK$.
+the [derived limit](stacks:08TC) of the normalized tower $f_\bullet^!\operatorname{red}_YK$.
 
 The functor $H_{f,\mathcal O_E}$ is given by an
 explicit formula, whereas we only know that [$f^!_{\mathcal O_E}$](@theorem-existence-exceptional-inverse-image) exists. The

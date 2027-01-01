@@ -15,7 +15,7 @@ composite adjunction is the composite of the two counits, taking
 adjoint transposes proves pasting, in either order of composing the
 two directions of a rectangle. Similarly, the assertion about identity squares
 follows from the triangle identities, as in Lemma [lemma-identity-pasting].
-Finally, the comparisons of sites of Theorem [theorem-comparison-direct-images]
+Finally, the comparisons of [sites](stacks:00VH) of Theorem [theorem-comparison-direct-images]
 identify the composition maps for inverse images and the units and counits
 (Lemma [lemma-comparison-direct-images-compatibilities]),
 and hence also the base change maps constructed from them.

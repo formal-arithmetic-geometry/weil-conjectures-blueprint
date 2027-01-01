@@ -6,7 +6,7 @@ order = 136
 lean = ["AlgebraicGeometry.ProEtale.comparisonDirectImagePlus_comp", "AlgebraicGeometry.ProEtale.fixedComparisonDirectImageMatePlus_counit"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "proposition-comparison-morphism-inverse-image", "theorem-comparison-direct-images"]
 +++
-Let $g:X\to Y$ be a morphism of schemes.
+Let $g:X\to Y$ be a [morphism of schemes](stacks:01IJ).
 
 1. For $L\in D^+(Y_{\acute{e}t},\Lambda)$, the composite
    $\nu_Y^*L\to\nu_Y^*Rg_{\acute{e}t,*}g_{\acute{e}t}^*L\xrightarrow{c_g}
@@ -19,7 +19,7 @@ Let $g:X\to Y$ be a morphism of schemes.
    [$\nu_X^*$](@proposition-comparison-morphism-inverse-image) of the counit $g_{\acute{e}t}^*Rg_{\acute{e}t,*}K\to K$ precomposed with
    $\beta_g$.
 3. For a second morphism $h:Y\to Z$, under the identifications
-   $R(h\circ g)_*\simeq Rh_*Rg_*$ on both sites, $c_{h\circ g}$ is the
+   $R(h\circ g)_*\simeq Rh_*Rg_*$ on both [sites](stacks:00VH), $c_{h\circ g}$ is the
    composite
    $$
    \nu_Z^*Rh_{\acute{e}t,*}Rg_{\acute{e}t,*}K\xrightarrow{c_h}

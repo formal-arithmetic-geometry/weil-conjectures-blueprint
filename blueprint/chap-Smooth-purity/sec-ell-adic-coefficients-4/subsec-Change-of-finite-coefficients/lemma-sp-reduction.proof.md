@@ -10,7 +10,7 @@ use the explicit form of [$f^!$](@theorem-existence-exceptional-inverse-image) o
 image.
 
 The map $b$ is the change of coefficients for [$Rf_!$](@proposition-construction-independence-rf-shriek) (Proposition [proposition-six-operations-change-coefficients]).
-To see that it is an isomorphism, note that extension by zero commutes with $-\otimes^{\mathbf L}_AB$, and for $R\bar f_*$ we resolve
+To see that it is an isomorphism, note that [extension by zero](stacks:03S3) commutes with $-\otimes^{\mathbf L}_AB$, and for $R\bar f_*$ we resolve
 $B$ by finite free $A$-modules and use the flat models of Lemma [lemma-flat-models-generators].
 The comparison holds on each free term, which is a finite direct sum of copies of $A$, and since
 $R\bar f_*$ has finite [cohomological dimension](@definition-cohomological-dimension), only finitely many terms of

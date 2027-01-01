@@ -9,7 +9,7 @@ comparing a $\delta$-functor with an exact functor, and then pass to
 complexes by truncation. We may compute with the small étale models of
 $M$ and $Q$, since Theorems [theorem-comparison-constructible-sheaves]
 and [theorem-comparison-direct-images] identify the operations and the
-adjunction maps defining $\kappa_{M,Q}$ on the two sites.
+adjunction maps defining $\kappa_{M,Q}$ on the two [sites](stacks:00VH).
 
 *Sheaves.* Let $M$ and $Q$ be [constructible sheaves](@definition-constructible-sheaves) of $L$-modules.
 By [Stacks, [09Z7](https://stacks.math.columbia.edu/tag/09Z7)](3), applied on $T$, there is a short exact sequence of [constructible](@definition-constructible-sheaves) $L$-sheaves
@@ -21,8 +21,8 @@ P=\bigoplus_a\pi_{a*}L_{T_a}^{\oplus n_a},
 \quad \pi_a\text{ finite}.
 $$
 
-Indeed, every [constructible sheaf](@definition-constructible-sheaves) on a qcqs scheme embeds into a finite sum
-of finite direct images of constant sheaves with finite coefficients, and
+Indeed, every [constructible sheaf](@definition-constructible-sheaves) on a qcqs [scheme](stacks:01IJ) embeds into a finite sum
+of finite direct images of [constant sheaves](stacks:093Q) with finite coefficients, and
 over $L$ these coefficients are finite sums of $L$. For $r\geq0$ put
 
 $$
@@ -63,5 +63,5 @@ truncation triangles of $M$ and of $Q$ and two-out-of-three, we can
 therefore extend the case of sheaves to $M\in D^b_{\mathrm{ctf}}(X,L)$ and
 $Q\in D^b_{\mathrm{ctf}}(T,L)$. This is possible because over the field $L$ the
 truncations stay in [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves), since [constructible](@definition-constructible-sheaves) cohomology sheaves have
-[Tor amplitude](@definition-constructible-sheaves) zero, and all operations are bounded on the schemes under
+[Tor amplitude](@definition-constructible-sheaves) zero, and all operations are bounded on the [schemes](stacks:01IJ) under
 consideration.

@@ -30,7 +30,7 @@ For $G[1]$ we show that the transform lies in ordinary degrees
 $-2,-1,0$ and that its degree-zero sheaf has finite support. The first
 assertion follows from the [stalk formula](@proposition-base-change-fourier-inversion) and
 Lemma [lemma-cohomological-range-curve]. For the second, note that the degree-zero stalk at a closed
-geometric point $y$ is
+[geometric point](stacks:03PO) $y$ is
 
 $$
 H_c^2(\mathbf A^1,G\otimes\mathcal L_{\psi(yx)}).
@@ -48,9 +48,9 @@ happens for only finitely many $y$.
 First, the characters $\chi_y$ are pairwise distinct. Indeed, if
 $\chi_y=\chi_{y'}$ with $y\ne y'$, then $\mathcal L_{\psi((y-y')x)}$ is
 trivial on the dense open, hence on the line by the surjectivity of
-fundamental groups. This is impossible, because its [compactly
+[fundamental groups](stacks:0BNC). This is impossible, because its [compactly
 supported cohomology](@proposition-construction-independence-rf-shriek) vanishes by Lemma [lemma-integral-linear-character],
-whereas the constant sheaf has nonzero top [cohomology with compact
+whereas the [constant sheaf](stacks:093Q) has nonzero top [cohomology with compact
 support](@proposition-construction-independence-rf-shriek). Second, if $V$ has pairwise nonisomorphic rank-one quotients
 $\chi_1,\dots,\chi_n$, then the induced map
 $V\to\chi_1\oplus\dots\oplus\chi_n$ is surjective. To see this, note

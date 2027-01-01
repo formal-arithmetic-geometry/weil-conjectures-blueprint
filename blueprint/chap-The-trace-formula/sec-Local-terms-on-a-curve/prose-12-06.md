@@ -5,14 +5,14 @@ title = "Local terms on a curve (1)"
 order = 958
 +++
 The [local terms](@definition-trace-class-local-terms) of the [trace formula](@theorem-trace-formula-frobenius-correspondence) live on the [fixed point scheme](@definition-correspondence)
-$\Fix(\Phi_X^m)=\Fix(c_m)$ of the graph $c_m$. More precisely, a [local term](@definition-trace-class-local-terms) is defined on each open and closed part of this scheme that is proper over $k$. The next lemma
-shows that the [fixed scheme](@definition-correspondence) is a finite reduced set of points, one for each
+$\Fix(\Phi_X^m)=\Fix(c_m)$ of the graph $c_m$. More precisely, a [local term](@definition-trace-class-local-terms) is defined on each open and closed part of this [scheme](stacks:01IJ) that is [proper](stacks:01W1) over $k$. The next lemma
+shows that the [fixed scheme](@definition-correspondence) is a finite [reduced](stacks:01J0) set of points, one for each
 $\mathbf F_{q^m}$-rational point of $X_0$, so every such point has its own
-[local term](@definition-trace-class-local-terms). For Frobenius on a smooth curve we then show that this [local term](@definition-trace-class-local-terms) is
+[local term](@definition-trace-class-local-terms). For Frobenius on a [smooth](stacks:01V5) curve we then show that this [local term](@definition-trace-class-local-terms) is
 the trace on the stalk.
 
 On $\mathbf A^1$ the [fixed scheme](@definition-correspondence) of $\Phi^m$ is
-$\operatorname{Spec}k[t]/(t^{q^m}-t)$. Its $q^m$ points are reduced
+$\operatorname{Spec}k[t]/(t^{q^m}-t)$. Its $q^m$ points are [reduced](stacks:01J0)
 because $t^{q^m}-t$ has derivative $-1$. This is the algebraic form
 of the transversality seen at the start of
 Chapter [chap-The-trace-formula]. Reducedness alone does not determine the

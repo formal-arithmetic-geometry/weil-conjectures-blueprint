@@ -4,8 +4,8 @@ kind = "hidden"
 title = "The function–sheaf dictionary"
 order = 9
 +++
-The proof of [purity](@corollary-purity-cohomology-smooth-proper-variety) does not treat one variety at a time. It cuts a
-variety into pieces and fibres it over other varieties, and point counts
+The proof of [purity](@corollary-purity-cohomology-smooth-proper-variety) does not treat one [variety](stacks:020D) at a time. It cuts a
+[variety](stacks:020D) into pieces and fibres it over other [varieties](stacks:020D), and point counts
 behave simply under both operations. If $Z_0\subset X_0$ is closed with
 complement $U_0$, then $\#X_0(\mathbf F_q)=\#U_0(\mathbf F_q)+\#Z_0(\mathbf F_q)$,
 and for a morphism $f:X_0\to Y_0$,
@@ -19,7 +19,7 @@ such sums with cohomology, we replace functions by sheaves.
 
 The sheaves in question are *constructible*: there is a decomposition
 of $X$ into finitely many locally closed pieces on each of which the sheaf
-is locally constant with finite stalks. After passing to the limit, the
+is [locally constant](stacks:093Q) with finite stalks. After passing to the limit, the
 stalks are finite-dimensional $\mathbf Q_\ell$-vector spaces instead. A *Frobenius
 structure* on a constructible sheaf $K$ on $X$ is an isomorphism
 $F^*K\simeq K$, and a sheaf with a Frobenius structure is a *Weil
@@ -37,7 +37,7 @@ t_K:X_0(\mathbf F_{q^m})\longrightarrow\mathbf Q_\ell,\qquad x\longmapsto
 $$
 
 where for a complex the trace is the alternating sum of the traces on the
-cohomology groups. The constant sheaf has trace function $1$.
+cohomology groups. The [constant sheaf](stacks:093Q) has trace function $1$.
 
 Operations on functions correspond to operations on sheaves. For example, pulling back
 a function along $f$ corresponds to the inverse image $f^*K$, and the
@@ -64,4 +64,4 @@ This correspondence between functions and sheaves is Grothendieck's
 Proposition [proposition-function-sheaf-dictionary] states and proves the
 first five lines. The last line is built from the first three, as we explain
 in Section [sec-The-Deligne-Laumon-theorem]. Since $Rf_!$ of a sheaf is a
-complex, we work in derived categories throughout.
+complex, we work in [derived categories](stacks:05RU) throughout.

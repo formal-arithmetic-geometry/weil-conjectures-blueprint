@@ -4,7 +4,7 @@ of = "lemma-flat-models-generators"
 order = 256
 uses = ["lemma-schematic-closure-uniqueness", "lemma-finite-direct-images"]
 +++
-The flat model exists on the étale site by a classical result, and we
+The flat model exists on the [étale site](stacks:021B) by a classical result, and we
 pull it back. The generators then come from two filtrations: the stupid
 filtration of the model, and the filtration of each term by strata.
 
@@ -13,9 +13,9 @@ $C_{\acute{e}t}\in D^b_{\mathrm{ctf}}(X_{\acute{e}t},A)$, where
 $\nu_X^*:D(X_{\acute{e}t},A)\to D(X_{\mathrm{pro}\acute{e}t},A)$ is the [comparison inverse
 image](@proposition-comparison-morphism-inverse-image). By [Stacks, [0F4M](https://stacks.math.columbia.edu/tag/0F4M)] the complex $C_{\acute{e}t}$ has a bounded flat model, and
 since [$\nu_X^*$](@proposition-comparison-morphism-inverse-image) is exact on sheaves, its pullback is a
-bounded flat [constructible](@definition-constructible-sheaves) model on [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site). We choose a common stratification on
-which its finitely many terms are locally constant, and their stalks are then
-finite projective, because a finite flat
+bounded flat [constructible](@definition-constructible-sheaves) model on [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site). We choose a common [stratification](stacks:09Y1) on
+which its finitely many terms are [locally constant](stacks:093Q), and their stalks are then
+finite projective, because a finite [flat](stacks:00HB)
 module over the Noetherian ring $A$ is finite projective. If $F$ is a flat
 [constructible sheaf](@definition-constructible-sheaves), then the exact sequences for the successive open and closed
 strata express $F$ as a finite extension of the sheaves $a_!L$ attached to its

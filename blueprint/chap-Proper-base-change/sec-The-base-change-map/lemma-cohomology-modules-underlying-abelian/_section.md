@@ -7,6 +7,6 @@ lean = ["AlgebraicGeometry.Etale.moduleAbelianDerivedLowerStarIso", "AlgebraicGe
 aliases = ["remark-cohomology-modules-underlying-abelian"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site"]
 +++
-For a sheaf of $\Lambda$-modules on a site, its cohomology and its higher
-direct images along a morphism of sites agree with those of its underlying
+For a sheaf of $\Lambda$-modules on a [site](stacks:00VH), its cohomology and its higher
+direct images along a [morphism of sites](stacks:00X1) agree with those of its underlying
 abelian sheaf. The same holds for $Ru_*$ of bounded below complexes.

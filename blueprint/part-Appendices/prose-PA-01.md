@@ -5,11 +5,11 @@ title = "Appendices"
 order = 1400
 +++
 To define [$Rf_!$](@proposition-construction-independence-rf-shriek) in
-Part I we must compactify every separated
-morphism of finite type, and to prove [proper base change](@proposition-proper-base-change-etale-site) we must
-dominate every proper morphism by a projective one. These are [Nagata's
+Part I we must compactify every [separated](stacks:01KK)
+morphism [of finite type](stacks:01T1), and to prove [proper base change](@proposition-proper-base-change-etale-site) we must
+dominate every [proper](stacks:01W1) morphism by a [projective](stacks:01W8) one. These are [Nagata's
 theorem](@theorem-nagata-s-compactification-theorem) and [Chow's lemma](@theorem-chow-s-lemma-projective-form) (Appendix [chap-Nagata-compactification-and-Chows-lemma]). [Nagata's
-theorem](@theorem-nagata-s-compactification-theorem), followed by normalization, also gives the smooth
+theorem](@theorem-nagata-s-compactification-theorem), followed by [normalization](stacks:035N), also gives the [smooth](stacks:01V5)
 compactification of a curve used in Part III
 (Lemma [lemma-proper-smooth-model]).
 

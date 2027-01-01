@@ -44,11 +44,11 @@ cohomology of $K$, a correspondence needs a map $u:c_2^*K\to c_1^!K$, and for
 the graph of $F$ this is the Frobenius structure $F^*K\to K$. For such data the
 Lefschetz–Verdier formula
 (Theorem [theorem-proper-pushforward-lefschetz-verdier]) holds when $X$ and
-$C$ are proper. It writes the trace on cohomology as a sum, over the fixed
+$C$ are [proper](stacks:01W1). It writes the trace on cohomology as a sum, over the fixed
 points, of *local terms*, numbers computed from $K$ and $u$ near each
 fixed point. In general, however, a local term is not the trace on the stalk.
 
-To apply this to Frobenius on a curve $X$, which need not be proper, we
+To apply this to Frobenius on a curve $X$, which need not be [proper](stacks:01W1), we
 compactify $X$ by adding finitely many points and extend $K$ by zero. The
 added points are again fixed by Frobenius, but there $K$ is no longer locally
 constant: its stalk is zero, while nearby stalks need not be. The main computation of Part II
@@ -62,14 +62,14 @@ $K_{\bar y}=0$.
 
 Here $dF=0$ is used once more. Because of it, at $(y,y)$ the graph $v=u^{q^m}$ is tangent
 to the axis $v=0$, that is, to $X\times\{y\}$, while the diagonal $v=u$ is
-not. Blowing up the point $(y,y)$ of $X\times X$ therefore separates the two
-curves. After the blow-up the local term is a map between cohomology groups
-supported near two disjoint curves meeting the exceptional divisor, and such
+not. [Blowing up](stacks:01OG) the point $(y,y)$ of $X\times X$ therefore separates the two
+curves. After the [blow-up](stacks:01OG) the local term is a map between cohomology groups
+supported near two disjoint curves meeting the [exceptional divisor](stacks:01OG), and such
 a map factors through the stalk of $K$ at $y$; so it vanishes when
 $K_{\bar y}=0$ (Lemma [lemma-vanishing-local-term-zero-stalk]). (In Chapter [chap-The-trace-formula] we
 use instead the transposed graph $\{(F^mx,x)\}$, which is tangent to
 $\{y\}\times X$.)
 
 Curves suffice for the general case. Indeed, the [trace formula](@theorem-grothendieck-lefschetz-trace-formula) is
-compatible with $Rf_!$, and a variety can be fibred in curves over a
-variety of smaller dimension.
+compatible with $Rf_!$, and a [variety](stacks:020D) can be fibred in curves over a
+[variety](stacks:020D) of smaller dimension.

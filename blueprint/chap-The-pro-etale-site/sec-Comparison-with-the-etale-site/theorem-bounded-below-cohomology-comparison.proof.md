@@ -5,7 +5,7 @@ order = 124
 uses = ["definition-ind-etale-pro-etale-weakly", "proposition-etale-implications", "lemma-stability", "proposition-topos-functoriality", "proposition-pro-etale-affines-form-basis", "theorem-classical-sheaves-essential-image", "lemma-acyclicity-pulled-back-injectives", "lemma-acyclic-resolutions"]
 +++
 We compute [$R\nu_{X,*}\nu_X^*K$](@proposition-comparison-morphism-inverse-image) with an injective resolution of $K$ on
-the étale site. By the lemma its pullback is still acyclic for
+the [étale site](stacks:021B). By the lemma its pullback is still acyclic for
 [$\nu_{X,*}$](@proposition-comparison-morphism-inverse-image), and by full faithfulness on sheaves the result is
 the resolution itself.
 

@@ -5,7 +5,7 @@ title = "Sections with closed support"
 order = 277001
 +++
 Let $\Lambda$ be admissible, let $i:Z\hookrightarrow X$ be a
-closed immersion with open complement $j:V\hookrightarrow X$, and let
+[closed immersion](stacks:01IO) with open complement $j:V\hookrightarrow X$, and let
 $R\underline\Gamma_Z:D(X_{\mathrm{pro}\acute{e}t},\Lambda)\to D(Z_{\mathrm{pro}\acute{e}t},\Lambda)$ be the
 local cohomology functor (Definition [definition-local-cohomology]),
 

@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Repleteness and limits (3)"
 order = 90
 +++
-Derived limits of countable towers have an explicit model. For a
+[Derived limits](stacks:08TC) of countable towers have an explicit model. For a
 countable tower of modules, write $t_n:M_{n+1}\to M_n$ and let
 $T:\prod_nM_n\to\prod_nM_n$ be $T((m_n)_n)=(t_n(m_{n+1}))_n$. For a
 tower $(K_n)$ in $D(X_{\mathrm{pro}\acute{e}t},\mathcal R)$, represented by a tower of

@@ -12,5 +12,5 @@ this subcategory contains [$\Dbc$](@definition-constructible-sheaves)
 (Lemma [lemma-checking-isomorphisms-constructible-complexes]). By the
 dévissage of Corollary [corollary-coefficient-heart-b], [$\Dbc$](@definition-constructible-sheaves) is closed
 under $\otimes^{\mathbf L}$, since $a_!L\otimes^{\mathbf L}b_!M$ is the
-extension by zero of a [lisse sheaf](@definition-lisse-sheaves) on the intersection of the two strata. The projection formula on [$\Dbc$](@definition-constructible-sheaves) is
+[extension by zero](stacks:03S3) of a [lisse sheaf](@definition-lisse-sheaves) on the intersection of the two strata. The projection formula on [$\Dbc$](@definition-constructible-sheaves) is
 Proposition [proposition-proper-direct-image-constructible-complexes].

@@ -19,8 +19,8 @@ R\gamma_*\gamma^!P\longrightarrow P\longrightarrow R\delta_*\delta^*P.
 $$
 
 After restriction to $\Delta$, the source is supported on
-$\Gamma\cap\Delta$. By Lemma [lemma-frobenius-fixed-scheme] the scheme
-$\Gamma\cap\Delta$ is reduced, and on $T$ it is the single point
+$\Gamma\cap\Delta$. By Lemma [lemma-frobenius-fixed-scheme] the [scheme](stacks:01IJ)
+$\Gamma\cap\Delta$ is [reduced](stacks:01J0), and on $T$ it is the single point
 $(y,y)$. Hence the resulting map factors through
 $R\Gamma_y(\Delta,\delta^*P)$. Equivalently, it is the ordinary pullback
 of the object with supports, followed by the base change map to [local
@@ -43,8 +43,8 @@ two constructions give the same element of $A$.
 
 The constructions above also make sense on the constructible étale
 models, where restriction to the strict localization is the filtered
-limit over étale neighbourhoods. The comparison theorems identify
+limit over [étale](stacks:02GI) neighbourhoods. The comparison theorems identify
 inverse images, exceptional adjunctions, duality and the support maps
-on the two sites, and hence they identify the class obtained on the
+on the two [sites](stacks:00VH), and hence they identify the class obtained on the
 étale models with the pro-étale local term of
 Definition [definition-trace-class-local-terms].

@@ -6,7 +6,7 @@ uses = ["lemma-integral-models", "proposition-proper-direct-image-constructible-
 +++
 The composite of two transforms is again an integral
 transform, and we compute its kernel. It will turn out to be the
-constant sheaf on the diagonal, twisted by $(-r)$, which up to this twist
+[constant sheaf](stacks:093Q) on the diagonal, twisted by $(-r)$, which up to this twist
 is the kernel of the identity functor. Let $r_{ij}$ be the projections of
 $V\times_SV^\vee\times_SV$ onto pairs of factors. By [base change](@proposition-composition-base-change-rf-shriek) and
 the projection formula, the composite of two transforms is the
@@ -24,7 +24,7 @@ by Lemma [lemma-integral-linear-character]. Thus the unshifted convolution
 is supported on the diagonal, so the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) identifies
 it canonically with the direct image of its restriction to the
 diagonal. There the unit trivialization of the character sheaf and
-the [trace map](@definition-trace-map) for the vector bundle identify the restriction with
+the [trace map](@definition-trace-map) for the [vector bundle](stacks:062M) identify the restriction with
 $E(-r)[-2r]$. Since the shift $[2r]$ cancels $[-2r]$, we obtain the first
 inversion formula. If instead the two kernels use the same character, then
 $x-z$ is replaced by $x+z$, the support is the antidiagonal, and we

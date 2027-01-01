@@ -15,10 +15,10 @@ $$
 
 and the general case follows from (C) by
 Lemma [lemma-compatibilities-base-change-maps]. Since the proof uses
-proper base change, we prove (C) for a proper
+proper base change, we prove (C) for a [proper](stacks:01W1)
 family and then extend it by [compactification](@definition-compactification-refinement).
 
-Suppose first that $a=a_X:X\to S$ is proper. On the fibre over $\eta$,
+Suppose first that $a=a_X:X\to S$ is [proper](stacks:01W1). On the fibre over $\eta$,
 let
 
 $$
@@ -55,10 +55,10 @@ $$
 By (E.6) for $a$, this composite equals
 $\sigma_X a_s^*(\varepsilon_{a_s}Ra_{s!}\theta_X)$, which is the
 $Rp_{1s!}$-adjoint of the right side. This proves
-(C) for proper $X$.
+(C) for [proper](stacks:01W1) $X$.
 
-If $X$ is not proper over $S$, we choose an open immersion
-$j:X\hookrightarrow\overline X$ into a proper $S$-scheme and restrict
+If $X$ is not [proper](stacks:01W1) over $S$, we choose an [open immersion](stacks:01IO)
+$j:X\hookrightarrow\overline X$ into a [proper](stacks:01W1) $S$-[scheme](stacks:01IJ) and restrict
 both factors of the product from $\overline X$ to $X$. Both sides of
 (C) are compatible with this restriction.
 For the maps $\xi$ this follows from the composition rule for

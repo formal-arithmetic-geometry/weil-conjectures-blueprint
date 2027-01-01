@@ -5,10 +5,10 @@ title = "Admissible blow-up"
 order = 1425
 lean = ["AlgebraicGeometry.IsAdmissible", "AlgebraicGeometry.Scheme.IdealSheafData.blowup", "AlgebraicGeometry.Scheme.IdealSheafData.blowupMap"]
 +++
-Let $T$ be quasi-compact and quasi-separated, and let $U\subseteq T$ be a
-quasi-compact open. For a quasi-coherent ideal of finite type
+Let $T$ be [quasi-compact](stacks:005A) and [quasi-separated](stacks:01KK), and let $U\subseteq T$ be a
+[quasi-compact](stacks:005A) open. For a [quasi-coherent](stacks:01BE) ideal of finite type
 $\mathcal I\subseteq\mathcal O_T$ with
-$\mathcal I|_U=\mathcal O_U$, the blow-up
+$\mathcal I|_U=\mathcal O_U$, the [blow-up](stacks:01OG)
 
 $$
 b:\operatorname{Bl}_{\mathcal I}(T)=

@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Additivity of trace classes (3)"
 order = 936
 +++
-To apply this to an open subscheme $U$ and its closed
+To apply this to an [open subscheme](stacks:01IO) $U$ and its closed
 complement $Z$, we need [cohomological correspondences](@definition-correspondence) on the two pieces of the
 [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) that are compatible with $u$. For
 this the [correspondence](@definition-correspondence) must respect the
@@ -25,7 +25,7 @@ C_U=c_2^{-1}(U),\qquad C_Z=(c_1^{-1}(Z))_{\mathrm{red}},\qquad
 i':C_Z\longrightarrow C,
 $$
 
-with $i'$ the closed immersion. By the invariance condition both legs of
+with $i'$ the [closed immersion](stacks:01IO). By the invariance condition both legs of
 $C_U$ land in $U$ and both legs of $C_Z$ land in $Z$; we write
 $c_U=(c_{1U},c_{2U}):C_U\to U\times U$ and
 $c_Z=(c_{1Z},c_{2Z}):C_Z\to Z\times Z$ for the restricted [correspondences](@definition-correspondence).

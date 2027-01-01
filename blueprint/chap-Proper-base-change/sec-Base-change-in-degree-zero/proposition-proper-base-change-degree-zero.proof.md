@@ -6,7 +6,7 @@ uses = ["lemma-sections-geometric-fibre"]
 +++
 We show that both stalks are the sections over the same geometric fibre.
 To this end, choose $\bar y':\operatorname{Spec}\Omega\to Y'$ and use the
-composite $\bar y=g\bar y'$ as the geometric point of $Y$. Since properness
+composite $\bar y=g\bar y'$ as the [geometric point](stacks:03PO) of $Y$. Since properness
 is preserved by base change, Lemma [lemma-sections-geometric-fibre]
 applies to $f'$ as well as to $f$. Moreover, the cartesian square identifies
 

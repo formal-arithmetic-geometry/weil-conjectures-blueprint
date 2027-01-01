@@ -27,12 +27,12 @@ transpose, for $f'$, of the morphism (6.2)
 (Definition [definition-exceptional-base-change-finite]).
 
 *Local charts.* The computation of [$f^!$](@theorem-existence-exceptional-inverse-image) on a chart also
-proves (1). Zariski locally on $X$ and $S$, a smooth morphism
-is an étale map to affine space followed by the projection
+proves (1). Zariski locally on $X$ and $S$, a [smooth](stacks:01V5) morphism
+is an [étale](stacks:02GI) map to affine space followed by the projection
 [Stacks, [054L](https://stacks.math.columbia.edu/tag/054L)]. Thus every point of $X$
-has an affine open neighbourhood $u:U\hookrightarrow X$ mapping into
-an affine open $v:V\hookrightarrow S$, together with a separated
-étale map $e:U\to\mathbf A^d_V$ such that $fu=vp_de$, where
+has an [affine](stacks:01HW) open neighbourhood $u:U\hookrightarrow X$ mapping into
+an [affine](stacks:01HW) open $v:V\hookrightarrow S$, together with a [separated](stacks:01KK)
+[étale](stacks:02GI) map $e:U\to\mathbf A^d_V$ such that $fu=vp_de$, where
 $p_d:\mathbf A^d_V\to V$ is the projection. By
 Lemma [lemma-affine-space-etale-localization] and uniqueness of right adjoints,
 we have
@@ -66,17 +66,17 @@ inverse images. For the projective line, the transpose of
 $g'^*p^*N(1)[2]=p'^*g^*N(1)[2]$ of pullbacks. This holds because the unit
 (6.7) and counit (6.8) commute with base change.
 By restriction to the affine line and composition, the same holds for
-affine space. For a separated étale map $u$, the transpose is again the
+affine space. For a [separated](stacks:01KK) [étale](stacks:02GI) map $u$, the transpose is again the
 usual identification of inverse images. Indeed, the stalk of $u_!M$ at a
-geometric point is the direct sum of the stalks of $M$ at the geometric
-points over it. This description is compatible with base change, and under
+[geometric point](stacks:03PO) is the direct sum of the stalks of $M$ at the [geometric
+points](stacks:03PO) over it. This description is compatible with base change, and under
 it the counit $u_!u^*N\to N$ is the sum of the identity maps of the stalks
 of $N$.
 
 The cases combine, because base change for [$Rf_!$](@proposition-construction-independence-rf-shriek) is compatible with
 composition (Proposition [proposition-composition-base-change-rf-shriek](2)) and the counit of a composite is the composite of
-the counits. The open immersions $u$ and $v$ are étale, so the étale case covers them as well. Substituting these facts into (6.2), we see that the restriction of
-[$\beta_N$](@definition-exceptional-base-change-finite) to $U\times_XX'$ is the composite of the étale and
+the counits. The [open immersions](stacks:01IO) $u$ and $v$ are [étale](stacks:02GI), so the [étale](stacks:02GI) case covers them as well. Substituting these facts into (6.2), we see that the restriction of
+[$\beta_N$](@definition-exceptional-base-change-finite) to $U\times_XX'$ is the composite of the [étale](stacks:02GI) and
 affine-space cases just treated. Hence [$\beta_N$](@definition-exceptional-base-change-finite) is an
 isomorphism on a cover of $X'$, and therefore it is an isomorphism.
 

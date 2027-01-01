@@ -6,7 +6,7 @@ order = 976
 lean = ["AlgebraicGeometry.Etale.puncturedRestriction_eq_zero"]
 +++
 In the situation of Lemma [lemma-cohomology-near-two-transverse-divisors] with $D_2$
-connected, let $C\subset X$ be a closed curve with $C\cap D_2=\{w\}$,
+[connected](stacks:004S), let $C\subset X$ be a closed curve with $C\cap D_2=\{w\}$,
 and let $C_{(w)}$ be its strict localization at $w$. Then the
 restriction map
 

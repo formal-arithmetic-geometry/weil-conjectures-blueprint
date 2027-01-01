@@ -4,8 +4,8 @@ of = "lemma-identity-component"
 order = 1137
 uses = ["lemma-restriction-normal-subgroup", "lemma-connected-components-images-homomorphisms", "proposition-lie-algebras-faithful-semisimple-representation"]
 +++
-A connected algebraic group is determined by its Lie algebra among its
-closed connected subgroups, so it suffices to show that the Lie algebras
+A [connected](stacks:004S) algebraic group is determined by its Lie algebra among its
+closed [connected](stacks:004S) subgroups, so it suffices to show that the Lie algebras
 of $Z(G^\circ)^\circ$ and $H^\circ$ together span that of $G^\circ$. We show
 that this Lie algebra is reductive, hence the sum of its center and its
 derived algebra, and that the derived algebra lies in the Lie algebra of
@@ -34,7 +34,7 @@ $[\mathfrak g,\mathfrak g]\subseteq\mathfrak h$, because the
 commutator morphism $G\times G\to G$ factors through the closed
 subgroup $H$: it does so on $\overline{\mathbf Q}_\ell$-points by
 Lemma [lemma-normality-geometric-monodromy], and $G\times G$ is
-reduced. To deduce the inclusion, let $X,Y\in\mathfrak g$ and put
+[reduced](stacks:01J0). To deduce the inclusion, let $X,Y\in\mathfrak g$ and put
 $R=\overline{\mathbf Q}_\ell[\varepsilon,\eta]/(\varepsilon^2,\eta^2)$. The commutator of
 $1+\varepsilon X$ and $1+\eta Y$ in $G(R)$ is $1+\varepsilon\eta[X,Y]$, and
 it lies in $H(R)$. Here the subring $\overline{\mathbf Q}_\ell[\varepsilon\eta]\subset R$
@@ -49,6 +49,6 @@ $$
 *Back to groups.* The multiplication $T\times H^\circ\to G^\circ$ is a
 homomorphism, because $T$ is central. By
 Lemma [lemma-connected-components-images-homomorphisms] its
-image is a closed connected subgroup, whose Lie algebra contains
+image is a closed [connected](stacks:004S) subgroup, whose Lie algebra contains
 both summands on the right, hence equals that of $G^\circ$. By the
 same lemma the image is therefore $G^\circ$.

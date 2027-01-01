@@ -5,7 +5,7 @@ title = "$H^1$ of the structure sheaf of a product"
 order = 1484
 lean = ["AlgebraicGeometry.Scheme.Modules.bijective_H_one_unit_prod"]
 +++
-Let $K$ be a field, let $P$ and $Q$ be proper $K$-schemes with
+Let $K$ be a field, let $P$ and $Q$ be [proper](stacks:01W1) $K$-[schemes](stacks:01IJ) with
 $H^0(P,\mathcal O_P)=H^0(Q,\mathcal O_Q)=K$, and let $p_0\in P(K)$ and
 $q_0\in Q(K)$. Restriction to the slices $P\times q_0$ and $p_0\times Q$
 is an isomorphism

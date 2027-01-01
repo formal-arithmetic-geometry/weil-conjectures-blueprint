@@ -6,7 +6,7 @@ order = 152
 lean = ["AlgebraicGeometry.ProEtale.finiteTorComparisonNoetherian"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-comparison-morphism-inverse-image"]
 +++
-Let $X$ be quasi-compact and quasi-separated and let $\Lambda$ be a discrete
+Let $X$ be [quasi-compact](stacks:005A) and [quasi-separated](stacks:01KK) and let $\Lambda$ be a discrete
 Noetherian ring. The equivalence
 $\nu_X^*:D^b_c(X_{\acute{e}t},\Lambda)\to\Dbc(X,\Lambda)$ of
 Theorem [theorem-comparison-constructible-sheaves] restricts to an equivalence

@@ -8,20 +8,20 @@ Rankin's argument bounds the local eigenvalues of a sheaf by its
 determinant weights, so it needs the determinant of every [lisse](@definition-lisse-sheaves) sheaf to be
 [pure](@definition-weights) (Corollary [corollary-determinant-weights]). Since a determinant has rank
 one, we prove more generally that every rank-one [lisse](@definition-lisse-sheaves) [Weil sheaf](@definition-weil-structure) on a
-smooth geometrically connected curve is [pure](@definition-weights)
+[smooth](stacks:01V5) [geometrically connected](stacks:0362) curve is [pure](@definition-weights)
 (Corollary [corollary-rank-one-weights]), and the later sections
 Sections [sec-Determinant-weights]–[sec-Exterior-powers-and-purity] are
 built on this fact.
 
-In rank one the question is about characters. Let $U_0$ be a smooth
-geometrically connected curve and $s\in W(U_0)$ a lift of Frobenius of
+In rank one the question is about characters. Let $U_0$ be a [smooth](stacks:01V5)
+[geometrically connected](stacks:0362) curve and $s\in W(U_0)$ a lift of Frobenius of
 degree one (Convention [situation-weil]). Then a rank-one [lisse](@definition-lisse-sheaves) [Weil sheaf](@definition-weil-structure) is a
 character $\chi:W(U_0)\to E^\times$, continuous on $\pi_1(U)$. If $\chi$
 is trivial on $\pi_1(U)$, the sheaf is one of the sheaves [$\mathcal B_b$](@proposition-weights-under-usual-operations)
 with $b=\chi(s)$; at a closed point $x$ its eigenvalue is
 $b^{\deg(x)}$, so it is [pure](@definition-weights) of weight $2\log_q|\iota(b)|$. A Kummer
 sheaf is the next simplest case. If $n\mid q-1$, the cover
-$t\mapsto t^n$ of $\mathbf G_m$ is a $\mu_n$-torsor, and so a character of
+$t\mapsto t^n$ of $\mathbf G_m$ is a $\mu_n$-[torsor](stacks:03AH), and so a character of
 $\mu_n(k_0)$ gives a rank-one sheaf on $\mathbf G_{m,k_0}$ whose
 geometric monodromy is cyclic of order dividing $n$. Its eigenvalues
 are values of the character on $\mu_n(k_0)$, hence roots of unity, and it is [pure](@definition-weights) of weight $0$.
@@ -34,7 +34,7 @@ $2\log_q|\iota(\chi(s))|$.
 
 Finiteness is a statement about [Weil sheaves](@definition-weil-structure), because on the
 geometric curve there are rank-one local systems with infinite
-monodromy. For example, the tame fundamental group of
+monodromy. For example, the tame [fundamental group](stacks:0BNC) of
 $\mathbf G_{m,k}$ has the quotient $\mathbf Z_\ell(1)\simeq\mathbf Z_\ell$, and
 $a\mapsto(1+\ell)^a$ is a character of infinite order. But it has no
 [Weil structure](@definition-weil-structure). Indeed, a [Weil structure](@definition-weil-structure) forces $\chi(s^{-1}gs)=\chi(g)$ for
@@ -51,8 +51,8 @@ conjugation by $s$, that is, a class in $H^1(U,E)$ fixed by Frobenius
 (Proposition [proposition-no-fixed-class-degree-one]), so $\chi^N$ is
 trivial on $\pi_1(U)$.
 
-For a proper curve, Frobenius fixes no class in $H^1$ because the
-Jacobian has only finitely many rational points. If $C_0$ is a proper
+For a [proper](stacks:01W1) curve, Frobenius fixes no class in $H^1$ because the
+Jacobian has only finitely many rational points. If $C_0$ is a [proper](stacks:01W1)
 curve with Jacobian $J_0$, Kummer theory and [Poincaré duality](@theorem-poincare-duality) identify
 $\varprojlim_nH^1(C,\mathbf Z/\ell^n)$ with the dual of the Tate module
 $T_\ell J$ (Proposition [proposition-kummer-duality-integral-tate-module]). A fixed vector in the

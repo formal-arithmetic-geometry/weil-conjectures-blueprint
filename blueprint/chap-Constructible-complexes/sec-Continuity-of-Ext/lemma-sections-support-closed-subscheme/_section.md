@@ -7,7 +7,7 @@ lean = ["AlgebraicGeometry.ProEtale.CondensedRing.formal_closed_support_derived"
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves"]
 +++
 Let $\Lambda$ be admissible, let $i:Z\hookrightarrow X$ be a
-closed immersion with open complement $j:V\hookrightarrow X$, and let
+[closed immersion](stacks:01IO) with open complement $j:V\hookrightarrow X$, and let
 $R\underline\Gamma_Z:D(X_{\mathrm{pro}\acute{e}t},\Lambda)\to D(Z_{\mathrm{pro}\acute{e}t},\Lambda)$ be the
 local cohomology functor (Definition [definition-local-cohomology]),
 
@@ -24,7 +24,7 @@ sections of $M$ with support in $Z$.
    Lemma [lemma-local-cohomology-right-adjoint] holds in the form
    $R\!\operatorname{Hom}_X(i_*N,K)=R\!\operatorname{Hom}_Z(N,R\underline\Gamma_ZK)$.
 2. Let $a=i\circ u:S\hookrightarrow X$ with $u:S\hookrightarrow Z$ an
-   open immersion, and let $L$ be a finite locally projective
+   [open immersion](stacks:01IO), and let $L$ be a finite locally projective
    $\Lambda_S$-module with dual $L^\vee$. Then naturally in
    $K\in D(X_{\mathrm{pro}\acute{e}t},\Lambda)$
    $$

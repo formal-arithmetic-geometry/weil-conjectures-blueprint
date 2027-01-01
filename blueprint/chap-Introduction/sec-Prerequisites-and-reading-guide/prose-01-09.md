@@ -4,10 +4,10 @@ kind = "hidden"
 title = "Prerequisites and reading guide"
 order = 19
 +++
-We assume a first course in algebraic geometry: schemes, quasi-coherent
-sheaves and their cohomology, curves and divisors, and étale morphisms;
-some homological algebra (derived functors, derived and triangulated
-categories); and singular cohomology with Poincaré duality and the
+We assume a first course in algebraic geometry: [schemes](stacks:01IJ), [quasi-coherent](stacks:01BE)
+sheaves and their cohomology, curves and divisors, and [étale](stacks:02GI) morphisms;
+some homological algebra (derived functors, derived and [triangulated
+categories](stacks:0145)); and singular cohomology with Poincaré duality and the
 Lefschetz fixed point formula, which serve as models. We do not assume
 étale cohomology. The results from the étale theory with torsion
 coefficients that we need [sga4], [sga4-5] are stated where they are used,

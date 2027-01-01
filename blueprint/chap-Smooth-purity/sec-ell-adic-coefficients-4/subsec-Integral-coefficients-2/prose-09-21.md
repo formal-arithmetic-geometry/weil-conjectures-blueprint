@@ -9,10 +9,10 @@ complete](@definition-derived-adic-completeness), $M\simeq R\varprojlim_nM/\ell^
 $M/\ell^n$. The units, counits and transition maps at the finite levels, however, live in
 the different categories $D(T_{\mathrm{pro}\acute{e}t},\mathcal O_E/\ell^n)$, and a family of them that
 commutes with the transition maps only up to unspecified isomorphisms
-does not define a morphism between the derived limits. We therefore work in the derived category $D(\operatorname{Tow}(T))$ of towers
+does not define a morphism between the [derived limits](stacks:08TC). We therefore work in the [derived category](stacks:05RU) $D(\operatorname{Tow}(T))$ of towers
 $(C_n)_n$, where $C_n$ is a sheaf of $\mathcal O_{E,T}/\ell^n$-modules on [$T_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site) and
 the transition maps are linear over $\mathcal O_{E,T}/\ell^{n+1}\to\mathcal O_{E,T}/\ell^n$.
-These are the modules over $(\mathcal O_{E,T}/\ell^n)_n$ in the topos of inverse systems
+These are the modules over $(\mathcal O_{E,T}/\ell^n)_n$ in the [topos](stacks:00XA) of inverse systems
 [Stacks, [0940](https://stacks.math.columbia.edu/tag/0940)]. In this category a compatible family of maps is one morphism. Evaluation
 $C_\bullet\mapsto C_n$ is exact, and the evaluations jointly detect isomorphisms, but they do
 not detect equality of morphisms. This is why the maps below are always compared in
@@ -23,5 +23,5 @@ are isomorphisms for all $m\le n$.
 
 We need two facts about integral complexes. Part (1) of the next
 proposition gives the uniform bounds in the definition of a constructible
-tower, and part (2) shows that the derived limit of such a tower is again
+tower, and part (2) shows that the [derived limit](stacks:08TC) of such a tower is again
 an object of [$\Dbc$](@definition-constructible-sheaves).

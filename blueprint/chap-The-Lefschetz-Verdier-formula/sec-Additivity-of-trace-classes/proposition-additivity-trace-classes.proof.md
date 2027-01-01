@@ -30,7 +30,7 @@ $$
 and the compatibilities of $u'$ and $u''$ with $u$ give
 $(\mathrm{id}\boxtimes\mathbb D_X\varepsilon)\circ\sigma_u=(\varepsilon\boxtimes\mathrm{id})\circ\sigma_{u'}$ and
 $(\eta\boxtimes\mathrm{id})\circ\sigma_u=(\mathrm{id}\boxtimes\mathbb D_X\eta)\circ\sigma_{u''}$, by naturality of the
-sections in both variables. Now the following holds in any triangulated category. Pull back the
+sections in both variables. Now the following holds in any [triangulated category](stacks:0145). Pull back the
 row of $K$ along $\mathrm{id}\boxtimes\mathbb D_X\eta:P_{K'',K''}\to P_{K'',K}$ to an object $G$. The
 section $\sigma_u$ lifts to $G$, and the defect
 $e_K\circ\sigma_u-e_{K'}\circ\sigma_{u'}-e_{K''}\circ\sigma_{u''}$, computed on $G$, vanishes on the

@@ -15,8 +15,8 @@ $$
 vanishes. As for $C_Y$, we compute the cofibre in the stable
 $\infty$-category, so that $C_{X,Z}$ is an exact functor. The proof has three steps.  First, the base
 change maps of the next lemma reduce us to the case $i^*L=0$ and, after
-a blow-up, to the case of an effective Cartier divisor.  Then, for a
-principal divisor in a normal scheme, an explicit contraction
-of the affine line shows that $C_{X,Z}(L)$ vanishes at the generic points of
+a [blow-up](stacks:01OG), to the case of an [effective Cartier divisor](stacks:01WR).  Then, for a
+principal divisor in a [normal](stacks:033I) [scheme](stacks:01IJ), an explicit contraction
+of the affine line shows that $C_{X,Z}(L)$ vanishes at the [generic points](stacks:004X) of
 $Z$.  Finally, after an embedding into affine space, projection along a line and
 induction on the dimension show that the remaining support is empty.

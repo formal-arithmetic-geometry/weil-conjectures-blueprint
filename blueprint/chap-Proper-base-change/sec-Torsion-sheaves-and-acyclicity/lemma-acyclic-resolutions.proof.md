@@ -10,9 +10,9 @@ $M^\bullet$ with an injective replacement through the cone.
 In a bounded below exact complex of $v$-acyclic
 objects the cycles are again $v$-acyclic, by induction along the short
 exact sequences of cycles, so the complex stays exact after applying
-$v$. We apply this to the cone of a quasi-isomorphism
+$v$. We apply this to the cone of a [quasi-isomorphism](stacks:0115)
 $M^\bullet\to J^\bullet$ into a bounded below complex of injectives.
 This cone is bounded below and exact, and its terms are $v$-acyclic,
 being finite direct sums of terms of $M^\bullet$ and of $J^\bullet$.
-It follows that $vM^\bullet\to vJ^\bullet$ is a quasi-isomorphism, and
+It follows that $vM^\bullet\to vJ^\bullet$ is a [quasi-isomorphism](stacks:0115), and
 the target computes $Rv(M^\bullet)$.

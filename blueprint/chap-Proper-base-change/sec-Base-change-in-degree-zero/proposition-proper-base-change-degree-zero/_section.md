@@ -6,7 +6,7 @@ order = 334
 lean = ["AlgebraicGeometry.Etale.isIso_baseChangeMap_of_isProper"]
 uses = ["definition-underived-base-change-map"]
 +++
-For (4.1) with $f$ proper, and for every étale sheaf of
+For (4.1) with $f$ [proper](stacks:01W1), and for every étale sheaf of
 sets $F$ on $X$, the [underived base change map](@definition-underived-base-change-map)
 (4.2)
 

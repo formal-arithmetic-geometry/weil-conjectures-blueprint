@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Cohomology in top degree (3)"
 order = 871
 +++
-For a field $\Lambda$ and the constant sheaf, the [trace isomorphism in top degree](@theorem-trace-isomorphism-top-degree)
+For a field $\Lambda$ and the [constant sheaf](stacks:093Q), the [trace isomorphism in top degree](@theorem-trace-isomorphism-top-degree)
 turns [Poincaré duality](@theorem-poincare-duality) into the classical cup product pairing. On
 $\mathbf P^1$, for instance, the only nontrivial instance is
 $H^0\times H^2\to\Lambda(-1)$. After twisting by $(1)$ it pairs the

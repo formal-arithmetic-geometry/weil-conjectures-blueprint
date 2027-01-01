@@ -7,7 +7,7 @@ lean = ["AlgebraicGeometry.Etale.subsingleton_H_of_isZero_upperStar", "Algebraic
 uses = ["definition-torsion-sheaves"]
 +++
 Let $F$ be a [classical](@definition-classical-pro-etale-sheaves) abelian sheaf supported on finitely many closed
-points of a scheme $C$ of finite type over an algebraically closed field
+points of a [scheme](stacks:01IJ) $C$ [of finite type](stacks:01T1) over an [algebraically closed](stacks:09GQ) field
 $k$. Then $H^q(C,F)=0$ for $q>0$, and $H^0(C,F)$ is the direct sum of
 the stalks of $F$ at these points; the pullback map on $H^0$ is an
-isomorphism under algebraically closed extension of $k$.
+isomorphism under [algebraically closed](stacks:09GQ) extension of $k$.

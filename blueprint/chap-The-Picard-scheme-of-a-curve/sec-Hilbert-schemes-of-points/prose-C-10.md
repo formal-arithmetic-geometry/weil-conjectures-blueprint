@@ -5,4 +5,4 @@ title = "Hilbert schemes of points (3)"
 order = 1542
 +++
 To cover the [Picard functor](@definition-relative-picard-functor) by translates of $F$, we have to move every
-invertible sheaf into $F$ by a twist defined over $k$.
+[invertible sheaf](stacks:01CS) into $F$ by a twist defined over $k$.

@@ -6,10 +6,10 @@ order = 502
 lean = ["AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible_lowerStar_lowerShriek_continuousMapRingObj", "AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible_lowerStar_lowerShriek_padicAlgClRingObj", "AlgebraicGeometry.ProEtale.CondensedRing.localizingBoundedConstructible_rightDerivedLowerStar_padicIntegersRingObj", "AlgebraicGeometry.ProEtale.CondensedRing.localizingClosure_boundedConstructible_openImmersionLowerShriek", "AlgebraicGeometry.ProEtale.localizingClosure_constructibleFiniteTor_openImmersionLowerShriek"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "proposition-comparison-morphism-inverse-image", "proposition-pro-etale-site-separably-closed", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "definition-constructible-sheaves", "lemma-constructible-sheaves", "definition-localizing-subcategory"]
 +++
-For every admissible $\Lambda$, if $p:X\to Y$ is proper,
+For every admissible $\Lambda$, if $p:X\to Y$ is [proper](stacks:01W1),
 $Rp_*:D(X_{\mathrm{pro}\acute{e}t},\Lambda)\to D(Y_{\mathrm{pro}\acute{e}t},\Lambda)$ restricts to an exact functor
 $\Loc(D^b_{\mathrm{ctf}}(X,\Lambda))\to\Loc(D^b_{\mathrm{ctf}}(Y,\Lambda))$ that preserves direct
-sums. If $j:U\to X$ is an open immersion,
+sums. If $j:U\to X$ is an [open immersion](stacks:01IO),
 $j_!:D(U_{\mathrm{pro}\acute{e}t},\Lambda)\to D(X_{\mathrm{pro}\acute{e}t},\Lambda)$ restricts to an exact
 functor $\Loc(D^b_{\mathrm{ctf}}(U,\Lambda))\to\Loc(D^b_{\mathrm{ctf}}(X,\Lambda))$ that preserves
 direct sums and maps [$D^b_{\mathrm{ctf}}(U,\Lambda)$](@definition-constructible-sheaves) into [$D^b_{\mathrm{ctf}}(X,\Lambda)$](@definition-constructible-sheaves).

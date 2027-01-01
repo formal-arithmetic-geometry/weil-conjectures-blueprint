@@ -13,4 +13,4 @@ $$
 \simeq\coprod_{x\in X_0(\mathbf F_{q^m})}s.
 $$
 
-In particular, the [fixed scheme](@definition-correspondence) is finite, reduced and proper over $k$.
+In particular, the [fixed scheme](@definition-correspondence) is [finite](stacks:01WH), [reduced](stacks:01J0) and [proper](stacks:01W1) over $k$.

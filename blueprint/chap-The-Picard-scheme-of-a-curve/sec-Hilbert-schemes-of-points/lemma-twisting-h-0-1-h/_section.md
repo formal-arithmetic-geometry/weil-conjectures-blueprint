@@ -6,8 +6,8 @@ order = 1543
 lean = ["AlgebraicGeometry.Scheme.exists_isInvertible_twist"]
 +++
 Suppose that $k$ is separably closed. For every field extension
-$k'/k$ and every invertible sheaf $\mathcal L$ on $C_{k'}$, there is an
-invertible sheaf $\mathcal M_0$ on $C$ such that
+$k'/k$ and every [invertible sheaf](stacks:01CS) $\mathcal L$ on $C_{k'}$, there is an
+[invertible sheaf](stacks:01CS) $\mathcal M_0$ on $C$ such that
 
 $$
 h^0(C_{k'},\mathcal L\otimes\mathcal M_{0,k'})=1,

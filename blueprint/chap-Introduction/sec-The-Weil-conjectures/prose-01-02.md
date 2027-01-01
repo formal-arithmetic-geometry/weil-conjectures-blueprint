@@ -4,11 +4,11 @@ kind = "hidden"
 title = "The Weil conjectures"
 order = 5
 +++
-Let $X_0$ be a smooth projective geometrically connected curve of genus
+Let $X_0$ be a [smooth](stacks:01V5) [projective](stacks:01W8) [geometrically connected](stacks:0362) curve of [genus](stacks:0BY7)
 $g$ over the finite field $\mathbf F_q$, and let $N_m$ be the number of
 its points with coordinates in $\mathbf F_{q^m}$. The projective line has
 exactly $1+q^m$ such points, and the *[Hasse–Weil bound](@corollary-point-count-estimates)* says that
-every curve of genus $g$ comes close to this count:
+every curve of [genus](stacks:0BY7) $g$ comes close to this count:
 
 $$
 |N_m-(1+q^m)|\le 2g\,q^{m/2}.
@@ -18,15 +18,15 @@ Hasse proved it for elliptic curves [hasse36] and Weil for all
 curves [weil48-courbes].
 
 To state Weil's conjectures in higher dimension we put all the numbers
-$N_m$ into one generating function. For a separated scheme $X_0$ of
-finite type over $\mathbf F_q$, its *zeta function* is
+$N_m$ into one generating function. For a [separated](stacks:01KK) [scheme](stacks:01IJ) $X_0$ [of
+finite type](stacks:01T1) over $\mathbf F_q$, its *zeta function* is
 
 $$
 Z(X_0,T)=\exp\Bigl(\sum_{m\ge 1}\#X_0(\mathbf F_{q^m})\frac{T^m}{m}\Bigr)
 \in 1+T\mathbf Q[[T]].
 $$
 
-A closed point $x$ of $X_0$ with residue field $\mathbf F_{q^{\deg x}}$
+A closed point $x$ of $X_0$ with [residue field](stacks:07BI) $\mathbf F_{q^{\deg x}}$
 accounts for exactly $\deg x$ points of $X_0(\mathbf F_{q^m})$ when
 $\deg x$ divides $m$, and for none otherwise. Hence
 $\#X_0(\mathbf F_{q^m})=\sum_{\deg x\mid m}\deg x$, so
@@ -47,8 +47,8 @@ $$
 whose factors are power series with integer coefficients. So the
 coefficients of $Z(X_0,T)$ are integers. For example,
 $\#\mathbf P^1(\mathbf F_{q^m})=1+q^m$ gives
-$Z(\mathbf P^1,T)=1/((1-T)(1-qT))$. Set $T=q^{-s}$. Since the residue
-field of $x$ has $N(x)=q^{\deg x}$ elements, the Euler product becomes
+$Z(\mathbf P^1,T)=1/((1-T)(1-qT))$. Set $T=q^{-s}$. Since the [residue
+field](stacks:07BI) of $x$ has $N(x)=q^{\deg x}$ elements, the Euler product becomes
 
 $$
 \zeta_{X_0}(s)=Z(X_0,q^{-s})=\prod_{x\in|X_0|}\bigl(1-N(x)^{-s}\bigr)^{-1},
@@ -60,17 +60,17 @@ $$
 \zeta(s)=\sum_{n\ge1}n^{-s}=\prod_{p}\bigl(1-p^{-s}\bigr)^{-1},
 $$
 
-in which the closed points of $\operatorname{Spec}\mathbf Z$ have residue
-fields with $p$ elements. Riemann conjectured that the nontrivial zeros of
+in which the closed points of $\operatorname{Spec}\mathbf Z$ have [residue
+fields](stacks:07BI) with $p$ elements. Riemann conjectured that the nontrivial zeros of
 $\zeta(s)$ lie on the line $\operatorname{Re}s=\tfrac12$.
 Weil conjectured the following.
 
 1. *Rationality.* $Z(X_0,T)$ is a rational function of $T$.
-2. *Functional equation.* If $X_0$ is smooth and proper of pure
+2. *Functional equation.* If $X_0$ is [smooth](stacks:01V5) and [proper](stacks:01W1) of pure
    dimension $d$, then $Z(X_0,1/(q^dT))=\pm q^{d\chi/2}T^{\chi}Z(X_0,T)$,
    where $\chi=\sum_i(-1)^ib_i$ is the Euler characteristic, with $b_i$
-   as in (4). For a curve of genus $g$ it equals $2-2g$.
-3. *Riemann hypothesis.* If $X_0$ is smooth and proper of pure
+   as in (4). For a curve of [genus](stacks:0BY7) $g$ it equals $2-2g$.
+3. *Riemann hypothesis.* If $X_0$ is [smooth](stacks:01V5) and [proper](stacks:01W1) of pure
    dimension $d$, then
    $$
    Z(X_0,T)=\frac{P_1(T)P_3(T)\cdots P_{2d-1}(T)}
@@ -82,13 +82,13 @@ Weil conjectured the following.
 4. *Betti numbers.* The degree $b_i$ of $P_i$ behaves like a
    Betti number. For instance, $b_i=b_{2d-i}$, as for Poincaré duality
    on a compact manifold of real dimension $2d$. More precisely, suppose
-   that $X_0$ comes from characteristic zero: there is a smooth projective
-   variety $Y$ over a number field $K$ and a prime $\mathfrak p$ of $K$
-   with residue field $\mathbf F_q$ such that $Y$ extends to a smooth
-   projective scheme over the local ring $\mathcal O_{K,\mathfrak p}$ whose
+   that $X_0$ comes from characteristic zero: there is a [smooth](stacks:01V5) [projective](stacks:01W8)
+   [variety](stacks:020D) $Y$ over a number field $K$ and a prime $\mathfrak p$ of $K$
+   with [residue field](stacks:07BI) $\mathbf F_q$ such that $Y$ extends to a [smooth](stacks:01V5)
+   [projective](stacks:01W8) [scheme](stacks:01IJ) over the [local ring](stacks:07BI) $\mathcal O_{K,\mathfrak p}$ whose
    special fibre is $X_0$. Then $b_i$ is the $i$th Betti number of the compact
    complex manifold $Y(\mathbf C)$, for any embedding $K\subset\mathbf C$.
-   For a curve of genus $g$ this gives $b_0=b_2=1$ and $b_1=2g$.
+   For a curve of [genus](stacks:0BY7) $g$ this gives $b_0=b_2=1$ and $b_1=2g$.
 
 For a curve the conjectures recover the [Hasse–Weil bound](@corollary-point-count-estimates). Here
 $Z(X_0,T)=P_1(T)/((1-T)(1-qT))$ with $P_1$ of degree $2g$, and statement

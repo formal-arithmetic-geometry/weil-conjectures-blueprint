@@ -14,9 +14,9 @@ D(X_{\acute{e}t},A)=\Loc(D^b_{\mathrm{ctf}}(X_{\acute{e}t},A))
 $$
 
 It preserves arbitrary direct sums. For every morphism $g:X\to Y$ of
-schemes of finite type over $k$ and every $K\in D(X_{\acute{e}t},A)$, the
+[schemes](stacks:01IJ) [of finite type](stacks:01T1) over $k$ and every $K\in D(X_{\acute{e}t},A)$, the
 comparison map (2.9)
 $\nu_Y^*Rg_{\acute{e}t,*}K\to Rg_{\mathrm{pro}\acute{e}t,*}\nu_X^*K$ is an isomorphism, and
 [$\nu^*$](@proposition-comparison-morphism-inverse-image) commutes with inverse images and, by
-(2.10), with extension by zero along open
-immersions.
+(2.10), with [extension by zero](stacks:03S3) along [open
+immersions](stacks:01IO).

@@ -11,10 +11,10 @@ Proposition [proposition-no-fixed-class-degree-one]. This needs $H^1$ to be
 identified with homomorphisms.
 
 Recall that for a finite abelian
-group $G$ the group $H^1(U,G)$ classifies $G$-torsors. By
-[Stacks, [0DV5](https://stacks.math.columbia.edu/tag/0DV5)], finite locally constant sheaves on the connected scheme
+group $G$ the group $H^1(U,G)$ classifies $G$-[torsors](stacks:03AH). By
+[Stacks, [0DV5](https://stacks.math.columbia.edu/tag/0DV5)], [finite locally constant](stacks:093Q) sheaves on the [connected](stacks:004S) [scheme](stacks:01IJ)
 $U$ correspond to finite continuous $\pi_1(U)$-sets, and under this
-correspondence a $G$-torsor becomes a finite $\pi_1(U)$-set with a commuting
+correspondence a $G$-[torsor](stacks:03AH) becomes a finite $\pi_1(U)$-set with a commuting
 simply transitive action of $G$, that is, a continuous homomorphism
 $\pi_1(U)\to G$. Hence $H^1(U,G)=\Hom_{\mathrm{cont}}(\pi_1(U),G)$.
 In this description Frobenius acts on $H^1(U,G)$ through the action of

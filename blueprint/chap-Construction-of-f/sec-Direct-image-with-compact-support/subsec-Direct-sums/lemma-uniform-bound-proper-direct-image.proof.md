@@ -8,9 +8,9 @@ uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "de
 extensions: if $R^qp_*$ vanishes for $q>2d+1$ on two
 sheaves, it vanishes on every extension of one by the other. By Lemma [lemma-constructible-sheaves](3), every
 $M\in\Cons(X,\Lambda)$ is a finite extension of sheaves $a_!L$, with
-$a:S\hookrightarrow X$ a locally closed immersion and $L$ [lisse](@definition-lisse-sheaves). Moreover, for $\Lambda=\overline{\mathbf Q}_\ell$, $L$ is the scalar extension $\QbarX\otimes_{E}L_E$ of a
+$a:S\hookrightarrow X$ a [locally closed immersion](stacks:01IO) and $L$ [lisse](@definition-lisse-sheaves). Moreover, for $\Lambda=\overline{\mathbf Q}_\ell$, $L$ is the scalar extension $\QbarX\otimes_{E}L_E$ of a
 [lisse](@definition-lisse-sheaves) $E_S$-module $L_E$ for some finite $E/\mathbf Q_\ell$
-(Lemma [lemma-descent-lisse-qbar-sheaves-finite]). For $\Lambda=E$, we simply put $L_E=L$. In both cases we may refine $S$ by a finite stratification, since this
+(Lemma [lemma-descent-lisse-qbar-sheaves-finite]). For $\Lambda=E$, we simply put $L_E=L$. In both cases we may refine $S$ by a finite [stratification](stacks:09Y1), since this
 replaces $a_!L$ by a finite extension of sheaves of the same form. By
 Lemma [lemma-lattices-after-finite-stratification], after such a
 refinement $L_E$ contains a [lattice](@definition-lattice) $L_0$,
@@ -20,20 +20,20 @@ $a_!L_E=(a_!L_0)[1/\ell]$ and, if $\Lambda=\overline{\mathbf Q}_\ell$, to its sc
 extension $a_!L$.
 
 In the passage to the limit below we use that the sheaf $a_!L_0$ is
-[derived $\pi_E$-complete](@definition-derived-adic-completeness). To see this, note that $a$ is a closed
-immersion composed with a quasi-compact open immersion. Closed pushforward
-is exact and preserves products [Stacks, [09BM](https://stacks.math.columbia.edu/tag/09BM)], and extension by zero is
+[derived $\pi_E$-complete](@definition-derived-adic-completeness). To see this, note that $a$ is a [closed
+immersion](stacks:01IO) composed with a [quasi-compact](stacks:01K3) [open immersion](stacks:01IO). Closed pushforward
+is exact and preserves products [Stacks, [09BM](https://stacks.math.columbia.edu/tag/09BM)], and [extension by zero](stacks:03S3) is
 exact and preserves limits [Stacks, [09BP](https://stacks.math.columbia.edu/tag/09BP)]. Therefore both functors preserve
 the derived inverse limit that expresses the [completeness](@definition-derived-adic-completeness) of $L_0$.
 
 *The torsion bound.* Over the objects $V$ that compute $R^qp_*$,
-the reductions $a_!(L_0/\pi_E^n)$ have cohomology only up to degree $2d$. Fix an affine [weakly contractible](@definition-weak-contractibility) $V\to Y$ and
-let $p_V:X_V\to V$ be the base change of $p$, which is proper with the same
+the reductions $a_!(L_0/\pi_E^n)$ have cohomology only up to degree $2d$. Fix an [affine](stacks:01HW) [weakly contractible](@definition-weak-contractibility) $V\to Y$ and
+let $p_V:X_V\to V$ be the base change of $p$, which is [proper](stacks:01W1) with the same
 bound $d$. Since $L_0$ is flat, $a_!L_0\otimes^{\mathbf L}_{\mathcal O_E}
 \mathcal O_E/\pi_E^n$ is the sheaf $a_!(L_0/\pi_E^n)$, which is the pullback
 to the [pro-étale site](@definition-small-pro-etale-site) of a classical constructible étale sheaf of
-$\mathcal O_E/\pi_E^n$-modules. Since the scheme $V$ is not Noetherian, we use the proper vanishing theorem in the generality of [Stacks, [095U](https://stacks.math.columbia.edu/tag/095U)]: if a
-proper morphism has geometric fibres of dimension at most $d$, then its
+$\mathcal O_E/\pi_E^n$-modules. Since the [scheme](stacks:01IJ) $V$ is not [Noetherian](stacks:01OV), we use the proper vanishing theorem in the generality of [Stacks, [095U](https://stacks.math.columbia.edu/tag/095U)]: if a
+[proper](stacks:01W1) morphism has geometric fibres of dimension at most $d$, then its
 higher direct images of [torsion sheaves](@definition-torsion-sheaves) vanish in degrees $q>2d$.
 With the comparison [Stacks, [09A6](https://stacks.math.columbia.edu/tag/09A6)] of étale and pro-étale direct
 images, this theorem for $p_V$ says that $R^qp_{V,*}$ of this sheaf
@@ -49,7 +49,7 @@ $$
 to $a_!L_0$. Since restriction to $X_V$ is exact and commutes with products, hence with derived inverse limits, [completeness](@definition-derived-adic-completeness) gives
 $(a_!L_0)|_{X_V}\simeq R\varprojlim_n a_!(L_0/\pi_E^n)|_{X_V}$.
 Derived global sections, too, commute with derived inverse limits, since a
-product of K-injective complexes is K-injective and sections preserve
+product of [K-injective](stacks:070H) complexes is [K-injective](stacks:070H) and sections preserve
 products. The Milnor exact sequence of Proposition [proposition-milnor-sequence]
 
 $$
@@ -63,13 +63,13 @@ outer terms vanish by the torsion bound.
 
 *Back to $\Lambda$.* The remaining passages are filtered colimits.
 By Corollary [corollary-continuity-cohomology], cohomology on the
-quasi-compact and quasi-separated scheme $X_V$ commutes with them. For instance, the sheaf $(a_!L_0)[1/\ell]$ is the filtered colimit of $a_!L_0$ along multiplication
+[quasi-compact](stacks:005A) and [quasi-separated](stacks:01KK) [scheme](stacks:01IJ) $X_V$ commutes with them. For instance, the sheaf $(a_!L_0)[1/\ell]$ is the filtered colimit of $a_!L_0$ along multiplication
 by $\ell$, and so it has the same vanishing. For $\Lambda=\overline{\mathbf Q}_\ell$, scalar extension from $E$ to $\overline{\mathbf Q}_\ell$ is the
 filtered colimit of the extensions to finite $E'\supset E$. Since $E'$ is
 finite free over $E$, each of these
 is, as a sheaf of abelian groups, a finite direct sum of copies of the
 original sheaf. Hence the [continuity lemma](@corollary-continuity-cohomology) again gives the bound. As $V$ was an
-arbitrary affine [weakly contractible](@definition-weak-contractibility) object, formula
+arbitrary [affine](stacks:01HW) [weakly contractible](@definition-weak-contractibility) object, formula
 (5.5) shows that
 $R^qp_*(a_!L)=0$ for $q>2d+1$. By the first step, $R^qp_*M=0$ for $q>2d+1$
 and every $M\in\Cons(X,\Lambda)$.

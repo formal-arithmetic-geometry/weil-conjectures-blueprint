@@ -11,8 +11,8 @@ $$
 X\xrightarrow{j}\overline X\xrightarrow{p}S
 $$
 
-with $j$ a quasi-compact open immersion and $p$ proper. We say that it is
-*dense* if $j$ is scheme-theoretically dense, i.e., if the map
+with $j$ a [quasi-compact](stacks:01K3) [open immersion](stacks:01IO) and $p$ [proper](stacks:01W1). We say that it is
+*dense* if $j$ is [scheme-theoretically dense](stacks:01RB), i.e., if the map
 $\mathcal O_{\overline X}\to j_*\mathcal O_X$ is injective.
 A refinement of compactifications is an $S$-morphism
 $h:\overline X'\to\overline X$ with $hj'=j$ and

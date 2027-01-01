@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Frobenius and Poincaré duality (1)"
 order = 881
 +++
-Let $X_0$ be smooth of pure dimension $d$ and let $K$ be locally perfect, so
+Let $X_0$ be [smooth](stacks:01V5) of pure dimension $d$ and let $K$ be locally perfect, so
 that $\mathbb D_XK\simeq K^\vee(d)[2d]$. In this case cup product pairs $H^i_c(X,K)$
 with $H^{2d-i}(X,K^\vee)$ and takes values in $H^{2d}_c(X,\Lambda)$. To use this pairing for the [Weil conjectures](@theorem-weil-conjectures-smooth-proper-schemes) we need to know how $F$ acts on both sides.
 The target is not the trivial [Weil complex](@definition-weil-structure) but
@@ -23,7 +23,7 @@ $\operatorname{Fr}_T$ respects Kummer classes. The compatibility
 of the duality pairing with [Weil structures](@definition-weil-structure) then follows formally
 (Theorem [theorem-poincare-duality-frobenius]).
 
-Let $f$ be obtained from a smooth morphism $f_0:X_0\to Y_0$ over
+Let $f$ be obtained from a [smooth](stacks:01V5) morphism $f_0:X_0\to Y_0$ over
 $k_0=\mathbf F_q$ by extension to $k$, let $\operatorname{Fr}_X$,
 $\operatorname{Fr}_Y$ be the geometric Frobenius maps above, and let
 [$\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) be the isomorphism of (9.2).

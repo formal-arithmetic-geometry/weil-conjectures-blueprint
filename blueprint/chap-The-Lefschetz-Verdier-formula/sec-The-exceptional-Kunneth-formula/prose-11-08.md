@@ -21,10 +21,10 @@ $\cHom$ and [Verdier duals](@definition-verdier-dual-evaluation). For [$Rf_!$](@
 (Proposition [proposition-ordinary-external-kunneth], Section [sec-The-Kunneth-formula]).
 The formula for [$f^!$](@theorem-existence-exceptional-inverse-image) (Proposition [proposition-exceptional-external-kunneth]), by contrast, needs a
 dévissage on the coefficients, starting from constant coefficients,
-where for smooth $f$ the functor [$f^!$](@theorem-existence-exceptional-inverse-image) is a [twist](@definition-tate-twists) and a shift.
+where for [smooth](stacks:01V5) $f$ the functor [$f^!$](@theorem-existence-exceptional-inverse-image) is a [twist](@definition-tate-twists) and a shift.
 
-Let $f_i:X_i\to Y_i$, $i=1,2$, be morphisms of separated $k$-schemes of
-finite type. For $M_i\in D^b_{\mathrm{ctf}}(X_i,A)$, using [base change for compact
+Let $f_i:X_i\to Y_i$, $i=1,2$, be morphisms of [separated](stacks:01KK) $k$-[schemes](stacks:01IJ) [of
+finite type](stacks:01T1). For $M_i\in D^b_{\mathrm{ctf}}(X_i,A)$, using [base change for compact
 supports](@proposition-composition-base-change-rf-shriek) and the projection formula, we obtain the Künneth isomorphism
 
 $$

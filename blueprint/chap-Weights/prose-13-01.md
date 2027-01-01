@@ -16,11 +16,11 @@ the field over which we look at the point: over $\mathbf F_{q^{mn}}$ the
 eigenvalue becomes $\alpha^m$ and $q^n$ becomes $q^{mn}$. For example, on $\mathbf P^1$
 Frobenius acts on $H^0$ by $1$, of weight $0$, and on $H^2=\overline{\mathbf Q}_\ell(-1)$ by $q$,
 of weight $2$. Similarly, the eigenvalues on $H^1$ of our elliptic curve have weight $1$.
-Weil's purity axiom says that this pattern persists: $H^i$ of a smooth proper
-variety is pure of weight $i$. The name comes from Hodge theory, where $H^i$
+Weil's purity axiom says that this pattern persists: $H^i$ of a [smooth](stacks:01V5) [proper](stacks:01W1)
+[variety](stacks:020D) is pure of weight $i$. The name comes from Hodge theory, where $H^i$
 of a compact Kähler manifold carries a Hodge structure of weight $i$.
 
-The proof cannot stay with smooth proper varieties. It fibres them in
+The proof cannot stay with [smooth](stacks:01V5) [proper](stacks:01W1) [varieties](stacks:020D). It fibres them in
 curves, and the cohomology of the fibres forms sheaves on the base. So we
 need weights for sheaves, and for cohomology that is not pure. Without
 smoothness and properness only an upper bound survives. For example, let
@@ -34,7 +34,7 @@ A sheaf is pure of weight $w$ if all its eigenvalues at all closed
 points have weight $w$. It is mixed if it has a finite filtration whose
 quotients are pure. A bounded complex $K$ has weights at most $w$ if each
 $\mathcal H^i(K)$ is mixed with all weights at most $w+i$
-(Definition [definition-weights]). Here the shift by $i$ puts the constant sheaf and its cohomology into one statement: $R\Gamma_c(X,\overline{\mathbf Q}_\ell)$ has weights
+(Definition [definition-weights]). Here the shift by $i$ puts the [constant sheaf](stacks:093Q) and its cohomology into one statement: $R\Gamma_c(X,\overline{\mathbf Q}_\ell)$ has weights
 at most $0$ exactly when $H^i_c$ has weights at most $i$, as on
 $\mathbf G_m$. In these terms the Deligne–Laumon theorem
 (Theorem [theorem-weights-rf-shriek]) says that [$Rf_!$](@proposition-construction-independence-rf-shriek) does not increase

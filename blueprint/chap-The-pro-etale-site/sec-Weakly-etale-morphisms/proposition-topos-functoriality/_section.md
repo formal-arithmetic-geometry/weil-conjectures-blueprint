@@ -6,8 +6,8 @@ order = 39
 lean = ["AlgebraicGeometry.ProEtale.toposFunctorialityInverseImage"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site"]
 +++
-The above coverings define a subcanonical site. Its category of sheaves
-$\Sh(X_{\mathrm{pro}\acute{e}t})$ is a Grothendieck topos. Every scheme morphism
+The above coverings define a subcanonical [site](stacks:00VH). Its category of sheaves
+$\Sh(X_{\mathrm{pro}\acute{e}t})$ is a Grothendieck [topos](stacks:00XA). Every [scheme](stacks:01IJ) morphism
 $f:X\to Y$ induces a geometric morphism
 
 $$

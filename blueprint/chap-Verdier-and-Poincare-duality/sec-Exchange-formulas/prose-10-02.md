@@ -16,11 +16,11 @@ homology of a manifold. The other half, with the roles of $!$ and $*$
 reversed, needs [biduality](@theorem-verdier-biduality).
 
 The induction in the proof of Theorem [theorem-verdier-biduality]
-ends on the geometric point, the case $\dim X=0$. There we want duality to be
+ends on the [geometric point](stacks:03PO), the case $\dim X=0$. There we want duality to be
 the duality of finite projective modules, and for this [constructible
 complexes](@definition-constructible-sheaves) must be perfect. Over $\mathbf Z/\ell^n$ this is a real
 condition; for instance, the module $\mathbf Z/\ell$ has infinite projective
 dimension over $\mathbf Z/\ell^2$. This is why we require the coefficients to
-have finite Tor dimension. With this requirement,
+have [finite Tor dimension](stacks:0652). With this requirement,
 Lemma [lemma-perfect-complexes-geometric-point] shows that [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves) of the
-point is exactly the category of perfect complexes.
+point is exactly the category of [perfect complexes](stacks:0657).

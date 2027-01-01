@@ -9,7 +9,7 @@ The map $\delta$ is the adjoint of the pairing
 Lemma [lemma-duality-invariants-pro-p] it therefore suffices to compare the
 three arrows of this pairing with the corresponding arrows on the slice,
 restricted to $P$-invariants.  Since the slicing formula comes from
-factoring the inclusion of the geometric generic point and composing
+factoring the inclusion of the geometric [generic point](stacks:004X) and composing
 the adjunctions for the direct images, the
 lax monoidal map and the evaluation correspond under it to the maps on the
 slice, restricted to $P$-invariants.
@@ -18,22 +18,22 @@ For the last arrow $\theta_X$, we claim
 that under (E.2) and
 (E.16), the map $g_s^*\theta_X$
 corresponds to $(\theta_{X'})^P\otimes A(1)[2]$. We check
-this on a smooth ambient space, where $\theta$ is the identity by [smooth
-purity](@theorem-smooth-purity-all-admissible-coefficients), and descend along the closed immersion
+this on a [smooth](stacks:01V5) ambient space, where $\theta$ is the identity by [smooth
+purity](@theorem-smooth-purity-all-admissible-coefficients), and descend along the [closed immersion](stacks:01IO)
 $i:X\hookrightarrow\mathbf A^r_{\mathbf A^1_S}$ of the statement, which we abbreviate
 to $i:X\hookrightarrow\mathbf A^r$. First, on $\mathbf A^r$ and on its slice, [smooth
 purity](@theorem-smooth-purity-all-admissible-coefficients) and the base change isomorphism of nearby cycles for smooth
 pullback identify $\theta$ with the identity of the [dualizing complex](@definition-verdier-dual-evaluation) of
-a smooth scheme, and these identifications differ by [$A(1)[2]$](@definition-tate-twists). To descend to $X$, we use
+a [smooth](stacks:01V5) [scheme](stacks:01IJ), and these identifications differ by [$A(1)[2]$](@definition-tate-twists). To descend to $X$, we use
 the identity (E.9) for $i$, which gives
 $\theta_X=i_s^!\theta_{\mathbf A^r}\circ\beta_i(\omega_{\mathbf A^r_\eta})$.
 By (E.6), $\theta_X$ is then the adjoint,
 for $Ri_{s*}\dashv i_s^!$, of $\nu_i$, followed by $\Psi$ of the
 exceptional counit $Ri_{\eta*}i_\eta^!\to1$ and by
-$\theta_{\mathbf A^r}$. Now the base change map $\nu_i$ for the proper map
+$\theta_{\mathbf A^r}$. Now the base change map $\nu_i$ for the [proper](stacks:01W1) map
 $i$ and the factorization used for slicing commute with this counit,
 because their ordinary adjoints are the same composite of the counit
-for the open immersion of the generic fibre and the counit for $i$.
+for the [open immersion](stacks:01IO) of the generic fibre and the counit for $i$.
 Since generic restriction is compatible with $i^!$ and with evaluation,
 the claim for $\mathbf A^r$ gives it for $X$ before taking invariants.
 

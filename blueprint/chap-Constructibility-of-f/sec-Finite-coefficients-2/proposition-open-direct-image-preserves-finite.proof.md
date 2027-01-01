@@ -12,7 +12,7 @@ $Rj_*$ adds at most $d$ degrees.
 The complex $Rj_*K$ is bounded [constructible](@definition-constructible-sheaves) by
 Corollary [corollary-open-direct-image-over-field], and [$\operatorname{cd}_\ell(j)$](@definition-cohomological-dimension) is finite
 by Theorem [theorem-results-from-etale-theory](3). To bound
-the [Tor amplitude](@definition-constructible-sheaves), we work on the étale site, where geometric points are
+the [Tor amplitude](@definition-constructible-sheaves), we work on the [étale site](stacks:021B), where [geometric points](stacks:03PO) are
 conservative. By
 Corollary [corollary-finite-tor-amplitude-under-comparison], we have
 $K\simeq\nu_U^*K_{\acute{e}t}$ for some
@@ -21,7 +21,7 @@ Proposition [proposition-unbounded-comparison-finite-coefficients], the
 pro-étale pullback of $Rj_{\acute{e}t,*}K_{\acute{e}t}$ is $Rj_*K$.
 
 We first prove the projection formula for constant coefficients. Namely,
-for every $A$-module $M$, viewed as a constant sheaf, the projection
+for every $A$-module $M$, viewed as a [constant sheaf](stacks:093Q), the projection
 morphism
 
 $$
@@ -31,21 +31,21 @@ Rj_*\bigl(K\otimes_A^{\mathbf L}\underline M_U\bigr)
 \tag{6.23}
 $$
 
-is an isomorphism. Recall that for a scheme $V$
+is an isomorphism. Recall that for a [scheme](stacks:01IJ) $V$
 with $\operatorname{cd}_\ell(V)<\infty$, the projection formula of
 [Stacks, [0F12](https://stacks.math.columbia.edu/tag/0F12)] identifies
 $R\Gamma(V,K)\otimes^{\mathbf L}_AM$ with
 $R\Gamma(V,K\otimes^{\mathbf L}_A\underline M)$. Moreover, a map of complexes of sheaves is an isomorphism if it induces isomorphisms on derived
-sections over a basis of the site. Since the sections of $Rj_*$ over $V$ are the sections over $V\times_XU$, we apply the projection formula to
-every quasi-compact étale $V\to X$ and to $V\times_XU$. This gives
+sections over a basis of the [site](stacks:00VH). Since the sections of $Rj_*$ over $V$ are the sections over $V\times_XU$, we apply the projection formula to
+every [quasi-compact](stacks:01K3) [étale](stacks:02GI) $V\to X$ and to $V\times_XU$. This gives
 isomorphisms between the derived sections of the two sides of the étale
 version of (6.23), compatibly with the
 projection morphism. Hence the étale version holds. Finally, inverse image is exact and symmetric monoidal, and it commutes with unbounded direct image, so the pullback of the étale isomorphism is
 (6.23).
 
-On the étale site it suffices to bound Tor against constant $A$-modules.
-Indeed, let $G$ be an étale sheaf of $A$-modules and $\bar x$ a geometric
-point. The stalk of $Rj_{\acute{e}t,*}K_{\acute{e}t}\otimes^{\mathbf L}_AG$ at $\bar x$
+On the [étale site](stacks:021B) it suffices to bound Tor against constant $A$-modules.
+Indeed, let $G$ be an étale sheaf of $A$-modules and $\bar x$ a [geometric
+point](stacks:03PO). The stalk of $Rj_{\acute{e}t,*}K_{\acute{e}t}\otimes^{\mathbf L}_AG$ at $\bar x$
 is that of $Rj_{\acute{e}t,*}K_{\acute{e}t}\otimes^{\mathbf L}_A\underline M$ with
 $M=G_{\bar x}$, and geometric stalks are conservative. Now
 $K\otimes_A^{\mathbf L}\underline M_U$ has cohomology in $[a,b]$. Hence the

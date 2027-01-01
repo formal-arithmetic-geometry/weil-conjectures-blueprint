@@ -45,12 +45,12 @@ isomorphisms and the description of $T_\ell A/\ell^nT_\ell A$.
 
 *Equivariance and independence of $\bar k$.* The groups and maps in
 the statement commute with the action of $\operatorname{Gal}(\bar k/k)$,
-because the group schemes [$A[\ell^n]$](@definition-abelian-variety) and the maps [$[\ell]$](@definition-abelian-variety) are defined
+because the [group schemes](stacks:022S) [$A[\ell^n]$](@definition-abelian-variety) and the maps [$[\ell]$](@definition-abelian-variety) are defined
 over $k$. In particular the projection
 $T_\ell A/\ell^nT_\ell A\to A[\ell^n](\bar k)$ is equivariant. The
 chosen bases need not be equivariant, which is why the isomorphisms
 with $(\mathbf Z/\ell^n)^{2g}$ and $\mathbf Z_\ell^{2g}$ are noncanonical.
 Finally, the points of [$A[\ell^n]$](@definition-abelian-variety) and the multiplication maps do not
-change under a further algebraically closed extension, because
-[$A[\ell^n]$](@definition-abelian-variety) is finite étale and hence a finite disjoint union of points
+change under a further [algebraically closed](stacks:09GQ) extension, because
+[$A[\ell^n]$](@definition-abelian-variety) is [finite](stacks:01WH) [étale](stacks:02GI) and hence a finite disjoint union of points
 over $\bar k$.

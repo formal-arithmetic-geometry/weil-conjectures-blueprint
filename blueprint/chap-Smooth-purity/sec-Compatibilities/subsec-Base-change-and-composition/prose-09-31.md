@@ -7,7 +7,7 @@ order = 800
 **Composition.** For composition we again fix the composition
 isomorphisms for [$f^!$](@theorem-existence-exceptional-inverse-image) with every coefficient ring before comparing the maps
 [$\gamma$](@theorem-smooth-purity-all-admissible-coefficients). From now on, $g$ no longer denotes the base change in a square: let
-$X\xrightarrow{f}Y\xrightarrow{g}Z$ be smooth of pure relative dimensions
+$X\xrightarrow{f}Y\xrightarrow{g}Z$ be [smooth](stacks:01V5) of pure relative dimensions
 $d$ and $e$. Composing the finite adjunctions, we identify
 [$(g\circ f)_A^!$](@theorem-existence-exceptional-inverse-image) with $f_A^!g_A^!$, compatibly with
 $R(g\circ f)_{!,A}\simeq Rg_{!,A}Rf_{!,A}$, and the counit of the

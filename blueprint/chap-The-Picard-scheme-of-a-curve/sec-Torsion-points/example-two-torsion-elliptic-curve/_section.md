@@ -4,7 +4,7 @@ kind = "example"
 title = "Two-torsion of an elliptic curve"
 order = 1560
 +++
-Let $k$ be algebraically closed of characteristic different from two
+Let $k$ be [algebraically closed](stacks:09GQ) of characteristic different from two
 and let $E\colon y^2=(x-e_1)(x-e_2)(x-e_3)$ with distinct $e_i\in k$,
 with origin $O$ at infinity and $P_i=(e_i,0)$. The function $x-e_i$
 has a double zero at $P_i$, because $y$ is a local parameter there. It
@@ -20,9 +20,9 @@ Corollary [corollary-torsion-jacobian-field-extension] below,
 $\operatorname{Pic}(E)[2]$ has order $2^{2g}=4$, so this subgroup is all of it.
 
 Under the Kummer sequence, the class $P_i-O$, with the trivialization of
-its square given by $x-e_i$, is the $\mu_2$-torsor obtained by adjoining a
-square root of $x-e_i$. This torsor is unramified everywhere because the
+its square given by $x-e_i$, is the $\mu_2$-[torsor](stacks:03AH) obtained by adjoining a
+square root of $x-e_i$. This [torsor](stacks:03AH) is unramified everywhere because the
 divisor of $x-e_i$ is even. For the running example $y^2=x^3-x$ over
 $\overline{\mathbf F}_3$ the $e_i$ are $0,1,-1\in\mathbf F_3$. Hence the
-three torsors are defined over $\mathbf F_3$, and Frobenius fixes all of
+three [torsors](stacks:03AH) are defined over $\mathbf F_3$, and Frobenius fixes all of
 [$E[2]$](@definition-abelian-variety), as noted in Section [sec-Tate-modules].

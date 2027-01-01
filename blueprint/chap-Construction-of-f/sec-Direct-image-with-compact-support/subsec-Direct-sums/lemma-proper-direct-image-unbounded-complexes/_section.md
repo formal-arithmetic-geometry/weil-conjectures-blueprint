@@ -6,7 +6,7 @@ order = 487
 lean = ["AlgebraicGeometry.ProEtale.CondensedRing.ProperLowerStarHeartHypotheses.preservesColimitsOfShape"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "proposition-pro-etale-site-separably-closed", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "definition-constructible-sheaves", "lemma-constructible-sheaves", "definition-localizing-subcategory", "definition-relative-picard-functor"]
 +++
-Let $p:X\to Y$ be proper, and let $d$ bound the dimensions of the geometric
+Let $p:X\to Y$ be [proper](stacks:01W1), and let $d$ bound the dimensions of the geometric
 fibres of $p$. For integers $a$ and $b$, write $\Dic^{\leq b}(X,\Lambda)$ and
 $\Dic^{\geq a}(X,\Lambda)$ for the objects of $\Dic(X,\Lambda)$
 (Corollary [corollary-ambient-ind-derived]) with cohomology in degrees

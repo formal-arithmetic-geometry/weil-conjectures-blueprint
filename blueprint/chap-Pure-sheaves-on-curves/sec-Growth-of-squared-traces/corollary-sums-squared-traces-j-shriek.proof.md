@@ -9,11 +9,11 @@ and for $j_*$ it differs from this at finitely many points of small
 weight, which Lemma [lemma-growth-finite-corrections] allows us to
 ignore.
 
-The open curve $U_0$ is again smooth, geometrically connected and
-affine, and Theorem [theorem-weights-sums-squared-traces] on $U_0$ gives
-$\nu(\mathcal G)=w$. Extension by zero only adds zero traces, so
+The open curve $U_0$ is again [smooth](stacks:01V5), [geometrically connected](stacks:0362) and
+[affine](stacks:01HW), and Theorem [theorem-weights-sums-squared-traces] on $U_0$ gives
+$\nu(\mathcal G)=w$. [Extension by zero](stacks:03S3) only adds zero traces, so
 $\nu(j_!\mathcal G)=w$. The [trace functions](@definition-trace-function) of $j_*$
-and of the extension by zero differ only at the points of
+and of the [extension by zero](stacks:03S3) differ only at the points of
 $X_0-U_0$, by the [trace function](@definition-trace-function) of the boundary stalks. These stalks
 have [weights at most](@definition-weights) $w$ by
 Proposition [proposition-weights-j-boundary-points], so if $i$

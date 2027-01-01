@@ -24,10 +24,10 @@ $H^1(C,A_n(1))$ is free of rank $2g$ by the identification above and
 Corollary [corollary-torsion-jacobian-field-extension]. Since
 $A_n(1)\simeq A_n$ over $k$, the untwisted $H^1$ is free of rank $2g$ as well.
 Finally, a bounded complex with projective cohomology modules is the sum of its
-shifted cohomology modules in the derived category, so $A_n$-duality acts
+shifted cohomology modules in the [derived category](stacks:05RU), so $A_n$-duality acts
 degree by degree. In this situation derived Poincaré duality,
 Theorem [theorem-poincare-duality], applied to the
-constant sheaf, induces in degree one an isomorphism
+[constant sheaf](stacks:093Q), induces in degree one an isomorphism
 
 $$
 H^1(C,A_n)\xrightarrow{\sim}

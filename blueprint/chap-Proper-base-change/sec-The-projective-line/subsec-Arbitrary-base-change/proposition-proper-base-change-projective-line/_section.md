@@ -6,7 +6,7 @@ order = 380
 lean = ["AlgebraicGeometry.Etale.hasInjectiveAcyclicity_projectiveLine"]
 uses = ["definition-derived-base-change-map", "definition-torsion-sheaves", "definition-torsion-pbc-property", "definition-injective-acyclicity"]
 +++
-Let $S$ be a scheme and $\Lambda$ a commutative ring.  In the
+Let $S$ be a [scheme](stacks:01IJ) and $\Lambda$ a commutative ring.  In the
 cartesian square
 
 $$

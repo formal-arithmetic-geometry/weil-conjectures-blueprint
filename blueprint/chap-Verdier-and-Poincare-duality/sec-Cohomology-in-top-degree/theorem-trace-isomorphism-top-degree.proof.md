@@ -10,10 +10,10 @@ $A$ by extension of scalars, to $\mathcal O_E$ by a limit, and to the
 fields by inverting $\ell$.
 
 With finite coefficients, étale cohomology of a $d$-dimensional
-scheme of finite type over an algebraically closed field vanishes above
+[scheme](stacks:01IJ) [of finite type](stacks:01T1) over an [algebraically closed](stacks:09GQ) field vanishes above
 degree $2d$, that is, $\operatorname{cd}_\ell(X)\le2d$ in the
 notation of Definition [definition-cohomological-dimension] [sga4, X, Cor. 4.3].
-This gives the vanishing outside $[0,2d]$, and $H^0=\Lambda$ because $X$ is connected.
+This gives the vanishing outside $[0,2d]$, and $H^0=\Lambda$ because $X$ is [connected](stacks:004S).
 
 Now let $\Lambda=\mathbf Z/\ell^n$. Since this ring is injective as a module over
 itself,

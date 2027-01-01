@@ -12,7 +12,7 @@ choice), while the earlier stages are determined by the transition maps.
 This gives a compatible section of $\varprojlim_nF_n(W)$. Since limits
 are computed on sections, the projection is surjective on $W$.
 
-An arbitrary $U$ is covered by affine [weakly contractible](@definition-weak-contractibility) objects, so
+An arbitrary $U$ is covered by [affine](stacks:01HW) [weakly contractible](@definition-weak-contractibility) objects, so
 every section of $F_m$ over $U$ lifts to $\varprojlim_nF_n$ on each
 member of such a cover. Hence the projection is an epimorphism of
 sheaves; see

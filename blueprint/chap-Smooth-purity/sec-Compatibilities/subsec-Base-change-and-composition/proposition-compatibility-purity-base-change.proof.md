@@ -33,7 +33,7 @@ zero. Since maps between sheaves form a sheaf, and a map of sheaves of towers is
 a compatible family of maps of sheaves, equality may be tested
 locally on $X'$ and at each level $n$. At a fixed level, the diagonal, its
 normal bundle, the [deformation to the normal bundle](@definition-deformation-normal-bundle) and the trace map of
-vector bundles all commute with base change
+[vector bundles](stacks:062M) all commute with base change
 (Lemma [lemma-naturality-under-base-change-etale](1)), and therefore so
 does the orientation built from them.
 

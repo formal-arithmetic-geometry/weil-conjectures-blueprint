@@ -5,14 +5,14 @@ order = 571
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "definition-underived-base-change-map", "definition-derived-base-change-map", "definition-torsion-sheaves", "lemma-acyclic-resolutions", "theorem-cohomology-curves", "lemma-finiteness-small-etale-topoi", "proposition-proper-base-change-projective-line", "lemma-finite-morphisms", "lemma-finite-cover-projective-space", "theorem-proper-base-change-classical-pro", "corollary-cohomology-geometric-fibres", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-uniqueness-maps-dense-open", "definition-relative-picard-functor", "theorem-riemann-roch-coherent-serre-duality", "lemma-coherent-base-change-invertible-sheaves", "theorem-picard-scheme-jacobian-over-separably", "corollary-torsion-jacobian-field-extension", "lemma-finite-direct-images", "lemma-cohomology-multiplicative-group", "proposition-p-torsion-smooth-proper-curve", "lemma-finite-morphisms-cohomology"]
 +++
 Using the localization triangle we split $K$ into a part on $U$, which is
-known, and a part on $Z$. Since $Z$ is finite over $S$, the part on $Z$ is
+known, and a part on $Z$. Since $Z$ is [finite](stacks:01WH) over $S$, the part on $Z$ is
 detected by its direct image to $S$. We compute this direct image from
 $Rb_*K$ and the known part.
 
-We work on the étale sites, in $D^+(-_{\acute{e}t},\Fell)$ and
+We work on the [étale sites](stacks:021B), in $D^+(-_{\acute{e}t},\Fell)$ and
 $\operatorname{Mod}(-_{\acute{e}t},\Fell)$.
 
-*Finite direct images.* Let $h:Z\to S$ be finite. Then $h_*$ is
+*Finite direct images.* Let $h:Z\to S$ be [finite](stacks:01WH). Then $h_*$ is
 exact and conservative, and $Rh_*M\in\Dbc$ implies $M\in\Dbc$. The first
 two properties hold because, for a sheaf $F$ of $\Fell$-modules on $Z$,
 $h_*F$ has stalks
@@ -40,9 +40,9 @@ j_!j^*K\longrightarrow K\longrightarrow i_*i^*K
 $$
 
 *Part (1).* The first term $j_!j^*K$ is bounded [constructible](@definition-constructible-sheaves), because
-$j^*K$ is and extension by zero preserves [constructibility](@definition-constructible-sheaves). Its direct
+$j^*K$ is and [extension by zero](stacks:03S3) preserves [constructibility](@definition-constructible-sheaves). Its direct
 image $Rb_*j_!j^*K$ is bounded [constructible](@definition-constructible-sheaves) by the finiteness theorem
-[Stacks, [0GL0](https://stacks.math.columbia.edu/tag/0GL0), [0G2A](https://stacks.math.columbia.edu/tag/0G2A)], which applies since $Rb_*=Rb_!$ for proper $b$.
+[Stacks, [0GL0](https://stacks.math.columbia.edu/tag/0GL0), [0G2A](https://stacks.math.columbia.edu/tag/0G2A)], which applies since $Rb_*=Rb_!$ for [proper](stacks:01W1) $b$.
 Applying $Rb_*$ to (6.18), we obtain a triangle whose first
 two terms, $Rb_*j_!j^*K$ and $Rb_*K$, are bounded [constructible](@definition-constructible-sheaves). Hence the
 third term $Rb_*i_*i^*K=R(bi)_*i^*K$ is bounded [constructible](@definition-constructible-sheaves) too. The

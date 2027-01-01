@@ -64,7 +64,7 @@ $$
 $$
 
 This category is filtered, because finite colimits of such squares are
-formed by finite colimits of the arrows $v$ in the abelian category
+formed by finite colimits of the arrows $v$ in the [abelian category](stacks:0109)
 [$\Cons(X,\Lambda)$](@definition-constructible-sheaves). We claim that the functor $P_f\to J(B)$,
 $(v)\mapsto(C\to B)$, is cofinal. Indeed, every $C\to B$ is the source of a square, namely $v=\mathrm{id}_C$ with $C\to B'$ the composite. If
 $C\to C_1\xrightarrow{v_1}D_1$ and $C\to C_2\xrightarrow{v_2}D_2$ are two

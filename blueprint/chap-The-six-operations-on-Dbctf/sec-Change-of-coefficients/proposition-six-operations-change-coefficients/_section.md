@@ -7,8 +7,8 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 +++
 Let $\Lambda\to\Lambda'$ be one of the maps of coefficient rings listed
 above. Extension of scalars sends [$D^b_{\mathrm{ctf}}(X,\Lambda)$](@definition-constructible-sheaves) into
-[$D^b_{\mathrm{ctf}}(X,\Lambda')$](@definition-constructible-sheaves). For morphisms $f:X\to Y$ of schemes of finite type
-over $k$ (separated in the case of [$Rf_!$](@proposition-construction-independence-rf-shriek) and [$f^!$](@theorem-existence-exceptional-inverse-image)), the
+[$D^b_{\mathrm{ctf}}(X,\Lambda')$](@definition-constructible-sheaves). For morphisms $f:X\to Y$ of [schemes](stacks:01IJ) [of finite type](stacks:01T1)
+over $k$ ([separated](stacks:01KK) in the case of [$Rf_!$](@proposition-construction-independence-rf-shriek) and [$f^!$](@theorem-existence-exceptional-inverse-image)), the
 change-of-coefficients maps of
 Definition [definition-change-of-coefficients-maps] and
 (7.1) for $f^*$, $Rf_*$, [$Rf_!$](@proposition-construction-independence-rf-shriek),

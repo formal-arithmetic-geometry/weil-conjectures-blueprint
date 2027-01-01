@@ -5,7 +5,7 @@ title = "A uniform bound for Ext (1)"
 order = 440
 +++
 The idea of the bound is to count [cohomological dimensions](@definition-cohomological-dimension) modulo
-$\pi_E^n$, add one degree for the derived limit over $n$, and invert
+$\pi_E^n$, add one degree for the [derived limit](stacks:08TC) over $n$, and invert
 $\pi_E$ by passing to a colimit. For torsion coefficients the count is
 direct. By (3.1), $R\!\operatorname{Hom}(a_!L,N)$ is the cohomology
 on the stratum $S$ of a complex obtained from $N$ by restriction and

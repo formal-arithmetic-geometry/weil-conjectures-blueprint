@@ -17,11 +17,11 @@ $$
 
 is cohomological and sends direct sums to products. By
 Lemma [lemma-hypotheses-brown-representability], [$\Loc(D^b_{\mathrm{ctf}}(X,\Lambda))$](@definition-localizing-subcategory) is
-compactly generated, and Brown representability [Stacks, [0A8F](https://stacks.math.columbia.edu/tag/0A8F)] says
+[compactly generated](stacks:09SQ), and Brown representability [Stacks, [0A8F](https://stacks.math.columbia.edu/tag/0A8F)] says
 that on such a category every cohomological functor sending direct sums
 to products is representable, say by $f^!N$. By the
 Yoneda lemma, these objects form a right adjoint, and a right adjoint of an
-exact functor of triangulated categories is exact [Stacks, [0A8G](https://stacks.math.columbia.edu/tag/0A8G)].
+exact functor of [triangulated categories](stacks:0145) is exact [Stacks, [0A8G](https://stacks.math.columbia.edu/tag/0A8G)].
 
 To see that $f^!$ preserves direct sums, we test the canonical map
 $\bigoplus_\alpha f^!N_\alpha\to f^!(\bigoplus_\alpha N_\alpha)$

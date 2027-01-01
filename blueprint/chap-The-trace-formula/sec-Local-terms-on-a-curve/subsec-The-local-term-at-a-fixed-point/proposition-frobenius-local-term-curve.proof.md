@@ -45,6 +45,6 @@ $i_*\psi_{\bar y}$ is the [pushforward](@definition-pushforward-correspondence) 
 correspondence](@definition-correspondence) $\psi_{\bar y}$ on $(y,K_{\bar y})$ for the identity
 correspondence of $y$. Its [local term](@definition-trace-class-local-terms) is therefore
 [$\operatorname{tr}_A(\psi_{\bar y}\mid K_{\bar y})$](@definition-categorical-trace), the trace on
-the perfect complex $K_{\bar y}$, by the compatibility with proper
+the [perfect complex](stacks:0657) $K_{\bar y}$, by the compatibility with [proper](stacks:01W1)
 pushforward in Theorem [theorem-proper-pushforward-lefschetz-verdier]
 and Lemma [lemma-local-terms-point].

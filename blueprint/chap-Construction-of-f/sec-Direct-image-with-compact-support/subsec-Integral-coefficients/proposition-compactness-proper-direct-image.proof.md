@@ -22,9 +22,9 @@ Corollary [corollary-continuity-cohomology].
 
 The bound $d_C$ comes from counting degrees as in
 Lemma [lemma-uniform-ext-bound]. Namely, the reductions of $N$ lie in $[-1,0]$, and the dual of $L$ adds one degree. Next, the functors $R\Gamma$ and [$R\underline\Gamma_Z$](@definition-local-cohomology) add the cohomological dimensions of
-Definition [definition-cohomological-dimension]. Finally, the derived limit over the reductions adds one more [Stacks, [08TB](https://stacks.math.columbia.edu/tag/08TB)].
+Definition [definition-cohomological-dimension]. Finally, the [derived limit](stacks:08TC) over the reductions adds one more [Stacks, [08TB](https://stacks.math.columbia.edu/tag/08TB)].
 
 The same count bounds $Rp_*$. For fibres of
 dimension $\le d$, the torsion bound [Stacks, [095U](https://stacks.math.columbia.edu/tag/095U)] gives $2d$, and the
-derived limit adds one. Hence $Rp_*$ of a [constructible sheaf](@definition-constructible-sheaves) lies in
+[derived limit](stacks:08TC) adds one. Hence $Rp_*$ of a [constructible sheaf](@definition-constructible-sheaves) lies in
 $[0,2d+1]$.

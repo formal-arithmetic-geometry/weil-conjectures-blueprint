@@ -8,8 +8,8 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 +++
 Let $c:C\to X\times X$ be a [correspondence](@definition-correspondence).
 
-1. Let $K'\xrightarrow{\varepsilon}K\xrightarrow{\eta}K''\to K'[1]$ be a distinguished
-   triangle in [$D^b_{\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves), let $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$,
+1. Let $K'\xrightarrow{\varepsilon}K\xrightarrow{\eta}K''\to K'[1]$ be a [distinguished
+   triangle](stacks:0145) in [$D^b_{\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves), let $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$,
    and let $u'$ and $u''$ be [cohomological correspondences](@definition-correspondence) on $(X,K')$ and $(X,K'')$ with
    $$
    u\circ c_2^*(\varepsilon)=c_1^!(\varepsilon)\circ u',\qquad
@@ -27,7 +27,7 @@ Let $c:C\to X\times X$ be a [correspondence](@definition-correspondence).
    \operatorname{Tr}_c(u)=\operatorname{Tr}_c(u')+\operatorname{Tr}_c(u'')
    \quad\text{in }H^0(\Fix(c),\omega_{\Fix(c)}).
    $$
-2. Let $i:Z\to X$ be a closed immersion with open complement $U$ such
+2. Let $i:Z\to X$ be a [closed immersion](stacks:01IO) with open complement $U$ such
    that $c_1^{-1}(Z)\subset c_2^{-1}(Z)$, let $K\in D^b_{\mathrm{ctf}}(X,A)$, and let
    $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$. Then
    $$

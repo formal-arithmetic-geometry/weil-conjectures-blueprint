@@ -6,7 +6,7 @@ order = 1635
 lean = ["AlgebraicGeometry.ProEtale.CondensedRing.nonempty_specializationDefect_lowerStar_iso", "AlgebraicGeometry.ProEtale.CondensedRing.nonempty_specializationDefect_upperStar_iso", "AlgebraicGeometry.ProEtale.CondensedRing.isZero_specializationDefect_lowerStar_centreι", "AlgebraicGeometry.ProEtale.CondensedRing.nonempty_specializationDefect_lowerShriek_upperStar_iso", "AlgebraicGeometry.ProEtale.CondensedRing.nonempty_specializationDefect_lowerStar_iso_finiteCoefficient", "AlgebraicGeometry.ProEtale.CondensedRing.isZero_specializationDefect_lowerStar_centreι_finiteCoefficient", "AlgebraicGeometry.ProEtale.CondensedRing.nonempty_specializationDefect_lowerShriek_iso_finiteCoefficient"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "lemma-extremally-disconnected-covers", "proposition-comparison-morphism-inverse-image", "proposition-pro-etale-site-separably-closed", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves", "lemma-integral-models", "lemma-inverse-image-tensor-product", "definition-deformation-normal-bundle", "lemma-functoriality-deformation"]
 +++
-Let $f:X'\to X$ be a morphism of separated $k$-schemes of finite type,
+Let $f:X'\to X$ be a morphism of [separated](stacks:01KK) $k$-[schemes](stacks:01IJ) [of finite type](stacks:01T1),
 let $Z'=f^{-1}Z$ schematically, and let $f_Z:Z'\to Z$ be the
 restriction of $f$.  There are isomorphisms
 

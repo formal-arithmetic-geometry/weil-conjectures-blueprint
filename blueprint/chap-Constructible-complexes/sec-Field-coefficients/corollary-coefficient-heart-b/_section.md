@@ -10,5 +10,5 @@ uses = ["definition-lisse-free-local-models", "definition-ind-etale-pro-etale-we
 Let $\Lambda=E$ or $\overline{\mathbf Q}_\ell$. Then [$\Dbc(X,\Lambda)$](@definition-constructible-sheaves) is a triangulated
 subcategory of $D(X_{\mathrm{pro}\acute{e}t},\Lambda)$, and every object of [$\Dbc(X,\Lambda)$](@definition-constructible-sheaves)
 is obtained by finitely many cones from objects $a_!L[n]$, where
-$a:S\hookrightarrow X$ is a locally closed immersion, $L$ is a [lisse](@definition-lisse-sheaves)
+$a:S\hookrightarrow X$ is a [locally closed immersion](stacks:01IO), $L$ is a [lisse](@definition-lisse-sheaves)
 $\Lambda_S$-module and $n\in\mathbf Z$.
