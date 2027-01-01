@@ -5,7 +5,7 @@ title = "A trace not determined by cohomology"
 order = 901
 +++
 Let $A=\mathbf Z/\ell^2$ and let $P=[A\xrightarrow{\ell}A]$, with the
-terms in degrees $0$ and $1$. This is the perfect complex from
+terms in degrees $0$ and $1$. This is the [perfect complex](stacks:0657) from
 Section [sec-Constructibility] whose cohomology modules
 $H^0(P)=\ell A$ and $H^1(P)=A/\ell A$ are not perfect. The chain maps
 $1_P=(1,1)$ and $v=(1+\ell,1)$ commute with the differential, since
@@ -19,6 +19,6 @@ $$
 \operatorname{tr}_A(v\mid P)=(1+\ell)-1=\ell\neq0.
 $$
 
-Thus, over a finite ring, the trace of an endomorphism of a perfect
-complex is not determined by the maps it induces on cohomology. The [trace
+Thus, over a finite ring, the trace of an endomorphism of a [perfect
+complex](stacks:0657) is not determined by the maps it induces on cohomology. The [trace
 formula](@theorem-trace-formula-frobenius-correspondence) has to be stated for the operator on the complex.

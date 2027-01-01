@@ -8,7 +8,7 @@ Let $X=C=\mathbf A^1=\operatorname{Spec}k[x]$, let $Z$ be the origin,
 with $I=(x)$, and let $c_1=\mathrm{id}$ and $c_2(x)=x^2$, so that
 $c_2^*x=x^2$. Then $I_1=(x)$ and $I_2=(x^2)=I_1^2$, so $c$ contracts
 towards $Z$ with $n=1$. The [fixed scheme](@definition-correspondence) is $V(x^2-x)$. It consists of
-the two reduced points $0$ and $1$, and only the first meets $Z$.
+the two [reduced](stacks:01J0) points $0$ and $1$, and only the first meets $Z$.
 
 The deformation to the normal cone is
 $\operatorname{Spec}k[t]_{(t)}[x,x/t]$. This is the constant family

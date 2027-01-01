@@ -3,7 +3,7 @@ kind = "proof"
 of = "lemma-p-torsion-affine-curve-characteristic"
 order = 1593
 +++
-Quasi-coherent cohomology on an affine scheme vanishes in positive
+[Quasi-coherent](stacks:01BE) cohomology on an [affine scheme](stacks:01HW) vanishes in positive
 degrees, and, as in the proof of the proposition, étale and Zariski
 cohomology of $\mathbf G_a$ agree. In the long exact sequence
 associated to the Artin–Schreier sequence on $U_{\acute{e}t}$, the terms

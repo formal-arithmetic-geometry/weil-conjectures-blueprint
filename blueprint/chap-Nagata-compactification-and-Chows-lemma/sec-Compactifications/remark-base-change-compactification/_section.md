@@ -4,11 +4,11 @@ kind = "remark"
 title = "Base change of a compactification"
 order = 1422
 +++
-For every $S'\to S$, the base change of a [compactification](@definition-compactification-refinement) is an open
-immersion followed by a proper morphism, which suffices to define
+For every $S'\to S$, the base change of a [compactification](@definition-compactification-refinement) is an [open
+immersion](stacks:01IO) followed by a [proper](stacks:01W1) morphism, which suffices to define
 the [direct image with compact support](@proposition-construction-independence-rf-shriek) of $X\times_SS'\to S'$. When the
-base-changed ambient scheme is Noetherian, as for schemes of finite
-type over $k$, Lemma [lemma-passing-schematic-closure] shows that
+base-changed ambient [scheme](stacks:01IJ) is [Noetherian](stacks:01OV), as for [schemes](stacks:01IJ) [of finite
+type](stacks:01T1) over $k$, Lemma [lemma-passing-schematic-closure] shows that
 this direct image agrees with the one defined by the schematic closure.
 
 Schematic closure

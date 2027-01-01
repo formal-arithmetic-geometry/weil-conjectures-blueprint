@@ -4,26 +4,26 @@ kind = "hidden"
 title = "Conventions"
 order = 21
 +++
-We fix a prime $\ell$ and a field $k$ that is finite or algebraically
-closed, of characteristic different from $\ell$. Unless said otherwise,
-schemes are separated and of finite type over $k$, and morphisms are
+We fix a prime $\ell$ and a field $k$ that is finite or [algebraically
+closed](stacks:09GQ), of characteristic different from $\ell$. Unless said otherwise,
+[schemes](stacks:01IJ) are [separated](stacks:01KK) and [of finite type](stacks:01T1) over $k$, and morphisms are
 $k$-morphisms. The hypothesis on $k$ is needed to bound the
 $\ell$-cohomological dimension of $k$
 (Lemma [lemma-cohomological-dimension-base-field]), while the constructions of
 Sections [sec-Coefficient-rings] and [sec-Derived-functors] make sense for arbitrary
-schemes. Finally, a citation such as [Stacks, [0F0C](https://stacks.math.columbia.edu/tag/0F0C)] refers to the tag of a result in the
+[schemes](stacks:01IJ). Finally, a citation such as [Stacks, [0F0C](https://stacks.math.columbia.edu/tag/0F0C)] refers to the tag of a result in the
 Stacks Project [stacks].
 
 On the pro-étale site we regard every coefficient ring $\Lambda$ as a
-condensed ring, that is, as a sheaf of rings on profinite sets, which
-remembers the topology of $\Lambda$. (On the étale site, which we use only
+condensed ring, that is, as a sheaf of rings on [profinite sets](stacks:08ZX), which
+remembers the topology of $\Lambda$. (On the [étale site](stacks:021B), which we use only
 with finite coefficients, a finite ring is simply a ring.) The coefficient sheaf $\Lambda_X$ on $X$ is then the pullback
 of $\Lambda$ along the map from $X$ to a point
 (Section [sec-Coefficient-rings]). For a finite ring $A$ this pullback
-is the classical constant sheaf.
+is the classical [constant sheaf](stacks:093Q).
 
-Derived categories are the classical ones. Namely, $D(X_{\mathrm{pro}\acute{e}t},\Lambda)$ is
-the derived category of the abelian category of sheaves of
+[Derived categories](stacks:05RU) are the classical ones. Namely, $D(X_{\mathrm{pro}\acute{e}t},\Lambda)$ is
+the [derived category](stacks:05RU) of the [abelian category](stacks:0109) of sheaves of
 $\Lambda_X$-modules. On these categories all functors are derived, and we write them $f^*$,
 $Rf_*$, $Rf_!$ and $f^!$. Unless another category is named, we have
 $f^*:D(Y_{\mathrm{pro}\acute{e}t},\Lambda)\to D(X_{\mathrm{pro}\acute{e}t},\Lambda)$ and

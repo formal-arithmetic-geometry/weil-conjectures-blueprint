@@ -10,21 +10,21 @@ direct images, and finally internal Hom, which we express through the
 others.
 
 Pullback and tensor product preserve the property of being, on the strata
-of a finite stratification, locally $\Lambda_S\otimes P$ with $P$ a perfect
-complex. For pullback this is clear, since the strata pull back to a stratification, while for tensor products we take a common refinement of the two
-stratifications, and on each of its strata we use that
-$P\otimes^{\mathbf L}Q$ is perfect when $P$ and $Q$ are. Similarly, extension by zero preserves [finite Tor amplitude](@definition-constructible-sheaves), since it is exact and satisfies the
+of a finite [stratification](stacks:09Y1), locally $\Lambda_S\otimes P$ with $P$ a [perfect
+complex](stacks:0657). For pullback this is clear, since the strata pull back to a [stratification](stacks:09Y1), while for tensor products we take a common refinement of the two
+[stratifications](stacks:09Y1), and on each of its strata we use that
+$P\otimes^{\mathbf L}Q$ is perfect when $P$ and $Q$ are. Similarly, [extension by zero](stacks:03S3) preserves [finite Tor amplitude](@definition-constructible-sheaves), since it is exact and satisfies the
 projection formula $a_!K\otimes^{\mathbf L}N\simeq a_!(K\otimes^{\mathbf L}a^*N)$.
 Concretely, for finite $A$ these statements can be checked on the bounded flat
 [constructible](@definition-constructible-sheaves) models of Lemma [lemma-flat-models-generators]. For $\mathcal O_E$, $E$ and $\overline{\mathbf Q}_\ell$, on the other hand, they follow from Lemma [lemma-inverse-image-tensor-product] and from Definition [definition-constructible-sheaves] of constructible sheaves: on each stratum, such a sheaf is
 locally $\Lambda_X\otimes_{\Lambda(*)}P$ with $P$ finitely generated over
-the discrete valuation ring or field $\Lambda(*)$. Over such a ring a finitely generated module has a finite free resolution of length at most
+the [discrete valuation ring](stacks:00IE) or field $\Lambda(*)$. Over such a ring a finitely generated module has a finite free resolution of length at most
 one. Hence $P$ is perfect.
 
 For the direct images we use a compactification to separate the proper
 part from the open part. Proper direct image preserves [$D^b_{\mathrm{ctf}}(-,\Lambda)$](@definition-constructible-sheaves) by
-Proposition [proposition-proper-direct-image-constructible-complexes]. Direct image along an open
-immersion preserves it by Proposition [proposition-open-direct-image-preserves-finite] for finite $A$ and
+Proposition [proposition-proper-direct-image-constructible-complexes]. Direct image along an [open
+immersion](stacks:01IO) preserves it by Proposition [proposition-open-direct-image-preserves-finite] for finite $A$ and
 Proposition [proposition-direct-image-along-open-immersion] for $\mathcal O_E$, $E$ and $\overline{\mathbf Q}_\ell$.
 If $f=pj$ is a compactification, then $Rf_*=Rp_*Rj_*$ and
 $Rf_!=Rp_*j_!$. Each of these composites consists of functors already
@@ -37,9 +37,9 @@ written in terms of $Ra_*$, [$a^!$](@theorem-existence-exceptional-inverse-image
 This is possible because the functor $\cHom(-,K)$ sends triangles in the first argument to triangles, and [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves) is closed under cones and shifts. Hence, for a
 triangle $M'\to M\to M''$, the complex $\cHom(M,K)$ lies in [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves)
 whenever $\cHom(M',K)$ and $\cHom(M'',K)$ do. Using a finite
-stratification and finite cones, we may therefore reduce to the case where
+[stratification](stacks:09Y1) and finite cones, we may therefore reduce to the case where
 the first argument is $a_!P$. Here $a:S\hookrightarrow X$ is locally closed
-and $P$ is a locally constant perfect complex on $S$. For finite $A$ this reduction follows from the bounded flat model and its stupid filtration, and for $\mathcal O_E$, $E$ and $\overline{\mathbf Q}_\ell$ it follows from the same description of
+and $P$ is a locally constant [perfect complex](stacks:08G5) on $S$. For finite $A$ this reduction follows from the bounded flat model and its stupid filtration, and for $\mathcal O_E$, $E$ and $\overline{\mathbf Q}_\ell$ it follows from the same description of
 [constructible sheaves](@definition-constructible-sheaves) on strata. By tensor-Hom adjunction and the
 projection formula for $a_!$ we have
 

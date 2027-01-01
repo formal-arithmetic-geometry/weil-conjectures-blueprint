@@ -18,5 +18,5 @@ The canonical projection induces an isomorphism
 $T_\ell A/\ell^nT_\ell A\simeq A[\ell^n](\bar k)$.
 The groups [$A[\ell^n](\bar k)$](@definition-abelian-variety), the transition maps and the projections
 from [$T_\ell A$](@definition-tate-module) are $\operatorname{Gal}(\bar k/k)$-equivariant, and they
-do not change when $\bar k$ is replaced by a larger algebraically
-closed field.
+do not change when $\bar k$ is replaced by a larger [algebraically
+closed](stacks:09GQ) field.

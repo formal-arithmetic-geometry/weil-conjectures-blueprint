@@ -8,5 +8,5 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 +++
 Let $E/\mathbf Q_\ell$ be finite and let $L$ be a [lisse](@definition-lisse-sheaves) [$E_X$](@lemma-comparison-completed-coefficients)-module. The sheaf on
 [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site) of [lattices](@definition-lattice) in $L$ is represented
-by a separated surjective étale $X$-scheme, with a universal [lattice](@definition-lattice).
+by a [separated](stacks:01KK) surjective [étale](stacks:02GI) $X$-[scheme](stacks:01IJ), with a universal [lattice](@definition-lattice).
 In particular, $L$ admits a [lattice](@definition-lattice) étale locally on $X$.

@@ -5,7 +5,7 @@ order = 278
 uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "proposition-pro-etale-affines-form-basis", "definition-local-cohomology", "lemma-local-cohomology-right-adjoint", "proposition-sp-unique-adjoint"]
 +++
 Lemma [lemma-local-cohomology-right-adjoint] gives the adjunction
-between $i_*$ and [$R\underline\Gamma_Z$](@definition-local-cohomology) on derived categories. What is new
+between $i_*$ and [$R\underline\Gamma_Z$](@definition-local-cohomology) on [derived categories](stacks:05RU). What is new
 here is that [$R\underline\Gamma_Z$](@definition-local-cohomology) is the right derived functor of
 $\underline\Gamma_Z$, and this upgrades the adjunction to $R\!\operatorname{Hom}$ complexes
 and yields formula (3.1). For this we show two things:
@@ -27,7 +27,7 @@ $j^*i_*N=0$, so it factors through
 $\ker(M\to j_*j^*M)=i_*\underline\Gamma_Z(M)$. Since $i_*$ is fully
 faithful, such factorizations are the maps $N\to\underline\Gamma_Z(M)$.
 Moreover, as $i_*$ is exact, its right adjoint $\underline\Gamma_Z$ preserves
-K-injective complexes.
+[K-injective](stacks:070H) complexes.
 
 *Surjectivity on injectives.* For an injective sheaf $I$ the unit
 $I\to j_*j^*I$ of the adjunction $j^*\dashv j_*$ on
@@ -41,10 +41,10 @@ its restriction to $V$, and so this composite is the identity.
 
 *Comparison with the fibre.* The right derived functor of
 $\underline\Gamma_Z$ agrees with $i^*\fib(K\to Rj_*j^*K)$. To see this,
-represent $K$ by a K-injective complex $I^\bullet$ with injective terms
+represent $K$ by a [K-injective](stacks:070H) complex $I^\bullet$ with injective terms
 [Stacks, [079P](https://stacks.math.columbia.edu/tag/079P)]. Then $\underline\Gamma_Z(I^\bullet)$ computes the right
 derived functor of $\underline\Gamma_Z$ at $K$. On the other side, the complex
-$j^*I^\bullet$ is K-injective, because the left adjoint $j_!$ of $j^*$ is
+$j^*I^\bullet$ is [K-injective](stacks:070H), because the left adjoint $j_!$ of $j^*$ is
 exact. Hence $j_*j^*I^\bullet$ represents $Rj_*j^*K$. By the surjectivity just
 proved, the sequences
 
@@ -52,13 +52,13 @@ $$
 0\to i_*\underline\Gamma_Z(I^n)\to I^n\to j_*j^*I^n\to0
 $$
 
-are exact termwise, and they define a distinguished triangle
+are exact termwise, and they define a [distinguished triangle](stacks:0145)
 $i_*\underline\Gamma_Z(I^\bullet)\to K\to Rj_*j^*K\to i_*\underline\Gamma_Z(I^\bullet)[1]$.
 Applying $i^*$ and using $i^*i_*=\mathrm{id}$ identifies
 $\underline\Gamma_Z(I^\bullet)$ with $i^*\fib(K\to Rj_*j^*K)$.
 
 *Part (1).* With $I^\bullet$ as above, the complex
-$\underline\Gamma_Z(I^\bullet)$ is K-injective by the adjunction on
+$\underline\Gamma_Z(I^\bullet)$ is [K-injective](stacks:070H) by the adjunction on
 sheaves, and it represents [$R\underline\Gamma_ZK$](@definition-local-cohomology) by the comparison with
 the fibre. The adjunction on complexes therefore gives
 

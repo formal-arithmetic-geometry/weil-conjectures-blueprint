@@ -18,5 +18,5 @@ $$
 $$
 
 of the second isomorphism of the lemma, $c^!e_K$, exceptional base
-change for the proper map $\Delta_X$, and the composition of
+change for the [proper](stacks:01W1) map $\Delta_X$, and the composition of
 [exceptional inverse images](@theorem-existence-exceptional-inverse-image) $d_c^!a_X^!=a_{\Fix(c)}^!$.

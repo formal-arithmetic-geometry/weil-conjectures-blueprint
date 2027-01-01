@@ -6,7 +6,7 @@ order = 739
 lean = ["AlgebraicGeometry.Etale.FiniteRepresentingPair", "AlgebraicGeometry.ProEtale.FiniteRepresentingPair"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "definition-constructible-sheaves", "definition-compactification-refinement"]
 +++
-Let $f$ be smooth, and let us work in $D(Y,\mathbf Z/\ell^n\mathbf Z)$ and
+Let $f$ be [smooth](stacks:01V5), and let us work in $D(Y,\mathbf Z/\ell^n\mathbf Z)$ and
 $D(X,\mathbf Z/\ell^n\mathbf Z)$ on either the étale or the
 [pro-étale sites](@definition-small-pro-etale-site). Let $K$ be an object on $Y$. We say that a pair
 $(H,\varepsilon)$, where $H$ is an object on $X$ and

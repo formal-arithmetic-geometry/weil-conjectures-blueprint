@@ -6,12 +6,12 @@ order = 15
 +++
 Part III proves [purity](@corollary-purity-cohomology-smooth-proper-variety). Fix an embedding
 $\iota:\overline{\mathbf Q}_\ell\to\mathbf C$, and write $q_x$ for the number of elements of the
-residue field of a closed point $x$ of $X_0$. A Weil sheaf with coefficients
+[residue field](stacks:07BI) of a closed point $x$ of $X_0$. A Weil sheaf with coefficients
 in $\overline{\mathbf Q}_\ell$ is *pure of weight $w$* if every eigenvalue $\alpha$ of
 Frobenius on every stalk satisfies $|\iota(\alpha)|=q_x^{w/2}$, and *mixed*
 if it has a finite filtration whose quotients are pure. Similarly, a complex has
 *weights at most $w$* if each cohomology sheaf $\mathcal H^i$ is mixed with
-weights at most $w+i$ (Definition [definition-weights]). The shift by $i$ is chosen so that both the constant sheaf, pure of weight
+weights at most $w+i$ (Definition [definition-weights]). The shift by $i$ is chosen so that both the [constant sheaf](stacks:093Q), pure of weight
 $0$, and its cohomology complex $R\Gamma(X,\overline{\mathbf Q}_\ell)$, whose $H^i$ should have
 weight $i$, have weights at most $0$.
 
@@ -19,8 +19,8 @@ The *Deligne–Laumon theorem* (Theorem [theorem-weights-rf-shriek]),
 proved by Deligne in Weil II [deligne80] and reproved by Laumon with
 the Fourier transform [laumon87], says that
 if $K$ has weights at most $w$, so does $Rf_!K$ for every morphism $f$ of
-separated $\mathbf F_q$-schemes of finite type. It gives only an upper
-bound. For the constant sheaf on a smooth proper $X_0$, duality supplies
+[separated](stacks:01KK) $\mathbf F_q$-[schemes](stacks:01IJ) [of finite type](stacks:01T1). It gives only an upper
+bound. For the [constant sheaf](stacks:093Q) on a [smooth](stacks:01V5) [proper](stacks:01W1) $X_0$, duality supplies
 the lower one. With $f$ the map to a point, the theorem says that the eigenvalues
 on $H^i$ satisfy $|\iota(\alpha)|\le q^{i/2}$. Since [Poincaré duality](@theorem-poincare-duality-frobenius) pairs
 $\alpha$ on $H^i$ with $q^d/\alpha$ on $H^{2d-i}$, the same bound in degree
@@ -31,20 +31,20 @@ Weil conjectures from it.
 The proof has four steps, each of which has a model in classical
 mathematics.
 
-**Step 1: from varieties to curves.** The theorem is stated for all
+**Step 1: from [varieties](stacks:020D) to curves.** The theorem is stated for all
 sheaves, not only the constant one, because the proof is an induction on
-dimension. Away from a closed subset, a variety is fibred in curves over a
-variety of smaller dimension, much as one computes the cohomology of a fibre
+dimension. Away from a closed subset, a [variety](stacks:020D) is fibred in curves over a
+[variety](stacks:020D) of smaller dimension, much as one computes the cohomology of a fibre
 bundle by the Leray spectral sequence from the cohomology of the fibres and
 of the base. Along such a fibration, however, the direct image of the
-constant sheaf is no longer constant, so the induction needs the theorem for
+[constant sheaf](stacks:093Q) is no longer constant, so the induction needs the theorem for
 all sheaves. It thereby reduces to curves, provided the direct images that
 occur along the way are mixed
 (Theorem [theorem-real-constructible-sheaves-are-mixed]). On a curve the
 statement says: if $\mathcal F$ is a lisse sheaf, pure of weight $w$, on a
-smooth curve $U_0$, then $H^1_c(U,\mathcal F)$ has weights at most $w+1$
+[smooth](stacks:01V5) curve $U_0$, then $H^1_c(U,\mathcal F)$ has weights at most $w+1$
 (Theorem [theorem-weight-bound-curve]). Since every curve, after removing
-finitely many points, maps to the affine line by a finite map, it is enough
+finitely many points, maps to the affine line by a [finite](stacks:01WH) map, it is enough
 to treat open subsets of $\mathbf A^1$. The proof on curves combines two ideas: Rankin's positivity argument,
 which Deligne used in Weil I and Weil II [deligne74], [deligne80],
 and the Fourier transform, which Laumon [laumon87] used in place of
@@ -54,15 +54,15 @@ Deligne's monodromy arguments.
 forms [rankin39]: the Dirichlet series $\sum|\tau(n)|^2n^{-s}$ has
 nonnegative coefficients, so the position of its first pole bounds each
 individual coefficient. Here the role of the Dirichlet series is played by an
-$L$-function. Let $\mathcal G$ be a *lisse* sheaf on an affine curve
+$L$-function. Let $\mathcal G$ be a *lisse* sheaf on an [affine](stacks:01HW) curve
 $U_0$, that is, a locally constant one. Such a sheaf is the same as a
-representation of the fundamental group, and its *monodromy* is the
+representation of the [fundamental group](stacks:0BNC), and its *monodromy* is the
 image of that representation. Call $\mathcal G$ *real* if the
 characteristic polynomials of Frobenius on its stalks have real
 coefficients (Definition [definition-real-sheaves]). Its $L$-function is
 the product, over closed points $x$, of the *Euler factors*
 $\det(1-\operatorname{Frob}_x T^{\deg x}\mid\mathcal G_{\bar x})^{-1}$. On an
-affine curve $H^0_c=0$ and $H^i_c=0$ for $i>2$, so the [trace formula](@theorem-trace-formula-euler-product) shows
+[affine](stacks:01HW) curve $H^0_c=0$ and $H^i_c=0$ for $i>2$, so the [trace formula](@theorem-trace-formula-euler-product) shows
 that the $L$-function equals $\det(1-TF\mid H^1_c)/\det(1-TF\mid H^2_c)$. Two
 facts make this useful.
 
@@ -105,9 +105,9 @@ and letting $m\to\infty$ gives the intermediate result:
 
 **Step 3: rank one, and purity of real sheaves.** The bound of Step 2
 is only useful if the determinants have weights, that is, if lisse sheaves of
-rank one are pure. A rank-one sheaf is a character of the fundamental group,
+rank one are pure. A rank-one sheaf is a character of the [fundamental group](stacks:0BNC),
 the analogue of a Hecke character, and it is pure as soon as its restriction
-to the geometric fundamental group has finite image. We show that this image
+to the geometric [fundamental group](stacks:0BNC) has finite image. We show that this image
 is finite. If it were not, the logarithm of a power of the character would
 give a nonzero class in $H^1$ of the curve fixed by Frobenius. This class
 cannot come from the removed points, since Frobenius acts on those classes
@@ -204,5 +204,5 @@ $\mathbf F_{q^m}$ as $m$ grows: it is $w+1$
 (Theorem [theorem-weight-fourier-transform]). By
 Proposition [proposition-weights-j-boundary-points], the stalk of $j'_*M'$
 at $0$ has weights at most $w+1$, and this is the bound we want. For
-genus-one curves over $\mathbf F_3$, the resulting purity gives
+[genus](stacks:0BY7)-one curves over $\mathbf F_3$, the resulting purity gives
 $1\le N_1\le7$ (Example [example-running-example-purity]).

@@ -9,7 +9,7 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 In the situation of
 Lemma [lemma-lift-correspondence-invariant-decomposition], put
 $M=i^*K\in D^b_{\mathrm{ctf}}(Z,A)$, let $u_{|Z}$ be the restriction of $u$ to $c_Z$, a [cohomological
-correspondence](@definition-correspondence) on $(Z,M)$, and let $u_Z$ be its pushforward along the proper maps $i$ and $i'$
+correspondence](@definition-correspondence) on $(Z,M)$, and let $u_Z$ be its pushforward along the [proper](stacks:01W1) maps $i$ and $i'$
 (Definition [definition-pushforward-correspondence]), a [cohomological correspondence](@definition-correspondence) on $(X,K_Z)$. Then
 $u_Z\circ c_2^*(\eta)=c_1^!(\eta)\circ u$ for the unit $\eta:K\to K_Z$, and $u_Z$ is the only
 [cohomological correspondence](@definition-correspondence) on $(X,K_Z)$ with this property.

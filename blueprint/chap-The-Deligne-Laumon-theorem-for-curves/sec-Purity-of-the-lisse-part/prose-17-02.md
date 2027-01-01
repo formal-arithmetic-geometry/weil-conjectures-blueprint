@@ -13,7 +13,7 @@ open $j':U'_0\hookrightarrow\mathbf A^{1\vee}_{k_0}$ with
 $\operatorname{FT}_\psi((j_*M)[1])\simeq(j'_*M')[1]$
 (Proposition [proposition-fourier-transform-middle-extension]).
 
-We build the [real](@definition-real-sheaves) sheaf from extensions by zero, because for them we
+We build the [real](@definition-real-sheaves) sheaf from [extensions by zero](stacks:03S3), because for them we
 can check [reality](@definition-real-sheaves) on the [trace function](@definition-trace-function). Indeed, at a point of $U_0$ the
 eigenvalues of $M^0$ and of its dual have absolute value one, and hence
 they are complex conjugate. At a boundary point, however, the

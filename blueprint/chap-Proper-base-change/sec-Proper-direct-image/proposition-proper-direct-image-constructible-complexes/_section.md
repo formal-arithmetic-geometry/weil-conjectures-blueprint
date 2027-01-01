@@ -6,7 +6,7 @@ order = 425
 lean = ["AlgebraicGeometry.ProEtale.CondensedRing.finiteProperBaseChange", "AlgebraicGeometry.ProEtale.CondensedRing.integralProperDirectImageAndFormulas"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "proposition-comparison-morphism-inverse-image", "proposition-pro-etale-site-separably-closed", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "definition-derived-adic-completeness", "definition-constructible-sheaves", "lemma-constructible-sheaves", "lemma-integral-models", "definition-pro-etale-base-change-map", "definition-projection-formula-map"]
 +++
-Let $p:X\to Y$ be proper and let $\Lambda$ be admissible.
+Let $p:X\to Y$ be [proper](stacks:01W1) and let $\Lambda$ be admissible.
 
 1. $Rp_*:D(X_{\mathrm{pro}\acute{e}t},\Lambda)\to D(Y_{\mathrm{pro}\acute{e}t},\Lambda)$ maps
    [$D^b_{\mathrm{ctf}}(X,\Lambda)$](@definition-constructible-sheaves) into [$D^b_{\mathrm{ctf}}(Y,\Lambda)$](@definition-constructible-sheaves).

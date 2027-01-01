@@ -5,7 +5,7 @@ title = "Change of coefficients (4)"
 order = 640
 +++
 We can now define the comparison map for [$f^!$](@theorem-existence-exceptional-inverse-image). Let $f:X\to Y$ be
-separated of finite type and $K\in D^b_{\mathrm{ctf}}(Y,\Lambda)$. Then
+[separated](stacks:01KK) [of finite type](stacks:01T1) and $K\in D^b_{\mathrm{ctf}}(Y,\Lambda)$. Then
 $f^!K\in D^b_{\mathrm{ctf}}(X,\Lambda)$ by Theorem [theorem-exceptional-inverse-image],
 and we let
 
@@ -33,12 +33,12 @@ counit of a composite adjunction is the composite of the counits, and
 because the comparison for [$Rf_!$](@proposition-construction-independence-rf-shriek) is compatible with the composition
 isomorphisms of
 Proposition [proposition-composition-base-change-rf-shriek]; both are
-determined by their restrictions to the open subscheme. Second, let
+determined by their restrictions to the [open subscheme](stacks:01IO). Second, let
 $\Lambda\to\Lambda'\to\Lambda''$ be a composite of two maps of the list.
 Then $\beta$ for the composite is $\beta$ for $\Lambda'\to\Lambda''$
 composed with the extension of scalars to $\Lambda''$ of $\beta$ for
 $\Lambda\to\Lambda'$. Indeed, both are transposes of the composite of the
-extended counits and the comparisons for [$Rf_!$](@proposition-construction-independence-rf-shriek). Third, for an open
-immersion $u$, under $u^!\simeq u^*$, the map $\beta_{u,K}$ is the
+extended counits and the comparisons for [$Rf_!$](@proposition-construction-independence-rf-shriek). Third, for an [open
+immersion](stacks:01IO) $u$, under $u^!\simeq u^*$, the map $\beta_{u,K}$ is the
 isomorphism of Definition [definition-change-of-coefficients-maps](1).
 Both are transposes of the same map under $u_!\dashv u^*$.

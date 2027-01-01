@@ -4,7 +4,7 @@ kind = "remark"
 title = "Outline of the local computation"
 order = 963
 +++
-Let $X_0$ be a smooth curve and $y\in X_0(\mathbf F_{q^m})$. The
+Let $X_0$ be a [smooth](stacks:01V5) curve and $y\in X_0(\mathbf F_{q^m})$. The
 [trace formula](@theorem-trace-formula-frobenius-correspondence) on $\mathbf P^1$ needs Proposition [proposition-frobenius-local-term-curve]
 below, which says that the [local term](@definition-trace-class-local-terms) at $y$ of any morphism
 $\psi:(\Phi_X^m)^*K\to K$ is the naive trace
@@ -15,8 +15,8 @@ $K_{\bar y}=0$, where we must show that the [local term](@definition-trace-class
 
 The second case needs a geometric argument. Indeed, the [local term](@definition-trace-class-local-terms) is defined on a neighbourhood of $(y,y)$ in $X\times X$, where the Frobenius graph
 meets the diagonal, and the vanishing of the stalk at $y$ does not
-by itself control it. For this we follow [sga5, III B, §§2–4]. In this approach the [local term](@definition-trace-class-local-terms) is a restriction map from the graph to the diagonal, and blowing up $(y,y)$ separates the two curves. After the blowup the [local term](@definition-trace-class-local-terms) becomes a restriction to punctured curves
-near the point where two transverse divisors meet. There it vanishes when the monodromy is an $\ell$-group. In general we reduce to that case by passing to finite covers of degree prime to $\ell$
+by itself control it. For this we follow [sga5, III B, §§2–4]. In this approach the [local term](@definition-trace-class-local-terms) is a restriction map from the graph to the diagonal, and [blowing up](stacks:01OG) $(y,y)$ separates the two curves. After the [blowup](stacks:01OG) the [local term](@definition-trace-class-local-terms) becomes a restriction to punctured curves
+near the point where two transverse divisors meet. There it vanishes when the monodromy is an $\ell$-group. In general we reduce to that case by passing to [finite](stacks:01WH) covers of degree prime to $\ell$
 (Appendix [chap-Cohomology-of-torsion-sheaves-on-curves]); for such a cover the trace map
 splits the pullback.
 

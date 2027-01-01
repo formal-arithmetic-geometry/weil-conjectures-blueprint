@@ -6,4 +6,4 @@ order = 1549
 +++
 We compute the tangent space with the dual numbers
 $k[\varepsilon]$, $\varepsilon^2=0$; the computation works for any
-scheme over $k$.
+[scheme](stacks:01IJ) over $k$.

@@ -11,7 +11,7 @@ compatibility under [$[\ell]$](@definition-abelian-variety) then forces the syst
 Since an automorphism and its inverse have the same fixed vectors, we
 may use arithmetic Frobenius instead. On $A(\overline{\mathbf F}_q)$
 its $m$th power fixes exactly $A_0(\mathbf F_{q^m})$. This group is
-finite, because on each affine open of a finite affine cover a rational
+finite, because on each [affine](stacks:01HW) open of a finite [affine](stacks:01HW) cover a rational
 point is determined by finitely many coordinates in the finite field.
 Hence the $\ell$-primary part of $A_0(\mathbf F_{q^m})$ is killed by
 some $\ell^e$. Let $(t_n)$ be a fixed compatible sequence. Each

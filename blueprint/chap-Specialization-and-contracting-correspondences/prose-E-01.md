@@ -9,7 +9,7 @@ the trace on the stalk. This is not a formal fact. A [local term](@definition-tr
 computed from $\cHom(c_2^*K,c_1^!K)$ near the fixed point, and the stalk
 does not determine this complex (Remark [remark-locality-warning]).
 Instead, Chapter [chap-The-trace-formula] proves the equality by a computation
-for Frobenius on a smooth curve
+for Frobenius on a [smooth](stacks:01V5) curve
 (Proposition [proposition-frobenius-local-term-curve]) and reduces
 everything else to that case. In particular, its trace formula
 (Theorem [theorem-grothendieck-lefschetz-trace-formula]) does not
@@ -25,13 +25,13 @@ appendix we make this explanation into a theorem, in any dimension and
 for a whole class of [correspondences](@definition-correspondence) at once.
 
 In algebraic geometry we measure contraction by powers of ideals. Let
-$c=(c_1,c_2):C\to X\times X$ be a [correspondence](@definition-correspondence), $Z\subset X$ a closed
-subscheme with ideal $I$, and put $I_i=c_i^{-1}(I)\mathcal O_C$. We say,
+$c=(c_1,c_2):C\to X\times X$ be a [correspondence](@definition-correspondence), $Z\subset X$ a [closed
+subscheme](stacks:01IO) with ideal $I$, and put $I_i=c_i^{-1}(I)\mathcal O_C$. We say,
 as in [varshavsky05], that $c$ contracts towards $Z$ if
 $I_2\subset I_1$ and $I_2^n\subset I_1^{n+1}$ for some $n\geq1$.
 Frobenius is the model case. Indeed, take $c=(\mathrm{id},\Phi_X^m)$ and $Z$ a
 point $y\in X_0(\mathbf F_{q^m})$, and choose coordinates $x_i$ of an
-affine neighbourhood of $y$ defined over $\mathbf F_q$. Then $y$ has
+[affine](stacks:01HW) neighbourhood of $y$ defined over $\mathbf F_q$. Then $y$ has
 coordinates $a_i\in\mathbf F_{q^m}$, and
 $(\Phi_X^m)^*(x_i-a_i)=x_i^{q^m}-a_i=(x_i-a_i)^{q^m}$. Hence
 $I_2\subset I_1^{q^m}$, and $n=1$ works.
@@ -75,15 +75,15 @@ by a dimension argument of Illusie [illusie94].
 We use the six operations and the notation for [correspondences](@definition-correspondence) and
 [trace classes](@definition-trace-class-local-terms) of Chapter [chap-The-Lefschetz-Verdier-formula], and classical
 results on nearby cycles over a trait, which we recall where they are
-first needed. Throughout this appendix, $k$ is algebraically closed,
+first needed. Throughout this appendix, $k$ is [algebraically closed](stacks:09GQ),
 $\ell$ is invertible in $k$, and $A$ is a finite commutative ring
 annihilated by a power of $\ell$. The only exception to these conventions is the base of
 nearby cycles in
 Sections [sec-Kunneth-formula-for-nearby-cycles]–[sec-Specialization-of-the-trace-class], which
-may be any excellent strictly henselian trait, with residue field only
+may be any [excellent](stacks:07QT) [strictly henselian](stacks:04GF) trait, with [residue field](stacks:07BI) only
 separably closed. As in the rest of the notes, statements about [constructible
-complexes](@definition-constructible-sheaves) on $k$-schemes are made on the [pro-étale site](@definition-small-pro-etale-site), but we construct
-nearby cycles on the classical étale site and transport them by the
+complexes](@definition-constructible-sheaves) on $k$-[schemes](stacks:01IJ) are made on the [pro-étale site](@definition-small-pro-etale-site), but we construct
+nearby cycles on the classical [étale site](stacks:021B) and transport them by the
 comparison for constructible complexes
 (Theorem [theorem-comparison-constructible-sheaves] and
 Corollary [corollary-finite-tor-amplitude-under-comparison]).

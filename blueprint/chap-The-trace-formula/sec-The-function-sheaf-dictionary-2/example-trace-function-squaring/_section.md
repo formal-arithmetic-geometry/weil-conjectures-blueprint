@@ -14,7 +14,7 @@ $$
 t_{Rf_!\Lambda,m}(y)=1+\chi_m(y).
 $$
 
-The [trace function](@definition-trace-function) of [$Rf_!\Lambda$](@proposition-construction-independence-rf-shriek) is not constant, although the sheaf we pushed forward is: over $\mathbf G_m$ the map is a finite étale double cover,
+The [trace function](@definition-trace-function) of [$Rf_!\Lambda$](@proposition-construction-independence-rf-shriek) is not constant, although the sheaf we pushed forward is: over $\mathbf G_m$ the map is a [finite](stacks:01WH) [étale](stacks:02GI) double cover,
 and $\chi_m(y)$ records whether the fibre over $y$ splits into two
 rational points or is a single point of degree $2$. Summing over $y$ recovers the
 [trace formula](@theorem-grothendieck-lefschetz-trace-formula) on the source. Since $\chi_m$ takes the values $\pm1$ equally

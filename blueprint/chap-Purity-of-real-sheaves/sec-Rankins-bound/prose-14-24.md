@@ -7,7 +7,7 @@ order = 1155
 For the constant sheaf on $\mathbf G_m$ the lemma gives
 $H^2_c=\overline{\mathbf Q}_\ell(-1)$, of weight $2$, as in the computation at the start
 of the section. Now take a Kummer sheaf of a nontrivial character on
-$\mathbf G_m$. Then $H^0_c=0$ because $\mathbf G_m$ is affine, and
+$\mathbf G_m$. Then $H^0_c=0$ because $\mathbf G_m$ is [affine](stacks:01HW), and
 $H^2_c=0$ because the coinvariants vanish.
 
 The positivity we want is $a^{2m}\ge0$ for the traces $a$ of all powers

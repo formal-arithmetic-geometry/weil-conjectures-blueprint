@@ -13,13 +13,13 @@ M_{\bar x}:=\varprojlim_n(M_n)_{\bar x}.
 $$
 
 The fibre functor of the proposition takes $L$ to the rational fibre
-$M_{\bar x}\otimes_{\mathcal O_E}E$; in other words, we apply the fibre functor of finite
+$M_{\bar x}\otimes_{\mathcal O_E}E$; in other words, we apply the fibre functor of [finite](stacks:01WH)
 covers to the finite reductions and complete the result.
 
 Full faithfulness comes from
-the Galois theory of finite étale covers of the connected scheme $X$. It says that
-taking the fibre at $\bar x$ is an equivalence between finite locally
-constant sheaves on $X_{\acute{e}t}$ and finite sets with continuous
+the Galois theory of [finite](stacks:01WH) [étale](stacks:02GI) covers of the [connected](stacks:004S) [scheme](stacks:01IJ) $X$. It says that
+taking the fibre at $\bar x$ is an equivalence between [finite locally
+constant](stacks:093Q) sheaves on $X_{\acute{e}t}$ and finite sets with continuous
 $\pi_1(X,\bar x)$-action, compatible with module structures.
 To pass from the finite reductions to $L$ we need to clear denominators.
 Let $M\subseteq L$ and $M'\subseteq L'$
@@ -47,13 +47,13 @@ equivariant isomorphisms between the two rational fibres.
 
 For essential surjectivity we build a stable lattice and glue its
 reductions. A continuous
-representation of the profinite group $\pi_1(X,\bar x)$ on $E^r$ has
+representation of the [profinite group](stacks:0BR2) $\pi_1(X,\bar x)$ on $E^r$ has
 compact image. Hence the $\mathcal O_E$-span of the translates of a
 lattice is bounded and contains that lattice. As $\mathcal O_E$ is
 noetherian, this span is a stable finite free lattice, and its reductions define
-compatible finite locally constant étale sheaves. These sheaves become
+compatible [finite locally constant](stacks:093Q) étale sheaves. These sheaves become
 constant simultaneously on the surjective [pro-étale cover](@definition-small-pro-etale-site) obtained
-as the inverse limit of the finite étale covers corresponding to
+as the inverse limit of the [finite](stacks:01WH) [étale](stacks:02GI) covers corresponding to
 their kernels. Their inverse limit is therefore [lisse](@definition-lisse-sheaves) over
 $\mathcal O_E$, and its rationalization is [lisse](@definition-lisse-sheaves) over $E$. Finally, this
 construction is inverse to the fibre functor.

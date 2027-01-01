@@ -6,13 +6,13 @@ order = 740
 +++
 The geometric computations with finite coefficients in
 Section [sec-Conventions-2] are stated on the [pro-étale site](@definition-small-pro-etale-site)
-and proved by calculations on the étale site. By
+and proved by calculations on the [étale site](stacks:021B). By
 Corollary [corollary-finite-tor-amplitude-under-comparison], Theorem [theorem-comparison-direct-images]
 with (2.10), and
 Proposition [proposition-comparison-etale-derived-category], the pro-étale and étale categories
 [$D^b_{\mathrm{ctf}}(-,A)$](@definition-constructible-sheaves), and the [localizing subcategories](@definition-localizing-subcategory) they generate, are identified compatibly with
-pullback, direct image and extension by zero. In particular
-$Rf_!=R\bar f_*\circ j_!$ is computed on the étale sites.
+pullback, direct image and [extension by zero](stacks:03S3). In particular
+$Rf_!=R\bar f_*\circ j_!$ is computed on the [étale sites](stacks:021B).
 Consequently, an adjunction between [$Rf_!$](@proposition-construction-independence-rf-shriek) and some functor $G$ on the étale
 categories $D^b_{\mathrm{ctf}}(-_{\acute{e}t},A)$ transfers to the pro-étale categories
 [$D^b_{\mathrm{ctf}}(-_{\mathrm{pro}\acute{e}t},A)$](@definition-constructible-sheaves). Indeed, the Hom groups agree by full faithfulness, and
@@ -22,10 +22,10 @@ By Proposition [proposition-comparison-etale-derived-category], the functor $f^!
 [$\Loc(D^b_{\mathrm{ctf}}(-,\mathbf Z/\ell^n\mathbf Z))$](@definition-localizing-subcategory) of Theorem [theorem-existence-exceptional-inverse-image]
 is the étale functor $f^!$ on $D(-_{\acute{e}t},\mathbf Z/\ell^n\mathbf Z)$ of
 Section [sec-Conventions-2], and it preserves [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves) by
-Theorem [theorem-f-shriek-finite-coefficients]. Hence, for $f:X\to Y$ smooth of pure
-relative dimension $d$, Proposition [proposition-exceptional-inverse-image-smooth-morphism](1) gives
+Theorem [theorem-f-shriek-finite-coefficients]. Hence, for $f:X\to Y$ [smooth](stacks:01V5) of pure
+[relative dimension](stacks:02NJ) $d$, Proposition [proposition-exceptional-inverse-image-smooth-morphism](1) gives
 the local form of $Rf_!\dashv f^!$: on an open $U\subset X$ with
-$f|_U=p_d\circ e$, where $e:U\to\mathbf A^d_Y$ is étale,
+$f|_U=p_d\circ e$, where $e:U\to\mathbf A^d_Y$ is [étale](stacks:02GI),
 
 $$
 f^!K|_U\simeq e^*p_{d}^*K(d)[2d],
@@ -66,9 +66,9 @@ pair is unique up to a unique isomorphism compatible with $\varepsilon$,
 we get $H\simeq f^!K$ compatibly with the counits. In Section [sec-ell-adic-coefficients-4] we use this gluing to realize
 the compatible counits with finite coefficients as a single map of towers.
 
-On a vector bundle, the choice of a local trivialization transports
+On a [vector bundle](stacks:062M), the choice of a local trivialization transports
 (9.11) to a trace map. These maps do not
 depend on the trivialization, so they glue to a global map. This is the
 model case of the orientation below, because deformation to the normal
-bundle will reduce the [dualizing complex](@definition-relative-dualizing-complex) of a smooth morphism to that of a
-vector bundle.
+bundle will reduce the [dualizing complex](@definition-relative-dualizing-complex) of a [smooth](stacks:01V5) morphism to that of a
+[vector bundle](stacks:062M).

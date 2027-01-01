@@ -10,7 +10,7 @@ such $W$ cover every object. Exactness and conservativity
 follow directly, and for colimits we need in addition that $W$ is
 quasi-compact.
 
-(1) Taking sections is left exact for any object of a site, since it
+(1) Taking sections is left exact for any object of a [site](stacks:00VH), since it
 preserves kernels. By [weak contractibility](@definition-weak-contractibility) every epimorphism of sheaves
 is surjective on sections over $W$, so the sections functor is also right
 exact. An exact functor carries acyclic complexes to acyclic complexes,
@@ -21,7 +21,7 @@ In particular $H^q(W,F)=0$ for $q>0$.
 argument. We first consider a direct sum $\bigoplus_iM_i$. The direct sum
 sheaf is the sheafification of the presheaf direct sum, so a section over
 $W$ is, locally on $W$, a finite sum of sections of the $M_i$. Since $W$
-is affine, hence quasi-compact as an object of the site, a finite
+is [affine](stacks:01HW), hence quasi-compact as an object of the [site](stacks:00VH), a finite
 covering suffices, and a single finite set of indices $i$ serves for all
 members of this covering. By the sheaf condition, the section is then a
 section of the corresponding finite subsum, and finite sums commute with
@@ -31,7 +31,7 @@ between direct sums, and evaluation preserves cokernels by (1). Hence it
 preserves all colimits.
 
 (3) Suppose that a sequence $F'\to F\to F''$ with composite zero becomes
-exact on all affine [weakly contractible](@definition-weak-contractibility) $W$. A local section of the
+exact on all [affine](stacks:01HW) [weakly contractible](@definition-weak-contractibility) $W$. A local section of the
 kernel of $F\to F''$ is, after restriction to a covering by such $W$,
 the image of a section of $F'$, because these objects cover every object.
 Hence it lies in the image sheaf, and the sequence is exact. Applied to

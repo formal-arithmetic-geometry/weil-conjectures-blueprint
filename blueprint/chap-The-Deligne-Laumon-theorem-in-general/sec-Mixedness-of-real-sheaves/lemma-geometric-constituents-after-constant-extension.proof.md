@@ -11,7 +11,7 @@ composition series to the required filtration.
 
 In detail, take a composition series for the [Weil representation](@definition-weil-representation). By
 Lemma [lemma-restriction-normal-subgroup], applied to the geometric
-fundamental group, which is normal in the Weil group, the geometric
+[fundamental group](stacks:0BNC), which is normal in the Weil group, the geometric
 restriction of each irreducible factor is semisimple. Frobenius
 permutes the finitely many geometric isotypic components of the
 factor, and we choose a lift $s$ of geometric Frobenius to the

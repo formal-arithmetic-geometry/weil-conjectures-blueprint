@@ -6,8 +6,8 @@ order = 1592
 lean = ["AlgebraicGeometry.Scheme.sheafH_constantZMod_of_isAffine_of_charP"]
 uses = ["definition-relative-picard-functor"]
 +++
-If $U$ is affine over an algebraically closed field $k$ of
-characteristic $p$, then, for the [classical](@definition-classical-pro-etale-sheaves) constant sheaf $\mathbf F_p$ and
+If $U$ is [affine](stacks:01HW) over an [algebraically closed](stacks:09GQ) field $k$ of
+characteristic $p$, then, for the [classical](@definition-classical-pro-etale-sheaves) [constant sheaf](stacks:093Q) $\mathbf F_p$ and
 $\varphi(a)=a^p$ on $\Gamma(U,\mathcal O_U)$, we have
 
 $$

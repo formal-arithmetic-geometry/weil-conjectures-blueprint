@@ -12,9 +12,9 @@ $x\times Y\times Z$ then identifies the sheaf on $Y\times Z$.
 Let $Z_0\subset Z$ be the set of points over which $\mathcal L$ is
 trivial on the fibre of $p:X\times Y\times Z\to Z$. It contains $z$.
 It is closed by Lemma [lemma-triviality-fibres](2) applied to
-$X\times Y$, which is proper and geometrically integral [Stacks, [05P3](https://stacks.math.columbia.edu/tag/05P3)].
+$X\times Y$, which is [proper](stacks:01W1) and geometrically [integral](stacks:01OK) [Stacks, [05P3](https://stacks.math.columbia.edu/tag/05P3)].
 It is open by Lemma [lemma-triviality-near-fibre]. Since $Z$ is
-connected, $Z_0=Z$. Now Lemma [lemma-triviality-near-fibre] gives
+[connected](stacks:004S), $Z_0=Z$. Now Lemma [lemma-triviality-near-fibre] gives
 an open cover of $Z$ over whose members $\mathcal L$ is trivial.
 
 Let $\pi:X\times Y\times Z\to Y\times Z$ be the projection and $\sigma$

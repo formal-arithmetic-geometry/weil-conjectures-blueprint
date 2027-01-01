@@ -6,7 +6,7 @@ order = 756
 lean = ["AlgebraicGeometry.Etale.dualizingComplexTwistShiftIso"]
 uses = ["definition-constructible-sheaves", "proposition-exceptional-inverse-image-smooth-morphism", "definition-compactification-refinement"]
 +++
-Let $f:X\to Y$ be smooth of pure relative dimension $d$. There is a
+Let $f:X\to Y$ be [smooth](stacks:01V5) of pure [relative dimension](stacks:02NJ) $d$. There is a
 canonical isomorphism
 
 $$

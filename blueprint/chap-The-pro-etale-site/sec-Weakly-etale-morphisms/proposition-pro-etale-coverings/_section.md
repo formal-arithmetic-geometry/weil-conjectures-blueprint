@@ -9,8 +9,8 @@ uses = ["definition-ind-etale-pro-etale-weakly", "definition-small-pro-etale-sit
 +++
 Let $U$ be an object of [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site).
 
-1. If $U$ is affine, every covering of $U$ can be refined by a finite
-   affine covering, whose disjoint union is affine and faithfully flat
+1. If $U$ is [affine](stacks:01HW), every covering of $U$ can be refined by a finite
+   [affine](stacks:01HW) covering, whose disjoint union is [affine](stacks:01HW) and [faithfully flat](stacks:0253)
    over $U$.
-2. Every étale covering and every Zariski covering of $U$ is a
+2. Every [étale](stacks:02GI) covering and every Zariski covering of $U$ is a
    [pro-étale covering](@definition-small-pro-etale-site).

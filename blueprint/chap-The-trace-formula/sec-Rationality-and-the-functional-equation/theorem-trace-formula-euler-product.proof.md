@@ -58,5 +58,5 @@ Each coefficient of $T$ receives only finitely many contributions, so
 we may regroup the sums. Exponentiating proves
 (12.7). Rationality holds because the cohomological product has finitely
 many factors, each a polynomial or the reciprocal of one, with value
-$1$ at zero. If $X_0$ is proper, compact and
+$1$ at zero. If $X_0$ is [proper](stacks:01W1), compact and
 ordinary cohomology agree.

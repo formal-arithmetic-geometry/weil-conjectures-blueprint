@@ -4,7 +4,7 @@ of = "lemma-detecting-irreducibility-finite-quotient"
 order = 1328
 +++
 Recall Burnside's theorem: an algebra of endomorphisms of a
-finite-dimensional vector space over an algebraically closed field that
+finite-dimensional vector space over an [algebraically closed](stacks:09GQ) field that
 acts irreducibly is the full endomorphism algebra. Absolute
 irreducibility thus means that the group spans the full matrix algebra. We
 detect spanning by a nonzero determinant of $n^2$ group elements. Such

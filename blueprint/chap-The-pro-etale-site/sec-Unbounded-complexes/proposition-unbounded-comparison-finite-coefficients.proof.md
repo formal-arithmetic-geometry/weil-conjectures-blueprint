@@ -14,8 +14,8 @@ $\tau_{<N}K\to K\to\tau_{\geq N}K$ for an integer $N$ chosen below.
 
 Full faithfulness of [$\nu_X^*$](@proposition-comparison-morphism-inverse-image) means that the unit
 $K\to R\nu_{X,*}\nu_X^*K$ is an isomorphism, and it suffices to check
-this on the maps $H^mR\Gamma(U,K)\to H^mR\Gamma(U,\nu_X^*K)$ for affine
-étale $U$ over $X$. We first reduce to bounded-below complexes. On the étale side, $\Gamma(U,-)$ has
+this on the maps $H^mR\Gamma(U,K)\to H^mR\Gamma(U,\nu_X^*K)$ for [affine](stacks:01HW)
+[étale](stacks:02GI) $U$ over $X$. We first reduce to bounded-below complexes. On the étale side, $\Gamma(U,-)$ has
 cohomological dimension at most $d$ on sheaves of $A$-modules, and by
 [Stacks, [07K7](https://stacks.math.columbia.edu/tag/07K7)] the group $H^mR\Gamma(U,K)$ depends only on
 $\tau_{\geq N}K$ as soon as $N\leq m-d$. On the pro-étale side, since

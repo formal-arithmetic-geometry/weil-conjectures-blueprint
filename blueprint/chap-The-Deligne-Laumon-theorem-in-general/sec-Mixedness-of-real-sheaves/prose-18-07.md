@@ -12,5 +12,5 @@ Corollary [corollary-curve-preserving-geometric-irreducibility], to
 prove that [real](@definition-real-sheaves) sheaves are [mixed](@definition-weights)
 (Theorem [theorem-real-constructible-sheaves-are-mixed]). In that
 proof, however, the filtrations with [pure](@definition-weights) quotients exist only after a constant
-extension and only on the pieces of a stratification, so the next two
+extension and only on the pieces of a [stratification](stacks:09Y1), so the next two
 lemmas recover [mixedness](@definition-weights) of the original sheaf.

@@ -6,11 +6,11 @@ order = 212
 +++
 Over a point, for $K=\mathcal O_E$ placed in degree $0$, the reductions
 are $K_n=\mathcal O_E/\pi_E^n$, and the lemma is the classical Nakayama
-lemma for the complete local ring $\mathcal O_E$. The hypothesis of
+lemma for the complete [local ring](stacks:07BI) $\mathcal O_E$. The hypothesis of
 completeness cannot be dropped, since $E\neq0$ but $E/\pi_E=0$.
 
 Let $K$ be [derived complete](@definition-derived-adic-completeness). Since $R\Gamma(X_{\mathrm{pro}\acute{e}t},-)$ is a right
-adjoint, it commutes with the derived limit, and therefore
+adjoint, it commutes with the [derived limit](stacks:08TC), and therefore
 
 $$
 R\Gamma(X_{\mathrm{pro}\acute{e}t},K)
@@ -18,15 +18,15 @@ R\Gamma(X_{\mathrm{pro}\acute{e}t},K)
 $$
 
 When the $K_n$ are [classical](@definition-classical-pro-etale-sheaves) bounded-below complexes, each term on the
-right can be computed on the étale site by
+right can be computed on the [étale site](stacks:021B) by
 Theorem [theorem-bounded-below-cohomology-comparison]. In this way
 we compute the cohomology of $K$ from its tower of reductions $(K_n)$.
 
 In Section [sec-Constructibility] we define constructible complexes over
-$\mathcal O_E$, and we show that for Noetherian $X$ they are exactly the
+$\mathcal O_E$, and we show that for [Noetherian](stacks:01OV) $X$ they are exactly the
 [derived complete](@definition-derived-adic-completeness) complexes $K$ whose reduction $K_1$ is constructible
 (Proposition [proposition-integral-constructibility-criterion]).
-[Derived complete](@definition-derived-adic-completeness) complexes can equally be studied over the constant sheaf
+[Derived complete](@definition-derived-adic-completeness) complexes can equally be studied over the [constant sheaf](stacks:093Q)
 with value the discrete ring $\mathcal O_E$
 (Lemma [lemma-integral-models](1)).
 

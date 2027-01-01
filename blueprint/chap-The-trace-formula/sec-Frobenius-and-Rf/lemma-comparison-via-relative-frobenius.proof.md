@@ -4,17 +4,17 @@ of = "lemma-comparison-via-relative-frobenius"
 order = 1001
 uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "definition-w-local-w-strictly-local", "proposition-w-local-components", "theorem-pro-etale-refinements-weakly-etale", "proposition-construction-independence-rf-shriek", "theorem-nagata-s-compactification-theorem"]
 +++
-The only geometric fact we use is that, since $r_m$ is a universal
-homeomorphism, pullback along it is an equivalence and its unit is an
+The only geometric fact we use is that, since $r_m$ is a [universal
+homeomorphism](stacks:04DD), pullback along it is an equivalence and its unit is an
 isomorphism. The rest is base change and composition of units, and each
 part uses the previous ones.
 
 *Proof of (1).* The identities $p_mr_m=\Phi_X^m$ and $f'_mr_m=f$
 hold by the definition of $r_m=(f,\Phi_X^m)$, since $f\Phi_X^m=\Phi_Y^mf$.
 The map $r_m$ is the geometric base change of the
-relative $q^m$-power Frobenius of $X_0/Y_0$. It is integral, radicial
-and surjective [Stacks, [0CCB](https://stacks.math.columbia.edu/tag/0CCB)], and finite because it is integral and of
-finite type. For affine $Y_0=\operatorname{Spec}R$ and
+relative $q^m$-power Frobenius of $X_0/Y_0$. It is [integral](stacks:01WH), [radicial](stacks:01S3)
+and surjective [Stacks, [0CCB](https://stacks.math.columbia.edu/tag/0CCB)], and [finite](stacks:01WH) because it is [integral](stacks:01WH) and [of
+finite type](stacks:01T1). For [affine](stacks:01HW) $Y_0=\operatorname{Spec}R$ and
 $X_0=\operatorname{Spec}S$, with $F$ the $q$-power Frobenius of $R$,
 it is given on coordinate rings by
 
@@ -27,7 +27,7 @@ By topological invariance for classical objects of [finite Tor amplitude](@defin
 is an equivalence, so the unit $\eta_{r_m}$ in the construction is
 an isomorphism. In the construction, the first arrow is [base change for compact supports](@proposition-composition-base-change-rf-shriek), and
 the last comes from the composition of [direct images with compact support](@proposition-construction-independence-rf-shriek), since $r_m$ is
-proper.
+[proper](stacks:01W1).
 Moreover, pasting the cartesian squares defining $X'_m$ and $X'_n$, we get the
 comparison for $m+n$, because the relative Frobenii compose and the unit of
 their composite is the composite of the units. Thus
@@ -46,7 +46,7 @@ from the displayed iteration identity and the naturality of $\theta$.
 *Proof of (3).* Both endomorphisms are a pullback map followed by
 $R\Gamma_c$ of the correspondence, so we must see that the pullback along
 $\Phi_Y^m$ on $R\Gamma_c(Y,L)$ becomes the pullback along $\Phi_X^m$
-on $R\Gamma_c(X,K)$. For a finite map $h$ we also write $h^*$ for the pullback
+on $R\Gamma_c(X,K)$. For a [finite](stacks:01WH) map $h$ we also write $h^*$ for the pullback
 map on [cohomology with compact support](@proposition-construction-independence-rf-shriek), defined by the unit of $h^*\dashv Rh_*$.
 Since base change is compatible with these units, the pullback along
 $\Phi_Y^m$, followed by the base change isomorphism,
@@ -60,7 +60,7 @@ intertwined.
 $y$. Since $\Phi_Y^m$ fixes $\bar y$, the fibre of $X'_m\to Y$ over
 $\bar y$ is again the fibre $X_{\bar y}$ of $f$, and $r_m$ restricts to
 a self-map of $X_{\bar y}$. For $f:\mathbf A^1\to s$ and $m=1$, for
-instance, $X'_1=\mathbf A^1$ and $r_1$ is $t\mapsto t^q$. In general, the base change of $r_m$ to this fibre is its $q^m$-power scheme Frobenius,
+instance, $X'_1=\mathbf A^1$ and $r_1$ is $t\mapsto t^q$. In general, the base change of $r_m$ to this fibre is its $q^m$-power [scheme](stacks:01IJ) Frobenius,
 and by [proper base change](@theorem-proper-base-change-classical-pro) its unit restricts to the unit on the fibre. Hence the same
 calculation identifies $\psi'_{m,\bar y}$ with the [Frobenius operator](@definition-frobenius-operator)
 on the [cohomology with compact support](@proposition-construction-independence-rf-shriek) of the fibre. Moreover, at a rational point $x$ of the fibre, the restricted correspondence $\psi_m|_{X_{\bar y}}$ has

@@ -12,7 +12,7 @@ to the normal cone.
 *Reductions.* We may assume that $W=C$, that $\Fix(c)=F_0$ and that
 the ideal inclusions hold on $C$. Indeed, by
 Remark [remark-reduction-connected-fixed-point-scheme], restricting $C$ to $W$
-and removing the other connected components of [$\Fix(c)$](@definition-correspondence) changes neither
+and removing the other [connected components](stacks:004S) of [$\Fix(c)$](@definition-correspondence) changes neither
 the [trace class](@definition-trace-class-local-terms) on $F_0$ nor $u_Z$ near $F_{0,Z}$.
 By Lemma [lemma-fixed-point-scheme-deformation], the common map
 $\Fix(c)\to X$ maps set-theoretically into $Z$. The same lemma shows
@@ -30,14 +30,14 @@ $$
 because Verdier's theorem on the zero section
 (Theorem [theorem-verdier-s-theorem-specialization-zero]) identifies the restriction of
 $\operatorname{Sp}_{X,Z}(K)$ to the zero section with the restriction
-of $K$ to $Z$, and invariance under the nilpotent thickening
+of $K$ to $Z$, and invariance under the nilpotent [thickening](stacks:04EX)
 $Z_{\mathrm{red}}\to Z$ passes from $Z$ to $Z_{\mathrm{red}}$.
 
 Next, consider the leg $\gamma_2$ of the [correspondence](@definition-correspondence) on the special
 fibre, along which we take ordinary pullback. It maps set-theoretically
 into the zero section by
 Lemma [lemma-normal-cones-contracting-ideals](2). Invariance under
-nilpotent thickenings therefore gives $\gamma_2^*\operatorname{Sp}_{X,Z}(K)=0$.
+nilpotent [thickenings](stacks:04EX) therefore gives $\gamma_2^*\operatorname{Sp}_{X,Z}(K)=0$.
 So the specialized morphism has zero source, and its trace is zero.
 
 Finally, we relate this trace to [$\operatorname{Tr}_c(u)$](@definition-trace-class-local-terms). The generic
@@ -68,7 +68,7 @@ Theorem [theorem-proper-pushforward-lefschetz-verdier] identifies its trace with
 To compare with $F_0$, note that the map $h_{F_0}$ is an isomorphism after reduction, because [$\Fix(c)$](@definition-correspondence) lies
 in $c_1^{-1}(Z)$ set-theoretically by
 Lemma [lemma-fixed-point-scheme-deformation]. This proves the displayed formula.
-If $F_0$ is proper, then so is $F_{0,Z}$, and pushing both sides forward to
+If $F_0$ is [proper](stacks:01W1), then so is $F_{0,Z}$, and pushing both sides forward to
 $\operatorname{Spec}k$ and composing with the trace map of
 Definition [definition-trace-class-local-terms] gives the equality of
 [local terms](@definition-trace-class-local-terms).

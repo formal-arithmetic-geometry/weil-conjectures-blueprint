@@ -3,7 +3,7 @@ kind = "proof"
 of = "proposition-sp-tower-geometric"
 order = 781
 +++
-We repeat the construction of Section [sec-The-trace-map-of-affine-space] in the topos of towers. The construction
+We repeat the construction of Section [sec-The-trace-map-of-affine-space] in the [topos](stacks:00XA) of towers. The construction
 has two parts: on a chart we write down an explicit adjunction, built from
 the trace of the projective line, and then we glue these local adjunctions
 over a finite cover. The gluing is done with pairs consisting of an object
@@ -18,7 +18,7 @@ projective line are single morphisms of towers. Moreover, the identities
 (9.9) are equalities of maps between
 sheaves of towers in degree zero, so they can be checked at each level.
 The construction of (9.10) then gives the adjunction for the
-projective line in $D(\operatorname{Tow})$, and extension by zero and the
+projective line in $D(\operatorname{Tow})$, and [extension by zero](stacks:03S3) and the
 étale adjunction give local adjunctions on charts.
 
 We glue the local adjunctions in $D(\operatorname{Tow})$, by induction on a

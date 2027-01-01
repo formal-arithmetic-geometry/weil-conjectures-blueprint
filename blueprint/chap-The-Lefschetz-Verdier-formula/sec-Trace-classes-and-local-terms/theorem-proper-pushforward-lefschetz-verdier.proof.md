@@ -9,11 +9,11 @@ $P_X=K\boxtimes\mathbb D_XK$, evaluation maps [$P_X$](@lemma-external-duality-tr
 [dualizing complex](@definition-verdier-dual-evaluation) on the diagonal, and [$c^!$](@theorem-existence-exceptional-inverse-image) moves the result to
 the [fixed locus](@definition-correspondence). We check that each step commutes with [pushforward](@definition-pushforward-correspondence). For the first two steps this means identifying the map adjoint to $u'$ with the
 pushforward of the map adjoint to $u$, and evaluation for $K'$ with the
-pushforward of evaluation for $K$. The third step needs more care. The squares $c'_ig=fc_i$ are only required to commute, so in general $\Fix(c)\ne C\times_{C'}\Fix(c')$, and we compare the two [fixed loci](@definition-correspondence) through an intermediate scheme.
+pushforward of evaluation for $K$. The third step needs more care. The squares $c'_ig=fc_i$ are only required to commute, so in general $\Fix(c)\ne C\times_{C'}\Fix(c')$, and we compare the two [fixed loci](@definition-correspondence) through an intermediate [scheme](stacks:01IJ).
 
 *Maps into $P$.* Put $P_Y=K'\boxtimes \mathbb D_YK'$, and
 let $\tau_f:Rf_*\omega_X\to\omega_Y$ be the counit.
-By the [Künneth formula](@proposition-ordinary-external-kunneth) for the proper map $f\times f$ and the exchange
+By the [Künneth formula](@proposition-ordinary-external-kunneth) for the [proper](stacks:01W1) map $f\times f$ and the exchange
 $\mathbb D_YRf_*\simeq Rf_*\mathbb D_X$ of [Verdier duality](@lemma-internal-adjunction-two-exchange-formulas), we obtain an isomorphism
 
 $$
@@ -47,7 +47,7 @@ R\Delta_{Y*}\tau_f\,R(f\times f)_*e_K,
 $$
 
 After restricting to the diagonal and taking tensor–Hom
-adjoints, this says that [Verdier duality](@lemma-internal-adjunction-two-exchange-formulas) for the proper map $f$ identifies
+adjoints, this says that [Verdier duality](@lemma-internal-adjunction-two-exchange-formulas) for the [proper](stacks:01W1) map $f$ identifies
 evaluation against $Rf_*K$ with the pushforward of evaluation against
 $K$, followed by $\tau_f$. This holds because that duality is defined
 by means of the counit $\tau_f$.
@@ -58,13 +58,13 @@ must see that passing from [$\Fix(c)$](@definition-correspondence) to [$\Fix(c')
 is the map $h_*$ of Definition [definition-pushforward-correspondence].
 Recall that the [fixed loci](@definition-correspondence) are the pullbacks of the diagonals,
 $\Fix(c)=C\times_{X\times X}X$ and $\Fix(c')=C'\times_{Y\times Y}Y$.
-To compare them, we factor $h$ through the fibre product $C\times_{C'}\Fix(c')$:
+To compare them, we factor $h$ through the [fibre product](stacks:01JP) $C\times_{C'}\Fix(c')$:
 
 $$
 \Fix(c)\xrightarrow{i'}C\times_{C'}\Fix(c')\xrightarrow{\pi}\Fix(c'),
 $$
 
-where the closed immersion $i'$ is the pullback of $X\to X\times_YX$ and $\pi$
+where the [closed immersion](stacks:01IO) $i'$ is the pullback of $X\to X\times_YX$ and $\pi$
 is the base change of $g$. We use [proper base change](@theorem-proper-base-change-classical-pro) for the
 square defining $C\times_{C'}\Fix(c')$, and the exceptional counit for $i'$.
 Since counits are compatible with composition, the integration map for $h$ is
@@ -85,7 +85,7 @@ $Rg_*\eta_{i_c}\,\eta_g=Ri_{c'*}\eta_h\,\eta_{i_{c'}}$, we obtain the
 first formula (compare
 [sga5, III, Theorem 4.4 and Corollary 4.7]).
 
-*The trace formula.* For proper $X$ and $C$, we push forward to the identity [correspondence](@definition-correspondence) on $s$, using
+*The trace formula.* For [proper](stacks:01W1) $X$ and $C$, we push forward to the identity [correspondence](@definition-correspondence) on $s$, using
 $f=a_X$ and $g=a_C$. Then the pushed [cohomological correspondence](@definition-correspondence) is [$T_c(u)$](@definition-action-correspondence).
 Indeed, for $g=a_C$ the map $\alpha$ is the pullback
 $R\Gamma(X,K)\to R\Gamma(C,c_2^*K)$ and $\beta$ is the counit of

@@ -33,8 +33,8 @@ under Frobenius, on which all graded pieces are [lisse](@definition-lisse-sheave
 $i:Z\to X$ be its closed complement. On $U$ the first case applies to
 $j^*G$. Since $G$ is [lisse](@definition-lisse-sheaves), $i^*(G^\vee)\simeq(i^*G)^\vee$, and $i^*G$ is a
 [mixed](@definition-weights) [lisse sheaf](@definition-lisse-sheaves) on $Z$, so $i^*(G^\vee)$ is [mixed](@definition-weights) by induction, of the
-negated weights. Extension by zero and direct image along a closed
-immersion are exact and do not change stalks, so they carry [mixed](@definition-weights)
+negated weights. [Extension by zero](stacks:03S3) and direct image along a [closed
+immersion](stacks:01IO) are exact and do not change stalks, so they carry [mixed](@definition-weights)
 filtrations to [mixed](@definition-weights) filtrations of the same weights, and the exact
 sequence
 
@@ -46,7 +46,7 @@ shows that $G^\vee$ is [mixed](@definition-weights), of the negated weights.
 
 Inverse images do not change weights, because the weight is normalized
 by the degree. Indeed, at a closed point of an inverse image the Frobenius is a
-positive power of the Frobenius at the image point, and the residue field
+positive power of the Frobenius at the image point, and the [residue field](stacks:07BI)
 degree is multiplied by the same integer. For shifts, $\mathcal H^i(K[r])=\mathcal H^{i+r}(K)$ is [mixed](@definition-weights) of weights
 at most $w+i+r$, which is the bound $w+r$ for $K[r]$.
 

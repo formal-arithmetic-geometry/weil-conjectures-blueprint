@@ -27,6 +27,6 @@ $$
 
 commutes. Here $c^!_{g,f}$ is the composition map of
 Proposition [proposition-composition-base-change-rf-shriek], and $c^*_{g,f}$ is the
-composition map for ordinary direct images. If $f$ is proper, $\eta_f$
+composition map for ordinary direct images. If $f$ is [proper](stacks:01W1), $\eta_f$
 is an isomorphism; under these isomorphisms the two composition maps
-agree whenever $f$ and $g$ are proper.
+agree whenever $f$ and $g$ are [proper](stacks:01W1).

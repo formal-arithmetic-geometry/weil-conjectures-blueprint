@@ -12,7 +12,7 @@ w=\operatorname{id}_X\times\pi,\qquad
 h'=f\times\operatorname{id}_{T'}.
 $$
 
-Direct image along a finite morphism is exact and commutes with pullback, and by the
+Direct image along a [finite](stacks:01WH) morphism is exact and commutes with pullback, and by the
 projection formula we have
 
 $$
@@ -27,5 +27,5 @@ $v_*$ of the [base change map](@definition-pro-etale-base-change-map) of
 Lemma [lemma-base-change-along-product-projection] for $h'$, hence it
 is an isomorphism.
 Moreover, this comparison is $\kappa_{M,Q}$, because under the adjunction
-$h^*\dashv Rh_*$ and the adjunctions for the finite maps, both correspond to
+$h^*\dashv Rh_*$ and the adjunctions for the [finite](stacks:01WH) maps, both correspond to
 the counit $\varepsilon_f\otimes^{\mathbf L}1$ that defines $\kappa_{M,Q}$.

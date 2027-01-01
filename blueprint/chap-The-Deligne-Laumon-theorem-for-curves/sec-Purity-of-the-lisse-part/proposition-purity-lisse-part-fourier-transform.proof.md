@@ -60,7 +60,7 @@ sheaf $H$, and it is irreducible by Lemma [lemma-simple-objects],
 so by Theorem [theorem-purity-real-sheaves-curves] it is
 [pure](@definition-weights) of some real weight. Removing the
 twist by [$\mathcal B_b$](@proposition-weights-under-usual-operations), we find that $M'$ is [pure](@definition-weights) of some weight $v$
-on that open. Since the open where $M'$ is [lisse](@definition-lisse-sheaves) is a smooth
-geometrically connected curve, the last assertion of
+on that open. Since the open where $M'$ is [lisse](@definition-lisse-sheaves) is a [smooth](stacks:01V5)
+[geometrically connected](stacks:0362) curve, the last assertion of
 Corollary [corollary-unramified-boundary-point] extends the [purity](@definition-weights) to
 all of it.

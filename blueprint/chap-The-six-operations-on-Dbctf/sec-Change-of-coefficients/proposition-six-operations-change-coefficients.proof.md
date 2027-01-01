@@ -15,7 +15,7 @@ Lemma [lemma-extension-scalars-preserves-dctf], and for [$f^!$](@theorem-existen
 (7.1). The compatibility with composition of morphisms, on the other hand, holds for $f^*$ by the coherence of the
 associativity isomorphisms for pullbacks. It holds for $Rf_*$ because
 adjoint transposes of composites are composites. For [$Rf_!$](@proposition-construction-independence-rf-shriek) the composition isomorphism is built from $R(qr)_*\simeq Rq_*Rr_*$ and the
-interchange of an open and a proper direct image. Since the interchange is a map out of an extension by zero, the claim follows from the case of $Rf_*$ and restriction to the open subscheme. Finally, for [$f^!$](@theorem-existence-exceptional-inverse-image) it was shown after
+interchange of an open and a proper direct image. Since the interchange is a map out of an [extension by zero](stacks:03S3), the claim follows from the case of $Rf_*$ and restriction to the [open subscheme](stacks:01IO). Finally, for [$f^!$](@theorem-existence-exceptional-inverse-image) it was shown after
 (7.1).
 
 For the units and counits, consider one of the three adjunctions

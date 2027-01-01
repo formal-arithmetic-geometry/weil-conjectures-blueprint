@@ -17,13 +17,13 @@ $$
 
 and $(1+2\omega)^2=-3$.
 The sheaf $h^*\mathcal L_\psi$ is [lisse](@definition-lisse-sheaves) of rank one. It is geometrically
-nontrivial, since the cover $u^3-u=x^2$ is geometrically irreducible.
+nontrivial, since the cover $u^3-u=x^2$ is [geometrically irreducible](stacks:0365).
 Hence its geometric coinvariants vanish, and $H^0_c=H^2_c=0$
 (Lemma [lemma-extreme-degrees-affine-curve]). The sum is therefore
 $-\operatorname{Tr}(F\mid H^1_c)$.
 
 To see that $H^1_c$ is a line, we use the running example. The cover
-$u^3-u=x^2$ is the affine part $Y_0$ of the elliptic curve
+$u^3-u=x^2$ is the [affine](stacks:01HW) part $Y_0$ of the elliptic curve
 $C_0\colon y^2=x^3-x$ of the introduction, with the coordinates renamed
 ($x^2=u^3-u$). It lies over $\mathbf A^1$ by $\pi(u,x)=x$. Since $\pi$ is
 the pullback along $h$ of the Artin–Schreier cover, $\pi_*E$ is the direct sum

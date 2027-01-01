@@ -23,7 +23,7 @@ inertia acts trivially.
 
 For the trivial character, we apply
 Lemma [lemma-restriction-normal-subgroup] to the geometric
-fundamental group, which is normal in the Weil group: the restriction
+[fundamental group](stacks:0BNC), which is normal in the Weil group: the restriction
 of $M$ to it is semisimple, and so a
 trivial geometric constituent gives nonzero geometric invariants.
 Since this space of invariants is Weil-stable, the irreducibility of

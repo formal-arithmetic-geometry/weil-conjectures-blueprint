@@ -4,8 +4,8 @@ kind = "hidden"
 title = "Comparison via relative Frobenius"
 order = 1000001
 +++
-Let $f_0:X_0\to Y_0$ be a morphism of separated schemes of finite
-type over $k_0$, write $f:X\to Y$ for its geometric base change, and
+Let $f_0:X_0\to Y_0$ be a morphism of [separated](stacks:01KK) [schemes](stacks:01IJ) [of finite
+type](stacks:01T1) over $k_0$, write $f:X\to Y$ for its geometric base change, and
 let $m\geq1$. Put
 
 $$

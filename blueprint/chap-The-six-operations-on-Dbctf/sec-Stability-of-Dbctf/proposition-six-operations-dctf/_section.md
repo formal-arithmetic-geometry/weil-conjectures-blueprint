@@ -8,8 +8,8 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 +++
 For every admissible $\Lambda\in\{A,\mathbf Z_\ell,\mathcal O_E,\mathbf Q_\ell,E,\overline{\mathbf Q}_\ell\}$, the
 operations $f^*$, $Rf_*$, [$Rf_!$](@proposition-construction-independence-rf-shriek), [$f^!$](@theorem-existence-exceptional-inverse-image), $\otimes^{\mathbf L}$ and
-$\cHom$ preserve [$D^b_{\mathrm{ctf}}(-,\Lambda)$](@definition-constructible-sheaves) for morphisms of schemes of finite
-type over $k$. Their adjunctions are the restrictions of the adjunctions
+$\cHom$ preserve [$D^b_{\mathrm{ctf}}(-,\Lambda)$](@definition-constructible-sheaves) for [morphisms of schemes](stacks:01IJ) [of finite
+type](stacks:01T1) over $k$. Their adjunctions are the restrictions of the adjunctions
 $f^*\dashv Rf_*$ and $-\otimes^{\mathbf L}K\dashv\cHom(K,-)$ on
 $D(-_{\mathrm{pro}\acute{e}t},\Lambda)$ or of the adjunction $Rf_!\dashv f^!$ on
 [$\Loc(D^b_{\mathrm{ctf}}(-,\Lambda))$](@definition-localizing-subcategory).

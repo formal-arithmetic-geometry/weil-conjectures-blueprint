@@ -10,10 +10,10 @@ cube](@theorem-theorem-cube), and to pull it back
 along maps $A\to A\times A\times A$ chosen so that the result is a
 relation between $[n+1]^*\mathcal L$, $[n]^*\mathcal L$ and
 $[n-1]^*\mathcal L$. The [theorem of the cube](@theorem-theorem-cube) applies because $A$ is
-geometrically integral (Lemma [lemma-abelian-variety-commutative]).
+geometrically [integral](stacks:01OK) (Lemma [lemma-abelian-variety-commutative]).
 
 Consider
-on $A\times A\times A$ the invertible sheaf
+on $A\times A\times A$ the [invertible sheaf](stacks:01CS)
 
 $$
 \mathcal M=m_{123}^*\mathcal L\otimes m_{12}^*\mathcal L^{-1}\otimes

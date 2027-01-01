@@ -4,15 +4,15 @@ of = "lemma-acyclicity-closed-fibre"
 order = 373
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "proposition-comparison-morphism-inverse-image", "definition-underived-base-change-map", "definition-torsion-sheaves", "theorem-gabber-affine-proper-base-change", "theorem-finite-etale-covers-proper-henselian", "lemma-finiteness-small-etale-topoi", "lemma-finite-morphisms", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-finite-direct-images", "lemma-finite-morphisms-cohomology"]
 +++
-We prove vanishing on affine charts by [Gabber's theorem](@theorem-gabber-affine-proper-base-change), deduce the case
+We prove vanishing on [affine](stacks:01HW) charts by [Gabber's theorem](@theorem-gabber-affine-proper-base-change), deduce the case
 $q\geq2$ by Mayer–Vietoris, and treat $q=1$ by lifting classes to finite
-torsors over $\mathbf P^1_R$, where injectivity of $I$ kills them.
+[torsors](stacks:03AH) over $\mathbf P^1_R$, where injectivity of $I$ kills them.
 
-*Step 1: affine opens.* Let $W=\operatorname{Spec}B$ be an affine open of
+*Step 1: [affine](stacks:01HW) opens.* Let $W=\operatorname{Spec}B$ be an [affine](stacks:01HW) open of
 $\mathbf P^1_R$ and set $J=\mathfrak mB$. We show that $I_0|_{W_0}$ has no
-cohomology in positive degrees. Since the pair $(B,J)$ need not be henselian, we pass
-to its henselization $(B^h,JB^h)$, for which $B^h/JB^h=B/J$. Moreover, $B^h$ is the
-filtered colimit of the étale $B$-algebras $B'$ equipped with
+cohomology in positive degrees. Since the pair $(B,J)$ need not be [henselian](stacks:04GF), we pass
+to its [henselization](stacks:04GQ) $(B^h,JB^h)$, for which $B^h/JB^h=B/J$. Moreover, $B^h$ is the
+filtered colimit of the [étale](stacks:02GI) $B$-algebras $B'$ equipped with
 $B'/JB'\simeq B/J$. Gabber's theorem (Theorem [theorem-gabber-affine-proper-base-change]) and continuity of étale
 cohomology give
 
@@ -25,10 +25,10 @@ $$
 
 Every group on the right vanishes for $q>0$, because the restriction of an
 injective sheaf to an étale object is injective: the restriction functor
-has an exact left adjoint, namely extension by zero in the localized site.
+has an exact left adjoint, namely [extension by zero](stacks:03S3) in the localized [site](stacks:00VH).
 
-*Step 2: degrees $q\geq2$.* The two standard affine charts
-$U,V\subset \mathbf P^1_R$ have affine intersection, so
+*Step 2: degrees $q\geq2$.* The two standard [affine](stacks:01HW) charts
+$U,V\subset \mathbf P^1_R$ have [affine](stacks:01HW) intersection, so
 (4.11) shows that the restriction of $I$
 to each of $U_0$, $V_0$ and $(U\cap V)_0$ has no cohomology in positive
 degrees. The Mayer–Vietoris sequence on $\mathbf P^1_\kappa$ therefore gives
@@ -57,8 +57,8 @@ H^1(\mathbf P^1_\kappa,P_0)
 H^1(\mathbf P^1_R,P)\simeq\bigoplus_a H^1(Y_a,\underline{M_a}).
 $$
 
-Each $Y_a$ is finite over $\mathbf P^1_R$, hence proper over $R$, so the
-comparison (4.8) for finite torsors
+Each $Y_a$ is [finite](stacks:01WH) over $\mathbf P^1_R$, hence [proper](stacks:01W1) over $R$, so the
+comparison (4.8) for finite [torsors](stacks:03AH)
 (Theorem [theorem-finite-etale-covers-proper-henselian])
 lifts $\zeta'$. This lift maps to zero in $H^1(\mathbf P^1_R,I)$ because
 $I$ is injective. Now the commutative square of restriction maps

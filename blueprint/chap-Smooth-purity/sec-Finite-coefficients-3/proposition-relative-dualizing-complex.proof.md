@@ -6,7 +6,7 @@ uses = ["definition-small-pro-etale-site", "definition-underived-base-change-map
 +++
 We define the isomorphism as a chain of three steps: restrict [$\omega_f$](@definition-relative-dualizing-complex) to
 the diagonal of $X\times_YX$, move the diagonal to the zero section of
-$T_{X/Y}$, and use the orientation of a vector bundle.
+$T_{X/Y}$, and use the orientation of a [vector bundle](stacks:062M).
 
 The projection $p_1$ is the base change of $f$ along $f$, so
 Proposition [proposition-exceptional-inverse-image-smooth-morphism](3) shows that
@@ -26,7 +26,7 @@ $$
 The second isomorphism is Lemma [lemma-section-normal-bundle] for the section
 $\Delta$ of $p_1$, and the third is the inverse of the
 isomorphism of Proposition [proposition-purity-vector-bundles]
-at the constant sheaf, applied to the vector bundle $T_{X/Y}$ over $X$.
-The last one holds because the pullback of a constant sheaf is constant.
+at the [constant sheaf](stacks:093Q), applied to the [vector bundle](stacks:062M) $T_{X/Y}$ over $X$.
+The last one holds because the pullback of a [constant sheaf](stacks:093Q) is constant.
 Since each step is attached to $f$ without choices, the composite is
 canonical.

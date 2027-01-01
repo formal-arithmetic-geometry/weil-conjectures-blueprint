@@ -4,4 +4,4 @@ kind = "hidden"
 title = "Direct image along an open immersion"
 order = 597001
 +++
-*Shared context.* Let $j:U\hookrightarrow X$ be a quasi-compact open immersion. Here $E/\mathbf Q_\ell$ is finite.
+*Shared context.* Let $j:U\hookrightarrow X$ be a [quasi-compact](stacks:01K3) [open immersion](stacks:01IO). Here $E/\mathbf Q_\ell$ is finite.

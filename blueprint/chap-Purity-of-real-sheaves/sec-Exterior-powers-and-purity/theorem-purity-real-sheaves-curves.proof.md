@@ -12,7 +12,7 @@ eigenvalues of the group by its own [determinant weight](@definition-determinant
 argument applied to the dual gives the reverse bound.
 
 Let $\mathcal G$ be an $\iota$-[real](@definition-real-sheaves) [lisse](@definition-lisse-sheaves) [Weil sheaf](@definition-weil-structure) on the curve. We
-first prove the assertion when the curve is affine. There, replacing
+first prove the assertion when the curve is [affine](stacks:01HW). There, replacing
 $\mathcal G$ by its semisimplification changes neither its local characteristic
 polynomials nor its irreducible constituents, and it keeps the sheaf
 [real](@definition-real-sheaves), so we may assume that $\mathcal G$ is semisimple and write
@@ -71,17 +71,17 @@ summand $\mathcal G_i^\vee$, we get
 $|\iota(\alpha^{-1})|^2\le q_x^{-\gamma_i}$, and hence
 $|\iota(\alpha)|^2=q_x^{\gamma_i}$. Since every
 irreducible constituent of $\mathcal G$ is a summand of exactly one
-$\mathcal G_i$, this proves the theorem on an affine curve.
+$\mathcal G_i$, this proves the theorem on an [affine](stacks:01HW) curve.
 
-On an arbitrary curve we restrict to an affine neighbourhood of a
+On an arbitrary curve we restrict to an [affine](stacks:01HW) neighbourhood of a
 given closed point $x$, which suffices because purity is a condition at
 each closed point. It remains to check that the restriction changes neither the
 constituents nor their [determinant weights](@definition-determinant-weight).
-The neighbourhood is a nonempty open subscheme of a smooth geometrically
-integral curve, so it is geometrically connected, and restriction to it preserves
-irreducibility. Indeed, a connected finite étale cover of a normal connected
-curve is integral, and hence remains connected after restriction to a dense
-open. So the maps of geometric and of arithmetic fundamental groups are
+The neighbourhood is a nonempty [open subscheme](stacks:01IO) of a [smooth](stacks:01V5) geometrically
+integral curve, so it is [geometrically connected](stacks:0362), and restriction to it preserves
+irreducibility. Indeed, a [connected](stacks:004S) [finite](stacks:01WH) [étale](stacks:02GI) cover of a [normal](stacks:033I) [connected](stacks:004S)
+curve is [integral](stacks:01OK), and hence remains [connected](stacks:004S) after restriction to a dense
+open. So the maps of geometric and of arithmetic [fundamental groups](stacks:0BNC) are
 surjective, and since restriction preserves the degree map, the map of Weil groups
 is surjective too. Hence a subspace of the fibre is stable on the open
 if and only if it is stable on the curve.

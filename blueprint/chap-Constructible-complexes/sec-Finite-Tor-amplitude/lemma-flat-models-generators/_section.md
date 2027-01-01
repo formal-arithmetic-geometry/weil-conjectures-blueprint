@@ -8,7 +8,7 @@ uses = ["definition-small-pro-etale-site", "proposition-comparison-morphism-inve
 +++
 Every $C\in D^b_{\mathrm{ctf}}(X,A)$ on [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site) is represented by a bounded complex of
 flat [constructible](@definition-constructible-sheaves) $A$-sheaves. A flat [constructible sheaf](@definition-constructible-sheaves) has a finite
-stratification on whose strata it is locally of the form $\underline M$ with
+[stratification](stacks:09Y1) on whose strata it is locally of the form $\underline M$ with
 $M$ a finite projective $A$-module. Consequently, [$D^b_{\mathrm{ctf}}(X,A)$](@definition-constructible-sheaves) is generated,
 using
 shifts, finite extensions and direct summands, by sheaves $a_!L$, where

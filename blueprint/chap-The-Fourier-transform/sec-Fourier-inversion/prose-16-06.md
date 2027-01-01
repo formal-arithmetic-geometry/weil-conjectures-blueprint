@@ -18,7 +18,7 @@ $\operatorname{FT}_\psi(E[1])=\delta_0(-1)$, whereas without the shift the
 perverse sheaf $E[1]$ would go to $\delta_0(-1)[-1]$, which is not
 perverse.
 
-We work with a vector bundle $V\to S$ rather than the line alone,
+We work with a [vector bundle](stacks:062M) $V\to S$ rather than the line alone,
 because the proofs move along the base. For instance, the [stalk formula](@proposition-base-change-fourier-inversion) is base change
 to a point of the dual bundle, and [Fourier inversion](@proposition-fourier-inversion) is a computation on
 $V\times_SV^\vee\times_SV$, which reduces, fibre by fibre, to
@@ -28,8 +28,8 @@ Propositions [proposition-base-change-fourier-inversion]
 and [proposition-fourier-inversion], while the preservation of the heart is
 Proposition [proposition-fourier-transform-perverse-heart].
 
-Let $S$ be a scheme of finite type over $k_0$ or over $k$, let $V\to S$ be a vector
-bundle of rank $r$, and let $V^\vee$ be its dual bundle. Write
+Let $S$ be a [scheme](stacks:01IJ) [of finite type](stacks:01T1) over $k_0$ or over $k$, let $V\to S$ be a [vector
+bundle](stacks:062M) of rank $r$, and let $V^\vee$ be its dual bundle. Write
 $p_1,p_2$ for the projections of $V\times_SV^\vee$, and set
 
 $$

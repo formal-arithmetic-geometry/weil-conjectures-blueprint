@@ -4,7 +4,7 @@ of = "lemma-uniform-ext-bound"
 order = 448
 uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "definition-w-local-w-strictly-local", "proposition-w-local-components", "lemma-extremally-disconnected-covers", "proposition-splitting-ind-etale-covers", "theorem-existence-contractible-covers", "theorem-pro-etale-refinements-weakly-etale", "proposition-pro-etale-affines-form-basis", "definition-weak-contractibility", "proposition-left-completeness", "corollary-continuity-cohomology", "proposition-comparison-morphism-inverse-image", "theorem-classical-sheaves-essential-image", "theorem-bounded-below-cohomology-comparison", "proposition-comparison-immersions", "proposition-locally-constant-sheaves-finite-presentation", "lemma-comparison-completed-coefficients", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "definition-constructible-sheaves", "lemma-flat-models-generators", "lemma-constructible-sheaves", "lemma-integral-models", "lemma-cohomology-modules-underlying-abelian", "definition-underived-base-change-map", "definition-derived-base-change-map", "definition-torsion-sheaves", "lemma-acyclic-resolutions", "theorem-cohomology-curves", "lemma-finiteness-small-etale-topoi", "proposition-proper-base-change-projective-line", "theorem-proper-base-change-classical-pro", "proposition-comparison-etale-derived-category", "lemma-structure-integral-constructible-complexes", "lemma-extension-scalars-preserves-dctf", "proposition-sp-unique-adjoint", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "proposition-compactifying-union-two-opens", "lemma-affine-covers-dense-intersection", "definition-relative-picard-functor", "lemma-finite-direct-images", "lemma-finite-morphisms-cohomology"]
 +++
-We reduce to extensions by zero of [lisse sheaves](@definition-lisse-sheaves) on strata, prove the bound
+We reduce to [extensions by zero](stacks:03S3) of [lisse sheaves](@definition-lisse-sheaves) on strata, prove the bound
 for $\Lambda=E$ by choosing [lattices](@definition-lattice), applying
 Lemma [lemma-ext-bound-lattices] and inverting $\pi_E$, and reduce
 $\Lambda=\overline{\mathbf Q}_\ell$ to finite extensions of $E$.
@@ -30,7 +30,7 @@ $d=\operatorname{cd}_\ell(j)+\operatorname{cd}_\ell(S)+2$ works.
 
 *Lattices.* First take $\Lambda=E$. Since torsion arguments need
 integral structures, we choose [lattices](@definition-lattice). After refining the
-stratifications (Lemma [lemma-lattices-after-finite-stratification]),
+[stratifications](stacks:09Y1) (Lemma [lemma-lattices-after-finite-stratification]),
 $L$ and $M$ contain [lisse](@definition-lisse-sheaves) $\mathcal O_E$-[lattices](@definition-lattice) $L_0$ and $M_0$.
 Refining is harmless, because it replaces $a_!L$ and $b_!M$ by finite extensions of sheaves of the same form, and the first step handles finite extensions.
 Moreover, the refinement of the source stratum depends only on $L$, and that of the

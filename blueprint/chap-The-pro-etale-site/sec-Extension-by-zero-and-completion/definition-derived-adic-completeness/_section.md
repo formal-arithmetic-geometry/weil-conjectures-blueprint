@@ -6,7 +6,7 @@ order = 208
 lean = ["AlgebraicGeometry.ProEtale.IsDerivedComplete"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local"]
 +++
-Let $E/\mathbf Q_\ell$ be finite, with uniformizer $\pi_E$, and let
+Let $E/\mathbf Q_\ell$ be finite, with [uniformizer](stacks:09DZ) $\pi_E$, and let
 $\mathcal O_{E,X}=p_X^*\underline{\mathcal O_E}$ and
 $(\mathcal O_E/\pi_E^n)_X$ be the integral and finite coefficient
 sheaves of Section [sec-Coefficient-rings]. A complex $K\in D(X_{\mathrm{pro}\acute{e}t},\mathcal O_E)$ is

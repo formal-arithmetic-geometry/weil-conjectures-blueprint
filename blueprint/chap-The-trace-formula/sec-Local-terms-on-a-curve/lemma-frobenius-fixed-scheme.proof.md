@@ -3,14 +3,14 @@ kind = "proof"
 of = "lemma-frobenius-fixed-scheme"
 order = 961
 +++
-We reduce to a closed subscheme of affine space, where the equations
+We reduce to a [closed subscheme](stacks:01IO) of affine space, where the equations
 $t^{q^m}=t$ have simple roots.
 
 For every open $U_0\subset X_0$ the restriction to
 $U=U_0\times_{k_0}k$ of the [fixed scheme](@definition-correspondence) of $\Phi_X^m$ is the [fixed scheme](@definition-correspondence) of
 $\Phi_U^m$, because $\Phi_X$ is the base change of a morphism of $X_0$ and so
-maps $U$ into itself. As $X_0$ is quasi-compact, we may therefore assume that $X_0$
-is a closed subscheme of $\mathbf A^r_{\mathbf F_q}$, with coordinates
+maps $U$ into itself. As $X_0$ is [quasi-compact](stacks:005A), we may therefore assume that $X_0$
+is a [closed subscheme](stacks:01IO) of $\mathbf A^r_{\mathbf F_q}$, with coordinates
 $t_1,\ldots,t_r$.
 
 In this case the [fixed scheme](@definition-correspondence) is the pullback of the diagonal along the graph.
@@ -21,5 +21,5 @@ $t^{q^m}-t$ is separable, so the algebra $k[t_1,\ldots,t_r]/(t_i^{q^m}-t_i)_i$
 is a product of copies of $k$ indexed by $\mathbf F_{q^m}^r$. Its quotient by
 the defining equations of $X_0$ retains exactly the factors at the rational
 solutions of those equations, as asserted. In particular the [fixed scheme](@definition-correspondence) is
-a closed subscheme of a finite étale $k$-scheme, hence étale. The argument
-uses only the equations of $X_0$, so $X_0$ need not be reduced.
+a [closed subscheme](stacks:01IO) of a [finite](stacks:01WH) [étale](stacks:02GI) $k$-[scheme](stacks:01IJ), hence [étale](stacks:02GI). The argument
+uses only the equations of $X_0$, so $X_0$ need not be [reduced](stacks:01J0).

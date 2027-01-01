@@ -14,7 +14,7 @@ Y' @>{g}>> Y,
 \end{CD}
 $$
 
-with $f$ smooth of pure relative dimension $d$, and a map $A\to B$ of
+with $f$ [smooth](stacks:01V5) of pure [relative dimension](stacks:02NJ) $d$, and a map $A\to B$ of
 finite commutative rings killed by a power of $\ell$. A subscript $B$
 denotes extension of scalars, as in
 Definition [definition-sp-scalar-extension].
@@ -51,18 +51,18 @@ $$
 
 Both identities say that two ways of passing from $(A,Y)$ to $(B,Y')$
 give the same map: changing coefficients first and then base, or the other
-way round. We prove the first by splitting [$Rf_!$](@proposition-construction-independence-rf-shriek) into an open and a proper
+way round. We prove the first by splitting [$Rf_!$](@proposition-construction-independence-rf-shriek) into an open and a [proper](stacks:01W1)
 part, and deduce the second from the first by transposition.
 
 To prove (9.22), choose a compactification
 $f=\bar f\circ j$ and pull it back to $Y'$. Since $b$ and $\beta$ for $f$
 are the composites of those for $j$ and for $\bar f$, it suffices to treat
-these two cases. For the open immersion $j$, extension by zero commutes
+these two cases. For the [open immersion](stacks:01IO) $j$, [extension by zero](stacks:03S3) commutes
 with pullback and with [extension of scalars](@definition-sp-scalar-extension), and both sides of
-(9.22) are this identification. For the proper map $\bar f$, both $b^{\bar f}$ and [proper base change](@theorem-proper-base-change-classical-pro) are
+(9.22) are this identification. For the [proper](stacks:01W1) map $\bar f$, both $b^{\bar f}$ and [proper base change](@theorem-proper-base-change-classical-pro) are
 transposes of the counit of $L\bar f^*\dashv R\bar f_*$, the first after
-[extension of scalars](@definition-sp-scalar-extension) and the second after pullback; here we work on the derived
-categories of sheaves of $A$-modules on the [pro-étale sites](@definition-small-pro-etale-site). Therefore
+[extension of scalars](@definition-sp-scalar-extension) and the second after pullback; here we work on the [derived
+categories](stacks:05RU) of sheaves of $A$-modules on the [pro-étale sites](@definition-small-pro-etale-site). Therefore
 both sides of (9.22) transpose to the
 pulled-back counit with scalars extended.
 
@@ -82,7 +82,7 @@ single map of towers. Its levels are linked by the change-of-coefficients
 maps along $\mathcal O_E/\ell^{n+1}\to\mathcal O_E/\ell^n$.
 
 Let $E/\mathbf Q_\ell$ be a finite extension and work in the category of
-towers of (9.18). Extension by zero and proper
+towers of (9.18). [Extension by zero](stacks:03S3) and proper
 base change define $\beta_{f,\bullet}:g^*Rf_{!,\bullet}\to Rf'_{!,\bullet}g'^*$,
 and transposing $g^*(\varepsilon_{f,\bullet})\circ\beta_{f,\bullet}^{-1}$
 under the adjunction on towers for $f'$ defines
@@ -103,9 +103,9 @@ are normalized.
 The functors $\operatorname{red}$ of Lemma [lemma-sp-tower-adjunction-foundation]
 carry the maps over $\mathcal O_E$ (base change, composition, counits and
 transposes) to the maps on towers. We check this in steps. First, the functor
-[$\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) is a derived pullback of ringed topoi, so it
+[$\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) is a derived pullback of [ringed topoi](stacks:01D3), so it
 commutes with $g^*$ by associativity of derived pullbacks, and it commutes
-with extension by zero because the right adjoints commute. Next, for proper
+with [extension by zero](stacks:03S3) because the right adjoints commute. Next, for [proper](stacks:01W1)
 $\bar f$, the comparison
 $\operatorname{red}_YR\bar f_*M\to R\bar f_{*,\bullet}\operatorname{red}_XM$ is the
 transpose of [$\operatorname{red}_X$](@lemma-sp-tower-adjunction-foundation) of the counit of $\bar f^*\dashv R\bar f_*$,
@@ -122,7 +122,7 @@ $\bar f^*\dashv R\bar f_*$ over $\mathcal O_E$ to the unit and counit on towers.
 Since the base change and composition isomorphisms of
 Proposition [proposition-composition-base-change-rf-shriek] are composites
 of such units and counits and of the identifications of pullbacks and of
-extensions by zero, [$\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries them, with coefficients
+[extensions by zero](stacks:03S3), [$\operatorname{red}$](@lemma-sp-tower-adjunction-foundation) carries them, with coefficients
 $\mathcal O_E$, to $\beta_{f,\bullet}$ and to the corresponding composition
 isomorphisms on towers. For the counit, the adjunction of
 Proposition [proposition-sp-integral-adjunction] is transported from the
@@ -166,7 +166,7 @@ $\overline{\mathbf Q}_\ell$ itself, on which $f^*$, [$Rf_!$](@proposition-constr
 the exceptional base change map is the one of
 Definition [definition-exceptional-base-change-map] for these functors. No colimit over finite
 extensions of $\mathbf Q_\ell$ and no compatibility between them is needed. That it
-is an isomorphism for smooth $f$ follows from
+is an isomorphism for [smooth](stacks:01V5) $f$ follows from
 Proposition [proposition-compatibility-purity-base-change] below, whose proof over $\overline{\mathbf Q}_\ell$ does not
 use it: with the sources identified, the map is $\gamma_{f'}(g^*K)\circ\bigl(g'^*\gamma_f(K)\bigr)^{-1}$, a composite of isomorphisms.
 
@@ -182,7 +182,7 @@ towers, which is $e_{f,\bullet}(\operatorname{red}_YK)$. Hence the map of
 the definition is $R\varprojlim$ of $e_{f,\bullet}(\operatorname{red}_YK)$,
 that is, (9.24). For $E$ we argue in
 the same way, with extension of scalars along $\mathcal O_E\to E$ in place of [$\operatorname{red}$](@lemma-sp-tower-adjunction-foundation). Indeed, extension of scalars commutes
-with $g^*$, extension by zero and $R\bar f_*$ through the
+with $g^*$, [extension by zero](stacks:03S3) and $R\bar f_*$ through the
 change-of-coefficients maps of
 Definition [definition-change-of-coefficients-maps], and by
 Proposition [proposition-six-operations-change-coefficients] it carries the
@@ -197,4 +197,4 @@ With the [exceptional base change map](@definition-exceptional-base-change-map) 
 admissible coefficient ring, we can state that [$\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) commutes with it.
 For $g$ the inclusion of a closed point $y$ of $Y$, this says that
 [$\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) restricts on the fibre $X_y$ to the isomorphism [$\gamma$](@theorem-smooth-purity-all-admissible-coefficients) of the
-smooth $\kappa(y)$-scheme $X_y$.
+[smooth](stacks:01V5) $\kappa(y)$-[scheme](stacks:01IJ) $X_y$.

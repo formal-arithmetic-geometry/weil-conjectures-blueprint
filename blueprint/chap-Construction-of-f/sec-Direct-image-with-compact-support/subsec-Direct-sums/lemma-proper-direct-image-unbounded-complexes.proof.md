@@ -5,7 +5,7 @@ order = 488
 uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "definition-w-local-w-strictly-local", "proposition-splitting-ind-etale-covers", "theorem-existence-contractible-covers", "theorem-pro-etale-refinements-weakly-etale", "proposition-pro-etale-affines-form-basis", "lemma-w-contractible-affines-projective", "definition-weak-contractibility", "proposition-exact-products", "proposition-left-completeness", "definition-lisse-sheaves", "proposition-ind-constructible-sheaves", "corollary-ambient-ind-derived", "lemma-uniform-bound-proper-direct-image", "definition-compactification-refinement"]
 +++
 For bounded below $K$ everything is read off from the hypercohomology
-spectral sequence, which has only $2d+2$ nonzero columns. A general $K$, in turn, is the derived limit of its truncations $\tau_{\geq-n}K$, and the
+spectral sequence, which has only $2d+2$ nonzero columns. A general $K$, in turn, is the [derived limit](stacks:08TC) of its truncations $\tau_{\geq-n}K$, and the
 column bound shows that in each fixed degree the tower of direct images
 is eventually constant. The window (5.6) and the
 preservation of direct sums follow from this.

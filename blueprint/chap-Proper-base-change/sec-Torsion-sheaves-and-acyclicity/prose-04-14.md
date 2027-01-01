@@ -13,8 +13,8 @@ limits and detect isomorphisms, so the equivalence reduces to the case
 of abelian groups.
 
 [Torsion](@definition-torsion-sheaves) is a local condition on sections: every section is killed by an
-integer after passing to an étale covering. However, the integer may vary
+integer after passing to an [étale](stacks:02GI) covering. However, the integer may vary
 between members of the covering. For example, the
-constant sheaf $\mathbf Q/\mathbf Z$ on a nonempty scheme is [torsion](@definition-torsion-sheaves), but on the
-disjoint union of countably many copies of the scheme its sections
+[constant sheaf](stacks:093Q) $\mathbf Q/\mathbf Z$ on a nonempty [scheme](stacks:01IJ) is [torsion](@definition-torsion-sheaves), but on the
+disjoint union of countably many copies of the [scheme](stacks:01IJ) its sections
 include $(1/2^n)_{n\geq1}$, which has infinite order.

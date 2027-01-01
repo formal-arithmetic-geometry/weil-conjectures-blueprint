@@ -4,8 +4,8 @@ kind = "hidden"
 title = "Field coefficients (6)"
 order = 272
 +++
-**Exercises.** (1) Compute the stalks of $a_!L$ for a locally
-closed immersion $a$ and a [lisse](@definition-lisse-sheaves) $L$. (2) For $K=\Lambda_X[1]$, in
+**Exercises.** (1) Compute the stalks of $a_!L$ for a [locally
+closed immersion](stacks:01IO) $a$ and a [lisse](@definition-lisse-sheaves) $L$. (2) For $K=\Lambda_X[1]$, in
 which degree is the nonzero cohomology sheaf? (3) Show that
 $j_!\Lambda_{\mathbf G_m}$ has no nonzero global sections on
 $\mathbf A^1_k$.

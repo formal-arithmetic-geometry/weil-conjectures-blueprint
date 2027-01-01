@@ -17,7 +17,7 @@ raises the weight read off from their growth by one.
 
 In this section $S=\operatorname{Spec}k_0$ and
 $V=\mathbf A^r_{k_0}$.
-For a [Weil complex](@definition-weil-structure) $K$ on a $k_0$-scheme $X_0$, we write $t_{K,n}(x)$
+For a [Weil complex](@definition-weil-structure) $K$ on a $k_0$-[scheme](stacks:01IJ) $X_0$, we write $t_{K,n}(x)$
 for the alternating sum of the Frobenius traces at
 $x\in X_0(\mathbf F_{q^n})$, as in Definition [definition-growth-squared-traces].
 With this notation, the dictionary (Proposition [proposition-function-sheaf-dictionary])

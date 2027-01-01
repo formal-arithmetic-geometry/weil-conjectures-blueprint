@@ -25,10 +25,10 @@ There is one endomorphism $\phi$ of the pullback of $N$ to
 $Z\times\mathbf A^1$ whose fibre at $a$ is $\phi_a$.  To construct it,
 we apply the base change map for pullback along $h:X\times\mathbf A^1\to X$
 and then invert the base change map for the projection to $X$, which is
-smooth; by flat base change, the deformation of
+[smooth](stacks:01V5); by flat base change, the deformation of
 $X\times\mathbf A^1$ is $\mathcal D_ZX\times\mathbf A^1$.  The restrictions of $h$ and
 of the projection to $Z\times\mathbf A^1$ induce the same map to $Z$ on
-reduced schemes, so invariance under nilpotent thickenings identifies
+[reduced](stacks:01J0) [schemes](stacks:01IJ), so invariance under nilpotent [thickenings](stacks:04EX) identifies
 $h_Z^*N$ with $\operatorname{pr}_Z^*N$, naturally in $N$, and we may
 view the family as an endomorphism of a
 single pullback.  By compatibility with composition, its fibres are the
@@ -37,8 +37,8 @@ endomorphisms $\phi_a$ constructed above.
 The family $\phi$ is constant; this is the
 algebraic form of homotopy invariance.
 Since $Z_{\mathrm{red}}$ is a point, invariance under nilpotent
-thickenings identifies $D^b_c(Z_{\acute et},A)$ with the bounded derived
-category of finite $A$-modules.  Pullback along the projection
+[thickenings](stacks:04EX) identifies $D^b_c(Z_{\acute et},A)$ with the [bounded derived
+category](stacks:05RU) of finite $A$-modules.  Pullback along the projection
 $p:Z\times\mathbf A^1\to Z$ is fully faithful on this category.
 Indeed, the calculation for the affine line and the hypercohomology
 spectral sequence show that $R\Gamma(\mathbf A^1,p^*B)=B$ for every such
@@ -50,7 +50,7 @@ $\phi_0=\operatorname{id}_N$.
 Because $h_0$ factors through $Z$, we can also express $\phi_0$ in
 terms of $\tau_{X,Z}(M_X)$.  Let
 $\alpha:M_Z\to N$ be the restriction of the unit of nearby cycles for
-the constant sheaf on $\mathcal D_ZX$.  By naturality, and since $h_0$
+the [constant sheaf](stacks:093Q) on $\mathcal D_ZX$.  By naturality, and since $h_0$
 factors as $X\to Z\hookrightarrow X$, we get
 
 $$

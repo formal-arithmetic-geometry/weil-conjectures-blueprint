@@ -6,7 +6,7 @@ order = 415
 +++
 The natural map $g^*M\to\hat g^*M$ is the completion map of $g^*M$, since
 $g^*$ commutes with the reductions. For [constructible](@definition-constructible-sheaves) $M$ the completion
-does nothing. Indeed, let $Y$ and $Y'$ be of finite type over
+does nothing. Indeed, let $Y$ and $Y'$ be [of finite type](stacks:01T1) over
 $k$ and $M\in D^b_{\mathrm{ctf}}(Y,\mathcal O_E)$. Then $g^*M$ lies in
 [$\Dbc(Y',\mathcal O_E)$](@definition-constructible-sheaves) by Lemma [lemma-integral-models](3), hence it is
 [derived complete](@definition-derived-adic-completeness) by

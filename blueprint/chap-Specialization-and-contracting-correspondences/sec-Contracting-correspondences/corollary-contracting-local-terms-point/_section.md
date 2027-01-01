@@ -6,8 +6,8 @@ order = 1715
 lean = ["AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.localTerm_traceClass_eq_integral_of_isContractingAt", "AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.localTerm_traceClass_ofGraph_eq_trace_of_isContractingAt"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves", "lemma-integral-models", "proposition-proper-direct-image-constructible-complexes", "lemma-inverse-image-tensor-product", "proposition-composition-base-change-rf-shriek", "theorem-f-shriek-ell-adic-coefficients", "proposition-six-operations-dctf", "proposition-sp-unique-adjoint", "definition-categorical-trace", "definition-correspondence", "definition-trace-class-local-terms", "definition-frobenius-correspondences-their-operators", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-passing-schematic-closure", "proposition-compactifying-union-two-opens", "lemma-affine-covers-dense-intersection"]
 +++
-Let $y\in X(k)$, and suppose that $c_1^{-1}(y)$ is a single reduced point
-$z$, with $c_2(z)=y$. Suppose that $F_0=\{z\}$ is an isolated reduced
+Let $y\in X(k)$, and suppose that $c_1^{-1}(y)$ is a single [reduced](stacks:01J0) point
+$z$, with $c_2(z)=y$. Suppose that $F_0=\{z\}$ is an isolated [reduced](stacks:01J0)
 component of [$\Fix(c)$](@definition-correspondence), open and closed, and that on a neighbourhood of $F_0$
 the ideal $I_y$ satisfies
 

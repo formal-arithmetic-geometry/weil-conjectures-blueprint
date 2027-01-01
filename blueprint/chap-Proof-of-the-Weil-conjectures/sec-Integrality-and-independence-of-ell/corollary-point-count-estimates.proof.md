@@ -4,7 +4,7 @@ of = "corollary-point-count-estimates"
 order = 1398
 uses = ["theorem-trace-isomorphism-top-degree", "theorem-poincare-duality-frobenius", "theorem-trace-formula-euler-product", "corollary-point-counting-zeta-function", "corollary-purity-cohomology-smooth-proper-variety", "lemma-hankel-rank-rationality", "theorem-weil-conjectures-smooth-proper-schemes"]
 +++
-Since $X_0$ is proper, the point-counting formula of
+Since $X_0$ is [proper](stacks:01W1), the point-counting formula of
 Corollary [corollary-point-counting-zeta-function] reads
 
 $$

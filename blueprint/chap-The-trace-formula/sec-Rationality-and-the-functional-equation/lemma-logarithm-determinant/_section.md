@@ -16,7 +16,7 @@ $$
 \tag{12.5}
 $$
 
-For an endomorphism $v$ of a perfect complex $P$ in $D(L)$, put
+For an endomorphism $v$ of a [perfect complex](stacks:0657) $P$ in $D(L)$, put
 
 $$
 \det(1-Tv\mid P)

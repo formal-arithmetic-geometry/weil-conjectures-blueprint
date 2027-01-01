@@ -5,7 +5,7 @@ title = "Weil sheaves and weights (2)"
 order = 1057
 +++
 Every sheaf defined over $k_0$ is a [Weil sheaf](@definition-weil-structure). By means of the [Weil
-isomorphism](@definition-weil-structure), Frobenius acts on the stalk at a geometric point over each
+isomorphism](@definition-weil-structure), Frobenius acts on the stalk at a [geometric point](stacks:03PO) over each
 closed point $x$, so we can speak of the eigenvalues of
 [$\operatorname{Frob}_x$](@theorem-trace-formula-euler-product). In the description by representations the [Weil
 isomorphism](@definition-weil-structure) is transport by $s$, and conversely it determines the action

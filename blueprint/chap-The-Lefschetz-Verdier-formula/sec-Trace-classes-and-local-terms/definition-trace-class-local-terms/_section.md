@@ -16,14 +16,14 @@ $$
 \operatorname{Tr}_c(u):A_{\Fix(c)}\longrightarrow\omega_{\Fix(c)}.
 $$
 
-For a proper $k$-scheme $B$, integration is the counit map
+For a [proper](stacks:01W1) $k$-[scheme](stacks:01IJ) $B$, integration is the counit map
 
 $$
 \int_B:H^0(B,\omega_B)
 =H^0(Ra_{B!}a_B^!A_s)\longrightarrow A.
 $$
 
-If $B\subset \Fix(c)$ is proper and open and closed, the *local term*
+If $B\subset \Fix(c)$ is [proper](stacks:01W1) and open and closed, the *local term*
 of $u$ on $B$ is
 
 $$

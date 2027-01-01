@@ -18,7 +18,7 @@ index.
 
 Tensoring a dual basis with $B$ preserves evaluation and coevaluation. Hence
 the trace is compatible with extension of scalars for every ring map
-$A\to B$. Linearity and invariance under conjugacy follow from the same description. For additivity, note that a two-step filtered object of the filtered derived category may be
+$A\to B$. Linearity and invariance under conjugacy follow from the same description. For additivity, note that a two-step filtered object of the filtered [derived category](stacks:05RU) may be
 represented by a filtered complex of projective modules whose filtration is
 split in each degree. The endomorphism is then block triangular, so its
 supertrace is the sum of the supertraces on the two graded pieces. Finally, over a field the boundaries

@@ -24,7 +24,7 @@ every case, therefore, $\gamma_f$ is natural in $K$.
 *Property (1), finite coefficients.* Here (1) holds because the
 orientation obtained from the diagonal agrees on the chart $\mathbf A^1_Y$
 with the one given by the adjunction in coordinates, whose counit at the
-constant sheaf is [$\operatorname{Tr}_p$](@definition-trace-map-affine-line) (the comparison following
+[constant sheaf](stacks:093Q) is [$\operatorname{Tr}_p$](@definition-trace-map-affine-line) (the comparison following
 Proposition [proposition-relative-dualizing-complex]).
 
 *Property (1), integral and rational coefficients.* For

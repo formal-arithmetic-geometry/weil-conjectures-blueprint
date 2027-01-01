@@ -6,15 +6,15 @@ order = 501
 +++
 From now on, $\Lambda$ is any admissible coefficient ring.
 Lemmas [lemma-uniform-bound-proper-direct-image] and [lemma-proper-direct-image-unbounded-complexes] only treat $E$ and $\overline{\mathbf Q}_\ell$, but we use them only through the fact that $Rp_*$ preserves direct
-sums for proper $p$. For finite and integral coefficients this fact was proved separately, and the next proof collects the references.
+sums for [proper](stacks:01W1) $p$. For finite and integral coefficients this fact was proved separately, and the next proof collects the references.
 
 [Proper base change](@theorem-proper-base-change-classical-pro) shows, by one and the same argument, that $Rp_*\circ j_!$
 does not depend on the compactification and is compatible with
 composition and base change. The comparison maps are maps out of an
-extension by zero $j_!K$. They are therefore determined by their restriction to
+[extension by zero](stacks:03S3) $j_!K$. They are therefore determined by their restriction to
 $X$, where they are the identity. On the closed complement of $X$,
 [proper base change](@theorem-proper-base-change-classical-pro) shows that both sides vanish, and so the map is an
-isomorphism. For instance, if $h:Z'\to Z$ is proper and
+isomorphism. For instance, if $h:Z'\to Z$ is [proper](stacks:01W1) and
 $h^{-1}(X)=X$, then $Rh_*j'_!K$ restricted to $Z\setminus X$ is the direct
 image of the restriction of $j'_!K$ to $Z'\setminus X$, which is zero.
 Since [proper base change](@proposition-proper-direct-image-constructible-complexes) is only known on [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves), we first show that all

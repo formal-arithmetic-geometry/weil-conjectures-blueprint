@@ -3,7 +3,7 @@ kind = "proof"
 of = "lemma-perfect-complexes-over-oe"
 order = 232
 +++
-We use that a minimal complex over the local ring
+We use that a minimal complex over the [local ring](stacks:07BI)
 $\mathcal O_E/\pi_E^n$ is determined up to isomorphism of complexes, not
 only up to homotopy, so that the transition maps can be made into
 equalities of matrices and passed to the limit.
@@ -21,7 +21,7 @@ $\pi_E$ in each degree. By Nakayama's lemma its matrices are then invertible ove
 $\mathcal O_E/\pi_E^n$. Lifting them to invertible matrices over
 $\mathcal O_E/\pi_E^{n+1}$ and changing bases, we may assume that the
 differential at level $n+1$ reduces exactly to the differential at
-level $n$, with the given transition in the derived category.
+level $n$, with the given transition in the [derived category](stacks:05RU).
 Induction on $n$ gives compatible matrices, and their limits define
 $P^\bullet$. Its differential squares to zero because it does so
 modulo every $\pi_E^n$, and the identifications with the $M_n$ are

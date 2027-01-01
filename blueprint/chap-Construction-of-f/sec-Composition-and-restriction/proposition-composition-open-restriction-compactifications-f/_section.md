@@ -12,8 +12,8 @@ For every admissible $\Lambda$, the adjoints [$f^!$](@theorem-existence-exceptio
 1. For composable $X\xrightarrow fY\xrightarrow gZ$ there are canonical
    isomorphisms $(gf)^!\simeq f^!g^!$, associative and
    compatible with the identity.
-2. For an open immersion $j:U\to X$, $j^!\simeq j^*$.
-3. Let $v:V\to Y$ be an open immersion, $X_V=f^{-1}(V)$ with inclusion
+2. For an [open immersion](stacks:01IO) $j:U\to X$, $j^!\simeq j^*$.
+3. Let $v:V\to Y$ be an [open immersion](stacks:01IO), $X_V=f^{-1}(V)$ with inclusion
    $u:X_V\to X$, and $f_V:X_V\to V$ the restriction of $f$. Then
    $u^*f^!\simeq f_V^!v^*$.
 4. If $f=p\circ j$ is a compactification, then $f^!\simeq j^*\circ p^!$

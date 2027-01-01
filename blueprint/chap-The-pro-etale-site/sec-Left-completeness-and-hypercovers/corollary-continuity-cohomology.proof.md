@@ -19,6 +19,6 @@ filtered colimits of modules are exact and so commute with cohomology.
 
 The second assertion reduces to the first. Recall that $R^qf_*K$ is the
 sheaf associated to the presheaf $V\mapsto H^q(X\times_YV,K)$, and that
-the affine objects $V$ of [$Y_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site) form a basis. For such $V$ the
-object $X\times_YV$ is quasi-compact and quasi-separated, so the first
+the [affine](stacks:01HW) objects $V$ of [$Y_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site) form a basis. For such $V$ the
+object $X\times_YV$ is [quasi-compact](stacks:005A) and [quasi-separated](stacks:01KK), so the first
 assertion applies to it, and sheafification commutes with colimits.

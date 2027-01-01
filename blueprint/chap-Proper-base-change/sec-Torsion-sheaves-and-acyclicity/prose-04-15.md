@@ -6,7 +6,7 @@ order = 343
 +++
 From now until the end of Section [sec-Proper-morphisms], $\Lambda$ denotes a
 commutative ring that is torsion as an abelian group, unless another ring
-is specified. For such $\Lambda$ and proper $f$ we prove
+is specified. For such $\Lambda$ and [proper](stacks:01W1) $f$ we prove
 [$\mathrm{PBC}_\Lambda(f)$](@definition-torsion-pbc-property) in Propositions [proposition-proper-base-change-projective-line]
 and [proposition-proper-base-change-etale-site], and Theorem [theorem-proper-base-change-classical-pro] then removes the
 condition on $\Lambda$.

@@ -9,8 +9,8 @@ stalk is the [compactly supported cohomology](@proposition-construction-independ
 is the [trace formula](@theorem-grothendieck-lefschetz-trace-formula) for the fibre, once we check that the [Frobenius
 operators](@definition-frobenius-operator) correspond.
 
-Fix $y$ and let $X_{0,y}$ be the fibre of $f_0$ over $y$. It is a separated
-scheme of finite type over $\mathbf F_{q^m}$, and its rational points are
+Fix $y$ and let $X_{0,y}$ be the fibre of $f_0$ over $y$. It is a [separated](stacks:01KK)
+[scheme](stacks:01IJ) [of finite type](stacks:01T1) over $\mathbf F_{q^m}$, and its rational points are
 the $x\in X_0(\mathbf F_{q^m})$ with $f_0(x)=y$. Restrict $K$ to its
 geometric fibre $X_{\bar y}$ and give the restriction the [Weil
 structure](@definition-weil-structure) over $\mathbf F_{q^m}$ obtained from the $m$-th iterate of

@@ -7,7 +7,7 @@ order = 1197001
 *Shared notation.* Let $k_0$ be a finite field of cardinality $q$, let
 $\ell\ne\operatorname{char}(k_0)$, and fix
 $\iota:\overline{\mathbf Q}_\ell\hookrightarrow\mathbf C$.
-The sheaves are constructible Weil sheaves on a $k_0$-scheme $X_0$.
+The sheaves are constructible Weil sheaves on a $k_0$-[scheme](stacks:01IJ) $X_0$.
 For a unit $b\in\overline{\mathbf Q}_\ell^\times$, write
 $\mathcal F^0=\mathcal F\otimes\mathcal B_b$; when $\mathcal F$ is lisse,
 write $\mathcal E=\mathcal F^0\oplus(\mathcal F^0)^\vee$.

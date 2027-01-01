@@ -4,7 +4,7 @@ kind = "example"
 title = "The criterion over a point"
 order = 227
 +++
-On the spectrum of an algebraically closed field, take for $K$ the sheaf
+On the spectrum of an [algebraically closed](stacks:09GQ) field, take for $K$ the sheaf
 attached to an $\mathcal O_E$-module. The computation is then one with
 modules, and it shows where the uniform rate comes from. Resolving
 $\mathcal O_E/\pi_E^e$ by $[\mathcal O_E\xrightarrow{\pi_E^e}\mathcal O_E]$ in

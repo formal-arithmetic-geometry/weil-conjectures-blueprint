@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Exchange formulas (3)"
 order = 829
 +++
-On the geometric point we have $\omega_s=\Lambda_s$, so [$\delta$](@definition-verdier-dual-evaluation) is the
+On the [geometric point](stacks:03PO) we have $\omega_s=\Lambda_s$, so [$\delta$](@definition-verdier-dual-evaluation) is the
 evaluation map of Lemma [lemma-perfect-complexes-geometric-point].
 
 The proof of [biduality](@theorem-verdier-biduality) uses only the [exchange formulas](@lemma-internal-adjunction-two-exchange-formulas) that follow from

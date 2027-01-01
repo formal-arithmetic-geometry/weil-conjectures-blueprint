@@ -15,5 +15,5 @@ $\Dbc(X,\mathcal O_E)=D^b_{\mathrm{ctf}}(X,\mathcal O_E)$ precisely when it is [
 reduction modulo $\pi_E$ is a bounded [constructible complex](@definition-constructible-sheaves) pulled back
 from $X_{\acute{e}t}$.
 The Stacks Project works instead with the category $\Dc(X,\mathcal O_E)$ of
-[Stacks, [09C1](https://stacks.math.columbia.edu/tag/09C1)], built from modules over the constant sheaf $\mathcal O_E$
+[Stacks, [09C1](https://stacks.math.columbia.edu/tag/09C1)], built from modules over the [constant sheaf](stacks:093Q) $\mathcal O_E$
 rather than over [$\mathcal O_{E,X}$](@lemma-comparison-completed-coefficients).

@@ -7,7 +7,7 @@ lean = ["AlgebraicGeometry.Etale.nonempty_iso_rightDerivedUpperShriek_twistShift
 uses = ["definition-constructible-sheaves", "proposition-composition-open-restriction-compactifications-f", "proposition-exceptional-inverse-image-smooth-morphism", "definition-compactification-refinement"]
 +++
 Let $A$ be any finite admissible coefficient ring, and let
-$f:X\to Y$ be smooth of pure relative dimension $d$.
+$f:X\to Y$ be [smooth](stacks:01V5) of pure [relative dimension](stacks:02NJ) $d$.
 For $K\in D^b_{\mathrm{ctf}}(Y_{\mathrm{pro}\acute{e}t},A)$ there is a canonical
 isomorphism, natural in $K$,
 

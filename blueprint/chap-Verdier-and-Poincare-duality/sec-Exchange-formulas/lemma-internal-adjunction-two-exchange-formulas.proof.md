@@ -28,8 +28,8 @@ $$
 For finite coefficients it follows from
 Proposition [proposition-comparison-etale-derived-category] and [Stacks, [0GL5](https://stacks.math.columbia.edu/tag/0GL5)], and for
 rational coefficients it is Proposition [proposition-projection-formula-rational-coefficients].
-For integral coefficients we compactify $f=pj$, with $j$ an open
-immersion and $p$ proper, and combine
+For integral coefficients we compactify $f=pj$, with $j$ an [open
+immersion](stacks:01IO) and $p$ [proper](stacks:01W1), and combine
 Lemma [lemma-projection-formula-integral-coefficients] with
 $j_!(M\otimes^{\mathbf L}j^*N)
  \simeq j_!M\otimes^{\mathbf L}N$.
@@ -74,9 +74,9 @@ we get (10.4).
 
 The comparison of [double-dual maps](@definition-verdier-dual-evaluation) is used in the proof of [biduality](@theorem-verdier-biduality) for
 $f=a_X$, where it identifies $R\Gamma(X,\delta_K)$
-with the [double-dual map](@definition-verdier-dual-evaluation) of the perfect complex $R\Gamma(X,K)$. Both
+with the [double-dual map](@definition-verdier-dual-evaluation) of the [perfect complex](stacks:0657) $R\Gamma(X,K)$. Both
 maps are determined by pairings, and we compare the pairings.
-For proper $f$ we have
+For [proper](stacks:01W1) $f$ we have
 $Rf_!=Rf_*$, and the isomorphism $e_K$ is adjoint
 to the pairing
 

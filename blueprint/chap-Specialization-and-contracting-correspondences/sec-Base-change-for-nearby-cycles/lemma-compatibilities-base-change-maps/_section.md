@@ -5,7 +5,7 @@ title = "Base change maps and the projection formula"
 order = 1664
 lean = ["CategoryTheory.whiskerRight_comp_μ_comp_map_comp_mateEquiv_app"]
 +++
-Let $f:V\to W$ be a morphism of separated $S$-schemes of finite type,
+Let $f:V\to W$ be a morphism of [separated](stacks:01KK) $S$-[schemes](stacks:01IJ) [of finite type](stacks:01T1),
 and let $M,N\in D^b_c(W_\eta,A)$. Then the two maps
 $\Psi_Vf_\eta^!M\otimes^{\mathbf L} f_s^*\Psi_WN\to f_s^!\Psi_W(M\otimes^{\mathbf L} N)$
 

@@ -13,13 +13,13 @@ integral identity, and inverting $\ell$, respectively extending scalars along
 $\mathbf Z_\ell\to\overline{\mathbf Q}_\ell$, give the identities for coefficient fields.
 
 *Orientation, finite coefficients.* Both orientations are maps of
-rank one locally constant sheaves after removing twist and shift, so it
+rank one [locally constant](stacks:093Q) sheaves after removing twist and shift, so it
 suffices to compare them on a cover of $X$ by charts, and we choose charts
 adapted to both morphisms. That is, choose an open $W\subset Y$ with
-an étale $Z$-map $W\to\mathbf A^e_Z$, and an open $U\subset f^{-1}(W)$
-with an étale $W$-map $U\to\mathbf A^d_W$. Then the composite
+an [étale](stacks:02GI) $Z$-map $W\to\mathbf A^e_Z$, and an open $U\subset f^{-1}(W)$
+with an [étale](stacks:02GI) $W$-map $U\to\mathbf A^d_W$. Then the composite
 $U\to\mathbf A^d_W\to\mathbf A^d_{\mathbf A^e_Z}=\mathbf A^{d+e}_Z$ is
-étale, and we order the coordinates of $\mathbf A^{d+e}_Z$ with the $e$
+[étale](stacks:02GI), and we order the coordinates of $\mathbf A^{d+e}_Z$ with the $e$
 coordinates of $g$ first and the $d$ coordinates of $f$ last. Over this
 chart, both orientations are adjoint to iterated integration along affine
 lines, in the same order: first the $d$ coordinates of $f$, then the $e$

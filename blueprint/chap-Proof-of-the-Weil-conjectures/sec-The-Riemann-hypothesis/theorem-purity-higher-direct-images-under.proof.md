@@ -4,7 +4,7 @@ of = "theorem-purity-higher-direct-images-under"
 order = 1373
 uses = ["proposition-w-local-components", "proposition-milnor-sequence", "corollary-continuity-cohomology", "theorem-comparison-direct-images", "lemma-integral-models", "theorem-comparison-over-henselian-pair-degree", "proposition-proper-direct-image-constructible-complexes", "proposition-six-operations-dctf", "theorem-smooth-base-change-classical-torsion-2", "corollary-degreewise-duality-over-fields", "theorem-trace-formula-euler-product", "lemma-subobjects-quotients-weil-sheaves", "proposition-weights-under-usual-operations", "lemma-global-lattice-normal-scheme", "theorem-weights-rf-shriek"]
 +++
-Since $f_0$ is proper, the definition of [$Rf_{0!}$](@proposition-construction-independence-rf-shriek) by
+Since $f_0$ is [proper](stacks:01W1), the definition of [$Rf_{0!}$](@proposition-construction-independence-rf-shriek) by
 compactification identifies it with $Rf_{0*}$. This identification
 commutes with the base change maps that define the [Weil structures](@definition-weil-structure),
 which proves the first assertion.
@@ -21,7 +21,7 @@ $$
 
 The opposite inequality comes from duality. The dual $F^\vee$ is
 [lisse](@definition-lisse-sheaves) of [weight](@definition-weights) $-w$, so $F^\vee(d)$ has [weight](@definition-weights) $-w-2d$. On the
-smooth proper geometric fibre, Corollary [corollary-degreewise-duality-over-fields] and
+[smooth](stacks:01V5) [proper](stacks:01W1) geometric fibre, Corollary [corollary-degreewise-duality-over-fields] and
 Theorem [theorem-poincare-duality-frobenius] give a Frobenius-equivariant [perfect
 pairing](@definition-perfect-pairing)
 

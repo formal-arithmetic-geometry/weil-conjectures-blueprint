@@ -6,8 +6,8 @@ order = 201
 lean = ["AlgebraicGeometry.ProEtale.RingSheaf.preservesLimitsOfSize_upperStar_of_isCompl", "AlgebraicGeometry.ProEtale.RingSheaf.preservesColimitsOfSize_upperStar", "AlgebraicGeometry.ProEtale.RingSheaf.preservesFiniteColimits_lowerStar_of_isCompl", "AlgebraicGeometry.ProEtale.RingSheaf.fullyFaithfulLowerStar", "AlgebraicGeometry.ProEtale.RingSheaf.preservesFiniteLimits_openImmersionLowerShriek", "AlgebraicGeometry.ProEtale.RingSheaf.preservesFiniteColimits_openImmersionLowerShriek", "AlgebraicGeometry.ProEtale.RingSheaf.shortExact_openClosedShortComplex", "AlgebraicGeometry.ProEtale.RingSheaf.preservesLimitsOfShape_discrete_openImmersionLowerShriek", "AlgebraicGeometry.ProEtale.RingSheaf.isHomotopyLimit_mapCone_openImmersionLowerShriek", "AlgebraicGeometry.ProEtale.RingSheaf.isIso_openImmersionLowerShriekBaseChangeHom"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality"]
 +++
-Let $X$ be quasi-compact and quasi-separated, $j:U\hookrightarrow X$
-a quasi-compact open immersion, and $i:Z\hookrightarrow X$ its
+Let $X$ be [quasi-compact](stacks:005A) and [quasi-separated](stacks:01KK), $j:U\hookrightarrow X$
+a [quasi-compact](stacks:01K3) [open immersion](stacks:01IO), and $i:Z\hookrightarrow X$ its
 closed complement. For a sheaf of rings $\mathcal R$ on [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site), we use its
 inverse images as the coefficient rings on $U$ and $Z$. Thus
 $i^*$ goes from $\mathcal R$-module sheaves on [$X_{\mathrm{pro}\acute{e}t}$](@definition-small-pro-etale-site) to $i^*\mathcal R$-module

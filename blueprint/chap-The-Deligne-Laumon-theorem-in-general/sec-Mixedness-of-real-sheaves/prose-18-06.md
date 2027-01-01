@@ -24,6 +24,6 @@ extension
 In the proof of
 Theorem [theorem-real-constructible-sheaves-are-mixed] we descend
 [mixedness](@definition-weights) back along this extension by a trace retraction. We also
-reduce [constructible](@definition-constructible-sheaves) sheaves to [lisse](@definition-lisse-sheaves) sheaves on smooth affine strata,
+reduce [constructible](@definition-constructible-sheaves) sheaves to [lisse](@definition-lisse-sheaves) sheaves on [smooth](stacks:01V5) [affine](stacks:01HW) strata,
 and glue the strata using
 Lemma [lemma-finite-quasi-finite-direct-images].

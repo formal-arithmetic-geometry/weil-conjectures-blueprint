@@ -5,7 +5,7 @@ title = "A singular compactification of the line"
 order = 514
 +++
 Over $k$, let $C\subset\mathbf P^2$ be the cuspidal cubic $zy^2=x^3$,
-with cusp $c=(0:0:1)$. Its normalization is the map $h:\mathbf P^1\to C$,
+with cusp $c=(0:0:1)$. Its [normalization](stacks:035N) is the map $h:\mathbf P^1\to C$,
 $(s:u)\mapsto(su^2:u^3:s^3)$. It sends $u=0$ to the
 cusp and the affine line $u\neq0$ isomorphically onto $C\setminus\{c\}$.
 So $X=\mathbf A^1$ has the two compactifications $\mathbf P^1$ and $C$.

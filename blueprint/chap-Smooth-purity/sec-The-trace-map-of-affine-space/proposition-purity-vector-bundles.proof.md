@@ -41,7 +41,7 @@ $$
 be the universal linear change of coordinates, an automorphism over
 $\GL_{d,S}$. It induces an automorphism of the [compactly supported
 direct image](@proposition-construction-independence-rf-shriek) of $(\mathbf Z/\ell^n\mathbf Z)_{\mathbf A^d_{\GL_{d,S}}}(d)[2d]$
-to $\GL_{d,S}$, which the trace map identifies with the constant sheaf
+to $\GL_{d,S}$, which the trace map identifies with the [constant sheaf](stacks:093Q)
 $(\mathbf Z/\ell^n\mathbf Z)_{\GL_{d,S}}$ in degree zero, so that this
 automorphism is multiplication by a section
 
@@ -52,7 +52,7 @@ $$
 
 a locally constant function with values in
 $(\mathbf Z/\ell^n\mathbf Z)^{\times}$. It is therefore constant on each geometric
-fibre $\GL_{d,\bar s}$, which is connected: for $d\geq1$ it
+fibre $\GL_{d,\bar s}$, which is [connected](stacks:004S): for $d\geq1$ it
 is a nonempty open subset of the affine space of $d\times d$ matrices,
 and for $d=0$ it is a point. As $\theta$ is the identity at the identity
 matrix, which lies on every geometric fibre, $u=1$.

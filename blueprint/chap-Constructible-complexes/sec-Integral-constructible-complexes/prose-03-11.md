@@ -13,6 +13,6 @@ This image is zero exactly when $m\geq n+e$, in agreement with the image of
 $H^0(Q^\bullet)=0$.
 
 At a single finite level the local structure is a statement about the
-étale site: a perfect complex with locally constant cohomology is
-locally constant. On a connected scheme its local model is moreover the same
+[étale site](stacks:021B): a [perfect complex](stacks:08G5) with [locally constant](stacks:093Q) cohomology is
+locally constant. On a [connected](stacks:004S) [scheme](stacks:01IJ) its local model is moreover the same
 at every point.

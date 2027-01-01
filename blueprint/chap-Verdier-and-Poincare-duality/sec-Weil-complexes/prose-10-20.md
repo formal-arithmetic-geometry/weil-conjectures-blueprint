@@ -15,7 +15,7 @@ The triangles, truncations and spectral sequences we form in
 $\operatorname{Fr}_T^*$ is exact on sheaves, it commutes with standard
 truncations and with the triangle of a short exact sequence of sheaves.
 It also commutes with the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) $j_!j^*K\to K\to i_*i^*K$ for an
-open immersion $j:U\to T$ obtained by base change from an open
+[open immersion](stacks:01IO) $j:U\to T$ obtained by base change from an open
 $U_0\subset T_0$, with closed complement $i$. Indeed, for such $U$ we have
 $\operatorname{Fr}_T^{-1}(U)=U$, and $\operatorname{Fr}_T$ restricts to
 $\operatorname{Fr}_U$ and to the Frobenius of the complement. These constructions
@@ -37,7 +37,7 @@ $$
 is a [Weil structure](@definition-weil-structure) on [$Rf_!M$](@proposition-construction-independence-rf-shriek). Likewise $f^*$, $Rf_*$, [$f^!$](@theorem-existence-exceptional-inverse-image),
 $\otimes^{\mathbf L}$ and $\cHom$ carry [Weil structures](@definition-weil-structure), via the corresponding
 base change maps. These maps are isomorphisms for every $f$, because
-$\operatorname{Fr}_X$ and $\operatorname{Fr}_Y$ are isomorphisms of schemes
+$\operatorname{Fr}_X$ and $\operatorname{Fr}_Y$ are isomorphisms of [schemes](stacks:01IJ)
 and base change along an isomorphism is transport of structure.
 
 For [$Rf_!$](@proposition-construction-independence-rf-shriek) this needs a word, since $\operatorname{Fr}_X$ and
@@ -46,23 +46,23 @@ compactifications over $k$. We compute $Rf_!=R\bar f_*j_!$ with a
 compactification $X\overset{j}{\hookrightarrow}\bar X\xrightarrow{\bar f}Y$
 obtained by base change from a compactification of $f_0$ over $k_0$
 (Theorem [theorem-nagata-s-compactification-theorem]). Then
-$\operatorname{Fr}_{\bar X}$ is an automorphism of the scheme $\bar X$ with
+$\operatorname{Fr}_{\bar X}$ is an automorphism of the [scheme](stacks:01IJ) $\bar X$ with
 $\operatorname{Fr}_{\bar X}^{-1}(X)=X$ and
 $\bar f\operatorname{Fr}_{\bar X}=\operatorname{Fr}_Y\bar f$. For an
-automorphism $h$ of a scheme, $h^*\simeq(h^{-1})_*$, so transport of
+automorphism $h$ of a [scheme](stacks:01IJ), $h^*\simeq(h^{-1})_*$, so transport of
 structure gives
 $\operatorname{Fr}_Y^*R\bar f_*\simeq R\bar f_*\operatorname{Fr}_{\bar X}^*$
 and $\operatorname{Fr}_{\bar X}^*j_!\simeq j_!\operatorname{Fr}_X^*$, and
 their composite is the base change map for [$Rf_!$](@proposition-construction-independence-rf-shriek). It does not depend on
 the compactification. Indeed, two compactifications of $f_0$ are dominated
-by a third, the closure of $X_0$ in their fibre product over $Y_0$, and the
-refinement isomorphisms of [$Rf_!$](@proposition-construction-independence-rf-shriek) come from proper maps over $k_0$, which
+by a third, the closure of $X_0$ in their [fibre product](stacks:01JP) over $Y_0$, and the
+refinement isomorphisms of [$Rf_!$](@proposition-construction-independence-rf-shriek) come from [proper](stacks:01W1) maps over $k_0$, which
 commute with the Frobenii. The map for [$f^!$](@theorem-existence-exceptional-inverse-image) is the mate of the map for
 [$Rf_!$](@proposition-construction-independence-rf-shriek), and it is an isomorphism because both functors
 $\operatorname{Fr}^*$ are equivalences.
 
 Pullback along $\operatorname{Fr}_T$ on [compactly supported cohomology](@proposition-construction-independence-rf-shriek) is
-constructed in the same way. For a morphism of schemes $h:S'\to S$ and
+constructed in the same way. For a [morphism of schemes](stacks:01IJ) $h:S'\to S$ and
 $L\in D(S_{\mathrm{pro}\acute{e}t},\Lambda)$, the *pullback map*
 
 $$

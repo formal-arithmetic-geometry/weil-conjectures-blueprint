@@ -7,7 +7,7 @@ lean = ["AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.globalOperator"
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves", "lemma-integral-models", "proposition-proper-direct-image-constructible-complexes", "lemma-inverse-image-tensor-product", "proposition-construction-independence-rf-shriek", "proposition-composition-base-change-rf-shriek", "theorem-f-shriek-ell-adic-coefficients", "proposition-six-operations-dctf", "proposition-sp-unique-adjoint", "definition-correspondence", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "proposition-compactifying-union-two-opens", "lemma-affine-covers-dense-intersection"]
 +++
 Let $u$ be a [cohomological correspondence](@definition-correspondence) on $(X,K)$ for a
-[correspondence](@definition-correspondence) $c$ with $c_2$ proper. The endomorphism $T_c(u)$ of
+[correspondence](@definition-correspondence) $c$ with $c_2$ [proper](stacks:01W1). The endomorphism $T_c(u)$ of
 $R\Gamma_c(X,K)$ is the composite
 
 $$

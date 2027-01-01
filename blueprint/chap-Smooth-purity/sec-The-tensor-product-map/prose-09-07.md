@@ -4,8 +4,8 @@ kind = "hidden"
 title = "The tensor product map"
 order = 736
 +++
-With finite coefficients, smooth purity says that for $f$ smooth of pure
-relative dimension $d$ the [exceptional inverse image $f^!$](@theorem-existence-exceptional-inverse-image) is the ordinary
+With finite coefficients, smooth purity says that for $f$ [smooth](stacks:01V5) of pure
+[relative dimension](stacks:02NJ) $d$ the [exceptional inverse image $f^!$](@theorem-existence-exceptional-inverse-image) is the ordinary
 inverse image, twisted by [$(d)$](@definition-tate-twists) and shifted by $[2d]$
 (Proposition [proposition-smooth-purity-finite-coefficients]). The
 first step is the map $f^*K\otimes^{\mathbf L}\omega_f\to f^!K$, an isomorphism by
@@ -20,7 +20,7 @@ $\mathbf Z/\ell^n\mathbf Z\to A$ when $\ell^nA=0$, and in this way
 Proposition [proposition-smooth-purity-finite-coefficients] gives the
 result for every finite admissible ring $A$.
 
-Let $f:X\to Y$ be smooth of pure relative dimension $d$ and
+Let $f:X\to Y$ be [smooth](stacks:01V5) of pure [relative dimension](stacks:02NJ) $d$ and
 $K\in D^b_{\mathrm{ctf}}(Y_{\mathrm{pro}\acute{e}t},\mathbf Z/\ell^n\mathbf Z)$. From the projection
 formula and the counit $Rf_!\omega_{f}\to(\mathbf Z/\ell^n\mathbf Z)_{Y}$
 we get $Rf_!\bigl(f^{*}K\otimes^{\mathbf L}\omega_{f}\bigr)
@@ -45,7 +45,7 @@ Y' @>{g}>> Y,
 \tag{9.5}
 $$
 
-with $f$ smooth of pure relative dimension $d$. For it we have the exceptional
+with $f$ [smooth](stacks:01V5) of pure [relative dimension](stacks:02NJ) $d$. For it we have the exceptional
 base change map of Definition [definition-exceptional-base-change-map].
 By Proposition [proposition-exceptional-inverse-image-smooth-morphism](2) and (3), with
 $\Lambda=\mathbf Z/\ell^n\mathbf Z$, the map (9.4)
@@ -59,5 +59,5 @@ $$
 are isomorphisms for $K\in D^b_{\mathrm{ctf}}(Y_{\mathrm{pro}\acute{e}t},\mathbf Z/\ell^n\mathbf Z)$, and
 they are compatible with each other. Moreover, on a chart $f|_U=p_d\circ e$ we have
 $\omega_f|_U\simeq(\mathbf Z/\ell^n\mathbf Z)_U(d)[2d]$. Hence
-$\omega_f[-2d]$ is a locally constant sheaf of free
+$\omega_f[-2d]$ is a [locally constant](stacks:093Q) sheaf of free
 $\mathbf Z/\ell^n\mathbf Z$-modules of rank one.

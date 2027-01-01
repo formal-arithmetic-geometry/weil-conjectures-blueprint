@@ -6,12 +6,12 @@ order = 682
 lean = ["AlgebraicGeometry.Etale.exists_curveTestDatum"]
 uses = ["definition-derived-base-change-map"]
 +++
-Suppose $g:Y'\to Y$ is affine and smooth of relative dimension
+Suppose $g:Y'\to Y$ is [affine](stacks:01S6) and [smooth](stacks:01V5) of [relative dimension](stacks:02NJ)
 one, $n$ is invertible on $Y$, and $\mathrm{BC}(g,n,q-1)$ holds. If
-$\mathrm{BC}(g,n,q)$ fails, there are an affine scheme
+$\mathrm{BC}(g,n,q)$ fails, there are an [affine scheme](stacks:01HW)
 $S=\operatorname{Spec}R$ over $Y$ with $R$ a normal domain whose fraction
-field $L$ is algebraically closed, an algebraically closed extension
-field $\Omega$ of $L$, an integer $m\mid n$, and, for the smooth affine curve
+field $L$ is [algebraically closed](stacks:09GQ), an [algebraically closed](stacks:09GQ) extension
+field $\Omega$ of $L$, an integer $m\mid n$, and, for the [smooth](stacks:01V5) [affine](stacks:01HW) curve
 $C=Y'\times_YS$, the cartesian square
 
 $$

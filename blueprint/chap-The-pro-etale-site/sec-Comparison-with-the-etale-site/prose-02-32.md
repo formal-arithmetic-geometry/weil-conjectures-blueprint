@@ -10,10 +10,10 @@ cohomology of [$\nu_X^*K$](@proposition-comparison-morphism-inverse-image) is th
 cohomological dimension are needed only for unbounded complexes
 (Section [sec-Unbounded-complexes]). With this theorem, statements of SGA 4
 about the cohomology of torsion sheaves, such as $\mathbf Z/\ell^n$ on a
-variety, can be quoted on the [pro-étale site](@definition-small-pro-etale-site).
+[variety](stacks:020D), can be quoted on the [pro-étale site](@definition-small-pro-etale-site).
 
-The theorem rests on two facts. A [pro-étale cover](@definition-small-pro-etale-site) of an affine can be
-refined to a limit of étale covers, and sections of a [classical](@definition-classical-pro-etale-sheaves) sheaf on
+The theorem rests on two facts. A [pro-étale cover](@definition-small-pro-etale-site) of an [affine](stacks:01HW) can be
+refined to a limit of [étale](stacks:02GI) covers, and sections of a [classical](@definition-classical-pro-etale-sheaves) sheaf on
 a limit are the colimit of sections. It follows that the Čech complex
 of a [pro-étale cover](@definition-small-pro-etale-site) is a filtered colimit of étale Čech
 complexes. Because of this, an injective étale sheaf stays acyclic after

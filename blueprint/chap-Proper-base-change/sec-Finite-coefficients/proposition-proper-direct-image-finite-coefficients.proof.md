@@ -8,18 +8,18 @@ By Corollary [corollary-finite-tor-amplitude-under-comparison] the
 étale and pro-étale categories $D^b_{\mathrm{ctf}}$ agree, and by
 Theorem [theorem-comparison-direct-images] so do the proper direct
 images of their bounded below complexes. We can therefore transport bounded constructibility and the Tor bound
-from the étale site.
+from the [étale site](stacks:021B).
 
-On the étale site, let $C\in D^b_{\mathrm{ctf}}(X_{\acute{e}t},A)$. The proper
+On the [étale site](stacks:021B), let $C\in D^b_{\mathrm{ctf}}(X_{\acute{e}t},A)$. The proper
 direct image of a constructible [torsion](@definition-torsion-sheaves) sheaf is constructible
 [Stacks, [0GL0](https://stacks.math.columbia.edu/tag/0GL0)], and $\operatorname{cd}_\ell(p)<\infty$
 [Stacks, [0F10](https://stacks.math.columbia.edu/tag/0F10)]. Hence $Rp_*C\in\Dbc(Y_{\acute{e}t},A)$.
 
 To check finite [Tor amplitude](@definition-constructible-sheaves), suppose that $C$ has [Tor amplitude](@definition-constructible-sheaves) $[a,b]$, and let
 $d$ be an integer with $\operatorname{cd}_\ell(X_{\bar y})\leq d$ for
-all geometric points $\bar y$ of $Y$. Since derived tensor products are computed
+all [geometric points](stacks:03PO) $\bar y$ of $Y$. Since derived tensor products are computed
 stalkwise, it suffices to show that each stalk $(Rp_*C)_{\bar y}$ has
-Tor amplitude in $[a,b+d]$ as a complex of $A$-modules. In other words,
+[Tor amplitude](stacks:0652) in $[a,b+d]$ as a complex of $A$-modules. In other words,
 $(Rp_*C)_{\bar y}\otimes^{\mathbf L}_AN=((Rp_*C)\otimes_A^{\mathbf L}N_Y)_{\bar y}$
 should have cohomology in $[a,b+d]$ for every $A$-module $N$. By [proper base change](@theorem-proper-base-change-classical-pro)
 and the projection formula for constant modules [Stacks, [0F12](https://stacks.math.columbia.edu/tag/0F12)], this stalk is

@@ -22,8 +22,8 @@ which is itself a tensor product, and (9.16) relates
 the counits over $A$ and $B$. Hence $\mu_{f,K}$ commutes
 with change of coefficients.
 
-The orientation is a map between invertible sheaves placed in degree $-2d$,
-so its compatibility is local. For vector bundles it follows from the
+The orientation is a map between [invertible sheaves](stacks:01CS) placed in degree $-2d$,
+so its compatibility is local. For [vector bundles](stacks:062M) it follows from the
 construction via the projective line
 (Proposition [proposition-purity-vector-bundles]), since the Kummer
 class and the splitting (9.8) are compatible
@@ -31,7 +31,7 @@ with [extension of scalars](@definition-sp-scalar-extension). On the deformation
 in Lemma [lemma-section-normal-bundle] over the base of the family.
 It applies once we know that the extended comparison is a comparison of the
 kind considered there, and this holds because $c$ commutes with smooth
-[exceptional base change](@definition-exceptional-base-change-map) and with composition with étale maps. Indeed,
+[exceptional base change](@definition-exceptional-base-change-map) and with composition with [étale](stacks:02GI) maps. Indeed,
 both sides are transposes of counits, and by the proof of
 Lemma [lemma-sp-reduction] they agree on charts. Since the original
 comparison is the identity at $t=1$, so is the extended one, and by

@@ -21,7 +21,7 @@ f^!\mathbb D_YL&\simeq\mathbb D_Xf^*L.
 \tag{10.4}\end{align}
 $$
 
-If $f$ is proper, then the composite
+If $f$ is [proper](stacks:01W1), then the composite
 
 $$
 Rf_*K\xrightarrow{Rf_*\delta_K}Rf_*\mathbb D_X\mathbb D_XK

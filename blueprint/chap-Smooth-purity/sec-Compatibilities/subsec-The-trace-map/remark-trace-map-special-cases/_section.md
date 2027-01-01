@@ -9,5 +9,5 @@ order = 806
    [trace map](@definition-trace-map) is the trace map of affine space (9.11)
    with the corresponding coefficients, which on each geometric fibre
    sends the class of the origin to $1$.
-2. For a finite étale morphism, where $d=0$, the [trace map](@definition-trace-map) is
+2. For a [finite](stacks:01WH) [étale](stacks:02GI) morphism, where $d=0$, the [trace map](@definition-trace-map) is
    summation over the fibres.

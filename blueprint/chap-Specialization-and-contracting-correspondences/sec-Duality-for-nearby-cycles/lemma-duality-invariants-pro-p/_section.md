@@ -5,7 +5,7 @@ title = "Duality and invariants under $P$"
 order = 1681
 lean = ["Representation.invariantsDualEquiv", "CategoryTheory.invariantsDualIso", "CategoryTheory.uncurry_invariantsDualIso_hom"]
 +++
-Let $Y$ be a scheme of finite type over a separably closed field, and
+Let $Y$ be a [scheme](stacks:01IJ) [of finite type](stacks:01T1) over a separably closed field, and
 let $L\in D^b_{\mathrm{ctf}}(Y_{\acute et},A)$ carry a continuous action
 of $P$. There is a natural isomorphism
 

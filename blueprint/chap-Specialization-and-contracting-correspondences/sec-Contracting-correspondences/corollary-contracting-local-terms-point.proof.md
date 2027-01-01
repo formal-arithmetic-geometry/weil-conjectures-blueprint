@@ -7,7 +7,7 @@ uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "de
 We apply Theorem [theorem-contracting-correspondences-local-terms] with $Z=\{y\}$
 and $W$ the neighbourhood of the statement;
 $F_0$ meets $Z$ because $d(z)=c_1(z)=y$.
-Here $C_Z$ is the reduced point $z$ and $F_{0,Z}=F_0$, so that $c_Z$
+Here $C_Z$ is the [reduced](stacks:01J0) point $z$ and $F_{0,Z}=F_0$, so that $c_Z$
 is the identity [correspondence](@definition-correspondence) of the point, with coefficient
 $K_{\bar y}$, and by Definition [definition-trace-class-local-terms]
 its local term is the [categorical trace](@definition-categorical-trace). If the first leg is the

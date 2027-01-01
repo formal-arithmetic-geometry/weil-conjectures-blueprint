@@ -5,8 +5,8 @@ title = "Künneth formula for nearby cycles (5)"
 order = 1658
 +++
 In the slicing step we compare $\Pi$ with the Künneth map over the
-trait $S'$ of (E.2). Let $X,Y$ be separated of
-finite type over $S$, let $b:X\to\mathbf A^1_S$ be a morphism, and
+trait $S'$ of (E.2). Let $X,Y$ be [separated](stacks:01KK) [of
+finite type](stacks:01T1) over $S$, let $b:X\to\mathbf A^1_S$ be a morphism, and
 put
 
 $$

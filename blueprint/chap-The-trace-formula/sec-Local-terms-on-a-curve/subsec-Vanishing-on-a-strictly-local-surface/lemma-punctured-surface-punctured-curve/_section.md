@@ -5,9 +5,9 @@ title = "A punctured surface and a punctured curve"
 order = 971
 lean = ["AlgebraicGeometry.Scheme.TransverseCorner.bijective_cohomologyMap_puncturedTraitι"]
 +++
-Let $S$ be the strict localization of a smooth surface over an
-algebraically closed field $k$ of characteristic $p$ at a closed point
-$z$, let $\ell\neq p$, and let $D_1,D_2\subset S$ be regular divisors meeting
+Let $S$ be the strict localization of a [smooth](stacks:01V5) surface over an
+[algebraically closed](stacks:09GQ) field $k$ of characteristic $p$ at a closed point
+$z$, let $\ell\neq p$, and let $D_1,D_2\subset S$ be [regular](stacks:02IS) divisors meeting
 transversely at $z$. Then the restriction map
 
 $$

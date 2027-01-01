@@ -6,7 +6,7 @@ order = 157
 lean = ["AlgebraicGeometry.ProEtale.cohomologicalDimension", "AlgebraicGeometry.ProEtale.relativeCohomologicalDimension"]
 uses = ["definition-small-pro-etale-site", "proposition-topos-functoriality", "definition-classical-pro-etale-sheaves"]
 +++
-For a qcqs scheme $S$ and a qcqs morphism $g:X\to Y$, the
+For a qcqs [scheme](stacks:01IJ) $S$ and a qcqs morphism $g:X\to Y$, the
 *$\ell$-cohomological dimensions* are
 
 $$

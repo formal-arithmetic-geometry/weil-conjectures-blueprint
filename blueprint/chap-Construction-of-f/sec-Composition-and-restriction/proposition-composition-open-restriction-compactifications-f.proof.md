@@ -21,7 +21,7 @@ Yoneda lemma, $f^!g^!\simeq(gf)^!$. Passing to right adjoints transforms
 the associativity and identity constraints of
 Proposition [proposition-composition-base-change-rf-shriek](1) into those for [$f^!$](@theorem-existence-exceptional-inverse-image).
 
-(2) For an open immersion, $Rj_!=j_!$ (take the trivial compactification
+(2) For an [open immersion](stacks:01IO), $Rj_!=j_!$ (take the trivial compactification
 $p=\mathrm{id}$), and $j_!\dashv j^*$ on the [localizing categories](@definition-localizing-subcategory); here
 we use that $j^*$ preserves the [localizing categories](@definition-localizing-subcategory), as inverse images
 do (see the proof of Proposition [proposition-proper-base-change-localizing-categories]). By

@@ -6,7 +6,7 @@ uses = ["proposition-etale-implications", "proposition-pro-etale-affines-form-ba
 +++
 Theorem [theorem-proper-base-change-classical-pro] applies at each
 finite level, so the point is that $Rp_*$ and the [completed inverse
-images](@definition-completed-inverse-image) are compatible with the passage to the derived limit of the
+images](@definition-completed-inverse-image) are compatible with the passage to the [derived limit](stacks:08TC) of the
 reductions.
 
 The reductions of $Rp_*K$ are controlled by the projection formula. The
@@ -30,19 +30,19 @@ Moreover, the resolutions for $n+1$ and $n$ are related by the chain map
 $(\pi_E,\mathrm{id})$, and applying $Rp_*$ to it shows that these
 comparisons form an isomorphism of towers. Since all these constructions can
 be made on complexes with functorial resolutions, the comparisons
-define a map in the derived category of towers of
+define a map in the [derived category](stacks:05RU) of towers of
 Definition [definition-derived-adic-completeness].
 
-Since $K$ is [derived complete](@definition-derived-adic-completeness), it is the derived
-limit of its reductions $K_n$, and since the functor $Rp_*$ is a right adjoint, it
-commutes with derived limits, and we obtain
+Since $K$ is [derived complete](@definition-derived-adic-completeness), it is the [derived
+limit](stacks:08TC) of its reductions $K_n$, and since the functor $Rp_*$ is a right adjoint, it
+commutes with [derived limits](stacks:08TC), and we obtain
 
 $$
 Rp_*K\simeq Rp_*R\varprojlim_nK_n
 \simeq R\varprojlim_nRp_*K_n.
 $$
 
-By the reduction comparisons, the right side is the derived limit of the
+By the reduction comparisons, the right side is the [derived limit](stacks:08TC) of the
 reductions $(Rp_*K)\otimes^{\mathbf L}(\mathcal O_E/\pi_E^n)_Y$, that is,
 the derived completion of $Rp_*K$. Hence the completion map of $Rp_*K$ is an
 isomorphism, and $Rp_*K$ is [derived complete](@definition-derived-adic-completeness). The definition of [completed

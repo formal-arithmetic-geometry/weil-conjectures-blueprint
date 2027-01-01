@@ -11,9 +11,9 @@ with the unit is multiplication by the degree.
 
 By Proposition [proposition-locally-constant-sheaves-finite-presentation], $G$ is the pullback of a
 finite étale local system, which corresponds to a finite continuous
-representation of the fundamental group.  Let $H$ be the finite image
+representation of the [fundamental group](stacks:0BNC).  Let $H$ be the finite image
 of this representation, choose an $\ell$-Sylow subgroup $P$, and take the
-cover associated to its inverse image in the fundamental group.  Its
+cover associated to its inverse image in the [fundamental group](stacks:0BNC).  Its
 degree is $[H:P]$, which is prime to $\ell$, and the restricted action
 factors through $P$.  Since the augmentation ideal of $\mathbf F_\ell[P]$ is
 nilpotent, the simple modules of the finite $\ell$-group $P$ are

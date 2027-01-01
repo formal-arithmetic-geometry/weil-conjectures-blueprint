@@ -10,7 +10,7 @@ that Hom out of a [constructible complex](@definition-constructible-sheaves) com
 filtered colimit of complexes means the termwise colimit of a filtered
 diagram of complexes of sheaves. We prove this continuity for complexes with
 a common lower bound. In this form it is the pro-étale analogue of the classical fact that
-cohomology of a quasi-compact quasi-separated scheme commutes with filtered
+cohomology of a [quasi-compact](stacks:005A) [quasi-separated](stacks:01KK) [scheme](stacks:01IJ) commutes with filtered
 colimits. Besides the [descent to a finite coefficient field](@lemma-descent-finite-coefficient-field) below, continuity
 is used in two places. The first is the [uniform bound for Ext groups](@lemma-uniform-ext-bound), which
 is proved first for integral [lattices](@definition-lattice), so we need continuity for $\mathcal O_E$
@@ -21,7 +21,7 @@ For cohomology and higher direct images the statement is
 Corollary [corollary-continuity-cohomology], which holds for every sheaf of
 rings. To reach Hom, recall that a [constructible sheaf](@definition-constructible-sheaves) has a finite filtration by sheaves $a_!L$ with
 $L$ [lisse](@definition-lisse-sheaves) on a stratum $S$ (Lemma [lemma-constructible-sheaves](3)). Using
-sections with support in a closed subscheme, we turn Hom out of $a_!L$ into
+sections with support in a [closed subscheme](stacks:01IO), we turn Hom out of $a_!L$ into
 cohomology on $S$ of a complex built from the target by $Rj_*$ and
 restrictions, and the comparison then goes through a hypercohomology spectral
 sequence. Because of the common lower bound, only finitely many of its

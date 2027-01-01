@@ -6,8 +6,8 @@ order = 1689
 lean = ["AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.TraceSpecialization.sp", "AlgebraicGeometry.ProEtale.CondensedRing.Correspondence.TraceSpecialization.sp_traceClass_eq_traceClass"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves", "lemma-integral-models", "proposition-proper-direct-image-constructible-complexes", "lemma-inverse-image-tensor-product", "proposition-composition-base-change-rf-shriek", "theorem-f-shriek-ell-adic-coefficients", "proposition-six-operations-dctf", "proposition-sp-unique-adjoint", "definition-verdier-dual-evaluation", "definition-correspondence", "lemma-external-duality-trace-morphism", "definition-trace-morphism", "definition-trace-class-local-terms", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-passing-schematic-closure", "proposition-compactifying-union-two-opens", "lemma-affine-covers-dense-intersection"]
 +++
-Let $c=(c_1,c_2):C\to X\times_SX$ be a [correspondence](@definition-correspondence) of separated
-schemes of finite type over the trait $S$, and let $F=\Fix(c)$ be its
+Let $c=(c_1,c_2):C\to X\times_SX$ be a [correspondence](@definition-correspondence) of [separated](stacks:01KK)
+[schemes](stacks:01IJ) [of finite type](stacks:01T1) over the trait $S$, and let $F=\Fix(c)$ be its
 [fixed scheme](@definition-correspondence), with $i=i_c:F\hookrightarrow C$ and $d:F\to X$.
 For $K\in D^b_{\mathrm{ctf}}(X_\eta,A)$ and a morphism
 $u:c_{2\eta}^*K\to c_{1\eta}^!K$, put $K'=\Psi_XK$ and

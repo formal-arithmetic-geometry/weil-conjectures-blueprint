@@ -5,8 +5,8 @@ title = "The exceptional inverse image"
 order = 433
 +++
 Let $\Lambda\in\{A,\mathbf Z_\ell,\mathcal O_E,\mathbf Q_\ell,E,\overline{\mathbf Q}_\ell\}$ be an admissible
-coefficient ring and $f:X\to Y$ a morphism of separated schemes of
-finite type over $k$.
+coefficient ring and $f:X\to Y$ a morphism of [separated](stacks:01KK) [schemes](stacks:01IJ) [of
+finite type](stacks:01T1) over $k$.
 
 1. The objects of [$D^b_{\mathrm{ctf}}(X,\Lambda)$](@definition-constructible-sheaves) are compact in
    [$\Loc(D^b_{\mathrm{ctf}}(X,\Lambda))$](@definition-localizing-subcategory) and a small skeleton compactly generates it.

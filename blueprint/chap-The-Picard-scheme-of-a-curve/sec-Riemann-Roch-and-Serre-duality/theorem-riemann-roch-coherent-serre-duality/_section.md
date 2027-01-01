@@ -6,7 +6,7 @@ order = 1528
 lean = ["AlgebraicGeometry.Scheme.Modules.riemannRoch_serreDuality"]
 uses = ["lemma-acyclic-resolutions", "proposition-sp-unique-adjoint", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-uniqueness-maps-dense-open"]
 +++
-For an invertible sheaf $\mathcal L$ on $C$ we have
+For an [invertible sheaf](stacks:01CS) $\mathcal L$ on $C$ we have
 
 $$
 \chi(C,\mathcal L)=\deg\mathcal L+1-g,

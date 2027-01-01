@@ -5,7 +5,7 @@ title = "Verdier and Poincaré duality"
 order = 822
 +++
 The main estimate in the proof of the [Deligne–Laumon theorem](@theorem-weights-rf-shriek), the goal of
-Part III, is an upper bound: every Frobenius eigenvalue on $H^i$ of a smooth proper variety has
+Part III, is an upper bound: every Frobenius eigenvalue on $H^i$ of a [smooth](stacks:01V5) [proper](stacks:01W1) [variety](stacks:020D) has
 absolute value at most $q^{i/2}$. The lower bound comes from Weil's axiom (c).
 Suppose that the cup product pairs $H^i$ with $H^{2d-i}$ perfectly and that
 Frobenius multiplies the pairing by $q^d$. Then the eigenvalues $\alpha$ in
@@ -27,7 +27,7 @@ $\mathbb D=\cHom(-,\omega_M)$ is an involution on constructible complexes.
 Duality is the isomorphism
 $R\Gamma(M,\mathbb DK)\simeq R\!\operatorname{Hom}(R\Gamma_c(M,K),\mathbf Z)$.
 
-We follow the same route. For a scheme $X$ with structure map
+We follow the same route. For a [scheme](stacks:01IJ) $X$ with structure map
 $a_X:X\to s=\operatorname{Spec}k$, put $\omega_X=a_X^!\Lambda_s$ and
 $\mathbb D_X=\cHom(-,\omega_X)$
 (Definition [definition-verdier-dual-evaluation]). The adjunction
@@ -39,10 +39,10 @@ $$
 f^!\mathbb D_Y\simeq\mathbb D_Xf^*
 $$
 
-(Lemma [lemma-internal-adjunction-two-exchange-formulas]). Over an algebraically
-closed field the first formula, for $a_X$, is global duality,
+(Lemma [lemma-internal-adjunction-two-exchange-formulas]). Over an [algebraically
+closed](stacks:09GQ) field the first formula, for $a_X$, is global duality,
 $R\Gamma(X,\mathbb D_XK)\simeq R\!\operatorname{Hom}_\Lambda(R\Gamma_c(X,K),\Lambda)$
-(Theorem [theorem-global-verdier-duality]). For smooth $X$ of pure dimension
+(Theorem [theorem-global-verdier-duality]). For [smooth](stacks:01V5) $X$ of pure dimension
 $d$, [smooth purity](@theorem-smooth-purity-all-admissible-coefficients) gives $\omega_X\simeq\Lambda_X(d)[2d]$, and [global duality](@theorem-global-verdier-duality)
 becomes [Poincaré duality](@theorem-poincare-duality): the pairing
 
@@ -54,7 +54,7 @@ $$
 built from evaluation and the [trace map](@definition-trace-map), is perfect
 (Theorem [theorem-poincare-duality]).
 
-For $X$ smooth, proper and connected and $\Lambda$ a field, this will give a
+For $X$ [smooth](stacks:01V5), [proper](stacks:01W1) and [connected](stacks:004S) and $\Lambda$ a field, this will give a
 perfect cup product pairing
 $H^i\times H^{2d-i}\to\Lambda(-d)$ compatible with Frobenius
 (Corollary [corollary-cup-product-pairing] and
@@ -69,7 +69,7 @@ $\mathbb D_YRf_*\simeq Rf_!\mathbb D_X$ and $\mathbb D_Xf^!\simeq f^*\mathbb D_Y
 (Corollary [corollary-verdier-exchange-formulas]).
 
 [Biduality](@theorem-verdier-biduality) cannot be proved by dévissage, because dualizing a piece $t_!P$,
-with $P$ locally constant on a smooth stratum $t:T\hookrightarrow X$, twice needs the [exchange formula](@corollary-verdier-exchange-formulas) $\mathbb D_XRt_*\simeq t_!\mathbb D_T$, which
+with $P$ [locally constant](stacks:093Q) on a [smooth](stacks:01V5) stratum $t:T\hookrightarrow X$, twice needs the [exchange formula](@corollary-verdier-exchange-formulas) $\mathbb D_XRt_*\simeq t_!\mathbb D_T$, which
 is itself a consequence of [biduality](@theorem-verdier-biduality) (Section [sec-Verdier-biduality]). We argue
 instead by induction on dimension, restricting to the geometric generic fibre of
 a function, where duality commutes with restriction up to the twist $(1)[2]$
@@ -83,5 +83,5 @@ Deligne [sga4-5, Th. finitude].
 A perfect pairing of complexes induces perfect pairings of cohomology modules
 over a field (Corollary [corollary-degreewise-duality-over-fields]), but not
 over $\mathcal O_E$ (Remark [remark-duality-cohomology-groups-over-oe]).
-For this reason we formulate the duality statements in the derived category, as perfect pairings of
-perfect complexes (Definition [definition-perfect-pairing]).
+For this reason we formulate the duality statements in the [derived category](stacks:05RU), as perfect pairings of
+[perfect complexes](stacks:0657) (Definition [definition-perfect-pairing]).

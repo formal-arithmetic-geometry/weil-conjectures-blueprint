@@ -37,7 +37,7 @@ $(P^\bullet/\pi_E^N)_W\simeq K_N$. Its reductions to levels $m$ and
 $n$ identify the three internal Hom complexes at levels $N\to m\to n$
 with the constant complexes
 $Q^\bullet/\pi_E^N\to Q^\bullet/\pi_E^m\to Q^\bullet/\pi_E^n$. Their
-zeroth cohomology sheaves are therefore the constant sheaves on the groups
+zeroth cohomology sheaves are therefore the [constant sheaves](stacks:093Q) on the groups
 $H^0(Q^\bullet/\pi_E^N)\to H^0(Q^\bullet/\pi_E^m)\to H^0(Q^\bullet/\pi_E^n)$.
 By Lemma [lemma-images-cohomology-finite-levels] the images from levels $N$
 and $m$ at level $n$ agree, as subsheaves. Since $W$ is [weakly
@@ -75,4 +75,4 @@ Since both objects are [complete](@definition-derived-adic-completeness), derive
 isomorphism. Here [completeness](@definition-derived-adic-completeness) of the source follows termwise from
 $\mathcal O_{E,W}=\varprojlim(\mathcal O_E/\pi_E^n)_W$. Indeed, the
 transition maps are epimorphisms, so this limit agrees with the
-derived limit by Proposition [proposition-milnor-sequence].
+[derived limit](stacks:08TC) by Proposition [proposition-milnor-sequence].

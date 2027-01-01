@@ -6,8 +6,8 @@ order = 1579
 lean = ["AlgebraicGeometry.IsConnectedCurve.sheafH_rootsOfUnitySheaf_canonical_of_isProper"]
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-comparison-morphism-inverse-image", "definition-abelian-variety", "lemma-abelian-variety-commutative", "definition-relative-picard-functor", "theorem-picard-scheme-jacobian-over-separably"]
 +++
-Let $C$ be smooth, proper and connected over an algebraically closed
-field $k$, with genus $g$, and let $n\geq1$ be invertible in $k$.
+Let $C$ be [smooth](stacks:01V5), [proper](stacks:01W1) and [connected](stacks:004S) over an [algebraically closed](stacks:09GQ)
+field $k$, with [genus](stacks:0BY7) $g$, and let $n\geq1$ be invertible in $k$.
 There are canonical identifications
 
 $$
@@ -19,6 +19,6 @@ H^q(C,\mu_n)&=0\quad(q>2).
 \end{aligned}
 $$
 
-The isomorphism in degree two sends the Kummer boundary of a line bundle
+The isomorphism in degree two sends the Kummer boundary of a [line bundle](stacks:01CS)
 $L$ to $\deg L\bmod n$.  These identifications commute with extension
-of algebraically closed fields.
+of [algebraically closed](stacks:09GQ) fields.

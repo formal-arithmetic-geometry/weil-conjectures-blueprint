@@ -17,4 +17,4 @@ Thus the quotient is represented by the two-term complex
 $[\mathcal O_{E,X}\xrightarrow{\pi_E^n}\mathcal O_{E,X}]$ in degrees
 $-1,0$. Under this representation, reduction from level $n+1$ to level
 $n$ is the chain map $(\pi_E,\mathrm{id})$. These resolutions and maps
-commute with inverse image along every morphism of schemes.
+commute with inverse image along every [morphism of schemes](stacks:01IJ).

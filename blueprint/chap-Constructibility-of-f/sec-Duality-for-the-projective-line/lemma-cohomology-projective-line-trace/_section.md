@@ -7,7 +7,7 @@ lean = ["AlgebraicGeometry.Etale.isIso_projectiveLineDecompositionMap", "Algebra
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "proposition-comparison-morphism-inverse-image", "definition-constructible-sheaves", "lemma-cohomology-modules-underlying-abelian", "definition-underived-base-change-map", "definition-derived-base-change-map", "definition-pro-etale-base-change-map", "definition-torsion-sheaves", "lemma-acyclic-resolutions", "theorem-cohomology-curves", "lemma-finiteness-small-etale-topoi", "proposition-proper-base-change-projective-line", "theorem-proper-base-change-classical-pro", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-uniqueness-maps-dense-open", "definition-relative-picard-functor", "theorem-riemann-roch-coherent-serre-duality", "theorem-picard-scheme-jacobian-over-separably", "corollary-degree-jacobian", "corollary-torsion-jacobian-field-extension", "lemma-finite-direct-images", "lemma-cohomology-multiplicative-group", "proposition-p-torsion-smooth-proper-curve", "lemma-finite-morphisms-cohomology"]
 +++
 Let $\Lambda$ be a finite commutative $\ell$-primary ring, let $S$ be a
-Noetherian scheme on which $\ell$ is invertible, and let
+[Noetherian](stacks:01OV) [scheme](stacks:01IJ) on which $\ell$ is invertible, and let
 $p:\mathbf P^1_S\to S$ be the projection. The unit
 $\Lambda_S\to Rp_*\Lambda_{\mathbf P^1_S}$ and the class
 $c_1(\mathcal O_{\mathbf P^1_S}(1))$ define an isomorphism
@@ -20,7 +20,7 @@ $$
 $$
 
 compatible with base change in the sense that for $g:S'\to S$ with $S'$
-Noetherian, the [base change map](@definition-derived-base-change-map) $g^*Rp_*\Lambda\to Rp'_*\Lambda$ carries $g^*\sigma_S$ to $\sigma_{S'}$. Let
+[Noetherian](stacks:01OV), the [base change map](@definition-derived-base-change-map) $g^*Rp_*\Lambda\to Rp'_*\Lambda$ carries $g^*\sigma_S$ to $\sigma_{S'}$. Let
 
 $$
 \operatorname{Tr}_p:Rp_*\Lambda_{\mathbf P^1_S}(1)[2]\longrightarrow\Lambda_S
@@ -29,5 +29,5 @@ $$
 
 be the morphism given by the projection
 onto the summand $\Lambda_S$ of the twist of $\sigma_S$.
-Then $\operatorname{Tr}_p$ is compatible with every Noetherian base
+Then $\operatorname{Tr}_p$ is compatible with every [Noetherian](stacks:01OV) base
 change.

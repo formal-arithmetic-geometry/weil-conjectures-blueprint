@@ -8,8 +8,8 @@ Pro-étale proper base change
 (Theorem [theorem-proper-base-change-classical-pro]) concerns
 [classical](@definition-classical-pro-etale-sheaves) complexes with [torsion](@definition-torsion-sheaves) cohomology sheaves. For a finite ring $A$
 it therefore applies, with $\Lambda=A$, to every $K\in D^b_{\mathrm{ctf}}(X,A)$ for
-schemes of finite type over $k$, because bounded [constructible](@definition-constructible-sheaves) complexes
-on quasi-compact quasi-separated schemes are [classical](@definition-classical-pro-etale-sheaves)
+[schemes](stacks:01IJ) [of finite type](stacks:01T1) over $k$, because bounded [constructible](@definition-constructible-sheaves) complexes
+on [quasi-compact](stacks:005A) [quasi-separated](stacks:01KK) [schemes](stacks:01IJ) are [classical](@definition-classical-pro-etale-sheaves)
 (Theorem [theorem-comparison-constructible-sheaves]). For
 $\mathcal O_E$, however, the theorem gives proper base change only at each finite
 level $\mathcal O_E/\pi_E^n$, and we must pass to the limit. Later

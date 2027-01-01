@@ -6,7 +6,7 @@ order = 852
 lean = ["AlgebraicGeometry.Etale.nonempty_iso_coefficientDual_rightDerivedLowerShriek", "AlgebraicGeometry.Etale.nonempty_iso_ihom_compactlySupportedGlobalSections_verdierDual", "AlgebraicGeometry.Etale.globalVerdierDualityIso"]
 uses = ["lemma-smooth-morphisms-locally-constant-sheaves", "definition-verdier-dual-evaluation", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness"]
 +++
-Suppose $k$ is algebraically closed. For every
+Suppose $k$ is [algebraically closed](stacks:09GQ). For every
 $K\in D^b_{\mathrm{ctf}}(X,\Lambda)$ there are natural isomorphisms
 
 $$

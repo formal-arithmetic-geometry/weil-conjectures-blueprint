@@ -8,11 +8,11 @@ uses = ["lemma-schematic-closure-uniqueness"]
 +++
 Let $G$ be an algebraic group.
 
-1. $G$ has finitely many connected components. Its
-   identity component $G^\circ$ is an open, closed, irreducible normal
+1. $G$ has finitely many [connected components](stacks:004S). Its
+   identity component $G^\circ$ is an open, closed, [irreducible](stacks:004V) normal
    subgroup, the other components are its cosets, and
    $\operatorname{Lie}(G^\circ)=\operatorname{Lie}(G)$.
 2. The image of a homomorphism $G\to G'$ of algebraic groups is a
    closed subgroup of $G'$.
-3. If $G$ is connected and $K\subseteq G$ is a closed subgroup scheme
+3. If $G$ is [connected](stacks:004S) and $K\subseteq G$ is a closed subgroup [scheme](stacks:01IJ)
    with $\operatorname{Lie}(K)=\operatorname{Lie}(G)$, then $K=G$.

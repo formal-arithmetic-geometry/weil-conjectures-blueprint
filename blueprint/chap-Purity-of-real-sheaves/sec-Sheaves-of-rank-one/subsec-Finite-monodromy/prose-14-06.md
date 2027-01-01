@@ -12,7 +12,7 @@ then translate finiteness of monodromy into weights. For a [lisse](@definition-l
 higher rank, however, the determinant weight
 (Definition [definition-determinant-weight]) is the only weight we can
 attach until Rankin's argument.
-Throughout, $U_0$ is a smooth geometrically connected curve over $k_0$ and
+Throughout, $U_0$ is a [smooth](stacks:01V5) [geometrically connected](stacks:0362) curve over $k_0$ and
 $s\in W(U_0)$ is a lift of degree one, as in Convention [situation-weil].
 In this setting, the first step identifies the additive
 characters to which the logarithm leads.

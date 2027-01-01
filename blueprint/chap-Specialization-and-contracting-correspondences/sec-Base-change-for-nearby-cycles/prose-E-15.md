@@ -15,8 +15,8 @@ that Proposition [proposition-specialization-trace-class] uses to
 show that the trace of $u_s$ is the specialization of the trace of $u$.
 
 We write
-$\Psi_X=R\Psi_{X/S}$ for a separated $S$-scheme $X$ of finite type.
-For a morphism $f:V\to W$ of separated $S$-schemes of finite type, put
+$\Psi_X=R\Psi_{X/S}$ for a [separated](stacks:01KK) $S$-[scheme](stacks:01IJ) $X$ [of finite type](stacks:01T1).
+For a morphism $f:V\to W$ of [separated](stacks:01KK) $S$-[schemes](stacks:01IJ) [of finite type](stacks:01T1), put
 
 $$
 \begin{array}{rcl}
@@ -33,22 +33,22 @@ $f_\eta^*\dashv Rf_{\eta*}$.
 
 To define $\nu_f$, we choose a
 relative [Nagata compactification](@theorem-nagata-s-compactification-theorem) $f=ph$, with
-$h:V\hookrightarrow\overline V$ open and $p$ proper.
+$h:V\hookrightarrow\overline V$ open and $p$ [proper](stacks:01W1).
 We define $\nu_h:h_{s!}\Psi_VM\to \Psi_{\overline V}h_{\eta!}M$ using the
-adjunction for the open immersion, by requiring that its adjoint be
+adjunction for the [open immersion](stacks:01IO), by requiring that its adjoint be
 
 $$
 \Psi_VM=\Psi_Vh_\eta^*h_{\eta!}M
 \xrightarrow{\alpha_h^{-1}}h_s^*\Psi_{\overline V}h_{\eta!}M.
 $$
 
-Since $p$ is proper, $\chi_p$ is invertible, and we put
+Since $p$ is [proper](stacks:01W1), $\chi_p$ is invertible, and we put
 $\nu_f=\chi_p^{-1}\,Rp_{s*}(\nu_h)$, using
 $Rf_{s!}=Rp_{s*}h_{s!}$ and $Rf_{\eta!}=Rp_{\eta*}h_{\eta!}$.
 The map $\nu_f$ does not depend on the [compactification](@definition-compactification-refinement). Indeed, if $q$ is a [common
 proper refinement](@definition-compactification-refinement) of two
 [compactifications](@definition-compactification-refinement), proper base change identifies $Rq_*h'_!$ with
-$h_!$ on both fibres. After taking adjoints for the open immersions,
+$h_!$ on both fibres. After taking adjoints for the [open immersions](stacks:01IO),
 compatibility with this identification reduces to the composition rule
 for $\alpha$ and the triangle identity of the ordinary adjunction.
 [Common refinements](@definition-compactification-refinement) also show that $\nu$ is compatible with
@@ -68,9 +68,9 @@ $$
 
 Its restriction by $i_W^*$ is a map $Rf_{s!}\Psi_V\to \Psi_WRf_{\eta!}$,
 and we claim that this map is $\nu_f$. As both constructions are
-compatible with composition, it suffices to check this for $p$ and for $h$. For proper $p$ the
+compatible with composition, it suffices to check this for $p$ and for $h$. For [proper](stacks:01W1) $p$ the
 restricted map is $\chi_p^{-1}$, by proper base change for $i_W^*$.
-For the open immersion $h$ we have $h_\eta^*h_{\eta!}=1$, and the
+For the [open immersion](stacks:01IO) $h$ we have $h_\eta^*h_{\eta!}=1$, and the
 $h_s^*$-adjoint of the restricted map is $\alpha_h^{-1}$, as in the
 definition of $\nu_h$.
 
@@ -83,7 +83,7 @@ Rf_{s!}\Psi_Vf_\eta^!M\xrightarrow{\nu_f}
 \tag{E.6}
 $$
 
-For proper $f$, the maps $\chi_f$ and $\nu_f$ are inverse isomorphisms
+For [proper](stacks:01W1) $f$, the maps $\chi_f$ and $\nu_f$ are inverse isomorphisms
 after the identification $Rf_*=Rf_!$.
 
 The lax monoidal map

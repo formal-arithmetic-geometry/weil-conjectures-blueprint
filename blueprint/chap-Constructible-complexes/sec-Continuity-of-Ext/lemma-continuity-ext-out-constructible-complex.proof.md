@@ -10,7 +10,7 @@ where Corollary [corollary-continuity-cohomology] applies. The common lower boun
 is used at the end, to compare the abutments of two spectral sequences.
 
 In both cases $M$ is obtained by finitely many extensions and shifts from
-sheaves $a_!L$, with $a:S\hookrightarrow X$ a locally closed immersion and
+sheaves $a_!L$, with $a:S\hookrightarrow X$ a [locally closed immersion](stacks:01IO) and
 $L$ a finite locally free $\Lambda_S$-module: in case (1) by
 Corollary [corollary-coefficient-heart-b], and in case (2) by assumption.
 Both sides are cohomological functors of $M$. By the five lemma, the class

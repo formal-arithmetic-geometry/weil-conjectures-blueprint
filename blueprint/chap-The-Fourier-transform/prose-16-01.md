@@ -74,7 +74,7 @@ Laumon's proof [laumon87] of the [Deligne–Laumon theorem](@theorem-weights-rf-
 
 To speak of the weight of the transform we need it to be a [lisse](@definition-lisse-sheaves) sheaf on
 a dense open. But the transform of a sheaf need not be a sheaf. For
-example, the transform of the constant sheaf is a skyscraper at the
+example, the transform of the [constant sheaf](stacks:093Q) is a skyscraper at the
 origin in degree one, $\operatorname{FT}_\psi(E)=\delta_0(-1)[-1]$. This
 is the sheaf version of $\hat1=q\,\delta_0$, up to the sign coming from
 the shift. What the transform does preserve, however, is the category of perverse

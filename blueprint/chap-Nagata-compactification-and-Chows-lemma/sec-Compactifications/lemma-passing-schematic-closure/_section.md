@@ -7,11 +7,11 @@ lean = ["AlgebraicGeometry.ProEtale.CondensedRing.isIso_boundedConstructibleOpen
 uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-small-pro-etale-site", "proposition-topos-functoriality", "example-locally-constant-functions-w-local", "proposition-pro-etale-site-separably-closed", "corollary-finite-quotients-their-transition-maps", "lemma-inverse-image-coefficient-sheaves", "lemma-constructible-sheaves", "lemma-integral-models", "lemma-inverse-image-tensor-product", "proposition-sp-unique-adjoint", "definition-compactification-refinement"]
 +++
 Let $X\xrightarrow{j}\overline X\xrightarrow{p}S$ be any
-[compactification](@definition-compactification-refinement) with $\overline X$ Noetherian, and let
+[compactification](@definition-compactification-refinement) with $\overline X$ [Noetherian](stacks:01OV), and let
 $i:Z\hookrightarrow\overline X$ be the
 schematic closure of $X$, with $j_Z:X\hookrightarrow Z$ the induced
-open immersion. For a condensed coefficient ring $\Lambda$, we use the
-pullbacks of its coefficient sheaf to these schemes as coefficients. For every
+[open immersion](stacks:01IO). For a condensed coefficient ring $\Lambda$, we use the
+pullbacks of its coefficient sheaf to these [schemes](stacks:01IJ) as coefficients. For every
 $K\in D(X_{\mathrm{pro}\acute{e}t},\Lambda_X)$ there are canonical identifications
 
 $$

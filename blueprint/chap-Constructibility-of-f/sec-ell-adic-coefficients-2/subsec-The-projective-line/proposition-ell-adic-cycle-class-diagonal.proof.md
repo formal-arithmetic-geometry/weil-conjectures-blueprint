@@ -7,7 +7,7 @@ The [cycle class](@lemma-cycle-class-cartier-divisor) comes from a single map de
 $\mathbf Z$-coefficients, the boundary of the divisor sequence. Hence all
 its reductions are reductions of one map of systems.
 
-The diagonal is an effective Cartier divisor, which gives a boundary
+The diagonal is an [effective Cartier divisor](stacks:01WR), which gives a boundary
 morphism $\Delta_*\mathbf Z\to\mathbf G_m[1]$ (Lemma [lemma-cycle-class-cartier-divisor]).
 Tensoring with the system $(\mathbf Z/\ell^n)_n$ and using the Kummer
 sequence, we get one morphism of systems
@@ -15,7 +15,7 @@ $\Delta_*\mathbf Z/\ell^\bullet\to\mathbf Z/\ell^\bullet(1)[2]$. Its level
 $n$ is the class of Lemma [lemma-cycle-class-cartier-divisor] for
 $\mathbf Z/\ell^n$. The transition maps between levels are part of
 the data, and this is what a family of separately constructed
-classes would lack. Next we take $R\varprojlim$. The site is [replete](@definition-repleteness) with
+classes would lack. Next we take $R\varprojlim$. The [site](stacks:00VH) is [replete](@definition-repleteness) with
 exact products
 (Propositions [proposition-repleteness-pro-etale-topos] and [proposition-exact-products]).
 Hence $R\varprojlim\circ(-\otimes\mathbf Z/\ell^\bullet)$ is derived

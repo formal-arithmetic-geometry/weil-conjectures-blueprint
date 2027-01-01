@@ -29,12 +29,12 @@ $H_c^i(U,\mathcal F)$ is dual to $H^{2-i}(U,\mathcal F^\vee(1))$,
 which is zero because $2-i<0$. For torsion coefficients the vanishing comes instead from the bound on [cohomological dimension](@definition-cohomological-dimension) of
 Appendix [chap-Cohomology-of-torsion-sheaves-on-curves].
 
-Suppose that $U_0$ is affine, and choose a smooth proper completion of
-$U$. Its boundary is nonempty, because a connected proper curve has
-only constant global functions and hence is not affine. A compactly
+Suppose that $U_0$ is [affine](stacks:01HW), and choose a [smooth](stacks:01V5) [proper](stacks:01W1) completion of
+$U$. Its boundary is nonempty, because a [connected](stacks:004S) [proper](stacks:01W1) curve has
+only constant global functions and hence is not [affine](stacks:01HW). A compactly
 supported section extends by zero to the completion, so it vanishes
 on a neighbourhood of the boundary. Since a section of a [lisse](@definition-lisse-sheaves) sheaf
-on a connected curve is determined by its generic value, the section
+on a [connected](stacks:004S) curve is determined by its generic value, the section
 is zero, and $H_c^0(U,\mathcal F)=0$.
 
 For the weights we compare the global Frobenius on these two spaces

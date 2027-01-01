@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Finiteness of $f^!$ (1)"
 order = 610
 +++
-For admissible $\Lambda$ and a closed immersion $i:Z\hookrightarrow X$
+For admissible $\Lambda$ and a [closed immersion](stacks:01IO) $i:Z\hookrightarrow X$
 with complement $j$, the [local cohomology functor](@definition-local-cohomology) [$R\underline\Gamma_Z$](@definition-local-cohomology)
 is right adjoint to $i_*=Ri_!$
 (Lemma [lemma-sections-support-closed-subscheme](1)). Hence

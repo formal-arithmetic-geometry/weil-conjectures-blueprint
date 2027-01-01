@@ -6,23 +6,23 @@ uses = ["proposition-etale-implications", "proposition-pro-etale-coverings", "de
 +++
 We argue by induction on
 $n=\dim(X_{\bar\eta}\times_{\bar\eta}Y_{\bar\eta})$, simultaneously for
-all such traits.  Before slicing we need two reductions: global sections require proper families, and
+all such traits.  Before slicing we need two reductions: global sections require [proper](stacks:01W1) families, and
 bounding fibre dimensions after slicing requires flatness, so we
 arrange both.  For properness, note first that the assertion is local on $X_s\times_kY_s$.  We may therefore pass to
-affine neighbourhoods of the two factors, take projective closures
+[affine](stacks:01HW) neighbourhoods of the two factors, take projective closures
 over $S$ and extend the coefficients by zero on their generic fibres.
-By the base change isomorphism for nearby cycles along open immersions,
+By the base change isomorphism for nearby cycles along [open immersions](stacks:01IO),
 the restriction of the new map is the original map, so we may assume
-that $X$ and $Y$ are projective.  For flatness, the base change isomorphism for
-the closed immersions of the closures of their generic fibres, together with
-invariance under nilpotent thickenings, lets us also assume that they are
-reduced with dense generic fibres, hence flat
+that $X$ and $Y$ are [projective](stacks:01W8).  For flatness, the base change isomorphism for
+the [closed immersions](stacks:01IO) of the closures of their generic fibres, together with
+invariance under nilpotent [thickenings](stacks:04EX), lets us also assume that they are
+[reduced](stacks:01J0) with dense generic fibres, hence [flat](stacks:01U3)
 over the trait.  Moreover, none of these reductions increases $n$.
 
-Let $Q$ be the cone of (E.4). For proper
+Let $Q$ be the cone of (E.4). For [proper](stacks:01W1)
 families, global sections of nearby cycles on the special fibre are
 cohomology of the geometric generic fibre, so by the base change
-isomorphism for the proper structure maps and
+isomorphism for the [proper](stacks:01W1) structure maps and
 Lemma [lemma-kunneth-map-proper-direct-image], the map of global
 complexes induced by $\Pi_{L,M}$ is the [ordinary Künneth isomorphism](@proposition-ordinary-external-kunneth)
 
@@ -44,8 +44,8 @@ By Lemma [lemma-finite-support-global-sections], $Q=0$ as soon as
 $Q$ has finite support.  When $n=0$, the special fibres are
 zero-dimensional by flatness, so the support is finite. Let $n>0$.
 By Lemma [lemma-quasi-finite-coordinates], $X_s\times_kY_s$ is
-covered by finitely many products $V_s\times W_s$ of open subschemes
-with quasi-finite maps $b:V\to\mathbf A^q_S$ and $c:W\to\mathbf A^r_S$,
+covered by finitely many products $V_s\times W_s$ of [open subschemes](stacks:01IO)
+with [quasi-finite](stacks:01TD) maps $b:V\to\mathbf A^q_S$ and $c:W\to\mathbf A^r_S$,
 where $q+r\leq n$ and $\dim V_{\bar\eta}\leq q$,
 $\dim W_{\bar\eta}\leq r$. The restriction of $Q$ to $V_s\times W_s$ is
 the cone of $\Pi_{L|_V,M|_W}$. If $q+r<n$, it vanishes by the induction
@@ -54,7 +54,7 @@ assume $q+r=n$ and $q>0$, and compose $b$ with one of
 the coordinate projections $\mathbf A^q_S\to\mathbf A^1_S$. In the
 notation of Lemma [lemma-kunneth-map-slice] for $V$, $W$ and this
 map, the map $V'\to\mathbf A^q_S\times_{\mathbf A^1_S}S'=\mathbf
-A^{q-1}_{S'}$ is a base change of $b$, hence quasi-finite, and
+A^{q-1}_{S'}$ is a base change of $b$, hence [quasi-finite](stacks:01TD), and
 therefore
 
 $$
@@ -65,9 +65,9 @@ $$
 By the induction hypothesis $\Pi_{L',M'}$ is an isomorphism. By
 Lemma [lemma-kunneth-map-slice], the restriction of $Q$ over $s'$
 is therefore zero. In other words, the support of $Q$ has no point over
-the generic point of this coordinate line in the special fibre. Its
-image in that line is constructible and does not contain the generic
-point, so it is a finite set of closed points.
+the [generic point](stacks:004X) of this coordinate line in the special fibre. Its
+image in that line is constructible and does not contain the [generic
+point](stacks:004X), so it is a finite set of closed points.
 
 We repeat this argument for each of the $q$ coordinates of $b$. After
 interchanging the factors, we do the same for each of the $r$
@@ -75,6 +75,6 @@ coordinates of $c$; the analogue of Lemma [lemma-kunneth-map-slice]
 with the roles of $X$ and $Y$ exchanged holds by symmetry of
 $\boxtimes$. The support of $Q$ on $V_s\times W_s$ is then contained in
 the inverse image under $b_s\times c_s$ of a finite set. This inverse
-image is finite, because $b_s\times c_s$ is quasi-finite. With finite
+image is finite, because $b_s\times c_s$ is [quasi-finite](stacks:01TD). With finite
 support, (E.5) and
 Lemma [lemma-finite-support-global-sections] show that $Q=0$.

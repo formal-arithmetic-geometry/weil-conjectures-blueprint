@@ -6,10 +6,10 @@ uses = ["definition-ind-etale-pro-etale-weakly", "lemma-stability", "definition-
 +++
 Both parts follow formally from uniqueness of right adjoints. Part (1)
 comes from (6.9) and $j_!\dashv j^*$ for $\mathbf A^1\subset\mathbf P^1$, and
-part (2) from $u_!\dashv u^*$ for étale $u$.
+part (2) from $u_!\dashv u^*$ for [étale](stacks:02GI) $u$.
 
-(1) Let $j:\mathbf A^1_S\hookrightarrow\mathbf P^1_S$ be the open
-immersion, so that $Rp_{1!}=Rp_*j_!$ for $d=1$.
+(1) Let $j:\mathbf A^1_S\hookrightarrow\mathbf P^1_S$ be the [open
+immersion](stacks:01IO), so that $Rp_{1!}=Rp_*j_!$ for $d=1$.
 Since $j_!\dashv j^*$ and $Rp_*\dashv p^*(1)[2]$ by (6.9),
 composing right adjoints gives $p_1^!=j^*p^*(1)[2]$. This equals
 $p_1^*(1)[2]$ because $p\circ j=p_1$. For general $d$, write $p_d$ as a
@@ -25,11 +25,11 @@ isomorphism commute with base change (Proposition [proposition-composition-base-
 by the counit through the triangle identities, and it commutes with base
 change as well.
 
-(2) For an étale $u$, the functor [$Ru_!$](@proposition-construction-independence-rf-shriek) is extension by zero. By its
+(2) For an [étale](stacks:02GI) $u$, the functor [$Ru_!$](@proposition-construction-independence-rf-shriek) is [extension by zero](stacks:03S3). By its
 elementary construction [Stacks, [03S2](https://stacks.math.columbia.edu/tag/03S2)], it is an exact functor
 $u_!:\operatorname{Mod}(U_{\acute{e}t},A)\to\operatorname{Mod}(X_{\acute{e}t},A)$ left adjoint to $u^*$.
 As both functors are exact, they need not be derived, and the adjunction
-extends to derived categories. For every $M\in D(U_{\acute{e}t},A)$,
+extends to [derived categories](stacks:05RU). For every $M\in D(U_{\acute{e}t},A)$,
 
 $$
 \Hom(M,u^*f^!N)

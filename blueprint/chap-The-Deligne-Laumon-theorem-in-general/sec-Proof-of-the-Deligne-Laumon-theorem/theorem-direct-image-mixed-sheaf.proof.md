@@ -5,7 +5,7 @@ order = 1365
 uses = ["lemma-integral-models", "proposition-proper-direct-image-constructible-complexes", "proposition-six-operations-dctf", "lemma-finite-quasi-finite-direct-images", "lemma-weight-bounds-partitions", "proposition-relative-affine-line"]
 +++
 Say that a morphism has the property if the conclusion holds for it,
-for every $w$ and every [mixed](@definition-weights) $F$ of weights at most $w$. Quasi-finite
+for every $w$ and every [mixed](@definition-weights) $F$ of weights at most $w$. [Quasi-finite](stacks:01TD)
 maps and projections of relative affine lines have the property, and by
 Lemma [lemma-relative-noether-normalization-over-stratification]
 every $f$ is built from these two kinds of maps. So it suffices to show
@@ -34,8 +34,8 @@ refinement we can order the pieces so that each is open in the union
 of itself and the later ones. This lets us apply the [localization
 sequences](@proposition-extension-zero-restriction-closed-subscheme) one piece at a time. On the pieces, the restriction
 of $F$ to each source piece is again [mixed](@definition-weights) of weights at most $w$, and on
-every refined source piece the finite map to $\mathbf A^d_V$ restricts
-to a separated quasi-finite map, which has the property by
+every refined source piece the [finite](stacks:01WH) map to $\mathbf A^d_V$ restricts
+to a [separated](stacks:01KK) [quasi-finite](stacks:01TD) map, which has the property by
 Lemma [lemma-finite-quasi-finite-direct-images]. Moreover, the projection
 $\mathbf A^d_V\to V$ is a composition of $d$ projections of relative
 affine lines. Each of them has the property by

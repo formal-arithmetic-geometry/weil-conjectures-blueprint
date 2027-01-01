@@ -4,8 +4,8 @@ kind = "hidden"
 title = "Elimination of indeterminacy (2)"
 order = 1426
 +++
-On an affine open $\operatorname{Spec}(R)$, write
-$I=(a_1,\ldots,a_r)$. The charts of the blow-up have rings
+On an [affine](stacks:01HW) open $\operatorname{Spec}(R)$, write
+$I=(a_1,\ldots,a_r)$. The charts of the [blow-up](stacks:01OG) have rings
 
 $$
 R[I/a_i]=\bigl((\bigoplus_{m\geq0}I^mt^m)_{a_it}\bigr)_0.
@@ -18,12 +18,12 @@ is, by the elements killed by some power of $a_i$, and this torsion can
 be nonzero. In the
 chart $R[I/a_i]$, the element $a_i$ is a nonzerodivisor and generates
 the extended ideal $IR[I/a_i]$. In other words, the center becomes an
-effective Cartier divisor. The blow-up is an isomorphism away from the
-center. Since $I$ is finitely generated, the blow-up of an affine base
-is a closed subscheme of a projective space over it, and therefore $b$
-is proper. These constructions glue under restriction to opens.
+[effective Cartier divisor](stacks:01WR). The [blow-up](stacks:01OG) is an isomorphism away from the
+center. Since $I$ is finitely generated, the [blow-up](stacks:01OG) of an [affine](stacks:01HW) base
+is a [closed subscheme](stacks:01IO) of a projective space over it, and therefore $b$
+is [proper](stacks:01W1). These constructions glue under restriction to opens.
 
 We first use [admissible blow-ups](@definition-admissible-blow-up) to restore density. A
 [compactification](@definition-compactification-refinement) may contain components or embedded components
-supported in the boundary. Blowing up the boundary removes them, because
-after the blow-up the boundary is cut out locally by a nonzerodivisor.
+supported in the boundary. [Blowing up](stacks:01OG) the boundary removes them, because
+after the [blow-up](stacks:01OG) the boundary is cut out locally by a nonzerodivisor.

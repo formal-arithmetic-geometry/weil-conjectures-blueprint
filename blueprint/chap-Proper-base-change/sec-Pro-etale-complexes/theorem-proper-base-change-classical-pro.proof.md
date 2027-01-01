@@ -4,7 +4,7 @@ of = "theorem-proper-base-change-classical-pro"
 order = 404
 uses = ["definition-small-pro-etale-site", "definition-underived-base-change-map", "lemma-identity-pasting", "proposition-proper-base-change-degree-zero", "definition-torsion-pbc-property", "definition-injective-acyclicity", "lemma-acyclic-resolutions", "theorem-cohomology-curves", "lemma-finiteness-small-etale-topoi", "proposition-proper-base-change-projective-line", "proposition-proper-base-change-etale-site", "proposition-sp-unique-adjoint", "definition-compactification-refinement", "lemma-schematic-closure-uniqueness", "lemma-finite-direct-images", "lemma-finite-morphisms-cohomology"]
 +++
-We work on the étale site, where Propositions [proposition-proper-base-change-projective-line]
+We work on the [étale site](stacks:021B), where Propositions [proposition-proper-base-change-projective-line]
 and [proposition-proper-base-change-etale-site] apply to the torsion rings
 $\Lambda/p\Lambda$. By dévissage we reach all [torsion](@definition-torsion-sheaves) sheaves of
 $\Lambda$-modules, and the comparison theorems then bring us back to the
@@ -41,7 +41,7 @@ Theorem [theorem-pbc-injective-acyclicity] then passes from sheaves to bounded b
 [torsion](@definition-torsion-sheaves) cohomology, in particular to $K_{\acute{e}t}$.
 
 To return to the [pro-étale site](@definition-small-pro-etale-site) we apply [$\nu_{Y'}^*$](@proposition-comparison-morphism-inverse-image). Since $f$ and
-$f'$ are proper, hence qcqs, the comparison of direct images in
+$f'$ are [proper](stacks:01W1), hence qcqs, the comparison of direct images in
 Theorem [theorem-comparison-direct-images] applies. Using it together with the
 comparison of inverse images $g_{\mathrm{pro}\acute{e}t}^*\nu_Y^*\simeq\nu_{Y'}^*g_{\acute{e}t}^*$, we
 identify [$\nu_{Y'}^*g^*Rf_*K_{\acute{e}t}$](@proposition-comparison-morphism-inverse-image) and

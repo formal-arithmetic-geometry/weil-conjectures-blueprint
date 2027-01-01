@@ -30,12 +30,12 @@ is $\operatorname{Lie}(G)$-stable.
 Put $\mathfrak g=\operatorname{Lie}(G)$. We claim that the kernel of the
 adjoint representation $G\to\GL(\mathfrak g)$ is the center. Indeed, if
 $g$ acts trivially on $\mathfrak g$, consider the centralizer $C_G(g)$.
-It is a closed subgroup scheme whose Lie algebra is the fixed space of
+It is a closed subgroup [scheme](stacks:01IJ) whose Lie algebra is the fixed space of
 $\operatorname{Ad}(g)$, that is, all of $\mathfrak g$. So $C_G(g)=G$
 by Lemma [lemma-connected-components-images-homomorphisms](3). Conversely, a central element
 acts trivially. Since the kernel and the center are reduced by
 [Cartier's theorem](@proposition-cartier-s-theorem), their equality on $\Omega$-points is an equality of
-schemes.
+[schemes](stacks:01IJ).
 
 The Lie algebra of the center is now the kernel of a differential. The formula
 

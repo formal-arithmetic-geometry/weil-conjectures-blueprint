@@ -18,7 +18,7 @@ Theorem [theorem-comparison-direct-images] and
 Corollary [corollary-bounded-below-classical-complexes] the direct and
 inverse images involved are [classical](@definition-classical-pro-etale-sheaves), and that
 Lemma [lemma-naturality-pasting-comparison] identifies the comparison
-with (4.5). So we may argue on the étale sites.
+with (4.5). So we may argue on the [étale sites](stacks:021B).
 Choose an integer $m$ with $K\in D^{\geq m}$. Since both
 $g^*$ and $g'^*$ are exact, they commute with taking cohomology sheaves,
 and the two sides of (4.5) are computed by the
@@ -37,4 +37,4 @@ spectral sequences converge; this is where we use that $K$ is bounded
 below. A map of convergent spectral sequences that is an isomorphism
 on $E_2$ is an isomorphism on abutments, so the [base change map](@definition-derived-base-change-map) induces
 isomorphisms $g^*R^if_*K\to R^if'_*g'^*K$ for all $i$, and so it is an
-isomorphism in the derived category.
+isomorphism in the [derived category](stacks:05RU).

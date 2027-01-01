@@ -40,8 +40,8 @@ then [punctual](@definition-punctual-sheaf). In detail, consider a [perverse](@d
 $0\to Q\to P\to R\to0$, restrict it to a smaller dense open on which
 all ordinary cohomology sheaves are [lisse](@definition-lisse-sheaves). There $P=M[1]$, and the
 sequence is a shifted exact sequence of [lisse](@definition-lisse-sheaves) sheaves. Moreover, restriction to
-a dense open preserves irreducibility, because the fundamental group
-of a dense open of a normal connected curve surjects onto that of the
+a dense open preserves irreducibility, because the [fundamental group](stacks:0BNC)
+of a dense open of a [normal](stacks:033I) [connected](stacks:004S) curve surjects onto that of the
 curve, as in the proof of Theorem [theorem-purity-real-sheaves-curves], and the same
 holds for the Weil groups. Hence $Q$ or $R$ has zero generic
 restriction. Such a [perverse](@definition-perverse-sheaves-curve) object is

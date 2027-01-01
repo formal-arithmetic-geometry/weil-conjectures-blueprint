@@ -8,11 +8,11 @@ second follows from it by applying $Rp_*$. The only point that needs
 care on the [pro-étale site](@definition-small-pro-etale-site) is the exactness of $i_*$.
 
 Since $j_!K$ vanishes outside $X\subseteq Z$, it should be
-pushed forward from $Z$. To say this in the derived category we need
+pushed forward from $Z$. To say this in the [derived category](stacks:05RU) we need
 $i_*$ to be exact, so that $Ri_*=i_*$. By Proposition [proposition-extension-zero-restriction-closed-subscheme], the functors
-attached to open and closed immersions on the [pro-étale site](@definition-small-pro-etale-site) are
-exact when the complementary open is quasi-compact. Since
-$\overline X$ is Noetherian, the complement of $Z$ is quasi-compact,
+attached to open and [closed immersions](stacks:01IO) on the [pro-étale site](@definition-small-pro-etale-site) are
+exact when the complementary open is [quasi-compact](stacks:005A). Since
+$\overline X$ is [Noetherian](stacks:01OV), the complement of $Z$ is [quasi-compact](stacks:005A),
 so all functors below are exact and may be applied degreewise
 to unbounded complexes.
 The inverse image of $j_!K$ on $Z$ is $j_{Z,!}K$, so we have the

@@ -17,7 +17,7 @@ aliases = ["remark-finiteness-small-etale-topoi"]
    \tag{4.9}
    $$
    with $M_a$ finite $\mathbf F_\ell$-modules.
-3. For a finite morphism $h:Y\to \mathbf P^1_R$ and an abelian sheaf
+3. For a [finite](stacks:01WH) morphism $h:Y\to \mathbf P^1_R$ and an abelian sheaf
    $G$ on $Y_{\acute{e}t}$, we have
    $$
    R^qh_*G=0\quad(q>0),\qquad

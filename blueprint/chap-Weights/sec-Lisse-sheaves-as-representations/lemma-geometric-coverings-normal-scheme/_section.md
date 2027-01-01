@@ -5,9 +5,9 @@ title = "Geometric coverings of a normal scheme"
 order = 1077
 lean = ["AlgebraicGeometry.exists_connectedComponent_isFinite_etale_surjective"]
 +++
-Let $X$ be a nonempty connected normal scheme of finite type over a
-field. Let $p:Y\to X$ be separated and étale. Suppose that for every
-valuation ring $V$, with fraction field $K$, every commutative diagram
+Let $X$ be a nonempty [connected](stacks:004S) [normal](stacks:033I) [scheme](stacks:01IJ) [of finite type](stacks:01T1) over a
+field. Let $p:Y\to X$ be [separated](stacks:01KK) and [étale](stacks:02GI). Suppose that for every
+[valuation ring](stacks:00I9) $V$, with fraction field $K$, every commutative diagram
 
 $$
 \begin{CD}
@@ -17,5 +17,5 @@ $$
 \end{CD}
 $$
 
-has a lift $\operatorname{Spec}V\to Y$. Then every connected component
-of $Y$ is finite étale and surjective over $X$.
+has a lift $\operatorname{Spec}V\to Y$. Then every [connected component](stacks:004S)
+of $Y$ is [finite](stacks:01WH) [étale](stacks:02GI) and surjective over $X$.

@@ -9,7 +9,7 @@ Proposition [proposition-proper-direct-image-finite-coefficients], and proper ba
 Theorem [theorem-proper-base-change-classical-pro] with $\Lambda=A$.
 The projection formula, finally, is the classical torsion
 formula [Stacks, [0F0G](https://stacks.math.columbia.edu/tag/0F0G)] in $D(Y_{\acute{e}t},A)$, transported to
-$D(Y_{\mathrm{pro}\acute{e}t},A)$ by pullback from the étale site.
+$D(Y_{\mathrm{pro}\acute{e}t},A)$ by pullback from the [étale site](stacks:021B).
 
 *Integral coefficients.* Let $K\in\Dbc(X,\mathcal O_E)$. We first show that $Rp_*K\in\Dbc(Y,\mathcal O_E)$, by computing its reduction as in (4.15) below. By
 Proposition [proposition-integral-constructibility-criterion] and

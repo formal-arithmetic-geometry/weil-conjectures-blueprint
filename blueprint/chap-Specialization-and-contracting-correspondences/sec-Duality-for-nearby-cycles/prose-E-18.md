@@ -12,14 +12,14 @@ specializing a [trace class](@definition-trace-class-local-terms) also requires 
 The trait $S$ and the coefficient ring $A$ are those of
 Proposition [proposition-external-kunneth-formula-nearby-cycles], and
 $\mathbb D_{X_{\bar\eta}}$ and $\mathbb D_{X_s}$ are the [Verdier duals](@definition-verdier-dual-evaluation)
-relative to the geometric generic point $\bar\eta$ and the closed
-point $s$ of $S$. We work on the classical étale site and transport
+relative to the geometric [generic point](stacks:004X) $\bar\eta$ and the closed
+point $s$ of $S$. We work on the classical [étale site](stacks:021B) and transport
 the result to the [pro-étale site](@definition-small-pro-etale-site) at the end.
 
 We use the base change maps $\chi_f$, $\nu_f$, $\beta_f$, the lax monoidal
 map $\mu_X$ and the map $\theta_X:\Psi_X\omega_{X_\eta}\to\omega_{X_s}$ of
 the preceding section.  Recall that $\beta_f$ is the adjoint, for $Rf_{s!}\dashv f_s^!$, of
-(E.6) and that $\nu_f=\chi_f^{-1}$ for proper $f$.
+(E.6) and that $\nu_f=\chi_f^{-1}$ for [proper](stacks:01W1) $f$.
 For $M\in D^b_{\mathrm{ctf}}(X_\eta,A)$, define the morphism
 $\delta_{X,M}:\Psi_X\mathbb D_{X_\eta}M\to\mathbb D_{X_s}(\Psi_XM)$
 as the tensor–Hom adjoint of the pairing

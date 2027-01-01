@@ -15,4 +15,4 @@ of Lemma [lemma-cohomology-projective-line-trace], with
 $\operatorname{Tr}_{p_i}\circ Rp_{i*}(\delta_{\mathcal O_E})=1$ for
 $i=1,2$. Extending scalars gives $\delta_\Lambda$ and $\operatorname{Tr}_q$
 with the same identities for $\Lambda=E,\overline{\mathbf Q}_\ell$. All are compatible with base
-change along separated morphisms of finite type $Y'\to Y$.
+change along [separated](stacks:01KK) morphisms [of finite type](stacks:01T1) $Y'\to Y$.

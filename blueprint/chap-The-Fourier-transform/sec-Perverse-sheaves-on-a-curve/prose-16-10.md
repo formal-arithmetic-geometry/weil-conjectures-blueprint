@@ -7,9 +7,9 @@ order = 1245
 To apply Theorem [theorem-weights-sums-squared-traces] to the
 transform of a [pure](@definition-weights) [lisse](@definition-lisse-sheaves) sheaf $M$, we need to know that the
 transform of $(j_*M)[1]$ is again a [lisse](@definition-lisse-sheaves) sheaf on a dense open,
-placed in degree $-1$. Although the transform sends the constant sheaf
+placed in degree $-1$. Although the transform sends the [constant sheaf](stacks:093Q)
 to a skyscraper (Lemma [lemma-fourier-transform-constant-sheaf]), it preserves
-the perverse heart, which on a smooth curve has an elementary
+the perverse heart, which on a [smooth](stacks:01V5) curve has an elementary
 description in terms of ordinary cohomology sheaves and punctual
 support.
 
@@ -32,7 +32,7 @@ What we finally use about it is the list of its simple objects
 must send an irreducible [middle extension](@definition-middle-extension) to an irreducible [middle
 extension](@definition-middle-extension) or to an irreducible punctual sheaf.
 
-Recall that a *t-structure* on a triangulated category $D$ is a
+Recall that a *t-structure* on a [triangulated category](stacks:0145) $D$ is a
 pair of full subcategories $D^{\le0}\supset D^{\le-1}$ and
 $D^{\ge0}\supset D^{\ge1}$, where $D^{\le n}=D^{\le0}[-n]$ and
 $D^{\ge n}=D^{\ge0}[-n]$, such that $\Hom(A,B)=0$ for $A\in D^{\le0}$
@@ -45,5 +45,5 @@ ordinary t-structure, it gives truncation functors and cohomology
 objects of $K$ in the heart. Finally, a functor is *t-exact* if it
 preserves both subcategories.
 
-Let $C$ be a smooth curve over a perfect field. On $C$ the perverse
+Let $C$ be a [smooth](stacks:01V5) curve over a perfect field. On $C$ the perverse
 t-structure is built from punctual sheaves.

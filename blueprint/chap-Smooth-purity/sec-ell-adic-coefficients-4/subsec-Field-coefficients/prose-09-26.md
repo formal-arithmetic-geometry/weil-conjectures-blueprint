@@ -35,7 +35,7 @@ cohomological functors of $K_0$, by the five lemma and
 dévissage we may take $K_0=a_!C$ with $C$ dualizable on a stratum
 (Lemma [lemma-structure-integral-constructible-complexes](3)). The stratum formula of
 Lemma [lemma-sections-support-closed-subscheme](2), whose proof uses only that $C$ is dualizable,
-turns Hom out of $a_!C$ into cohomology on a quasi-compact quasi-separated scheme, and
+turns Hom out of $a_!C$ into cohomology on a [quasi-compact](stacks:005A) [quasi-separated](stacks:01KK) [scheme](stacks:01IJ), and
 this commutes with the colimit by Corollary [corollary-continuity-cohomology]. On
 models $f^*$ and [$Rf_!$](@proposition-construction-independence-rf-shriek) are the integral functors with $\ell$ inverted, again because
 $R\bar f_*$ commutes with the colimit along $\ell$.

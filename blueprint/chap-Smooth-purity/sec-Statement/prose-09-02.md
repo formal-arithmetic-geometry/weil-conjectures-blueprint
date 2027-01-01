@@ -34,7 +34,7 @@ $\Lambda$; the functors are those of
 Theorem [theorem-exceptional-inverse-image], restricted to [$D^b_{\mathrm{ctf}}$](@definition-constructible-sheaves).
 
 The first map compares [$f^!$](@theorem-existence-exceptional-inverse-image) before and after a change of base. Let
-$f:X\to Y$ and $g:Y'\to Y$ be morphisms of separated schemes of finite type
+$f:X\to Y$ and $g:Y'\to Y$ be morphisms of [separated](stacks:01KK) [schemes](stacks:01IJ) [of finite type](stacks:01T1)
 over $k$, let $X'=X\times_YY'$, and let $f':X'\to Y'$ and $g':X'\to X$ be the
 projections. Write $\varepsilon_f(K):Rf_!f^!K\to K$ for the counit of
 $Rf_!\dashv f^!$.

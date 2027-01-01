@@ -11,24 +11,24 @@ identification given by the trace map of affine space
 $f^*K(d)[2d]\to f^!K$ below the expected one, and the trace map in
 Section [sec-Compatibilities] relies on it as well.
 
-We prove the agreement for a vector bundle, where both
+We prove the agreement for a [vector bundle](stacks:062M), where both
 orientations can be computed, and reduce a coordinate chart to the
-vector bundle $\mathbf A^d_Y$ by naturality.
+[vector bundle](stacks:062M) $\mathbf A^d_Y$ by naturality.
 
-*Vector bundles.* Let $\pi:V\to S$ be a vector bundle of rank $d$.
+*[Vector bundles](stacks:062M).* Let $\pi:V\to S$ be a [vector bundle](stacks:062M) of rank $d$.
 Here the orientation obtained from the diagonal is the
 orientation of Proposition [proposition-purity-vector-bundles], because the
 construction from the diagonal moves the diagonal to the zero section
 and then deforms the zero section to itself, and neither step changes
-integration along the fibres. For the first step, regard $V\times_SV$ as a vector
-bundle over the first factor. The automorphism $(v,w)\mapsto(v,w-v)$ of
+integration along the fibres. For the first step, regard $V\times_SV$ as a [vector
+bundle](stacks:062M) over the first factor. The automorphism $(v,w)\mapsto(v,w-v)$ of
 $V\times_SV$ over the first factor takes the diagonal to the zero
 section, and it preserves integration in the second factor. To see this,
 let the translation vector vary over $V$. Its effect on the top [compactly
-supported direct image](@proposition-construction-independence-rf-shriek), identified with the constant sheaf by integration,
+supported direct image](@proposition-construction-independence-rf-shriek), identified with the [constant sheaf](stacks:093Q) by integration,
 is then multiplication by a locally constant unit on $V$, and this unit is $1$ at
 the zero vector, where the translation is the identity. Since each
-geometric fibre of $V\to S$ is connected, it is $1$ everywhere.
+geometric fibre of $V\to S$ is [connected](stacks:004S), it is $1$ everywhere.
 
 Next, the [deformation to the normal bundle](@definition-deformation-normal-bundle) of the zero section of $V$ is
 $V\times\mathbf A^1$, with the map
@@ -40,26 +40,26 @@ pullback of the original integration. Therefore the comparison of
 Lemma [lemma-section-normal-bundle], which is the identity at $t=1$, is
 the identity under these integrations, in particular at $t=0$. Combined
 with the translation, this identifies the orientation obtained from the
-diagonal for $\pi$ with the orientation of the vector bundle.
+diagonal for $\pi$ with the orientation of the [vector bundle](stacks:062M).
 
 *Coordinate charts.* A chart $e:U\to\mathbf A^d_Y$ relates the
-diagonal of $U$ to the diagonal of $\mathbf A^d_Y$, where the case of vector
-bundles applies, so we have to transport the orientation along $e$.
+diagonal of $U$ to the diagonal of $\mathbf A^d_Y$, where the case of [vector
+bundles](stacks:062M) applies, so we have to transport the orientation along $e$.
 By Lemma [lemma-naturality-under-base-change-etale] it suffices to see
 that every ingredient of the orientation of a chart obtained from the diagonal
 is pulled back from affine space. So let
-$U\subset X$ be open with an étale map
-$e:U\to\mathbf A^d_Y$ over $Y$. Then the étale map
+$U\subset X$ be open with an [étale](stacks:02GI) map
+$e:U\to\mathbf A^d_Y$ over $Y$. Then the [étale](stacks:02GI) map
 $e\times e:U\times_YU\to\mathbf A^d_Y\times_Y\mathbf A^d_Y$ carries the
 diagonal of $U$ into the diagonal of $\mathbf A^d_Y$, whose inverse image
 is $U\times_{\mathbf A^d_Y}U$. In it the diagonal of $U$ is
-open and closed, because $e$ is separated and étale, and removing the other
+open and closed, because $e$ is [separated](stacks:01KK) and [étale](stacks:02GI), and removing the other
 components, as in the proof of Lemma [lemma-section-normal-bundle], we
 obtain a cartesian square of centers. The induced map of normal bundles is
 then the differential $T_{U/Y}\simeq e^*T_{\mathbf A^d_Y/Y}$, a pullback of
-vector bundles. Likewise, the [dualizing complex](@definition-relative-dualizing-complex) is pulled back from the affine model,
+[vector bundles](stacks:062M). Likewise, the [dualizing complex](@definition-relative-dualizing-complex) is pulled back from the affine model,
 because by composing adjunctions the [exceptional inverse image](@theorem-existence-exceptional-inverse-image) along an
-étale map is its ordinary inverse image. For the comparison obtained
+[étale](stacks:02GI) map is its ordinary inverse image. For the comparison obtained
 from the deformation, we factor $e\times e$ as
 
 $$
@@ -75,8 +75,8 @@ Part (2), over the common base $U$, applies to the first arrow
 after we remove the other components of the inverse image of that
 graph. In this factorization the map on special fibres is the displayed differential, and the
 comparison at $t=1$ is the one obtained from the adjunction in coordinates.
-Moreover, integration on vector bundles is preserved by the linear
-isomorphism of normal bundles. By the case of vector bundles, we conclude that the
+Moreover, integration on [vector bundles](stacks:062M) is preserved by the linear
+isomorphism of normal bundles. By the case of [vector bundles](stacks:062M), we conclude that the
 orientation on $U$ obtained from the diagonal is the orientation of affine
 space given by its adjunction in coordinates.
 

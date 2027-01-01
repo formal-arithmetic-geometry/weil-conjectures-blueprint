@@ -23,7 +23,7 @@ $$
 with $i:Z_{\mathrm{red}}\hookrightarrow X$ and
 $i':C_Z\hookrightarrow C$. For $K\in D^b_{\mathrm{ctf}}(X,A)$ put $K_Z=i^*K$. The
 square formed by $i'$, $i$, $c_1$ and $c_{Z,1}$ is cartesian up to
-reduction. Hence invariance under nilpotent thickenings and [base
+reduction. Hence invariance under nilpotent [thickenings](stacks:04EX) and [base
 change](@proposition-composition-base-change-rf-shriek) for [direct image with compact support](@proposition-construction-independence-rf-shriek) give
 $i^*Rc_{1!}\simeq Rc_{Z,1!}i'^*$. Since the second leg maps $C_Z$ into
 $Z_{\mathrm{red}}$, we also have $i'^*c_2^*K\simeq c_{Z,2}^*K_Z$. For a
@@ -43,5 +43,5 @@ Equivalently, $u_Z$ is $i'^*u$ followed by the [base change map](@definition-exc
 $i'^*c_1^!K\to c_{Z,1}^!K_Z$, which in general is not an
 isomorphism. This is the restriction to $Z$ that occurs in
 Lemma [lemma-closed-piece-pushforward]. If $F_0$ is an open and
-closed subscheme of [$\Fix(c)$](@definition-correspondence), put $F_{0,Z}=\Fix(c_Z)\times_{\Fix(c)}F_0$,
+[closed subscheme](stacks:01IO) of [$\Fix(c)$](@definition-correspondence), put $F_{0,Z}=\Fix(c_Z)\times_{\Fix(c)}F_0$,
 and let $h_{F_0}:F_{0,Z}\to F_0$ be the projection.

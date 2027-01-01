@@ -1,0 +1,431 @@
+{"tags":
+ {"0CC9":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0CC9\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0CC9\">Definition <span data-tag=\"0CC9\">33.36.4</span>.</a> Let $p > 0$ be a prime number. Let $S$ be a scheme in characteristic $p$.\nLet $X$ be a scheme over $S$. We define</p>\n<div class=\"equation\">\n  \\[ X^{(p)} = X^{(p/S)} = X \\times_{S, F_S} S \\]\n</div>\n  <p>viewed as a scheme over $S$. Applying\nLemma <a href=\"/tag/0CC7\" data-tag=\"0CC7\">33.36.2</a>\nwe see there is a unique morphism $F_{X/S} : X \\longrightarrow X^{(p)}$\nover $S$ fitting into the commutative diagram</p>\n<div class=\"equation\">\n  \\[ \\xymatrix{\nX \\ar[rr]_{F_{X/S}} \\ar[rrd] \\ar@/^1em/[rrrr]^{F_X}\n& & X^{(p)} \\ar[rr] \\ar[d] & & X \\ar[d] \\\\\n& & S \\ar[rr]^{F_S} & & S\n} \\]\n</div>\n  <p>where the right square is cartesian. The morphism $F_{X/S}$ is called the\n<em>relative Frobenius morphism of $X/S$</em>.</p>\n</article>"},
+  "0BY7":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0BY7\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0BY7\">Definition <span data-tag=\"0BY7\">53.8.1</span>.</a> Let $k$ be a field. Let $X$ be a proper scheme over $k$ having\ndimension $1$ and $H^0(X, \\mathcal{O}_X) = k$.\nThen the <em>genus</em> of $X$ is $g = \\dim_k H^1(X, \\mathcal{O}_X)$.</p>\n</article>"},
+  "0BR2":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0BR2\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0BR2\">Definition <span data-tag=\"0BR2\">5.30.5</span>.</a> A topological group is called a <em>profinite group</em> if it satisfies\nthe equivalent conditions of Lemma <a href=\"/tag/0BR1\" data-tag=\"0BR1\">5.30.4</a>.</p>\n</article>"},
+  "0BNC":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0BNC\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0BNC\">Definition <span data-tag=\"0BNC\">58.6.1</span>.</a> Let $X$ be a connected scheme. Let $\\overline{x}$ be a geometric point\nof $X$. The <em>fundamental group</em> of $X$ with\n<em>base point</em> $\\overline{x}$ is the group</p>\n<div class=\"equation\">\n  \\[ \\pi_1(X, \\overline{x}) = \\text{Aut}(F_{\\overline{x}}) \\]\n</div>\n  <p>of automorphisms of the fibre functor\n$F_{\\overline{x}} : \\textit{F\\'Et}_X \\to \\textit{Sets}$\nendowed with its canonical profinite topology from\nLemma <a href=\"/tag/0BMR\" data-tag=\"0BMR\">58.3.1</a>.</p>\n</article>"},
+  "09Y1":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"09Y1\">\n  <p><a class=\"environment-identifier\" href=\"/tag/09Y1\">Definition <span data-tag=\"09Y1\">5.28.3</span>.</a> Let $X$ be a topological space. A <em>stratification</em> of $X$ is\ngiven by a partition $X = \\coprod_{i \\in I} X_i$ and a partial ordering\non $I$ such that for each $j \\in I$ we have</p>\n<div class=\"equation\">\n  \\[ \\overline{X_j} \\subset \\bigcup\\nolimits_{i \\leq j} X_i \\]\n</div>\n  <p>The parts $X_i$ are called the <em>strata</em> of the stratification.</p>\n</article>"},
+  "09XE":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"09XE\">\n  <p><a class=\"environment-identifier\" href=\"/tag/09XE\">Definition <span data-tag=\"09XE\">15.11.1</span>.</a> A <em>henselian pair</em> is a pair $(A, I)$ satisfying</p>\n<ol>\n  <li><p>\n$I$ is contained in the Jacobson radical of $A$, and\n</p>\n</li>\n  <li><p>\nfor any monic polynomial $f \\in A[T]$ and factorization\n$\\overline{f} = g_0h_0$ with $g_0, h_0 \\in A/I[T]$ monic\ngenerating the unit ideal in $A/I[T]$, there\nexists a factorization $f = gh$ in $A[T]$ with $g, h$ monic\nand $g_0 = \\overline{g}$ and $h_0 = \\overline{h}$.\n</p>\n</li>\n</ol>\n</article>"},
+  "09SQ":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"09SQ\">\n  <p><a class=\"environment-identifier\" href=\"/tag/09SQ\">Definition <span data-tag=\"09SQ\">13.37.5</span>.</a> Let $\\mathcal{D}$ be a triangulated category with arbitrary direct\nsums. We say $\\mathcal{D}$ is <em>compactly generated</em> if\nthere exists a set $E_i$, $i \\in I$ of compact objects such that\n$\\bigoplus E_i$ generates $\\mathcal{D}$.</p>\n</article>"},
+  "09HE":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"09HE\">\n  <p><a class=\"environment-identifier\" href=\"/tag/09HE\">Definition <span data-tag=\"09HE\">9.14.1</span>.</a> Let $F$ be a field of characteristic $p > 0$. Let $K/F$ be an extension.</p>\n<ol>\n  <li><p>\nAn element $\\alpha \\in K$ is <em>purely inseparable</em> over $F$\nif there exists a power $q$ of $p$ such that $\\alpha^q \\in F$.\n</p>\n</li>\n  <li><p>\nThe extension $K/F$ is said to be <em>purely inseparable</em>\nif and only if every element of $K$ is purely inseparable over $F$.\n</p>\n</li>\n</ol>\n  <p>If we have a field extension $L/M$ (with no condition on the characteristic\nof $M$), then we will say the extension is <em>purely inseparable</em>\nif either $L = M$ or the characteristic of $M$ is a prime number $p$\nand $L/M$ is purely inseparable in the sense defined above.</p>\n</article>"},
+  "09GS":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"09GS\">\n  <p><a class=\"environment-identifier\" href=\"/tag/09GS\">Definition <span data-tag=\"09GS\">9.10.3</span>.</a> Let $F$ be a field. An <em>algebraic closure</em> of $F$ is a field\n$\\overline{F}$ containing $F$ such that:</p>\n<ol>\n  <li><p>\n$\\overline{F}$ is algebraic over $F$.\n</p>\n</li>\n  <li><p>\n$\\overline{F}$ is algebraically closed.\n</p>\n</li>\n</ol>\n</article>"},
+  "09GQ":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"09GQ\">\n  <p><a class=\"environment-identifier\" href=\"/tag/09GQ\">Definition <span data-tag=\"09GQ\">9.10.1</span>.</a> A field $F$ is said to be <em>algebraically closed</em> if every algebraic\nextension $E/F$ is trivial, i.e., $E = F$.</p>\n</article>"},
+  "09DZ":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"09DZ\">\n  <p><a class=\"environment-identifier\" href=\"/tag/09DZ\">Definition <span data-tag=\"09DZ\">10.119.8</span>.</a> Let $A$ be a discrete valuation ring. A <em>uniformizer</em> is an element\n$\\pi \\in A$ which generates the maximal ideal of $A$.</p>\n</article>"},
+  "096N":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"096N\">\n  <p><a class=\"environment-identifier\" href=\"/tag/096N\">Definition <span data-tag=\"096N\">61.4.1</span>.</a> A ring map $A \\to B$ is said to be <em>ind-Zariski</em> if $B$ can be written\nas a filtered colimit $B = \\mathop{\\mathrm{colim}}\\nolimits B_i$ with each $A \\to B_i$ a local\nisomorphism.</p>\n</article>"},
+  "093Q":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"093Q\">\n  <p><a class=\"environment-identifier\" href=\"/tag/093Q\">Definition <span data-tag=\"093Q\">18.43.1</span>.</a> Let $\\mathcal{C}$ be a site. Let $\\mathcal{F}$ be a sheaf of sets, groups,\nabelian groups, rings, modules over a fixed ring $\\Lambda$, etc.</p>\n<ol>\n  <li><p>\nWe say $\\mathcal{F}$ is a\n<em>constant sheaf</em> of\nsets, groups, abelian groups, rings, modules over a fixed ring $\\Lambda$, etc\nif it is isomorphic as a sheaf of\nsets, groups, abelian groups, rings, modules over a fixed ring $\\Lambda$, etc\nto a constant sheaf $\\underline{E}$ as in Section <a href=\"/tag/093I\" data-tag=\"093I\">18.42</a>.\n</p>\n</li>\n  <li><p>\nWe say $\\mathcal{F}$ is <em>locally constant</em> if for every object\n$U$ of $\\mathcal{C}$ there exists a\ncovering $\\{U_i \\to U\\}$ such that $\\mathcal{F}|_{U_i}$ is a constant sheaf.\n</p>\n</li>\n  <li><p>\nIf $\\mathcal{F}$ is a sheaf of sets or groups, then we say $\\mathcal{F}$\nis <em>finite locally constant</em> if the constant values are finite sets or\nfinite groups.\n</p>\n</li>\n</ol>\n</article>"},
+  "08ZX":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"08ZX\">\n  <p><a class=\"environment-identifier\" href=\"/tag/08ZX\">Definition <span data-tag=\"08ZX\">5.22.1</span>.</a> A topological space is <em>profinite</em> if it is homeomorphic to a limit\nof a diagram of finite discrete spaces.</p>\n</article>"},
+  "08YI":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"08YI\">\n  <p><a class=\"environment-identifier\" href=\"/tag/08YI\">Definition <span data-tag=\"08YI\">5.26.1</span>.</a> A topological space $X$ is called <em>extremally disconnected</em>\nif the closure of every open subset of $X$ is open.</p>\n</article>"},
+  "08YG":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"08YG\">\n  <p><a class=\"environment-identifier\" href=\"/tag/08YG\">Definition <span data-tag=\"08YG\">5.23.1</span>.</a> A topological space $X$ is called <em>spectral</em> if it is sober,\nquasi-compact, the intersection of two quasi-compact opens is\nquasi-compact, and the collection of quasi-compact opens forms a\nbasis for the topology. A continuous map $f : X \\to Y$ of spectral\nspaces is called <em>spectral</em> if the inverse image of a quasi-compact\nopen is quasi-compact.</p>\n</article>"},
+  "08TC":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"08TC\">\n  <p><a class=\"environment-identifier\" href=\"/tag/08TC\">Definition <span data-tag=\"08TC\">13.34.1</span>.</a> Let $\\mathcal{D}$ be a triangulated category.\nLet $(K_n, f_n)$ be an inverse system of objects of $\\mathcal{D}$.\nWe say an object $K$ is a <em>derived limit</em>, or a\n<em>homotopy limit</em> of the system $(K_n)$ if\nthe product $\\prod K_n$ exists and there is a distinguished triangle</p>\n<div class=\"equation\">\n  \\[ K \\to \\prod K_n \\to \\prod K_n \\to K[1] \\]\n</div>\n  <p>where the map $\\prod K_n \\to \\prod K_n$ is given\nby $(k_n) \\mapsto (k_n - f_{n + 1}(k_{n + 1}))$. If this is the\ncase, then we sometimes indicate this by the notation $K = R\\mathop{\\mathrm{lim}}\\nolimits K_n$.</p>\n</article>"},
+  "08G5":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"08G5\">\n  <p><a class=\"environment-identifier\" href=\"/tag/08G5\">Definition <span data-tag=\"08G5\">21.47.1</span>.</a> Let $(\\mathcal{C}, \\mathcal{O})$ be a ringed site.\nLet $\\mathcal{E}^\\bullet$ be a complex of $\\mathcal{O}$-modules.\nWe say $\\mathcal{E}^\\bullet$ is <em>perfect</em> if for every object $U$ of\n$\\mathcal{C}$ there exists a covering $\\{U_i \\to U\\}$ such that for each $i$\nthere exists a morphism of complexes\n$\\mathcal{E}_i^\\bullet \\to \\mathcal{E}^\\bullet|_{U_i}$\nwhich is a quasi-isomorphism with $\\mathcal{E}_i^\\bullet$\nstrictly perfect.\nAn object $E$ of $D(\\mathcal{O})$ is <em>perfect</em>\nif it can be represented by a perfect complex of $\\mathcal{O}$-modules.</p>\n</article>"},
+  "08FZ":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"08FZ\">\n  <p><a class=\"environment-identifier\" href=\"/tag/08FZ\">Definition <span data-tag=\"08FZ\">21.46.1</span>.</a> Let $(\\mathcal{C}, \\mathcal{O})$ be a ringed site.\nLet $E$ be an object of $D(\\mathcal{O})$.\nLet $a, b \\in \\mathbf{Z}$ with $a \\leq b$.</p>\n<ol>\n  <li><p>\nWe say $E$ has <em>tor-amplitude in $[a, b]$</em>\nif $H^i(E \\otimes_\\mathcal{O}^\\mathbf{L} \\mathcal{F}) = 0$\nfor all $\\mathcal{O}$-modules $\\mathcal{F}$ and all $i \\not \\in [a, b]$.\n</p>\n</li>\n  <li><p>\nWe say $E$ has <em>finite tor dimension</em>\nif it has tor-amplitude in $[a, b]$ for some $a, b$.\n</p>\n</li>\n  <li><p>\nWe say $E$ <em>locally has finite tor dimension</em> if for any\nobject $U$ of $\\mathcal{C}$ there exists a covering $\\{U_i \\to U\\}$\nsuch that $E|_{U_i}$ has finite tor dimension for all $i$.\n</p>\n</li>\n</ol>\n  <p>An $\\mathcal{O}$-module $\\mathcal{F}$ has <em>tor dimension $\\leq d$</em>\nif $\\mathcal{F}[0]$ viewed as an object of $D(\\mathcal{O})$ has\ntor-amplitude in $[-d, 0]$.</p>\n</article>"},
+  "07QT":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"07QT\">\n  <p><a class=\"environment-identifier\" href=\"/tag/07QT\">Definition <span data-tag=\"07QT\">15.54.1</span>.</a> Let $R$ be a ring.</p>\n<ol>\n  <li><p>\nWe say $R$ is <em>quasi-excellent</em> if $R$ is Noetherian,\na G-ring, and J-2.\n</p>\n</li>\n  <li><p>\nWe say $R$ is <em>excellent</em> if $R$ is quasi-excellent\nand universally catenary.\n</p>\n</li>\n</ol>\n</article>"},
+  "07LS":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"07LS\">\n  <p><a class=\"environment-identifier\" href=\"/tag/07LS\">Definition <span data-tag=\"07LS\">13.37.1</span>.</a> Let $\\mathcal{D}$ be an additive category with arbitrary direct\nsums. A <em>compact object</em> of $\\mathcal{D}$ is an object $K$\nsuch that the map</p>\n<div class=\"equation\">\n  \\[ \\bigoplus\\nolimits_{i \\in I} \\mathop{\\mathrm{Hom}}\\nolimits_{\\mathcal{D}}(K, E_i)\n\\longrightarrow\n\\mathop{\\mathrm{Hom}}\\nolimits_{\\mathcal{D}}(K, \\bigoplus\\nolimits_{i \\in I} E_i) \\]\n</div>\n  <p>is bijective for any set $I$ and objects\n$E_i \\in \\mathop{\\mathrm{Ob}}\\nolimits(\\mathcal{D})$ parametrized by $i \\in I$.</p>\n</article>"},
+  "07BI":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"07BI\">\n  <p><a class=\"environment-identifier\" href=\"/tag/07BI\">Definition <span data-tag=\"07BI\">10.18.1</span>.</a> A <em>local ring</em> is a ring with exactly one maximal ideal.\nIf $R$ is a local ring, then the maximal ideal is often denoted\n$\\mathfrak m_R$ and the field $R/\\mathfrak m_R$ is called the\n<em>residue field</em> of the local ring $R$.\nWe often say “let $(R, \\mathfrak m)$ be a local ring”\nor “let $(R, \\mathfrak m, \\kappa)$ be a local ring”\nto indicate that $R$ is local, $\\mathfrak m$ is its unique\nmaximal ideal and $\\kappa = R/\\mathfrak m$ is its residue field.\nA <em>local homomorphism of local rings</em> is a ring map\n$\\varphi : R \\to S$ such that $R$ and $S$ are local rings and such\nthat $\\varphi(\\mathfrak m_R) \\subset \\mathfrak m_S$.\nIf it is given that $R$ and $S$ are local rings, then the phrase\n“<em>local ring map $\\varphi : R \\to S$</em>” means that $\\varphi$\nis a local homomorphism of local rings.</p>\n</article>"},
+  "079B":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"079B\">\n  <p><a class=\"environment-identifier\" href=\"/tag/079B\">Definition <span data-tag=\"079B\">19.10.1</span>.</a> Let $\\mathcal{A}$ be an abelian category. We name some conditions</p>\n<ol>\n  <li class=\"custom-item\" data-marker=\"AB3\"><p>\n$\\mathcal{A}$ has direct sums,\n</p>\n</li>\n  <li class=\"custom-item\" data-marker=\"AB4\"><p>\n$\\mathcal{A}$ has AB3 and direct sums are exact,\n</p>\n</li>\n  <li class=\"custom-item\" data-marker=\"AB5\"><p>\n$\\mathcal{A}$ has AB3 and filtered colimits are exact.\n</p>\n</li>\n</ol>\n  <p>Here are the dual notions</p>\n<ol>\n  <li class=\"custom-item\" data-marker=\"AB3*\"><p>\n$\\mathcal{A}$ has products,\n</p>\n</li>\n  <li class=\"custom-item\" data-marker=\"AB4*\"><p>\n$\\mathcal{A}$ has AB3* and products are exact,\n</p>\n</li>\n  <li class=\"custom-item\" data-marker=\"AB5*\"><p>\n$\\mathcal{A}$ has AB3* and cofiltered limits are exact.\n</p>\n</li>\n</ol>\n  <p>We say an object $U$ of $\\mathcal{A}$ is a <em>generator</em> if\nfor every $N \\subset M$, $N \\not = M$ in $\\mathcal{A}$ there exists a morphism\n$U \\to M$ which does not factor through $N$.\nWe say $\\mathcal{A}$ is a <em>Grothendieck abelian category</em> if\nit has AB5 and a generator.</p>\n</article>"},
+  "070H":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"070H\">\n  <p><a class=\"environment-identifier\" href=\"/tag/070H\">Definition <span data-tag=\"070H\">13.31.1</span>.</a> Let $\\mathcal{A}$ be an abelian category. A complex $I^\\bullet$\nis <em>K-injective</em> if for every acyclic complex $M^\\bullet$ we\nhave $\\mathop{\\mathrm{Hom}}\\nolimits_{K(\\mathcal{A})}(M^\\bullet, I^\\bullet) = 0$.</p>\n</article>"},
+  "06YN":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"06YN\">\n  <p><a class=\"environment-identifier\" href=\"/tag/06YN\">Definition <span data-tag=\"06YN\">21.17.2</span>.</a> Let $(\\mathcal{C}, \\mathcal{O})$ be a ringed site.\nA complex $\\mathcal{K}^\\bullet$ of $\\mathcal{O}$-modules is\ncalled <em>K-flat</em> if for every acyclic complex $\\mathcal{F}^\\bullet$\nof $\\mathcal{O}$-modules the complex</p>\n<div class=\"equation\">\n  \\[ \\text{Tot}(\\mathcal{F}^\\bullet \\otimes_\\mathcal{O} \\mathcal{K}^\\bullet) \\]\n</div>\n  <p>is acyclic.</p>\n</article>"},
+  "0657":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0657\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0657\">Definition <span data-tag=\"0657\">15.77.1</span>.</a> Let $R$ be a ring. Denote $D(R)$ the derived category of the abelian\ncategory of $R$-modules.</p>\n<ol>\n  <li><p>\nAn object $K$ of $D(R)$ is <em>perfect</em> if it is quasi-isomorphic\nto a bounded complex of finite projective $R$-modules.\n</p>\n</li>\n  <li><p>\nAn $R$-module $M$ is <em>perfect</em> if $M[0]$ is a perfect object\nin $D(R)$.\n</p>\n</li>\n</ol>\n</article>"},
+  "0652":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0652\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0652\">Definition <span data-tag=\"0652\">15.69.1</span>.</a> Let $R$ be a ring. Denote $D(R)$ its derived category.\nLet $a, b \\in \\mathbf{Z}$.</p>\n<ol>\n  <li><p>\nAn object $K^\\bullet$ of $D(R)$ has\n<em>tor-amplitude in $[a, b]$</em>\nif $H^i(K^\\bullet \\otimes_R^\\mathbf{L} M) = 0$ for all $R$-modules\n$M$ and all $i \\not \\in [a, b]$.\n</p>\n</li>\n  <li><p>\nAn object $K^\\bullet$ of $D(R)$ has <em>finite tor dimension</em>\nif it has tor-amplitude in $[a, b]$ for some $a, b$.\n</p>\n</li>\n  <li><p>\nAn $R$-module $M$ has <em>tor dimension $\\leq d$</em>\nif $M[0]$ as an object of $D(R)$ has tor-amplitude in $[-d, 0]$.\n</p>\n</li>\n  <li><p>\nAn $R$-module $M$ has <em>finite tor dimension</em>\nif $M[0]$ as an object of $D(R)$ has finite tor dimension.\n</p>\n</li>\n</ol>\n</article>"},
+  "063J":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"063J\">\n  <p><a class=\"environment-identifier\" href=\"/tag/063J\">Definition <span data-tag=\"063J\">31.22.1</span>.</a> Let $i : Z \\to X$ be an immersion of schemes. Choose an open subscheme\n$U \\subset X$ such that $i$ identifies $Z$ with a closed\nsubscheme of $U$ and denote $\\mathcal{I} \\subset \\mathcal{O}_U$\nthe corresponding quasi-coherent sheaf of ideals.</p>\n<ol>\n  <li><p>\nWe say $i$ is a <em>regular immersion</em> if\n$\\mathcal{I}$ is regular.\n</p>\n</li>\n  <li><p>\nWe say $i$ is a <em>Koszul-regular immersion</em> if\n$\\mathcal{I}$ is Koszul-regular.\n</p>\n</li>\n  <li><p>\nWe say $i$ is a <em>$H_1$-regular immersion</em> if\n$\\mathcal{I}$ is $H_1$-regular.\n</p>\n</li>\n  <li><p>\nWe say $i$ is a <em>quasi-regular immersion</em> if\n$\\mathcal{I}$ is quasi-regular.\n</p>\n</li>\n</ol>\n</article>"},
+  "062T":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"062T\">\n  <p><a class=\"environment-identifier\" href=\"/tag/062T\">Definition <span data-tag=\"062T\">31.19.2</span>.</a> Let $f : X \\to S$ be a morphism of schemes.\nA <em>relative effective Cartier divisor</em> on $X/S$ is an\neffective Cartier divisor $D \\subset X$ such that $D \\to S$\nis a flat morphism of schemes.</p>\n</article>"},
+  "062M":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"062M\">\n  <p><a class=\"environment-identifier\" href=\"/tag/062M\">Definition <span data-tag=\"062M\">27.6.2</span>.</a> Let $S$ be a scheme. A <em>vector bundle $\\pi : V \\to S$ over $S$</em> is an\naffine morphism of schemes such that $\\pi_*\\mathcal{O}_V$ is endowed with\nthe structure of a graded $\\mathcal{O}_S$-algebra\n$\\pi_*\\mathcal{O}_V = \\bigoplus\\nolimits_{n \\geq 0} \\mathcal{E}_n$\nsuch that $\\mathcal{E}_0 = \\mathcal{O}_S$ and such that the maps</p>\n<div class=\"equation\">\n  \\[ \\text{Sym}^n(\\mathcal{E}_1) \\longrightarrow \\mathcal{E}_n \\]\n</div>\n  <p>are isomorphisms for all $n \\geq 0$. A <em>morphism of vector bundles\nover $S$</em> is a morphism $f : V \\to V'$ such that the induced map</p>\n<div class=\"equation\">\n  \\[ f^* : \\pi'_*\\mathcal{O}_{V'} \\longrightarrow \\pi_*\\mathcal{O}_V \\]\n</div>\n  <p>is compatible with the given gradings.</p>\n</article>"},
+  "05RU":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"05RU\">\n  <p><a class=\"environment-identifier\" href=\"/tag/05RU\">Definition <span data-tag=\"05RU\">13.11.3</span>.</a> Let $\\mathcal{A}$ be an abelian category.\nLet $\\text{Ac}(\\mathcal{A})$ and $\\text{Qis}(\\mathcal{A})$\nbe as in\nLemma <a href=\"/tag/05RT\" data-tag=\"05RT\">13.11.2</a>.\nThe <em>derived category of $\\mathcal{A}$</em> is the triangulated\ncategory</p>\n<div class=\"equation\">\n  \\[ D(\\mathcal{A}) =\nK(\\mathcal{A})/\\text{Ac}(\\mathcal{A}) =\n\\text{Qis}(\\mathcal{A})^{-1} K(\\mathcal{A}). \\]\n</div>\n  <p>We denote $H^0 : D(\\mathcal{A}) \\to \\mathcal{A}$ the unique functor\nwhose composition with the quotient functor gives back the functor\n$H^0$ defined above. Using\nLemma <a href=\"/tag/05RE\" data-tag=\"05RE\">13.6.4</a>\nwe introduce the strictly full saturated triangulated subcategories\n$D^{+}(\\mathcal{A}), D^{-}(\\mathcal{A}), D^b(\\mathcal{A})$\nwhose sets of objects are</p>\n<div class=\"equation\">\n  \\[ \\begin{matrix}\n\\mathop{\\mathrm{Ob}}\\nolimits(D^{+}(\\mathcal{A})) =\n\\{X \\in \\mathop{\\mathrm{Ob}}\\nolimits(D(\\mathcal{A})) \\mid\nH^n(X) = 0\\text{ for all }n \\ll 0\\} \\\\\n\\mathop{\\mathrm{Ob}}\\nolimits(D^{-}(\\mathcal{A})) =\n\\{X \\in \\mathop{\\mathrm{Ob}}\\nolimits(D(\\mathcal{A})) \\mid\nH^n(X) = 0\\text{ for all }n \\gg 0\\} \\\\\n\\mathop{\\mathrm{Ob}}\\nolimits(D^b(\\mathcal{A})) =\n\\{X \\in \\mathop{\\mathrm{Ob}}\\nolimits(D(\\mathcal{A})) \\mid\nH^n(X) = 0\\text{ for all }|n| \\gg 0\\}\n\\end{matrix} \\]\n</div>\n  <p>The category $D^b(\\mathcal{A})$ is called the <em>bounded derived\ncategory</em> of $\\mathcal{A}$.</p>\n</article>"},
+  "04GQ":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"04GQ\">\n  <p><a class=\"environment-identifier\" href=\"/tag/04GQ\">Definition <span data-tag=\"04GQ\">10.155.3</span>.</a> Let $(R, \\mathfrak m, \\kappa)$ be a local ring.</p>\n<ol>\n  <li><p>\nThe local ring map $R \\to R^h$ constructed in\nLemma <a href=\"/tag/04GN\" data-tag=\"04GN\">10.155.1</a>\nis called the <em>henselization</em> of $R$.\n</p>\n</li>\n  <li><p>\nGiven a separable algebraic closure $\\kappa \\subset \\kappa^{sep}$\nthe local ring map $R \\to R^{sh}$ constructed in\nLemma <a href=\"/tag/04GP\" data-tag=\"04GP\">10.155.2</a>\nis called the\n<em>strict henselization of $R$ with respect to\n$\\kappa \\subset \\kappa^{sep}$</em>.\n</p>\n</li>\n  <li><p>\nA local ring map $R \\to R^{sh}$ is called a <em>strict henselization</em>\nof $R$ if it is isomorphic to one of the local ring maps constructed in\nLemma <a href=\"/tag/04GP\" data-tag=\"04GP\">10.155.2</a>\n</p>\n</li>\n</ol>\n</article>"},
+  "04GF":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"04GF\">\n  <p><a class=\"environment-identifier\" href=\"/tag/04GF\">Definition <span data-tag=\"04GF\">10.153.1</span>.</a> Let $(R, \\mathfrak m, \\kappa)$ be a local ring.</p>\n<ol>\n  <li><p>\nWe say $R$ is <em>henselian</em> if for every monic $f \\in R[T]$ and\nevery root $a_0 \\in \\kappa$ of $\\overline{f}$ such that\n$\\overline{f'}(a_0) \\not = 0$\nthere exists an $a \\in R$ such that $f(a) = 0$ and\n$a_0 = \\overline{a}$.\n</p>\n</li>\n  <li><p>\nWe say $R$ is <em>strictly henselian</em> if $R$ is henselian\nand its residue field is separably algebraically closed.\n</p>\n</li>\n</ol>\n</article>"},
+  "04EX":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"04EX\">\n  <p><a class=\"environment-identifier\" href=\"/tag/04EX\">Definition <span data-tag=\"04EX\">37.2.1</span>.</a> Thickenings.</p>\n<ol>\n  <li><p>\nWe say a scheme $X'$ is a <em>thickening</em> of a scheme $X$ if\n$X$ is a closed subscheme of $X'$ and the underlying topological spaces\nare equal.\n</p>\n</li>\n  <li><p>\nWe say a scheme $X'$ is a <em>first order thickening</em> of a scheme $X$ if\n$X$ is a closed subscheme of $X'$ and the quasi-coherent sheaf of ideals\n$\\mathcal{I} \\subset \\mathcal{O}_{X'}$ defining $X$ has square zero.\n</p>\n</li>\n  <li><p>\nWe say a scheme $X'$ is a <em>finite order thickening</em> of a scheme $X$\nif $X$ is a closed subscheme of $X'$ and the quasi-coherent sheaf of ideals\n$\\mathcal{I} \\subset \\mathcal{O}_{X'}$ defining $X$ is nilpotent, i.e.,\nthere exists an integer $n \\geq 0$ such that $\\mathcal{I}^{n + 1} = 0$.\n</p>\n</li>\n  <li><p>\nWe say a scheme $X'$ is an <em>$n$th order thickening</em> of a scheme $X$\nif $X$ is a closed subscheme of $X$ and $\\mathcal{I}^{n + 1} = 0$\nwhere $\\mathcal{I} \\subset \\mathcal{O}_{X'}$ is the\nquasi-coherent sheaf of ideals defining $X$.\n</p>\n</li>\n  <li><p>\nGiven two thickenings $X \\subset X'$ and $Y \\subset Y'$ a\n<em>morphism of thickenings</em> is a morphism $f' : X' \\to Y'$ such that\n$f'(X) \\subset Y$, i.e., such that $f'|_X$ factors through the closed\nsubscheme $Y$. In this situation we set $f = f'|_X : X \\to Y$ and we say\nthat $(f, f') : (X \\subset X') \\to (Y \\subset Y')$ is a morphism of\nthickenings.\n</p>\n</li>\n  <li><p>\nLet $S$ be a scheme. We similarly define <em>thickenings over $S$</em>, and\n<em>morphisms of thickenings over $S$</em>. This means that the schemes\n$X, X', Y, Y'$ above are schemes over $S$, and that the morphisms\n$X \\to X'$, $Y \\to Y'$ and $f' : X' \\to Y'$ are morphisms over $S$.\n</p>\n</li>\n</ol>\n</article>"},
+  "04DD":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"04DD\">\n  <p><a class=\"environment-identifier\" href=\"/tag/04DD\">Definition <span data-tag=\"04DD\">29.46.1</span>.</a> A morphism $f : X \\to Y$ of schemes is called a <em>universal homeomorphism</em>\nif the base change $f' : Y' \\times_Y X \\to Y'$ is a homeomorphism for\nevery morphism $Y' \\to Y$.</p>\n</article>"},
+  "03SM":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"03SM\">\n  <p><a class=\"environment-identifier\" href=\"/tag/03SM\">Definition <span data-tag=\"03SM\">33.36.1</span>.</a> Let $p$ be a prime number. Let $X$ be a scheme in characteristic $p$.\nThe <em>absolute frobenius of $X$</em> is the morphism $F_X : X \\to X$\ngiven by the identity on the underlying topological space and\nwith $F_X^\\sharp : \\mathcal{O}_X \\to \\mathcal{O}_X$ given by $g \\mapsto g^p$.</p>\n</article>"},
+  "03S3":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"03S3\">\n  <p><a class=\"environment-identifier\" href=\"/tag/03S3\">Definition <span data-tag=\"03S3\">59.70.1</span>.</a> Let $j : U \\to X$ be an étale morphism of schemes.</p>\n<ol>\n  <li><p>\nThe restriction functor\n$j^{-1} : \\mathop{\\mathit{Sh}}\\nolimits(X_{\\acute{e}tale}) \\to \\mathop{\\mathit{Sh}}\\nolimits(U_{\\acute{e}tale})$\nhas a left adjoint\n$j_!^{Sh} : \\mathop{\\mathit{Sh}}\\nolimits(U_{\\acute{e}tale}) \\to \\mathop{\\mathit{Sh}}\\nolimits(X_{\\acute{e}tale})$.\n</p>\n</li>\n  <li><p>\nThe restriction functor\n$j^{-1} : \\textit{Ab}(X_{\\acute{e}tale}) \\to \\textit{Ab}(U_{\\acute{e}tale})$\nhas a left adjoint which is denoted\n$j_! : \\textit{Ab}(U_{\\acute{e}tale}) \\to \\textit{Ab}(X_{\\acute{e}tale})$\nand called <em>extension by zero</em>.\n</p>\n</li>\n  <li><p>\nLet $\\Lambda$ be a ring. The restriction functor\n$j^{-1} : \\textit{Mod}(X_{\\acute{e}tale}, \\Lambda) \\to\n\\textit{Mod}(U_{\\acute{e}tale}, \\Lambda)$\nhas a left adjoint which is denoted\n$j_! : \\textit{Mod}(U_{\\acute{e}tale}, \\Lambda) \\to\n\\textit{Mod}(X_{\\acute{e}tale}, \\Lambda)$\nand called <em>extension by zero</em>.\n</p>\n</li>\n</ol>\n</article>"},
+  "03PO":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"03PO\">\n  <p><a class=\"environment-identifier\" href=\"/tag/03PO\">Definition <span data-tag=\"03PO\">59.29.1</span>.</a> Let $S$ be a scheme.</p>\n<ol>\n  <li><p>\nA <em>geometric point</em> of $S$ is a morphism\n$\\mathop{\\mathrm{Spec}}(k) \\to S$ where $k$ is algebraically closed.\nSuch a point is usually denoted $\\overline{s}$, i.e., by an overlined\nsmall case letter. We often use $\\overline{s}$ to denote the scheme\n$\\mathop{\\mathrm{Spec}}(k)$ as well as the morphism, and we use $\\kappa(\\overline{s})$\nto denote $k$.\n</p>\n</li>\n  <li><p>\nWe say $\\overline{s}$ <em>lies over</em> $s$\nto indicate that $s \\in S$ is the image of $\\overline{s}$.\n</p>\n</li>\n  <li><p>\nAn <em>étale neighborhood</em> of a geometric point $\\overline{s}$\nof $S$ is a commutative diagram\n</p>\n<div class=\"equation\">\n  \\[ \\xymatrix{\n& U \\ar[d]^\\varphi \\\\\n{\\overline{s}} \\ar[r]^{\\overline{s}} \\ar[ur]^{\\bar u} & S\n} \\]\n</div>\n<p>\nwhere $\\varphi$ is an étale morphism of schemes.\nWe write $(U, \\overline{u}) \\to (S, \\overline{s})$.\n</p>\n</li>\n  <li><p>\nA <em>morphism of étale neighborhoods</em>\n$(U, \\overline{u}) \\to (U', \\overline{u}')$\nis an $S$-morphism $h: U \\to U'$\nsuch that $\\overline{u}' = h \\circ \\overline{u}$.\n</p>\n</li>\n</ol>\n</article>"},
+  "03AH":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"03AH\">\n  <p><a class=\"environment-identifier\" href=\"/tag/03AH\">Definition <span data-tag=\"03AH\">21.4.1</span>.</a> Let $\\mathcal{C}$ be a site.\nLet $\\mathcal{G}$ be a sheaf of (possibly non-commutative)\ngroups on $\\mathcal{C}$.\nA <em>pseudo torsor</em>, or more precisely a\n<em>pseudo $\\mathcal{G}$-torsor</em>, is a sheaf\nof sets $\\mathcal{F}$ on $\\mathcal{C}$ endowed with an action\n$\\mathcal{G} \\times \\mathcal{F} \\to \\mathcal{F}$ such that</p>\n<ol>\n  <li><p>\nwhenever $\\mathcal{F}(U)$ is nonempty the action\n$\\mathcal{G}(U) \\times \\mathcal{F}(U) \\to \\mathcal{F}(U)$\nis simply transitive.\n</p>\n</li>\n</ol>\n  <p>A <em>morphism of pseudo $\\mathcal{G}$-torsors</em>\n$\\mathcal{F} \\to \\mathcal{F}'$\nis a morphism of sheaves of sets compatible with the\n$\\mathcal{G}$-actions.\nA <em>torsor</em>, or more precisely a\n<em>$\\mathcal{G}$-torsor</em>, is a pseudo $\\mathcal{G}$-torsor such that\nin addition</p>\n<ol>\n  <li class=\"custom-item\" data-marker=\"(2)\"><p>\nfor every $U \\in \\mathop{\\mathrm{Ob}}\\nolimits(\\mathcal{C})$\nthere exists a covering $\\{U_i \\to U\\}_{i \\in I}$ of $U$\nsuch that $\\mathcal{F}(U_i)$ is nonempty for all $i \\in I$.\n</p>\n</li>\n</ol>\n  <p>A <em>morphism of $\\mathcal{G}$-torsors</em> is a morphism of\npseudo $\\mathcal{G}$-torsors.\nThe <em>trivial $\\mathcal{G}$-torsor</em>\nis the sheaf $\\mathcal{G}$ endowed with the obvious left\n$\\mathcal{G}$-action.</p>\n</article>"},
+  "0365":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0365\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0365\">Definition <span data-tag=\"0365\">33.8.1</span>.</a> Let $X$ be a scheme over the field $k$.\nWe say $X$ is <em>geometrically irreducible</em> over $k$ if the scheme\n$X_{k'}$ is irreducible<a class=\"footnotemark\" href=\"#a0000000161\" id=\"a0000000161-mark\"><sup>1</sup></a>\nfor any field extension $k'$ of $k$.</p>\n</article>"},
+  "0362":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0362\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0362\">Definition <span data-tag=\"0362\">33.7.1</span>.</a> Let $X$ be a scheme over the field $k$. We say $X$ is\n<em>geometrically connected</em> over $k$ if the scheme $X_{k'}$ is connected\nfor every field extension $k'$ of $k$.</p>\n</article>"},
+  "035N":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"035N\">\n  <p><a class=\"environment-identifier\" href=\"/tag/035N\">Definition <span data-tag=\"035N\">29.55.1</span>.</a> Let $X$ be a scheme such that every quasi-compact open has\nfinitely many irreducible components. We define the\n<em>normalization</em> of $X$ as the morphism</p>\n<div class=\"equation\">\n  \\[ \\nu : X^\\nu \\longrightarrow X \\]\n</div>\n  <p>which is the normalization of $X$ in the morphism $f : Y \\to X$\n(<a href=\"/tag/035M\" data-tag=\"035M\">29.55.0.1</a>) constructed above.</p>\n</article>"},
+  "033I":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"033I\">\n  <p><a class=\"environment-identifier\" href=\"/tag/033I\">Definition <span data-tag=\"033I\">28.7.1</span>.</a> A scheme $X$ is <em>normal</em> if and only if for all $x \\in X$ the local ring\n$\\mathcal{O}_{X, x}$ is a normal domain.</p>\n</article>"},
+  "030G":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"030G\">\n  <p><a class=\"environment-identifier\" href=\"/tag/030G\">Definition <span data-tag=\"030G\">9.26.4</span>.</a> Let $K/k$ be a field extension.\nThe <em>transcendence degree</em> of $K$ over $k$ is\nthe cardinality of a transcendence basis of $K$ over $k$.\nIt is denoted $\\text{trdeg}_k(K)$.</p>\n</article>"},
+  "02NJ":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"02NJ\">\n  <p><a class=\"environment-identifier\" href=\"/tag/02NJ\">Definition <span data-tag=\"02NJ\">29.30.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.\nAssume $f$ is locally of finite type.</p>\n<ol>\n  <li><p>\nWe say $f$ is of <em>relative dimension $\\leq d$ at $x$</em> if\n$\\dim_x(X_{f(x)}) \\leq d$.\n</p>\n</li>\n  <li><p>\nWe say $f$ is of <em>relative dimension $\\leq d$</em> if\n$\\dim_x(X_{f(x)}) \\leq d$ for all $x \\in X$.\n</p>\n</li>\n  <li><p>\nWe say $f$ is of <em>relative dimension $d$</em> if\nall nonempty fibres $X_s$ are equidimensional of dimension $d$.\n</p>\n</li>\n</ol>\n</article>"},
+  "02MO":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"02MO\">\n  <p><a class=\"environment-identifier\" href=\"/tag/02MO\">Definition <span data-tag=\"02MO\">12.10.1</span>.</a> Let $\\mathcal{A}$ be an abelian category.</p>\n<ol>\n  <li><p>\nA <em>Serre subcategory</em> of $\\mathcal{A}$ is a\nnonempty full subcategory $\\mathcal{C}$ of $\\mathcal{A}$\nsuch that given an exact sequence<a class=\"footnotemark\" href=\"#a0000000039\" id=\"a0000000039-mark\"><sup>1</sup></a>\n</p>\n<div class=\"equation\">\n  \\[ A \\to B \\to C \\]\n</div>\n<p>\nwith $A, C \\in \\mathop{\\mathrm{Ob}}\\nolimits(\\mathcal{C})$, then also\n$B \\in \\mathop{\\mathrm{Ob}}\\nolimits(\\mathcal{C})$.\n</p>\n</li>\n  <li><p>\nA <em>weak Serre subcategory</em> of $\\mathcal{A}$ is a nonempty\nfull subcategory $\\mathcal{C}$ of $\\mathcal{A}$ such that given an\nexact sequence\n</p>\n<div class=\"equation\">\n  \\[ A_0 \\to A_1 \\to A_2 \\to A_3 \\to A_4 \\]\n</div>\n<p>\nwith $A_0, A_1, A_3, A_4$ in $\\mathcal{C}$, then also $A_2$ in $\\mathcal{C}$.\n</p>\n</li>\n</ol>\n</article>"},
+  "02IS":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"02IS\">\n  <p><a class=\"environment-identifier\" href=\"/tag/02IS\">Definition <span data-tag=\"02IS\">28.9.1</span>.</a> Let $X$ be a scheme. We say $X$ is <em>regular</em>, or <em>nonsingular</em> if\nfor every $x \\in X$ there exists an affine open neighbourhood\n$U \\subset X$ of $x$ such that the ring $\\mathcal{O}_X(U)$ is\nNoetherian and regular.</p>\n</article>"},
+  "02I3":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"02I3\">\n  <p><a class=\"environment-identifier\" href=\"/tag/02I3\">Definition <span data-tag=\"02I3\">5.11.1</span>.</a> Let $X$ be a topological space.\nLet $Y \\subset X$ be an irreducible closed subset.\nThe <em>codimension</em> of $Y$ in $X$ is the supremum of\nthe lengths $e$ of chains</p>\n<div class=\"equation\">\n  \\[ Y = Y_0 \\subset Y_1 \\subset \\ldots \\subset Y_e \\subset X \\]\n</div>\n  <p>of irreducible closed subsets in $X$ starting with $Y$.\nWe will denote this $\\text{codim}(Y, X)$.</p>\n</article>"},
+  "02GI":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"02GI\">\n  <p><a class=\"environment-identifier\" href=\"/tag/02GI\">Definition <span data-tag=\"02GI\">29.37.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say that $f$ is <em>étale at $x \\in X$</em> if\nthere exists an affine open neighbourhood $\\mathop{\\mathrm{Spec}}(A) = U \\subset X$\nof $x$ and affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$\nwith $f(U) \\subset V$ such that the induced ring map\n$R \\to A$ is étale.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>étale</em> if it is étale at every point of $X$.\n</p>\n</li>\n  <li><p>\nA morphism of affine schemes $f : X \\to S$ is called\n<em>standard étale</em> if $X \\to S$ is isomorphic to\n</p>\n<div class=\"equation\">\n  \\[ \\mathop{\\mathrm{Spec}}(R[x]_h/(g)) \\to \\mathop{\\mathrm{Spec}}(R) \\]\n</div>\n<p>\nwhere $R \\to R[x]_h/(g)$ is a standard étale ring map, see\nAlgebra, Definition <a href=\"/tag/00UB\" data-tag=\"00UB\">10.144.1</a>,\ni.e., $g$ is monic and $g'$ invertible in $R[x]_h/(g)$.\n</p>\n</li>\n</ol>\n</article>"},
+  "02G4":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"02G4\">\n  <p><a class=\"environment-identifier\" href=\"/tag/02G4\">Definition <span data-tag=\"02G4\">29.36.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say that $f$ is <em>unramified at $x \\in X$</em> if\nthere exists an affine open neighbourhood $\\mathop{\\mathrm{Spec}}(A) = U \\subset X$\nof $x$ and affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$\nwith $f(U) \\subset V$ such that the induced ring map\n$R \\to A$ is unramified.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>G-unramified at $x \\in X$</em> if\nthere exists an affine open neighbourhood $\\mathop{\\mathrm{Spec}}(A) = U \\subset X$\nof $x$ and affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$\nwith $f(U) \\subset V$ such that the induced ring map\n$R \\to A$ is G-unramified.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>unramified</em> if it is unramified\nat every point of $X$.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>G-unramified</em> if it is G-unramified\nat every point of $X$.\n</p>\n</li>\n</ol>\n</article>"},
+  "0253":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0253\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0253\">Definition <span data-tag=\"0253\">41.9.3</span>.</a> (See Morphisms, Definition <a href=\"/tag/01U3\" data-tag=\"01U3\">29.26.1</a>).\nLet $f : X \\to Y$ be a morphism of schemes.\nLet $\\mathcal{F}$ be a quasi-coherent $\\mathcal{O}_X$-module.</p>\n<ol>\n  <li><p>\nLet $x \\in X$. We say $\\mathcal{F}$ is\n<em>flat over $Y$ at $x \\in X$</em> if $\\mathcal{F}_x$\nis a flat $\\mathcal{O}_{Y, f(x)}$-module.\nThis uses the map $\\mathcal{O}_{Y, f(x)} \\to \\mathcal{O}_{X, x}$ to\nthink of $\\mathcal{F}_x$ as a $\\mathcal{O}_{Y, f(x)}$-module.\n</p>\n</li>\n  <li><p>\nLet $x \\in X$. We say $f$ is <em>flat at $x \\in X$</em>\nif $\\mathcal{O}_{Y, f(x)} \\to \\mathcal{O}_{X, x}$ is flat.\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>flat</em> if it is flat at all points of $X$.\n</p>\n</li>\n  <li><p>\nA morphism $f : X \\to Y$ that is flat and surjective is sometimes\nsaid to be <em>faithfully flat</em>.\n</p>\n</li>\n</ol>\n</article>"},
+  "022S":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"022S\">\n  <p><a class=\"environment-identifier\" href=\"/tag/022S\">Definition <span data-tag=\"022S\">39.4.1</span>.</a> Let $S$ be a scheme.</p>\n<ol>\n  <li><p>\nA <em>group scheme over $S$</em> is a pair $(G, m)$, where\n$G$ is a scheme over $S$ and $m : G \\times_S G \\to G$ is\na morphism of schemes over $S$ with the following property:\nFor every scheme $T$ over $S$ the pair $(G(T), m)$\nis a group.\n</p>\n</li>\n  <li><p>\nA <em>morphism $\\psi : (G, m) \\to (G', m')$ of group schemes over $S$</em>\nis a morphism $\\psi : G \\to G'$ of schemes over $S$ such that for\nevery $T/S$ the induced map $\\psi : G(T) \\to G'(T)$ is a homomorphism\nof groups.\n</p>\n</li>\n</ol>\n</article>"},
+  "021B":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"021B\">\n  <p><a class=\"environment-identifier\" href=\"/tag/021B\">Definition <span data-tag=\"021B\">34.4.8</span>.</a> Let $S$ be a scheme. Let $\\mathit{Sch}_{\\acute{e}tale}$ be a big étale\nsite containing $S$.</p>\n<ol>\n  <li><p>\nThe <em>big étale site of $S$</em>, denoted\n$(\\mathit{Sch}/S)_{\\acute{e}tale}$, is the site\n$\\mathit{Sch}_{\\acute{e}tale}/S$ introduced in\nSites, Section <a href=\"/tag/00XZ\" data-tag=\"00XZ\">7.25</a>.\n</p>\n</li>\n  <li><p>\nThe <em>small étale site of $S$</em>, which we denote\n$S_{\\acute{e}tale}$, is the full subcategory of\n$(\\mathit{Sch}/S)_{\\acute{e}tale}$\nwhose objects are those $U/S$ such that $U \\to S$ is étale.\nA covering of $S_{\\acute{e}tale}$ is any covering $\\{U_i \\to U\\}$ of\n$(\\mathit{Sch}/S)_{\\acute{e}tale}$ with $U \\in \\mathop{\\mathrm{Ob}}\\nolimits(S_{\\acute{e}tale})$.\n</p>\n</li>\n  <li><p>\nThe <em>big affine étale site of $S$</em>, denoted\n$(\\textit{Aff}/S)_{\\acute{e}tale}$, is the full subcategory of\n$(\\mathit{Sch}/S)_{\\acute{e}tale}$ whose objects are those $U/S$\nsuch that $U$ is an affine scheme.\nA covering of $(\\textit{Aff}/S)_{\\acute{e}tale}$ is any covering\n$\\{U_i \\to U\\}$ of $(\\mathit{Sch}/S)_{\\acute{e}tale}$ with $U \\in \\mathop{\\mathrm{Ob}}\\nolimits((\\textit{Aff}/S)_{\\acute{e}tale})$\nwhich is a standard étale covering.\n</p>\n</li>\n  <li><p>\nThe <em>small affine étale site of $S$</em>, denoted\n$S_{affine, {\\acute{e}tale}}$, is the full subcategory of $S_{\\acute{e}tale}$\nwhose objects are those $U/S$ such that $U$ is an affine scheme.\nA covering of $S_{affine, {\\acute{e}tale}}$ is any covering $\\{U_i \\to U\\}$\nof $S_{\\acute{e}tale}$ with $U \\in \\mathop{\\mathrm{Ob}}\\nolimits(S_{affine, {\\acute{e}tale}})$ which is a standard\nétale covering.\n</p>\n</li>\n</ol>\n</article>"},
+  "020D":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"020D\">\n  <p><a class=\"environment-identifier\" href=\"/tag/020D\">Definition <span data-tag=\"020D\">33.3.1</span>.</a> Let $k$ be a field. A <em>variety</em> is a scheme $X$ over $k$\nsuch that $X$ is integral and the structure morphism\n$X \\to \\mathop{\\mathrm{Spec}}(k)$ is separated and of finite type.</p>\n</article>"},
+  "01WR":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01WR\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01WR\">Definition <span data-tag=\"01WR\">31.14.1</span>.</a> Let $S$ be a scheme.</p>\n<ol>\n  <li><p>\nA <em>locally principal closed subscheme</em> of $S$ is a closed subscheme\nwhose sheaf of ideals is locally generated by a single element.\n</p>\n</li>\n  <li><p>\nAn <em>effective Cartier divisor</em> on $S$ is a closed subscheme\n$D \\subset S$ whose ideal sheaf $\\mathcal{I}_D \\subset \\mathcal{O}_S$\nis an invertible $\\mathcal{O}_S$-module.\n</p>\n</li>\n</ol>\n</article>"},
+  "01WH":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01WH\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01WH\">Definition <span data-tag=\"01WH\">29.45.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say that $f$ is <em>integral</em> if $f$ is affine\nand if for every affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$\nwith inverse image $\\mathop{\\mathrm{Spec}}(A) = f^{-1}(V) \\subset X$\nthe associated ring map $R \\to A$ is integral.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>finite</em> if $f$ is affine\nand if for every affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$\nwith inverse image $\\mathop{\\mathrm{Spec}}(A) = f^{-1}(V) \\subset X$\nthe associated ring map $R \\to A$ is finite.\n</p>\n</li>\n</ol>\n</article>"},
+  "01W8":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01W8\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01W8\">Definition <span data-tag=\"01W8\">29.44.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say $f$ is <em>projective</em> if $X$ is isomorphic as\nan $S$-scheme to a closed subscheme of a projective\nbundle $\\mathbf{P}(\\mathcal{E})$\nfor some quasi-coherent, finite type $\\mathcal{O}_S$-module $\\mathcal{E}$.\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>H-projective</em> if there exists an integer $n$ and\na closed immersion $X \\to \\mathbf{P}^n_S$ over $S$.\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>locally projective</em> if there exists an open\ncovering $S = \\bigcup U_i$ such that each $f^{-1}(U_i) \\to U_i$ is\nprojective.\n</p>\n</li>\n</ol>\n</article>"},
+  "01W1":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01W1\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01W1\">Definition <span data-tag=\"01W1\">29.42.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.\nWe say $f$ is <em>proper</em> if $f$ is separated, finite type, and\nuniversally closed.</p>\n</article>"},
+  "01VW":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01VW\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01VW\">Definition <span data-tag=\"01VW\">29.41.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say $f$ is <em>quasi-projective</em> if $f$ is of finite type\nand there exists an $f$-relatively ample invertible $\\mathcal{O}_X$-module.\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>H-quasi-projective</em> if there exists\na quasi-compact immersion $X \\to \\mathbf{P}^n_S$ over $S$ for some\n$n$.<a class=\"footnotemark\" href=\"#a0000000138\" id=\"a0000000138-mark\"><sup>13</sup></a>\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>locally quasi-projective</em> if there exists\nan open covering $S = \\bigcup V_j$ such that each $f^{-1}(V_j) \\to V_j$\nis quasi-projective.\n</p>\n</li>\n</ol>\n</article>"},
+  "01V5":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01V5\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01V5\">Definition <span data-tag=\"01V5\">29.35.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say that $f$ is <em>smooth at $x \\in X$</em> if\nthere exist an affine open neighbourhood $\\mathop{\\mathrm{Spec}}(A) = U \\subset X$\nof $x$ and affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$\nwith $f(U) \\subset V$ such that the induced ring map\n$R \\to A$ is smooth.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>smooth</em> if it is smooth at every point of $X$.\n</p>\n</li>\n  <li><p>\nA morphism of affine schemes $f : X \\to S$\nis called <em>standard smooth</em> if there exists a standard smooth ring\nmap $R \\to R[x_1, \\ldots, x_n]/(f_1, \\ldots, f_c)$ (see\nAlgebra, Definition <a href=\"/tag/00T6\" data-tag=\"00T6\">10.137.5</a>)\nsuch that $X \\to S$ is isomorphic to\n</p>\n<div class=\"equation\">\n  \\[ \\mathop{\\mathrm{Spec}}(R[x_1, \\ldots, x_n]/(f_1, \\ldots, f_c)) \\to \\mathop{\\mathrm{Spec}}(R). \\]\n</div>\n</li>\n</ol>\n</article>"},
+  "01U3":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01U3\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01U3\">Definition <span data-tag=\"01U3\">29.26.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.\nLet $\\mathcal{F}$ be a quasi-coherent sheaf of $\\mathcal{O}_X$-modules.</p>\n<ol>\n  <li><p>\nWe say $f$ is <em>flat at a point $x \\in X$</em> if the\nlocal ring $\\mathcal{O}_{X, x}$ is flat over the local ring\n$\\mathcal{O}_{S, f(x)}$.\n</p>\n</li>\n  <li><p>\nWe say that $\\mathcal{F}$ is <em>flat over $S$ at a point $x \\in X$</em>\nif the stalk $\\mathcal{F}_x$ is a flat $\\mathcal{O}_{S, f(x)}$-module.\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>flat</em> if $f$ is flat at every point of $X$.\n</p>\n</li>\n  <li><p>\nWe say that $\\mathcal{F}$ is <em>flat over $S$</em> if\n$\\mathcal{F}$ is flat over $S$ at every point $x$ of $X$.\n</p>\n</li>\n</ol>\n</article>"},
+  "01TP":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01TP\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01TP\">Definition <span data-tag=\"01TP\">29.22.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say that $f$ is of <em>finite presentation at $x \\in X$</em> if\nthere exists an affine open neighbourhood $\\mathop{\\mathrm{Spec}}(A) = U \\subset X$\nof $x$ and affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$\nwith $f(U) \\subset V$ such that the induced ring map\n$R \\to A$ is of finite presentation.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>locally of finite presentation</em> if it is\nof finite presentation at every point of $X$.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is of <em>finite presentation</em> if it is locally of\nfinite presentation, quasi-compact and quasi-separated.\n</p>\n</li>\n</ol>\n</article>"},
+  "01TD":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01TD\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01TD\">Definition <span data-tag=\"01TD\">29.21.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say that $f$ is <em>quasi-finite at a point $x \\in X$</em>\nif there exist an affine neighbourhood $\\mathop{\\mathrm{Spec}}(A) = U \\subset X$\nof $x$ and an affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$ such that\n$f(U) \\subset V$, the ring map $R \\to A$ is of finite type,\nand $R \\to A$ is quasi-finite at the prime of $A$ corresponding to $x$\n(see above).\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>locally quasi-finite</em> if $f$ is\nquasi-finite at every point $x$ of $X$.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>quasi-finite</em> if $f$ is of finite type\nand every point $x$ is an isolated point of its fibre.\n</p>\n</li>\n</ol>\n</article>"},
+  "01T1":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01T1\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01T1\">Definition <span data-tag=\"01T1\">29.15.1</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say that $f$ is of <em>finite type at $x \\in X$</em> if\nthere exists an affine open neighbourhood $\\mathop{\\mathrm{Spec}}(A) = U \\subset X$\nof $x$ and an affine open $\\mathop{\\mathrm{Spec}}(R) = V \\subset S$\nwith $f(U) \\subset V$ such that the induced ring map\n$R \\to A$ is of finite type.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is <em>locally of finite type</em> if it is\nof finite type at every point of $X$.\n</p>\n</li>\n  <li><p>\nWe say that $f$ is of <em>finite type</em> if it is locally of\nfinite type and quasi-compact.\n</p>\n</li>\n</ol>\n</article>"},
+  "01SK":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01SK\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01SK\">Definition <span data-tag=\"01SK\">29.13.1</span>.</a> A morphism of schemes $f : X \\to S$ is called <em>quasi-affine</em> if the\ninverse image of every affine open of $S$ is a quasi-affine scheme.</p>\n</article>"},
+  "01S6":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01S6\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01S6\">Definition <span data-tag=\"01S6\">29.11.1</span>.</a> A morphism of schemes $f : X \\to S$ is called <em>affine</em> if\nthe inverse image of every affine open of $S$ is an affine\nopen of $X$.</p>\n</article>"},
+  "01S3":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01S3\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01S3\">Definition <span data-tag=\"01S3\">29.10.1</span>.</a> Let $f : X \\to S$ be a morphism.</p>\n<ol>\n  <li><p>\nWe say that $f$ is <em>universally injective</em> if and only\nif for any morphism of schemes $S' \\to S$ the base change\n$f' : X_{S'} \\to S'$ is injective (on underlying topological spaces).\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>radicial</em> if $f$ is injective as a\nmap of topological spaces, and for every $x \\in X$ the field\nextension $\\kappa(x)/\\kappa(f(x))$ is purely inseparable.\n</p>\n</li>\n</ol>\n</article>"},
+  "01RW":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01RW\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01RW\">Definition <span data-tag=\"01RW\">29.50.6</span>.</a> Let $X$ be an integral scheme.\nThe <em>function field</em>, or the <em>field of rational functions</em>\nof $X$ is the field $R(X)$.</p>\n</article>"},
+  "01RO":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01RO\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01RO\">Definition <span data-tag=\"01RO\">29.51.1</span>.</a> Let $X$, $Y$ be schemes. Assume $X$ and $Y$ have finitely many\nirreducible components. We say a morphism $f : X \\to Y$ is\n<em>birational</em> if</p>\n<ol>\n  <li><p>\n$f$ induces a bijection between the set of generic points\nof irreducible components of $X$ and the set of generic points\nof the irreducible components of $Y$, and\n</p>\n</li>\n  <li><p>\nfor every generic point $\\eta \\in X$ of an irreducible component\nof $X$ the local ring map\n$\\mathcal{O}_{Y, f(\\eta)} \\to \\mathcal{O}_{X, \\eta}$\nis an isomorphism.\n</p>\n</li>\n</ol>\n</article>"},
+  "01RJ":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01RJ\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01RJ\">Definition <span data-tag=\"01RJ\">29.8.1</span>.</a> A morphism $f : X \\to S$ of schemes is called <em>dominant</em> if the\nimage of $f$ is a dense subset of $S$.</p>\n</article>"},
+  "01RB":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01RB\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01RB\">Definition <span data-tag=\"01RB\">29.7.1</span>.</a> Let $X$ be a scheme. Let $U \\subset X$ be an open subscheme.</p>\n<ol>\n  <li><p>\nThe scheme theoretic image of the morphism $U \\to X$\nis called the <em>scheme theoretic closure of $U$ in $X$</em>.\n</p>\n</li>\n  <li><p>\nWe say $U$ is <em>scheme theoretically dense in $X$</em>\nif for every open $V \\subset X$ the scheme theoretic closure\nof $U \\cap V$ in $V$ is equal to $V$.\n</p>\n</li>\n</ol>\n</article>"},
+  "01R7":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01R7\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01R7\">Definition <span data-tag=\"01R7\">29.6.2</span>.</a> Let $f : X \\to Y$ be a morphism of schemes. The <em>scheme theoretic image</em>\nof $f$ is the smallest closed subscheme $Z \\subset Y$ through which $f$\nfactors, see Lemma <a href=\"/tag/01R6\" data-tag=\"01R6\">29.6.1</a> above.</p>\n</article>"},
+  "01PS":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01PS\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01PS\">Definition <span data-tag=\"01PS\">28.27.1</span>.</a> Let $X$ be a scheme.\nLet $\\mathcal{L}$ be an invertible $\\mathcal{O}_X$-module.\nWe say $\\mathcal{L}$ is <em>ample</em> if</p>\n<ol>\n  <li><p>\n$X$ is quasi-compact, and\n</p>\n</li>\n  <li><p>\nfor every $x \\in X$ there exists an $n \\geq 1$\nand $s \\in \\Gamma(X, \\mathcal{L}^{\\otimes n})$ such\nthat $x \\in X_s$ and $X_s$ is affine.\n</p>\n</li>\n</ol>\n</article>"},
+  "01OV":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01OV\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01OV\">Definition <span data-tag=\"01OV\">28.5.1</span>.</a> Let $X$ be a scheme.</p>\n<ol>\n  <li><p>\nWe say $X$ is <em>locally Noetherian</em> if every\n$x \\in X$ has an affine open neighbourhood\n$\\mathop{\\mathrm{Spec}}(R) = U \\subset X$ such that the ring $R$ is Noetherian.\n</p>\n</li>\n  <li><p>\nWe say $X$ is <em>Noetherian</em> if $X$ is locally Noetherian\nand quasi-compact.\n</p>\n</li>\n</ol>\n</article>"},
+  "01OK":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01OK\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01OK\">Definition <span data-tag=\"01OK\">28.3.1</span>.</a> Let $X$ be a scheme. We say $X$ is <em>integral</em> if it is nonempty and\nfor every nonempty affine open $\\mathop{\\mathrm{Spec}}(R) = U \\subset X$ the ring $R$\nis an integral domain.</p>\n</article>"},
+  "01OG":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01OG\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01OG\">Definition <span data-tag=\"01OG\">31.33.1</span>.</a> Let $X$ be a scheme. Let $\\mathcal{I} \\subset \\mathcal{O}_X$ be a\nquasi-coherent sheaf of ideals, and let $Z \\subset X$ be the closed subscheme\ncorresponding to $\\mathcal{I}$, see\nSchemes, Definition <a href=\"/tag/01IO\" data-tag=\"01IO\">26.10.2</a>.\nThe <em>blowing up of $X$ along $Z$</em>, or the\n<em>blowing up of $X$ in the ideal sheaf $\\mathcal{I}$</em> is\nthe morphism</p>\n<div class=\"equation\">\n  \\[ b :\n\\underline{\\text{Proj}}_X\n\\left(\\bigoplus\\nolimits_{n \\geq 0} \\mathcal{I}^n\\right)\n\\longrightarrow\nX \\]\n</div>\n  <p>The <em>exceptional divisor</em> of the blowup is the inverse image\n$b^{-1}(Z)$. Sometimes $Z$ is called the <em>center</em> of the blowup.</p>\n</article>"},
+  "01KK":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01KK\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01KK\">Definition <span data-tag=\"01KK\">26.21.3</span>.</a> Let $f : X \\to S$ be a morphism of schemes.</p>\n<ol>\n  <li><p>\nWe say $f$ is <em>separated</em> if the diagonal morphism $\\Delta_{X/S}$\nis a closed immersion.\n</p>\n</li>\n  <li><p>\nWe say $f$ is <em>quasi-separated</em> if the diagonal morphism\n$\\Delta_{X/S}$ is a quasi-compact morphism.\n</p>\n</li>\n  <li><p>\nWe say a scheme $Y$ is <em>separated</em> if the morphism\n$Y \\to \\mathop{\\mathrm{Spec}}(\\mathbf{Z})$ is separated.\n</p>\n</li>\n  <li><p>\nWe say a scheme $Y$ is <em>quasi-separated</em> if the morphism\n$Y \\to \\mathop{\\mathrm{Spec}}(\\mathbf{Z})$ is quasi-separated.\n</p>\n</li>\n</ol>\n</article>"},
+  "01KB":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01KB\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01KB\">Definition <span data-tag=\"01KB\">26.20.1</span>.</a> A morphism of schemes $f : X \\to S$ is said to be\n<em>universally closed</em> if every base change\n$f' : X_{S'} \\to S'$ is closed.</p>\n</article>"},
+  "01K3":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01K3\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01K3\">Definition <span data-tag=\"01K3\">26.19.1</span>.</a> A morphism of schemes is called <em>quasi-compact</em>\nif the underlying map of topological spaces is\nquasi-compact, see\nTopology, Definition <a href=\"/tag/005A\" data-tag=\"005A\">5.12.1</a>.</p>\n</article>"},
+  "01JP":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01JP\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01JP\">Definition <span data-tag=\"01JP\">26.17.1</span>.</a> Given morphisms of schemes $f : X \\to S$ and $g : Y \\to S$\nthe <em>fibre product</em> is a scheme $X \\times_S Y$ together\nwith projection morphisms $p : X \\times_S Y \\to X$\nand $q : X \\times_S Y \\to Y$ sitting into the following\ncommutative diagram</p>\n<div class=\"equation\">\n  \\[ \\xymatrix{\nX \\times_S Y \\ar[r]_q \\ar[d]_p & Y \\ar[d]^g \\\\\nX \\ar[r]^f & S\n} \\]\n</div>\n  <p>which is universal among all diagrams of this sort,\nsee Categories, Definition <a href=\"/tag/001V\" data-tag=\"001V\">4.6.1</a>.</p>\n</article>"},
+  "01J0":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01J0\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01J0\">Definition <span data-tag=\"01J0\">26.12.1</span>.</a> Let $X$ be a scheme. We say $X$ is <em>reduced</em> if every local ring\n$\\mathcal{O}_{X, x}$ is reduced.</p>\n</article>"},
+  "01IO":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01IO\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01IO\">Definition <span data-tag=\"01IO\">26.10.2</span>.</a> Let $X$ be a scheme.</p>\n<ol>\n  <li><p>\nA morphism of schemes is called an <em>open immersion</em>\nif it is an open immersion of locally ringed spaces (see\nDefinition <a href=\"/tag/01HE\" data-tag=\"01HE\">26.3.1</a>).\n</p>\n</li>\n  <li><p>\nAn <em>open subscheme</em> of $X$ is an open subspace of $X$\nin the sense of Definition <a href=\"/tag/01HG\" data-tag=\"01HG\">26.3.3</a>; an open subscheme\nof $X$ is a scheme by Lemma <a href=\"/tag/01IK\" data-tag=\"01IK\">26.9.2</a>.\n</p>\n</li>\n  <li><p>\nA morphism of schemes is called a <em>closed immersion</em>\nif it is a closed immersion of locally ringed spaces (see\nDefinition <a href=\"/tag/01HK\" data-tag=\"01HK\">26.4.1</a>).\n</p>\n</li>\n  <li><p>\nA <em>closed subscheme</em> of $X$ is a closed subspace of $X$\nin the sense of Definition <a href=\"/tag/01HN\" data-tag=\"01HN\">26.4.4</a>; a closed subscheme\nis a scheme by Lemma <a href=\"/tag/01IN\" data-tag=\"01IN\">26.10.1</a>.\n</p>\n</li>\n  <li><p>\nA morphism of schemes $f : X \\to Y$ is called an <em>immersion</em>,\nor a <em>locally closed immersion</em> if it can be factored as\n$j \\circ i$ where $i$ is a closed immersion and $j$ is an open\nimmersion.\n</p>\n</li>\n</ol>\n</article>"},
+  "01IJ":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01IJ\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01IJ\">Definition <span data-tag=\"01IJ\">26.9.1</span>.</a> A <em>scheme</em> is a locally ringed space with the property that\nevery point has an open neighbourhood which is an affine scheme.\nA <em>morphism of schemes</em> is a morphism of locally\nringed spaces. The category of schemes will be denoted\n$\\mathit{Sch}$.</p>\n</article>"},
+  "01HW":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01HW\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01HW\">Definition <span data-tag=\"01HW\">26.5.5</span>.</a> An <em>affine scheme</em> is a locally ringed space isomorphic\nas a locally ringed space to $\\mathop{\\mathrm{Spec}}(R)$ for some ring $R$.\nA <em>morphism of affine schemes</em> is a morphism in the category\nof locally ringed spaces.</p>\n</article>"},
+  "01D3":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01D3\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01D3\">Definition <span data-tag=\"01D3\">18.7.1</span>.</a> Ringed topoi.</p>\n<ol>\n  <li><p>\nA <em>ringed topos</em> is a pair\n$(\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}), \\mathcal{O})$\nwhere $\\mathcal{C}$ is a site and $\\mathcal{O}$ is a sheaf of rings\non $\\mathcal{C}$. The sheaf $\\mathcal{O}$ is called the\n<em>structure sheaf</em> of the ringed topos.\n</p>\n</li>\n  <li><p>\nLet $(\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}), \\mathcal{O})$,\n$(\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}'), \\mathcal{O}')$ be ringed topoi.\nA <em>morphism of ringed topoi</em>\n</p>\n<div class=\"equation\">\n  \\[ (f, f^\\sharp) :\n(\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}), \\mathcal{O})\n\\longrightarrow\n(\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}'), \\mathcal{O}') \\]\n</div>\n<p>\nis given by a morphism of topoi $f : \\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}) \\to \\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}')$\n(see Sites, Definition <a href=\"/tag/00XA\" data-tag=\"00XA\">7.15.1</a>)\ntogether with a map of sheaves of rings\n$f^\\sharp : f^{-1}\\mathcal{O}' \\to \\mathcal{O}$, which by adjunction\nis the same thing as a map of sheaves of rings\n$f^\\sharp : \\mathcal{O}' \\to f_*\\mathcal{O}$.\n</p>\n</li>\n  <li><p>\nLet\n$(f, f^\\sharp) :\n(\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}_1), \\mathcal{O}_1)\n\\to (\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}_2), \\mathcal{O}_2)$ and\n$(g, g^\\sharp) :\n(\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}_2), \\mathcal{O}_2) \\to\n(\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}_3), \\mathcal{O}_3)$\nbe morphisms of ringed topoi. Then we define\nthe <em>composition of morphisms of ringed topoi</em>\nby the rule\n</p>\n<div class=\"equation\">\n  \\[ (g, g^\\sharp) \\circ (f, f^\\sharp) = (g \\circ f, f^\\sharp \\circ g^\\sharp). \\]\n</div>\n<p>\nHere we use composition of morphisms of topoi defined in\nSites, Definition <a href=\"/tag/00XA\" data-tag=\"00XA\">7.15.1</a>\nand $f^\\sharp \\circ g^\\sharp$ indicates the morphism of sheaves of\nrings\n</p>\n<div class=\"equation\">\n  \\[ \\mathcal{O}_3 \\xrightarrow{g^\\sharp} g_*\\mathcal{O}_2\n\\xrightarrow{g_*f^\\sharp} g_*f_*\\mathcal{O}_1 = (g \\circ f)_*\\mathcal{O}_1 \\]\n</div>\n</li>\n</ol>\n</article>"},
+  "01CS":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01CS\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01CS\">Definition <span data-tag=\"01CS\">17.25.1</span>.</a> Let $(X, \\mathcal{O}_X)$ be a ringed space. An\n<em>invertible $\\mathcal{O}_X$-module</em> is a sheaf\nof $\\mathcal{O}_X$-modules $\\mathcal{L}$ such that\nthe functor</p>\n<div class=\"equation\">\n  \\[ \\textit{Mod}(\\mathcal{O}_X) \\longrightarrow \\textit{Mod}(\\mathcal{O}_X),\\quad\n\\mathcal{F} \\longmapsto \\mathcal{L} \\otimes_{\\mathcal{O}_X} \\mathcal{F} \\]\n</div>\n  <p>is an equivalence of categories. We say that $\\mathcal{L}$ is\n<em>trivial</em> if it is isomorphic as an $\\mathcal{O}_X$-module\nto $\\mathcal{O}_X$.</p>\n</article>"},
+  "01BV":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01BV\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01BV\">Definition <span data-tag=\"01BV\">17.12.1</span>.</a> Let $(X, \\mathcal{O}_X)$ be a ringed space.\nLet $\\mathcal{F}$ be a sheaf of $\\mathcal{O}_X$-modules.\nWe say that $\\mathcal{F}$ is a <em>coherent $\\mathcal{O}_X$-module</em>\nif the following two conditions hold:</p>\n<ol>\n  <li><p>\n$\\mathcal{F}$ is of finite type, and\n</p>\n</li>\n  <li><p>\nfor every open $U \\subset X$ and every finite\ncollection $s_i \\in \\mathcal{F}(U)$, $i = 1, \\ldots, n$\nthe kernel of the associated map\n$\\bigoplus_{i = 1, \\ldots, n} \\mathcal{O}_U \\to \\mathcal{F}|_U$\nis of finite type.\n</p>\n</li>\n</ol>\n  <p>The category of coherent $\\mathcal{O}_X$-modules is denoted\n$\\textit{Coh}(\\mathcal{O}_X)$.</p>\n</article>"},
+  "01BE":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"01BE\">\n  <p><a class=\"environment-identifier\" href=\"/tag/01BE\">Definition <span data-tag=\"01BE\">17.10.1</span>.</a> Let $(X, \\mathcal{O}_X)$ be a ringed space.\nLet $\\mathcal{F}$ be a sheaf of $\\mathcal{O}_X$-modules.\nWe say that $\\mathcal{F}$ is a <em>quasi-coherent\nsheaf of $\\mathcal{O}_X$-modules</em> if for every\npoint $x \\in X$ there exists an open neighbourhood\n$x\\in U \\subset X$ such that $\\mathcal{F}|_U$\nis isomorphic to the cokernel of a map</p>\n<div class=\"equation\">\n  \\[ \\bigoplus\\nolimits_{j \\in J}\n\\mathcal{O}_U\n\\longrightarrow\n\\bigoplus\\nolimits_{i \\in I}\n\\mathcal{O}_U \\]\n</div>\n  <p>The category of quasi-coherent $\\mathcal{O}_X$-modules\nis denoted $\\mathit{QCoh}(\\mathcal{O}_X)$.</p>\n</article>"},
+  "0145":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0145\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0145\">Definition <span data-tag=\"0145\">13.3.2</span>.</a> A <em>triangulated category</em> consists of a triple\n$(\\mathcal{D}, \\{[n]\\}_{n\\in \\mathbf{Z}}, \\mathcal{T})$\nwhere</p>\n<ol>\n  <li><p>\n$\\mathcal{D}$ is an additive category,\n</p>\n</li>\n  <li><p>\n$[1] : \\mathcal{D} \\to \\mathcal{D}$, $E \\mapsto E[1]$\nis an additive auto-equivalence and $[n]$ for $n \\in \\mathbf{Z}$ is\nas discussed above, and\n</p>\n</li>\n  <li><p>\n$\\mathcal{T}$ is a set of triangles (Definition <a href=\"/tag/0144\" data-tag=\"0144\">13.3.1</a>)\ncalled the <em>distinguished triangles</em>\n</p>\n</li>\n</ol>\n  <p>subject to the following conditions</p>\n<ol>\n  <li class=\"custom-item\" data-marker=\"TR1\"><p>\nAny triangle isomorphic to a distinguished triangle is\na distinguished triangle. Any triangle of the form\n$(X, X, 0, \\text{id}, 0, 0)$ is distinguished.\nFor any morphism $f : X \\to Y$ of $\\mathcal{D}$ there exists a\ndistinguished triangle of the form $(X, Y, Z, f, g, h)$.\n</p>\n</li>\n  <li class=\"custom-item\" data-marker=\"TR2\"><p>\nThe triangle $(X, Y, Z, f, g, h)$ is distinguished\nif and only if the triangle $(Y, Z, X[1], g, h, -f[1])$ is.\n</p>\n</li>\n  <li class=\"custom-item\" data-marker=\"TR3\"><p>\nGiven a solid diagram\n</p>\n<div class=\"equation\">\n  \\[ \\xymatrix{\nX \\ar[r]^f \\ar[d]^a &\nY \\ar[r]^g \\ar[d]^b &\nZ \\ar[r]^h \\ar@{-->}[d] &\nX[1] \\ar[d]^{a[1]} \\\\\nX' \\ar[r]^{f'} &\nY' \\ar[r]^{g'} &\nZ' \\ar[r]^{h'} &\nX'[1]\n} \\]\n</div>\n<p>\nwhose rows are distinguished triangles and which satisfies\n$b \\circ f = f' \\circ a$, there exists a morphism\n$c : Z \\to Z'$ such that $(a, b, c)$ is a morphism of triangles.\n</p>\n</li>\n  <li class=\"custom-item\" data-marker=\"TR4\"><p>\nGiven objects $X$, $Y$, $Z$ of $\\mathcal{D}$, and morphisms\n$f : X \\to Y$, $g : Y \\to Z$, and distinguished triangles\n$(X, Y, Q_1, f, p_1, d_1)$,\n$(X, Z, Q_2, g \\circ f, p_2, d_2)$,\nand\n$(Y, Z, Q_3, g, p_3, d_3)$,\nthere exist\nmorphisms $a : Q_1 \\to Q_2$ and $b : Q_2 \\to Q_3$ such\nthat\n</p>\n<ol>\n  <li><p>\n$(Q_1, Q_2, Q_3, a, b, p_1[1] \\circ d_3)$ is a\ndistinguished triangle,\n</p>\n</li>\n  <li><p>\nthe triple $(\\text{id}_X, g, a)$ is\na morphism of triangles\n$(X, Y, Q_1, f, p_1, d_1) \\to (X, Z, Q_2, g \\circ f, p_2, d_2)$, and\n</p>\n</li>\n  <li><p>\nthe triple $(f, \\text{id}_Z, b)$ is a morphism of triangles\n$(X, Z, Q_2, g \\circ f, p_2, d_2) \\to (Y, Z, Q_3, g, p_3, d_3)$.\n</p>\n</li>\n</ol>\n</li>\n</ol>\n  <p>We will call $(\\mathcal{D}, [\\ ], \\mathcal{T})$ a\n<em>pre-triangulated category</em> if TR1, TR2 and TR3\nhold.<a class=\"footnotemark\" href=\"#a0000000043\" id=\"a0000000043-mark\"><sup>1</sup></a></p>\n</article>"},
+  "0115":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0115\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0115\">Definition <span data-tag=\"0115\">12.13.10</span>.</a> Let $\\mathcal{A}$ be an abelian category.</p>\n<ol>\n  <li><p>\nA morphism of cochain complexes $f : A^\\bullet \\to B^\\bullet$\nof $\\mathcal{A}$ is called a <em>quasi-isomorphism</em> if the induced\nmaps $H^i(f) : H^i(A^\\bullet) \\to H^i(B^\\bullet)$\nis an isomorphism for all $i \\in \\mathbf{Z}$.\n</p>\n</li>\n  <li><p>\nA cochain complex $A^\\bullet$ is called\n<em>acyclic</em> if all of its cohomology objects\n$H^i(A^\\bullet)$ are zero.\n</p>\n</li>\n</ol>\n</article>"},
+  "0109":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0109\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0109\">Definition <span data-tag=\"0109\">12.5.1</span>.</a> A category $\\mathcal{A}$ is <em>abelian</em> if\nit is additive, if all kernels and cokernels exist,\nand if the natural map $\\mathop{\\mathrm{Coim}}(f) \\to \\mathop{\\mathrm{Im}}(f)$\nis an isomorphism for all morphisms $f$ of\n$\\mathcal{A}$.</p>\n</article>"},
+  "00XA":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00XA\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00XA\">Definition <span data-tag=\"00XA\">7.15.1</span> <span class=\"named\">(Topoi)</span>.</a> A <em>topos</em> is the category $\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C})$ of sheaves\non a site $\\mathcal{C}$.</p>\n<ol>\n  <li><p>\nLet $\\mathcal{C}$, $\\mathcal{D}$ be sites.\nA <em>morphism of topoi</em> $f$ from $\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{D})$\nto $\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C})$ is given by a pair of functors\n$f_* : \\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{D}) \\to \\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C})$\nand\n$f^{-1} : \\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C}) \\to \\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{D})$\nsuch that\n</p>\n<ol>\n  <li><p>\nwe have\n</p>\n<div class=\"equation\">\n  \\[ \\mathop{\\mathrm{Mor}}\\nolimits_{\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{D})}(f^{-1}\\mathcal{G}, \\mathcal{F})\n=\n\\mathop{\\mathrm{Mor}}\\nolimits_{\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C})}(\\mathcal{G}, f_*\\mathcal{F}) \\]\n</div>\n<p>\nbifunctorially, and\n</p>\n</li>\n  <li><p>\nthe functor $f^{-1}$ commutes with finite limits, i.e.,\nis left exact.\n</p>\n</li>\n</ol>\n</li>\n  <li><p>\nLet $\\mathcal{C}$, $\\mathcal{D}$, $\\mathcal{E}$ be sites.\nGiven morphisms of topoi\n$f :\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{D}) \\to \\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{C})$ and\n$g :\\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{E}) \\to \\mathop{\\mathit{Sh}}\\nolimits(\\mathcal{D})$ the\n<em>composition $f\\circ g$</em> is the morphism of topoi defined\nby the functors\n$(f \\circ g)_* = f_* \\circ g_*$ and\n$(f \\circ g)^{-1} = g^{-1} \\circ f^{-1}$.\n</p>\n</li>\n</ol>\n</article>"},
+  "00X1":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00X1\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00X1\">Definition <span data-tag=\"00X1\">7.14.1</span>.</a> Let $\\mathcal{C}$ and $\\mathcal{D}$ be sites.\nA <em>morphism of sites</em> $f : \\mathcal{D} \\to \\mathcal{C}$\nis given by a continuous functor $u : \\mathcal{C} \\to \\mathcal{D}$\nsuch that the functor $u_s$ is exact.</p>\n</article>"},
+  "00VH":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00VH\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00VH\">Definition <span data-tag=\"00VH\">7.6.2</span>.</a> A <em>site</em><a class=\"footnotemark\" href=\"#a0000000015\" id=\"a0000000015-mark\"><sup>1</sup></a> is given by a category $\\mathcal{C}$ and a set\n$\\text{Cov}(\\mathcal{C})$ of families of morphisms with fixed target\n$\\{U_i \\to U\\}_{i \\in I}$, called <em>coverings of $\\mathcal{C}$</em>,\nsatisfying the following axioms</p>\n<ol>\n  <li><p>\nIf $V \\to U$ is an isomorphism then $\\{V \\to U\\} \\in\n\\text{Cov}(\\mathcal{C})$.\n</p>\n</li>\n  <li><p>\nIf $\\{U_i \\to U\\}_{i\\in I} \\in \\text{Cov}(\\mathcal{C})$ and for each\n$i$ we have $\\{V_{ij} \\to U_i\\}_{j\\in J_i} \\in \\text{Cov}(\\mathcal{C})$, then\n$\\{V_{ij} \\to U\\}_{i \\in I, j\\in J_i} \\in \\text{Cov}(\\mathcal{C})$.\n</p>\n</li>\n  <li><p>\nIf $\\{U_i \\to U\\}_{i\\in I}\\in \\text{Cov}(\\mathcal{C})$\nand $V \\to U$ is a morphism of $\\mathcal{C}$ then $U_i \\times_U V$\nexists for all $i$ and\n$\\{U_i \\times_U V \\to V \\}_{i\\in I} \\in \\text{Cov}(\\mathcal{C})$.\n</p>\n</li>\n</ol>\n</article>"},
+  "00J5":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00J5\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00J5\">Definition <span data-tag=\"00J5\">10.53.1</span>.</a> A ring $R$ is <em>Artinian</em> if it satisfies the\ndescending chain condition for ideals.</p>\n</article>"},
+  "00IE":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00IE\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00IE\">Definition <span data-tag=\"00IE\">10.50.13</span>.</a> Let $A$ be a valuation ring.</p>\n<ol>\n  <li><p>\nThe totally ordered abelian group $(\\Gamma, \\geq)$ of\nLemma <a href=\"/tag/00ID\" data-tag=\"00ID\">10.50.12</a> is called the\n<em>value group</em> of the valuation ring $A$.\n</p>\n</li>\n  <li><p>\nThe map $v : A - \\{0\\} \\to \\Gamma$ and also $v : K^* \\to \\Gamma$ is\ncalled the <em>valuation</em> associated to $A$.\n</p>\n</li>\n  <li><p>\nThe valuation ring $A$ is called a <em>discrete valuation ring</em>\nif $\\Gamma \\cong \\mathbf{Z}$.\n</p>\n</li>\n</ol>\n</article>"},
+  "00I9":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00I9\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00I9\">Definition <span data-tag=\"00I9\">10.50.1</span>.</a> Valuation rings.</p>\n<ol>\n  <li><p>\nLet $K$ be a field. Let $A$, $B$ be local rings contained\nin $K$. We say that $B$ <em>dominates</em> $A$ if $A \\subset B$\nand $\\mathfrak m_A = A \\cap \\mathfrak m_B$.\n</p>\n</li>\n  <li><p>\nLet $A$ be a ring. We say $A$ is a <em>valuation ring</em>\nif $A$ is a local domain and if $A$ is maximal\nfor the relation of domination among local rings contained in\nthe fraction field of $A$.\n</p>\n</li>\n  <li><p>\nLet $A$ be a valuation ring with fraction field $K$.\nIf $R \\subset K$ is a subring of $K$, then we say $A$\nis <em>centered</em> on $R$ if $R \\subset A$.\n</p>\n</li>\n</ol>\n</article>"},
+  "00HB":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00HB\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00HB\">Definition <span data-tag=\"00HB\">10.39.1</span>.</a> Let $R$ be a ring.</p>\n<ol>\n  <li><p>\nAn $R$-module $M$ is called <em>flat</em> if whenever\n$N_1 \\to N_2 \\to N_3$ is an exact sequence of $R$-modules\nthe sequence $M \\otimes_R N_1 \\to M \\otimes_R N_2 \\to M \\otimes_R N_3$\nis exact as well.\n</p>\n</li>\n  <li><p>\nAn $R$-module $M$ is called <em>faithfully flat</em> if the\ncomplex of $R$-modules\n$N_1 \\to N_2 \\to N_3$ is exact if and only if\nthe sequence $M \\otimes_R N_1 \\to M \\otimes_R N_2 \\to M \\otimes_R N_3$\nis exact.\n</p>\n</li>\n  <li><p>\nA ring map $R \\to S$ is called <em>flat</em> if\n$S$ is flat as an $R$-module.\n</p>\n</li>\n  <li><p>\nA ring map $R \\to S$ is called <em>faithfully flat</em> if\n$S$ is faithfully flat as an $R$-module.\n</p>\n</li>\n</ol>\n</article>"},
+  "00GP":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00GP\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00GP\">Definition <span data-tag=\"00GP\">10.36.9</span>.</a> Let $R \\to S$ be a ring map.\nThe ring $S' \\subset S$ of elements integral over\n$R$, see Lemma <a href=\"/tag/00GO\" data-tag=\"00GO\">10.36.7</a>,\nis called the <em>integral closure</em> of $R$\nin $S$. If $R \\subset S$ we say that $R$ is\n<em>integrally closed</em> in $S$ if $R = S'$.</p>\n</article>"},
+  "00F3":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"00F3\">\n  <p><a class=\"environment-identifier\" href=\"/tag/00F3\">Definition <span data-tag=\"00F3\">10.6.1</span>.</a> Let $R \\to S$ be a ring map.</p>\n<ol>\n  <li><p>\nWe say $R \\to S$ is of <em>finite type</em>, or that <em>$S$ is a finite\ntype $R$-algebra</em> if there exist an $n \\in \\mathbf{N}$ and an surjection\nof $R$-algebras $R[x_1, \\ldots, x_n] \\to S$.\n</p>\n</li>\n  <li><p>\nWe say $R \\to S$ is of <em>finite presentation</em> if there\nexist integers $n, m \\in \\mathbf{N}$ and polynomials\n$f_1, \\ldots, f_m \\in R[x_1, \\ldots, x_n]$\nand an isomorphism of $R$-algebras\n$R[x_1, \\ldots, x_n]/(f_1, \\ldots, f_m) \\cong S$.\n</p>\n</li>\n</ol>\n</article>"},
+  "005G":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"005G\">\n  <p><a class=\"environment-identifier\" href=\"/tag/005G\">Definition <span data-tag=\"005G\">5.15.1</span>.</a> Let $X$ be a topological space. Let $E \\subset X$ be a subset of $X$.</p>\n<ol>\n  <li><p>\nWe say $E$ is <em>constructible</em><a class=\"footnotemark\" href=\"#a0000000012\" id=\"a0000000012-mark\"><sup>3</sup></a>\nin $X$ if $E$ is a finite union\nof subsets of the form $U \\cap V^c$ where $U, V \\subset X$ are open and\nretrocompact in $X$.\n</p>\n</li>\n  <li><p>\nWe say $E$ is <em>locally constructible</em> in $X$ if there exists an open\ncovering $X = \\bigcup V_i$ such that each $E \\cap V_i$ is constructible\nin $V_i$.\n</p>\n</li>\n</ol>\n</article>"},
+  "005A":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"005A\">\n  <p><a class=\"environment-identifier\" href=\"/tag/005A\">Definition <span data-tag=\"005A\">5.12.1</span>.</a> Quasi-compactness.</p>\n<ol>\n  <li><p>\nWe say that a topological space $X$ is <em>quasi-compact</em>\nif every open covering of $X$ has a finite subcover.\n</p>\n</li>\n  <li><p>\nWe say that a continuous map $f : X \\to Y$ is <em>quasi-compact</em>\nif the inverse image $f^{-1}(V)$ of every quasi-compact open $V \\subset Y$\nis quasi-compact.\n</p>\n</li>\n  <li><p>\nWe say a subset $Z \\subset X$ is <em>retrocompact</em>\nif the inclusion map $Z \\to X$ is quasi-compact.\n</p>\n</li>\n</ol>\n</article>"},
+  "0058":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0058\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0058\">Definition <span data-tag=\"0058\">5.10.5</span>.</a> Let $X$ be a topological space.\nWe say that $X$ is <em>equidimensional</em> if every irreducible\ncomponent of $X$ has the same dimension.</p>\n</article>"},
+  "0051":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"0051\">\n  <p><a class=\"environment-identifier\" href=\"/tag/0051\">Definition <span data-tag=\"0051\">5.9.1</span>.</a> A topological space is called <em>Noetherian</em>\nif the descending chain condition holds for\nclosed subsets of $X$. A topological space is called\n<em>locally Noetherian</em> if every point has a neighbourhood\nwhich is Noetherian.</p>\n</article>"},
+  "004X":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"004X\">\n  <p><a class=\"environment-identifier\" href=\"/tag/004X\">Definition <span data-tag=\"004X\">5.8.6</span>.</a> Let $X$ be a topological space.</p>\n<ol>\n  <li><p>\nLet $Z \\subset X$ be an irreducible closed subset.\nA <em>generic point</em> of $Z$ is a point $\\xi \\in Z$ such\nthat $Z = \\overline{\\{\\xi\\}}$.\n</p>\n</li>\n  <li><p>\nThe space $X$ is called <em>Kolmogorov</em>, if for every $x, x' \\in X$,\n$x \\not = x'$ there exists a closed subset of $X$ which contains\nexactly one of the two points.\n</p>\n</li>\n  <li><p>\nThe space $X$ is called <em>quasi-sober</em> if every\nirreducible closed subset has a generic point.\n</p>\n</li>\n  <li><p>\nThe space $X$ is called <em>sober</em> if every\nirreducible closed subset has a unique generic point.\n</p>\n</li>\n</ol>\n</article>"},
+  "004V":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"004V\">\n  <p><a class=\"environment-identifier\" href=\"/tag/004V\">Definition <span data-tag=\"004V\">5.8.1</span>.</a> Let $X$ be a topological space.</p>\n<ol>\n  <li><p>\nWe say $X$ is <em>irreducible</em>, if $X$ is not empty, and whenever\n$X = Z_1 \\cup Z_2$ with $Z_i$ closed, we have $X = Z_1$ or $X = Z_2$.\n</p>\n</li>\n  <li><p>\nWe say $Z \\subset X$ is an <em>irreducible component</em> of $X$\nif $Z$ is a maximal irreducible subset of $X$.\n</p>\n</li>\n</ol>\n</article>"},
+  "004S":
+  {"kind": "definition",
+   "html":
+   "<article class=\"env-definition\" id=\"004S\">\n  <p><a class=\"environment-identifier\" href=\"/tag/004S\">Definition <span data-tag=\"004S\">5.7.1</span>.</a> Let $X$ be a topological space.</p>\n<ol>\n  <li><p>\nWe say $X$ is <em>connected</em> if $X$ is not empty and whenever\n$X = T_1 \\amalg T_2$ with $T_i \\subset X$ open and closed, then either\n$T_1 = \\emptyset$ or $T_2 = \\emptyset$.\n</p>\n</li>\n  <li><p>\nWe say $T \\subset X$ is a <em>connected component</em> of $X$ if\n$T$ is a maximal connected subset of $X$.\n</p>\n</li>\n</ol>\n</article>"}},
+ "about":
+ "Statements of the Stacks project, https://stacks.math.columbia.edu, fetched by 'blueprint stacks' for the tags the blueprint links to"}

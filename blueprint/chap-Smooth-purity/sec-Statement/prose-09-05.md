@@ -28,29 +28,29 @@ right adjoints are those of
 Theorem [theorem-existence-exceptional-inverse-image], restricted in
 Theorem [theorem-f-shriek-finite-coefficients]. [Proper base change](@theorem-results-from-etale-theory), the
 projection formula and the [localization triangle](@proposition-extension-zero-restriction-closed-subscheme) are the identities of
-Section [sec-Conventions-2], which we may prove on the étale
-sites by Proposition [proposition-comparison-etale-derived-category]. For an
-étale map, extension by zero is exact on sheaves of $A$-modules on the
-[pro-étale sites](@definition-small-pro-etale-site); on the derived categories it is left adjoint to inverse
+Section [sec-Conventions-2], which we may prove on the [étale
+sites](stacks:021B) by Proposition [proposition-comparison-etale-derived-category]. For an
+[étale](stacks:02GI) map, [extension by zero](stacks:03S3) is exact on sheaves of $A$-modules on the
+[pro-étale sites](@definition-small-pro-etale-site); on the [derived categories](stacks:05RU) it is left adjoint to inverse
 image, and the counit is given on geometric stalks by the sum over the
 fibre.
 
 Property (2) implies that the [exceptional base change map](@definition-exceptional-base-change-map) is an
-isomorphism for smooth $f$, because [$\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) and [$\gamma_{f'}$](@theorem-smooth-purity-all-admissible-coefficients) are
+isomorphism for [smooth](stacks:01V5) $f$, because [$\gamma_f$](@theorem-smooth-purity-all-admissible-coefficients) and [$\gamma_{f'}$](@theorem-smooth-purity-all-admissible-coefficients) are
 isomorphisms.
 
-For étale $f$ we have $d=0$, and the theorem says that
-$f^{!}\simeq f^{*}$ for every admissible $\Lambda$. For a smooth curve $C$
+For [étale](stacks:02GI) $f$ we have $d=0$, and the theorem says that
+$f^{!}\simeq f^{*}$ for every admissible $\Lambda$. For a [smooth](stacks:01V5) curve $C$
 with structure map $a:C\to\operatorname{Spec}k$, it gives
 $a^!\mathbf Z_{\ell,\operatorname{Spec}k}\simeq\mathbf Z_{\ell,C}(1)[2]$,
 a single sheaf in degree $-2$.
 
-For smooth $f$ the whole functor [$f^!$](@theorem-existence-exceptional-inverse-image) is determined by its value on
-the constant sheaf, through the map
+For [smooth](stacks:01V5) $f$ the whole functor [$f^!$](@theorem-existence-exceptional-inverse-image) is determined by its value on
+the [constant sheaf](stacks:093Q), through the map
 $f^*K\otimes^{\mathbf L}f^!\Lambda_Y\to f^!K$ of
 Proposition [proposition-exceptional-inverse-image-smooth-morphism](2).
 Smoothness is needed here, as the following example shows. Let $i:y\to C$
-be the inclusion of a rational point of a smooth curve, with open
+be the inclusion of a rational point of a [smooth](stacks:01V5) curve, with open
 complement $j:U\to C$, and take $K=j_!\Lambda_U$. Then the analogous map
 $i^*K\otimes^{\mathbf L}i^!\Lambda_C\to i^!K$ has source zero, since the
 stalk of $j_!\Lambda_U$ at $y$ vanishes, but the localization triangle gives
@@ -63,6 +63,6 @@ complex [$f^!\Lambda_Y$](@theorem-existence-exceptional-inverse-image) is attach
 Proving the theorem thus amounts to constructing an isomorphism between it and
 $\Lambda_X(d)[2d]$ that does not depend on charts. In this sense the complex
 is the analogue of the shifted orientation sheaf $\mathrm{or}_{X/Y}[m]$, and
-for the structure map of a smooth scheme it is the dualizing complex of Poincaré
+for the structure map of a [smooth](stacks:01V5) [scheme](stacks:01IJ) it is the dualizing complex of Poincaré
 duality (Corollary [corollary-dualizing-complex-smooth-scheme]
 and Theorem [theorem-poincare-duality]).

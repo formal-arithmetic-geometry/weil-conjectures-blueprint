@@ -24,6 +24,6 @@ $\bigwedge^{r_1+1}\mathcal G$ involves $\mathcal G_2$, and the summand
 $\det\mathcal G_1\otimes\mathcal G_2$ has the largest [determinant weight](@definition-determinant-weight)
 $r_1\gamma_1+\gamma_2$. Since Corollary [corollary-determinant-weights] gives the
 eigenvalues of $\det\mathcal G_1$, a bound for this summand is a
-bound for $\mathcal G_2$. We argue on an affine curve, where
+bound for $\mathcal G_2$. We argue on an [affine](stacks:01HW) curve, where
 the proposition applies, and then pass to an arbitrary curve by
-restricting to affine opens, which preserves irreducibility.
+restricting to [affine](stacks:01HW) opens, which preserves irreducibility.

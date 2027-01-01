@@ -37,8 +37,8 @@ pass from one to the other by extending field embeddings. Let
 $\tau:\mathbf Q(a)\hookrightarrow\mathbf C$ be any embedding. The map
 $\tau\circ\theta^{-1}$, defined on $\theta(\mathbf Q(a))$, extends to a
 field isomorphism $\iota':\overline{\mathbf Q}_\ell\xrightarrow{\sim}\mathbf C$, because both
-are algebraically closed fields of characteristic zero with
-transcendence degree $2^{\aleph_0}$ over $\mathbf Q$. We have
+are [algebraically closed](stacks:09GQ) fields of characteristic zero with
+[transcendence degree](stacks:030G) $2^{\aleph_0}$ over $\mathbf Q$. We have
 $\iota'(\theta(a))=\tau(a)$. Applying
 Corollary [corollary-purity-cohomology-smooth-proper-variety] with this $\iota'$ to the
 eigenvalue $\theta(a)$ on $H^i_\ell$, we find

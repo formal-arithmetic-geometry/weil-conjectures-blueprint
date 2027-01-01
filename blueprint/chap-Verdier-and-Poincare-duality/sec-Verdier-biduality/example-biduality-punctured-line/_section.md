@@ -4,7 +4,7 @@ kind = "example"
 title = "The dual of $j_!\\Lambda$ on the line"
 order = 834
 +++
-Let $k$ be algebraically closed, $X=\mathbf A^1_k$, $i:0\to X$ the origin and
+Let $k$ be [algebraically closed](stacks:09GQ), $X=\mathbf A^1_k$, $i:0\to X$ the origin and
 $j:U=\mathbf G_{m,k}\to X$ its complement, and take $\Lambda$ finite. The
 sheaf $j_!\Lambda_U$ has stalk zero at $0$, but its dual does not. By
 (10.3) for $j$ and $\omega_U=\Lambda_U(1)[2]$,
@@ -33,5 +33,5 @@ Dualizing once more, [biduality](@theorem-verdier-biduality) predicts $\mathbb D
 \simeq j_!\Lambda_U$, with zero stalk at $0$. In other words, the second dual
 cancels the stalk that the first created. Here this follows from the two easy
 cases. The map [$\delta$](@definition-verdier-dual-evaluation) is a morphism of triangles, and it is an isomorphism on $\Lambda_X$ and on $i_*\Lambda$, so by the five lemma it is an isomorphism on
-$j_!\Lambda_U$. The argument used, however, that $\Lambda_U$ extends to the locally constant sheaf $\Lambda_X$. A locally constant $L$ on $U$ with nontrivial monodromy around $0$ has no such extension, and that is the case which needs the henselian
+$j_!\Lambda_U$. The argument used, however, that $\Lambda_U$ extends to the [locally constant](stacks:093Q) sheaf $\Lambda_X$. A [locally constant](stacks:093Q) $L$ on $U$ with nontrivial monodromy around $0$ has no such extension, and that is the case which needs the [henselian](stacks:04GF)
 disc.

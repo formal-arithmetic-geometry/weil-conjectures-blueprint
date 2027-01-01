@@ -6,7 +6,7 @@ order = 464
 Cutting off the cohomology above degree $m$ is harmless for degree
 reasons alone. To remove the cohomology below degree $m-d_C$ we use the
 uniform bound: for bounded $K$ it kills the tail layer by layer, and for $K$ unbounded below we
-write $K$ as the derived limit of its truncations and control the
+write $K$ as the [derived limit](stacks:08TC) of its truncations and control the
 resulting $\varprojlim^1$ term.
 
 Replacing $K$ by $K[m]$, we may assume $m=0$. The truncation
@@ -36,7 +36,7 @@ $\Hom(C,H^q(L)[-q])=\Ext^{-q}(C,H^qL)$. Since $-q>d_C$ and $H^q(L)$ is
 [ind-constructible](@definition-ind-constructible-sheaves), this group vanishes by
 Corollary [corollary-ind-heart-b]. For $L$ unbounded
 below we cannot argue in finitely many steps, and we use instead that
-the derived category is [left complete](@proposition-left-completeness).
+the [derived category](stacks:05RU) is [left complete](@proposition-left-completeness).
 
 The [pro-étale site](@definition-small-pro-etale-site) has a basis of [weakly contractible](@definition-weak-contractibility) objects
 (Theorem [theorem-enough-affine-weakly-contractible-objects]). For

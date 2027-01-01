@@ -4,14 +4,14 @@ of = "theorem-weight-bound-curve"
 order = 1319
 uses = ["lemma-integral-models", "proposition-proper-direct-image-constructible-complexes", "proposition-six-operations-dctf", "theorem-grothendieck-lefschetz-trace-formula", "definition-trace-function", "lemma-filtrations-spectra", "lemma-subobjects-quotients-weil-sheaves", "proposition-weights-under-usual-operations", "lemma-degree-zero-top-cohomology", "proposition-weights-j-boundary-points", "lemma-extreme-degrees-affine-curve", "theorem-weight-bound-affine-line", "lemma-finite-quasi-finite-direct-images"]
 +++
-On a geometrically connected curve we compare $j_*F$ with its
-restriction to a dense affine open, where the affine case applies, and
+On a [geometrically connected](stacks:0362) curve we compare $j_*F$ with its
+restriction to a dense [affine](stacks:01HW) open, where the affine case applies, and
 we deduce the bounds from the [localization sequence](@proposition-extension-zero-restriction-closed-subscheme). The general case
 reduces to this one, because a curve that is
-not geometrically connected becomes a disjoint union of geometrically
-connected ones after a finite constant extension.
+not [geometrically connected](stacks:0362) becomes a disjoint union of [geometrically
+connected](stacks:0362) ones after a finite constant extension.
 
-Suppose first that $C_0$ is geometrically connected, and choose a dense affine open
+Suppose first that $C_0$ is [geometrically connected](stacks:0362), and choose a dense [affine](stacks:01HW) open
 $v:V_0\hookrightarrow U_0$. Since $F$ is [lisse](@definition-lisse-sheaves) on $U_0$, the unit
 $F\to v_*F|_V$ is an isomorphism by the last assertion of
 Lemma [lemma-boundary-stalk]. Hence $j_*F$ is also the [middle extension](@definition-middle-extension) of
@@ -36,17 +36,17 @@ conditions on eigenvalues
 and [lemma-bounding-weights-mixed-sheaf]), and we read them off
 degree by degree. In degree zero, the group
 $H_c^0(C,j_*F)$ injects into $H^0(Z,i^*j_*F)$, which has [weights
-at most](@definition-weights) $w$: Frobenius permutes the stalks at the geometric points over
+at most](@definition-weights) $w$: Frobenius permutes the stalks at the [geometric points](stacks:03PO) over
 each closed point of $Z_0$ cyclically, with the local Frobenius as the
 power that returns to a stalk, as in the proof of
 Theorem [theorem-weight-bound-affine-curve]. In degree one, $H_c^1(C,j_*F)$ is a quotient of $H_c^1(V,F)$,
 which has [weights at most](@definition-weights) $w+1$. In degree two the groups are
 isomorphic, and the bound $w+2$ holds for $V$.
 
-In general, the connected components of $C$ are defined over a finite
-extension $k_m$ of $k_0$, and over $k_m$ each of them is a smooth
-geometrically connected curve. For example, $\mathbf P^1_{\mathbf F_{q^2}}$,
-viewed as a curve over $\mathbf F_q$, is connected, but $C$ has two
+In general, the [connected components](stacks:004S) of $C$ are defined over a finite
+extension $k_m$ of $k_0$, and over $k_m$ each of them is a [smooth](stacks:01V5)
+[geometrically connected](stacks:0362) curve. For example, $\mathbf P^1_{\mathbf F_{q^2}}$,
+viewed as a curve over $\mathbf F_q$, is [connected](stacks:004S), but $C$ has two
 components, which Frobenius exchanges and which are defined over
 $\mathbf F_{q^2}$. As Frobenius permutes the components, only its
 $m$th power acts on the cohomology of each of them. On such a

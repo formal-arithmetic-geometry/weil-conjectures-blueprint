@@ -10,7 +10,7 @@ Corollary [corollary-finite-quotients-their-transition-maps]. Tensoring $K$ with
 $0\to\pi_E^n\mathcal O_E/\pi_E^{n+1}\to\mathcal O_E/\pi_E^{n+1}\to
 \mathcal O_E/\pi_E^n\to0$, whose first term is isomorphic to
 $\mathcal O_E/\pi_E$, gives a triangle $K_1\to K_{n+1}\to K_n$. By
-induction $K_1=0$ implies $K_n=0$ for all $n$. Then the derived limit of
+induction $K_1=0$ implies $K_n=0$ for all $n$. Then the [derived limit](stacks:08TC) of
 the $K_n$ vanishes, and $K=0$ by completeness.
 
 For the last assertion, let $u:K\to L$ be a morphism of [derived complete](@definition-derived-adic-completeness)

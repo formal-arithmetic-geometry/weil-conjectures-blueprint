@@ -6,7 +6,7 @@ order = 482
 +++
 To apply Brown representability, we need $Rf_!$ to preserve arbitrary
 direct sums. Since $j_!$ is a left adjoint, it does. The question is
-therefore whether $Rp_*$ preserves direct sums for proper $p$.
+therefore whether $Rp_*$ preserves direct sums for [proper](stacks:01W1) $p$.
 For complexes with a common lower and upper bound, this would follow from
 finiteness of [$\operatorname{cd}_\ell(p)$](@definition-cohomological-dimension). However, the summands of a direct
 sum in [$\Loc(D^b_{\mathrm{ctf}}(X,\Lambda))$](@definition-localizing-subcategory) need not have any common bound. As in the
@@ -16,16 +16,16 @@ the fibre dimensions of $p$. We show that $R^qp_*$ vanishes on
 only on the cohomology of $K$ in degrees $[q-2d-1,q]$.
 
 We prove the bound on sections over
-affine [weakly contractible](@definition-weak-contractibility) objects and then pass to colimits. For this
+[affine](stacks:01HW) [weakly contractible](@definition-weak-contractibility) objects and then pass to colimits. For this
 we use the continuity of pro-étale cohomology,
 Corollary [corollary-continuity-cohomology], applied to sheaves, which
-are complexes vanishing below degree $0$. It says that for a quasi-compact
-and quasi-separated morphism $p$ the functors $R^qp_*$ on sheaves of
+are complexes vanishing below degree $0$. It says that for a [quasi-compact](stacks:01K3)
+and [quasi-separated](stacks:01KK) morphism $p$ the functors $R^qp_*$ on sheaves of
 modules commute with filtered colimits. Since a direct sum is the
 filtered colimit of its finite subsums, they also commute with direct sums.
 
 We also use the following description of $R^qp_*$. If $V\to Y$ is an
-affine [weakly contractible](@definition-weak-contractibility) object and $X_V=X\times_YV$, then
+[affine](stacks:01HW) [weakly contractible](@definition-weak-contractibility) object and $X_V=X\times_YV$, then
 $\Gamma(V,-)$ is exact (Corollary [corollary-evaluation-weakly-contractible-objects](1)), and hence
 
 $$

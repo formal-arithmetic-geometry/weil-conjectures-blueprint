@@ -25,11 +25,11 @@ counit $\varepsilon_{a_X}$ precomposed with [$\gamma_{a_X}$](@theorem-smooth-pur
 counit becomes $\operatorname{Tr}_X$. Hence the adjoint of $\beta_K$ is
 the isomorphism (10.5), which is
 (10.8). By Lemma [lemma-perfect-complexes-geometric-point]
-both factors of $\beta_K$ are perfect complexes. Since the adjoint of
+both factors of $\beta_K$ are [perfect complexes](stacks:0657). Since the adjoint of
 $\beta_K$ is an isomorphism, $\beta_K$ is [perfect](@definition-perfect-pairing).
 
-For proper $X$ we have $Ra_{X!}=Ra_{X*}$, which gives the
-assertion on proper $X$. The last statement holds because the pairing is built from tensor
+For [proper](stacks:01W1) $X$ we have $Ra_{X!}=Ra_{X*}$, which gives the
+assertion on [proper](stacks:01W1) $X$. The last statement holds because the pairing is built from tensor
 products, the two direct images, evaluation, the isomorphism [$\gamma_{a_X}$](@theorem-smooth-purity-all-admissible-coefficients) and
 the [trace map](@definition-trace-map). With finite coefficients all of these are
 compatible with change of coefficients by

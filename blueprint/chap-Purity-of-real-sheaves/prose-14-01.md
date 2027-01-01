@@ -13,7 +13,7 @@ images of a family of curves, which we can make real but do not know to be
 [mixed](@definition-weights). Both arguments rest on one theorem
 (Theorem [theorem-purity-real-sheaves-curves]):
 
-> on a smooth geometrically connected curve, every irreducible
+> on a [smooth](stacks:01V5) [geometrically connected](stacks:0362) curve, every irreducible
 > constituent of a real [lisse](@definition-lisse-sheaves) [Weil sheaf](@definition-weil-structure) is [pure](@definition-weights), of weight equal to its
 > determinant weight.
 
@@ -25,7 +25,7 @@ weight, is the average weight of the eigenvalues at each point. The theorem says
 irreducible constituent of a real sheaf no eigenvalue deviates from this
 average.
 
-The tool is the [trace formula](@theorem-trace-formula-euler-product). On an affine curve $U_0$ it expresses the
+The tool is the [trace formula](@theorem-trace-formula-euler-product). On an [affine](stacks:01HW) curve $U_0$ it expresses the
 [$L$-function](@theorem-trace-formula-euler-product) of a [lisse](@definition-lisse-sheaves) sheaf $\mathcal G$ as
 
 $$

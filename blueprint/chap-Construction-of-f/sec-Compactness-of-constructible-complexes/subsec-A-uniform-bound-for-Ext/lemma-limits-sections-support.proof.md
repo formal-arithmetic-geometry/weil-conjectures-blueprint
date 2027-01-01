@@ -4,8 +4,8 @@ of = "lemma-limits-sections-support"
 order = 442
 +++
 The functor [$R\underline\Gamma_Z$](@definition-local-cohomology) is left $t$-exact because it is right
-adjoint to the exact functor $i_*$. Restricting along the open
-immersion $u$ is exact, so $u^*R\underline\Gamma_Z$ is left $t$-exact as
+adjoint to the exact functor $i_*$. Restricting along the [open
+immersion](stacks:01IO) $u$ is exact, so $u^*R\underline\Gamma_Z$ is left $t$-exact as
 well.
 
 For the limits, recall that the derived inverse limit of a

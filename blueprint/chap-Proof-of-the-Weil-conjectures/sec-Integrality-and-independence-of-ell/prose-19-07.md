@@ -4,7 +4,7 @@ kind = "hidden"
 title = "Integrality and independence of $\\ell$ (1)"
 order = 1386
 +++
-Let $X_0$ be smooth and proper over $\mathbf F_q$, of pure dimension
+Let $X_0$ be [smooth](stacks:01V5) and [proper](stacks:01W1) over $\mathbf F_q$, of pure dimension
 $d$, and let $A/B$ be the reduced fraction of [$Z(X_0,T)$](@corollary-point-counting-zeta-function)
 (Lemma [lemma-reduced-fractions-integer-coefficients]). We now
 carry out the argument sketched at the start of the chapter. The point is that [purity](@corollary-purity-cohomology-smooth-proper-variety)
@@ -19,7 +19,7 @@ P_{i,\ell}(T)=\det(1-TF\mid H^i_\ell),\qquad
 b_{i,\ell}=\dim_{\mathbf Q_\ell}H^i_\ell.
 $$
 
-Since $X_0$ is proper, $H^i_c=H^i$, and the determinant identity of
+Since $X_0$ is [proper](stacks:01W1), $H^i_c=H^i$, and the determinant identity of
 Corollary [corollary-point-counting-zeta-function] for $\Lambda=\mathbf Q_\ell$ reads
 
 $$
